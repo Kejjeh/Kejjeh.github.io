@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self' data: blob: https://images.metahub.space https://image.tmdb.org; style-src 'self' 'unsafe-inline'">
+  <meta name="referrer" content="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Insights &middot; TV &amp; Movies Brain</title>
+  <link rel="stylesheet" href="styles.css?v=75-public1">
+  <link rel="stylesheet" href="family.css?v=75-public1">
+  <link rel="stylesheet" href="family-card.css?v=75-public1">
+  <link rel="stylesheet" href="insights.css?v=75-public1">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body class="insights-page">
+  <header>
+    <div class="header-row">
+      <h1>TV &amp; Movies Brain</h1>
+      <nav class="site-nav" aria-label="Pages">
+        <a href="tonight.html">Tonight</a>
+        <a href="index.html"><span class="nav-long">Recommendations</span><span class="nav-short">For you</span></a>
+        <a href="graph.html" class="nav-extra">Graph</a>
+        <a href="insights.html" class="nav-extra active" aria-current="page">Insights</a>
+        <a href="discovery.html" class="nav-extra">Discovery</a>
+        <a href="confirm.html">Confirm</a>
+        <a href="search.html">Search</a>
+        <button type="button" class="nav-more" aria-expanded="false">More</button>
+      </nav>
+    </div>
+    <p class="subtitle" id="subtitle">Loading&hellip;</p>
+    <small class="public-note">Public catalog &middot; Read only</small>
+  </header>
+
+  <main class="insights-main">
+    <section id="section-critique" class="insight-section">
+      <h2>Critique of Your Taste</h2>
+      <p class="section-blurb">
+        Editorial observations distilled from your seen and loved set &mdash;
+        skews, dependencies, obsessions.
+      </p>
+      <div id="critique-grid" class="critique-grid"></div>
+    </section>
+
+    <section id="section-auteurs" class="insight-section">
+      <h2>Hidden Auteurs</h2>
+      <p class="section-blurb">
+        Non-actor names that show up most across your loved titles &mdash;
+        creators, showrunners, writers, directors, producers.
+      </p>
+      <div id="auteurs-grid" class="auteurs-grid"></div>
+    </section>
+
+    <section id="section-filmography" class="insight-section">
+      <h2>Filmography Completion</h2>
+      <p class="section-blurb">
+        For each top auteur in your loved set, how much of their
+        notable work have you catalogued?
+      </p>
+      <div id="filmography-grid" class="filmography-grid"></div>
+    </section>
+
+    <section id="section-heatmap" class="insight-section">
+      <h2>Decade &times; Tone Heatmap</h2>
+      <p class="section-blurb">
+        Tone usage across decades. Hover a cell for the count.
+      </p>
+      <div class="heatmap-controls">
+        <button class="chip active" data-scope="seen" id="scope-seen">All seen</button>
+        <button class="chip" data-scope="loved" id="scope-loved">Loved only</button>
+      </div>
+      <div id="heatmap-container"></div>
+    </section>
+
+    <section id="section-contrarian" class="insight-section">
+      <h2>Contrarian Loves &amp; Acclaimed Misses</h2>
+      <p class="section-blurb">
+        Where your taste diverges from the broader audience.
+      </p>
+      <div class="contrarian-cols">
+        <div class="contrarian-col">
+          <h3>Contrarian Loves</h3>
+          <p class="col-blurb">Loved by you, IMDb &le; 7.0.</p>
+          <ol id="contrarian-loves" class="contrarian-list"></ol>
+        </div>
+        <div class="contrarian-col">
+          <h3>Acclaimed Misses</h3>
+          <p class="col-blurb">Seen but not loved, IMDb &ge; 8.5.</p>
+          <ol id="acclaimed-misses" class="contrarian-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-ranking-health" class="insight-section">
+      <h2>Ranking Health</h2>
+      <p class="section-blurb">
+        Each night every loved title is hidden in turn and ranked among the films and shows you
+        haven&rsquo;t seen. The line is the median rank it gets: lower means your recommendations
+        put the things you love nearer the top.
+      </p>
+      <div class="rh-body"><p class="section-blurb">Loading&hellip;</p></div>
+    </section>
+    <section id="section-surprise" class="insight-section">
+      <h2>Surprises</h2>
+      <p class="section-blurb">
+        Each night every rated title is hidden from your taste profile and ranked among the films
+        and shows you haven&rsquo;t seen. These are the ones the brain got most wrong.
+      </p>
+      <div class="surprise-body"><p class="section-blurb">Loading&hellip;</p></div>
+    </section>
+    <section id="section-people-rated" class="insight-section">
+      <h2>People You Rated</h2>
+      <p class="section-blurb">
+        Everyone you&rsquo;ve rated on a person card, with how many of their titles are in your brain.
+        Click a name to open their card. To rate many at once by face, use
+        <a href="confirm.html?tab=people">Confirm &rarr; People</a>.
+      </p>
+      <div class="people-rated-body"><p class="section-blurb">Loading&hellip;</p></div>
+    </section>
+  </main>
+
+  <script src="status-store.js?v=75-public1"></script>
+  <script src="family.js?v=75-public1"></script>
+  <script src="family-glue.js?v=75-public1"></script>
+  <script src="card-glue.js?v=75-public1"></script>
+  <script src="ui.js?v=75-public1"></script>
+  <script src="rating-map.js?v=75-public1"></script>
+  <script src="taste-profile.js?v=75-public1"></script>
+  <script src="write-queue.js?v=75-public1"></script>
+  <script src="status-edit.js?v=75-public1"></script>
+  <script src="family-card.js?v=75-public1"></script>
+  <script src="family-rater.js?v=75-public1"></script>
+  <script src="people-rated.js?v=75-public1"></script>
+  <script src="insights.js?v=75-public1"></script>
+  <script src="ranking-health.js?v=75-public1"></script>
+  <script src="surprise.js?v=75-public1"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+/* Tonight page — phone first. Shares tokens and .chip / .auth-btn / .empty with styles.css. */
+main.tonight {
+  display: block;
+  max-width: 640px;
+  padding: 1rem 1rem 4rem;
+}
+.tonight section { margin-bottom: 1.75rem; }
+.tonight h2 { font-size: 1.1rem; margin: 0 0 0.6rem; }
+.tonight h3 { font-size: 1rem; margin: 0.25rem 0; }
+.t-dim { color: var(--text-dim); font-size: 0.85rem; font-weight: normal; }
+
+.t-status { padding: 0.6rem 0.8rem; border-radius: 8px; background: var(--surface-2); font-size: 0.9rem; }
+.t-status.error { border: 1px solid #c05a5a; }
+.t-status.note { border: 1px solid var(--border); color: var(--text-dim); }
+
+.t-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.6rem; align-items: center; }
+.t-chips .chip { font-size: 1rem; padding: 0.5rem 0.8rem; }   /* thumb-sized */
+.t-want { font-size: 0.85rem; color: var(--text-dim); display: inline-flex; gap: 0.3rem; align-items: center; }
+.t-mood { margin: 0; color: var(--text-dim); }
+
+.t-rate-row { background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+              padding: 0.6rem 0.8rem; margin-bottom: 0.5rem; }
+.t-verdicts { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.4rem; align-items: center; }
+
+.t-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+          padding: 0.8rem 1rem; margin-bottom: 0.7rem; }
+.t-card.t-top { border-color: var(--accent); }
+.t-card.t-film { border-style: dashed; }
+.t-ep { color: var(--text-dim); font-size: 0.9rem; margin-bottom: 0.3rem; }
+.t-reasons { margin: 0.2rem 0 0.5rem; padding-left: 1.1rem; font-size: 0.88rem; }
+.t-warn { margin: 0.2rem 0 0.5rem; font-size: 0.88rem; color: #f2c46d; }
+.t-badge { font-size: 0.7rem; padding: 0.1rem 0.4rem; border-radius: 6px; background: #3a2d5a; vertical-align: middle; }
+
+.t-sug { background: var(--surface-2); border-radius: 8px; padding: 0.5rem 0.8rem; margin: 0 0 0.5rem; font-size: 0.9rem; }
+
+.t-rot-list { list-style: none; padding: 0; margin: 0 0 1rem; }
+.t-fill { margin: 0 0 1rem; padding: 0.7rem 1rem; border: 1px solid var(--border-strong); border-radius: 12px; }
+.t-fill h3 { margin-top: 0; }
+.t-fill ul { list-style: none; padding: 0; margin: 0.4rem 0 0.6rem; }
+.t-fill li { display: flex; flex-wrap: wrap; gap: 0.4rem 0.6rem; align-items: center; padding: 0.3rem 0; }
+.t-fill li .t-dim { flex: 1 1 12rem; }
+.t-rot { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; padding: 0.45rem 0;
+         border-bottom: 1px solid var(--border); }
+.t-rot > span { flex: 1 1 10rem; }
+.t-rot.t-paused > span { color: var(--text-dim); text-decoration: line-through; }
+.t-rot select, .t-add input { background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+                              border-radius: 6px; padding: 0.3rem 0.4rem; }
+.t-add { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.5rem; }
+.t-add #t-add-name { flex: 1 1 14rem; }
+.t-num { width: 3.2rem; }
+
+/* "Does it get better?" (season-trend.js / season-trend-panel.js) */
+details.st-box > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 0.4rem; min-height: 44px; }
+details.st-box > summary::-webkit-details-marker { display: none; }
+details.st-box > summary::before { content: "▸"; color: var(--text-dim); }
+details.st-box[open] > summary::before { content: "▾"; }
+details.st-box > summary h2 { margin: 0; }
+.st-show { padding: 0.55rem 0; border-bottom: 1px solid var(--border); }
+.st-head { display: flex; flex-wrap: wrap; gap: 0.2rem 0.6rem; align-items: baseline; margin-bottom: 0.3rem; }
+.st-verdict { font-size: 0.88rem; }
+.st-chart { margin: 0; overflow-x: auto; }
+.st-chart svg { display: block; }
+.st-chart path { stroke: var(--accent); }
+.st-chart circle { fill: var(--accent); stroke: var(--surface); stroke-width: 2; }
+.st-seasons { display: grid; list-style: none; padding: 0; margin: 0; text-align: center; font-size: 0.78rem; }
+.st-seasons li { display: flex; flex-direction: column; }
+.st-s { color: var(--text-dim); }
+.st-v { font-variant-numeric: tabular-nums; }
+.st-note { margin: 0.2rem 0 0; font-size: 0.78rem; }
+
+/* "Previously on…" (previously-on.js): folded recap on a lineup card */
+.t-prev { margin: 0.2rem 0 0.6rem; font-size: 0.88rem; }
+.t-prev summary { cursor: pointer; color: var(--text-dim); }
+.t-prev-body { margin-top: 0.4rem; padding-left: 0.6rem; border-left: 2px solid var(--border); }
+.t-prev-ep { margin: 0 0 0.5rem; }
+.t-fam:empty { display: none; }
+.t-fam .family-badges { margin-top: 0.4rem; }
+.t-fill li .t-fam { flex-basis: 100%; }

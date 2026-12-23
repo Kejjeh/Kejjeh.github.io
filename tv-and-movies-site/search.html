@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self' data: blob: https://images.metahub.space https://image.tmdb.org; style-src 'self' 'unsafe-inline'">
+  <meta name="referrer" content="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <title>Search &mdash; TV &amp; Movies Brain</title>
+  <link rel="stylesheet" href="styles.css?v=75-public1">
+  <link rel="stylesheet" href="family.css?v=75-public1">
+  <link rel="stylesheet" href="family-card.css?v=75-public1">
+  <link rel="stylesheet" href="more-like.css?v=75-public1">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+  <header>
+    <div class="header-row">
+      <h1>TV &amp; Movies Brain</h1>
+      <nav class="site-nav" aria-label="Pages">
+        <a href="tonight.html">Tonight</a>
+        <a href="index.html"><span class="nav-long">Recommendations</span><span class="nav-short">For you</span></a>
+        <a href="graph.html" class="nav-extra">Graph</a>
+        <a href="insights.html" class="nav-extra">Insights</a>
+        <a href="discovery.html" class="nav-extra">Discovery</a>
+        <a href="confirm.html">Confirm</a>
+        <a href="search.html" class="active" aria-current="page">Search</a>
+        <button type="button" class="nav-more" aria-expanded="false">More</button>
+      </nav>
+      <div id="auth" class="auth"></div>
+      <div id="outbox" class="outbox" hidden></div>
+    </div>
+    <p class="subtitle">Look up anything in your catalogue by title or by a person in the credits.</p>
+    <small class="public-note">Public catalog &middot; Read only</small>
+  </header>
+
+  <main class="search-layout">
+    <aside id="search-filters">
+      <details class="filters" open>
+      <summary class="filters-summary">Filters <span class="filters-active" id="filters-active"></span></summary>
+      <p class="universe-note">Universe honours <strong>Kind, Year, Genre, Theme, IMDb rating, Sort</strong> (Theme works when browsing — pick a Kind, no text). Tone / narrative / status / role / people are your own tags, so they're hidden here.</p>
+
+      <div class="f-group">
+        <label class="f-label" for="filter-kind">Kind</label>
+        <select id="filter-kind">
+          <option value="">Any</option>
+          <option value="tv">TV</option>
+          <option value="movie">Movie</option>
+        </select>
+      </div>
+
+      <div class="f-group">
+        <label class="f-label">Year</label>
+        <div class="year-row">
+          <input type="number" id="filter-year-min" placeholder="from" min="1900" max="2100">
+          <span>&ndash;</span>
+          <input type="number" id="filter-year-max" placeholder="to" min="1900" max="2100">
+        </div>
+      </div>
+
+      <div class="f-group">
+        <label class="f-label">IMDb rating</label>
+        <div class="year-row">
+          <input type="number" id="filter-rating-min" placeholder="min" min="0" max="10" step="0.1">
+          <span>&ndash;</span>
+          <input type="number" id="filter-rating-max" placeholder="max" min="0" max="10" step="0.1">
+        </div>
+      </div>
+
+      <div class="f-group">
+        <label class="f-label" for="filter-genre">Genre</label>
+        <select id="filter-genre"><option value="">Any</option></select>
+      </div>
+
+      <div class="f-group">
+        <label class="f-label" for="filter-theme">Theme</label>
+        <select id="filter-theme"><option value="">Any</option></select>
+      </div>
+
+      <div class="f-group uni-only">
+        <label class="f-label" for="filter-sort">Sort by</label>
+        <select id="filter-sort">
+          <option value="popularity">Popularity</option>
+          <option value="rating">Top rated</option>
+          <option value="newest">Newest</option>
+        </select>
+      </div>
+
+      <hr class="f-sep cat-only">
+
+      <div class="f-group cat-only">
+        <label class="f-label" for="filter-status">Your status</label>
+        <select id="filter-status"><option value="">Any</option></select>
+      </div>
+
+      <div class="f-group cat-only">
+        <label class="f-label" for="filter-role">Credited role</label>
+        <select id="filter-role"><option value="">Any</option></select>
+      </div>
+
+      <div class="f-group cat-only">
+        <label class="f-label" for="filter-tone">Tone</label>
+        <select id="filter-tone"><option value="">Any</option></select>
+      </div>
+
+      <div class="f-group cat-only">
+        <label class="f-label" for="filter-narrative">Narrative</label>
+        <select id="filter-narrative"><option value="">Any</option></select>
+      </div>
+
+      <div class="f-group cat-only">
+        <label class="f-label" for="filter-people">People (all of)</label>
+        <select id="filter-people" multiple size="6"></select>
+        <span class="f-hint">Ctrl/Cmd-click for several</span>
+      </div>
+
+      <button id="filter-reset" class="auth-btn">Reset filters</button>
+      </details>
+    </aside>
+
+    <section id="search-main">
+      <div class="search-mode" id="search-mode">
+        <button class="mode-btn active" data-mode="catalogue">Your catalogue</button>
+        
+      </div>
+      <input type="search" id="search-input" placeholder="Title or person&hellip; (e.g. &ldquo;Gilligan&rdquo;)" autocomplete="off">
+      <p id="search-count" class="search-count"></p>
+      <div id="search-results"></div>
+      
+    </section>
+  </main>
+
+  <script src="status-store.js?v=75-public1"></script>
+  <script src="family.js?v=75-public1"></script>
+  <script src="family-glue.js?v=75-public1"></script>
+  <script src="card-glue.js?v=75-public1"></script>
+  <script src="ui.js?v=75-public1"></script>
+  <script src="tmdb-search.js?v=75-public1"></script>
+  <script src="write-queue.js?v=75-public1"></script>
+  <script src="status-edit.js?v=75-public1"></script>
+  <script src="family-card.js?v=75-public1"></script>
+  <script src="family-rater.js?v=75-public1"></script>
+  <script src="posters.js?v=75-public1"></script>
+  <script src="bookmarklet.js?v=75-public1"></script>
+  <script src="rating-map.js?v=75-public1"></script>
+  <script src="taste-profile.js?v=75-public1"></script>
+  <script src="scorer.js?v=75-public1"></script>
+  <script src="more-like.js?v=75-public1"></script>
+  <script src="search.js?v=75-public1"></script>
+</body>
+</html>

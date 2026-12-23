@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self' data: blob: https://images.metahub.space https://image.tmdb.org; style-src 'self' 'unsafe-inline'">
+  <meta name="referrer" content="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Discovery · TV &amp; Movies Brain</title>
+  <link rel="stylesheet" href="styles.css?v=75-public1">
+  <link rel="stylesheet" href="family.css?v=75-public1">
+  <link rel="stylesheet" href="family-card.css?v=75-public1">
+  <link rel="stylesheet" href="graph.css?v=75-public1">
+  <link rel="stylesheet" href="discovery.css?v=75-public1">
+  <script src="vendor/vis-network-9.1.10.min.js"></script>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body class="graph-page">
+  <header>
+    <div class="header-row">
+      <h1>TV &amp; Movies Brain</h1>
+      <nav class="site-nav" aria-label="Pages">
+        <a href="tonight.html">Tonight</a>
+        <a href="index.html"><span class="nav-long">Recommendations</span><span class="nav-short">For you</span></a>
+        <a href="graph.html" class="nav-extra">Graph</a>
+        <a href="insights.html" class="nav-extra">Insights</a>
+        <a href="discovery.html" class="nav-extra active" aria-current="page">Discovery</a>
+        <a href="confirm.html">Confirm</a>
+        <a href="search.html">Search</a>
+        <button type="button" class="nav-more" aria-expanded="false">More</button>
+      </nav>
+    </div>
+    <p class="subtitle" id="subtitle">
+      Filmography web of everyone in your brain &mdash;
+      <strong>not your taste profile.</strong> Use this to find new things,
+      not to judge what you&rsquo;ve already seen.
+    </p>
+    <small class="public-note">Public catalog &middot; Read only</small>
+  </header>
+
+  <div id="discovery-shell">
+    <aside id="discovery-controls">
+      <h2>View</h2>
+      <div class="chip-row">
+        <button class="chip active" data-view="graph">Graph</button>
+        <button class="chip" data-view="list">List</button>
+      </div>
+
+      <h2>Min. of your people <span class="hint" id="people-val">2</span></h2>
+      <input type="range" id="min-people" min="1" max="10" value="2" step="1">
+
+      <h2>Min. TMDb votes <span class="hint" id="votes-val">100</span></h2>
+      <input type="range" id="min-votes" min="0" max="2000" value="100" step="50">
+
+      <h2>Min. TMDb rating <span class="hint" id="rating-val">7.0</span></h2>
+      <input type="range" id="min-rating" min="0" max="9" value="7" step="0.5">
+
+      <h2>Kind</h2>
+      <div class="chip-row">
+        <button class="chip active" data-kind="all">all</button>
+        <button class="chip" data-kind="tv">TV</button>
+        <button class="chip" data-kind="movie">movies</button>
+      </div>
+
+      <h2>Show</h2>
+      <div class="chip-row" id="status-filters">
+        <button class="chip active" data-status="unseen">unseen</button>
+        <button class="chip active" data-status="candidate">candidate</button>
+        <button class="chip active" data-status="ok">seen</button>
+        <button class="chip active" data-status="started">started</button>
+        <button class="chip active" data-status="liked">liked</button>
+        <button class="chip active" data-status="loved">loved</button>
+      </div>
+
+      <p class="updated" id="counts"></p>
+    </aside>
+
+    <main id="discovery-main">
+      <div id="discovery-graph"></div>
+      <div id="discovery-list" hidden></div>
+    </main>
+  </div>
+
+  <script src="status-store.js?v=75-public1"></script>
+  <script src="family.js?v=75-public1"></script>
+  <script src="family-glue.js?v=75-public1"></script>
+  <script src="card-glue.js?v=75-public1"></script>
+  <script src="ui.js?v=75-public1"></script>
+  <script src="write-queue.js?v=75-public1"></script>
+  <script src="status-edit.js?v=75-public1"></script>
+  <script src="family-card.js?v=75-public1"></script>
+  <script src="family-rater.js?v=75-public1"></script>
+  <script src="discovery.js?v=75-public1"></script>
+</body>
+</html>

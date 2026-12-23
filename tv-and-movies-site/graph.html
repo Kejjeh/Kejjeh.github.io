@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self' data: blob: https://images.metahub.space https://image.tmdb.org; style-src 'self' 'unsafe-inline'">
+  <meta name="referrer" content="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Graph · TV &amp; Movies Brain</title>
+  <link rel="stylesheet" href="styles.css?v=75-public1">
+  <link rel="stylesheet" href="family.css?v=75-public1">
+  <link rel="stylesheet" href="family-card.css?v=75-public1">
+  <link rel="stylesheet" href="graph.css?v=75-public1">
+  <script src="vendor/vis-network-9.1.10.min.js"></script>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body class="graph-page">
+  <header>
+    <div class="header-row">
+      <h1>TV &amp; Movies Brain</h1>
+      <nav class="site-nav" aria-label="Pages">
+        <a href="tonight.html">Tonight</a>
+        <a href="index.html"><span class="nav-long">Recommendations</span><span class="nav-short">For you</span></a>
+        <a href="graph.html" class="nav-extra active" aria-current="page">Graph</a>
+        <a href="insights.html" class="nav-extra">Insights</a>
+        <a href="discovery.html" class="nav-extra">Discovery</a>
+        <a href="confirm.html">Confirm</a>
+        <a href="search.html">Search</a>
+        <button type="button" class="nav-more" aria-expanded="false">More</button>
+      </nav>
+    </div>
+    <p class="subtitle" id="subtitle">Loading&hellip;</p>
+    <small class="public-note">Public catalog &middot; Read only</small>
+  </header>
+
+  <div id="graph-shell">
+    <aside id="graph-controls">
+      <h2>Edges via</h2>
+      <div class="role-chips" id="role-chips">
+        <button class="chip active" data-role="creator">creator</button>
+        <button class="chip active" data-role="showrunner">showrunner</button>
+        <button class="chip active" data-role="writer">writer</button>
+        <button class="chip active" data-role="director">director</button>
+        <button class="chip active" data-role="producer">producer</button>
+        <button class="chip" data-role="actor">actor</button>
+      </div>
+
+      <h2>Min shared people: <span id="minppl-val">1</span></h2>
+      <input type="range" id="minppl" min="1" max="6" step="1" value="1">
+
+      <h2>Color by</h2>
+      <div id="color-mode" class="kind-chips">
+        <button class="chip active" data-mode="tone">tone</button>
+        <button class="chip" data-mode="cluster">cluster</button>
+      </div>
+
+      <h2>Show</h2>
+      <div class="kind-chips" id="kind-chips">
+        <button class="chip active" data-kind="all">all</button>
+        <button class="chip" data-kind="loved">loved only</button>
+        <button class="chip" data-kind="tv">tv only</button>
+        <button class="chip" data-kind="movie">movies only</button>
+      </div>
+
+      <h2>Find</h2>
+      <input type="text" id="search" placeholder="title or person name...">
+      <div id="search-results"></div>
+
+      <p class="stats" id="stats"></p>
+    </aside>
+
+    <section id="network-container">
+      <div id="network"></div>
+    </section>
+
+    <aside id="details" class="hidden">
+      <button id="close-details" aria-label="Close">×</button>
+      <h3 id="d-title"></h3>
+      <p class="meta" id="d-meta"></p>
+      <h4>Tones</h4>
+      <p id="d-tones"></p>
+      <h4>Genres</h4>
+      <p id="d-genres"></p>
+      <h4>People</h4>
+      <ul id="d-people"></ul>
+      <h4>Connected titles</h4>
+      <ul id="d-connections"></ul>
+    </aside>
+  </div>
+
+  <script src="status-store.js?v=75-public1"></script>
+  <script src="family.js?v=75-public1"></script>
+  <script src="family-glue.js?v=75-public1"></script>
+  <script src="card-glue.js?v=75-public1"></script>
+  <script src="ui.js?v=75-public1"></script>
+  <script src="rating-map.js?v=75-public1"></script>
+  <script src="taste-profile.js?v=75-public1"></script>
+  <script src="write-queue.js?v=75-public1"></script>
+  <script src="status-edit.js?v=75-public1"></script>
+  <script src="family-card.js?v=75-public1"></script>
+  <script src="family-rater.js?v=75-public1"></script>
+  <script src="graph-edges.js?v=75-public1"></script>
+  <script src="graph.js?v=75-public1"></script>
+</body>
+</html>

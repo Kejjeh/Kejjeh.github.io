@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self' data: blob: https://images.metahub.space https://image.tmdb.org; style-src 'self' 'unsafe-inline'">
+  <meta name="referrer" content="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+  <title>Confirm &mdash; TV &amp; Movies Brain</title>
+  <link rel="stylesheet" href="styles.css?v=75-public1">
+  <link rel="stylesheet" href="family.css?v=75-public1">
+  <link rel="stylesheet" href="family-card.css?v=75-public1">
+  <link rel="stylesheet" href="rate-people.css?v=75-public1">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+  <header>
+    <div class="header-row">
+      <h1>TV &amp; Movies Brain</h1>
+      <nav class="site-nav" aria-label="Pages">
+        <a href="tonight.html">Tonight</a>
+        <a href="index.html"><span class="nav-long">Recommendations</span><span class="nav-short">For you</span></a>
+        <a href="graph.html" class="nav-extra">Graph</a>
+        <a href="insights.html" class="nav-extra">Insights</a>
+        <a href="discovery.html" class="nav-extra">Discovery</a>
+        <a href="confirm.html" class="active" aria-current="page">Confirm</a>
+        <a href="search.html">Search</a>
+        <button type="button" class="nav-more" aria-expanded="false">More</button>
+      </nav>
+      <div id="auth" class="auth"></div>
+      <div id="outbox" class="outbox" hidden></div>
+    </div>
+    <p class="subtitle">Browse suggestions from the catalog. Confirmations stay private.</p>
+    <small class="public-note">Public catalog &middot; Read only</small>
+  </header>
+
+  <main class="confirm-layout">
+    <div class="search-mode" id="confirm-tabs">
+      <button class="mode-btn active" data-tab="suggested">Suggested</button>
+      <button class="mode-btn" data-tab="watched">Because you watched</button>
+      <button class="mode-btn" data-tab="discover">Discover</button>
+      <button class="mode-btn" data-tab="canon">Canon</button>
+    </div>
+    <div id="tone-views" class="tone-views" role="group" aria-label="Which mood cards" hidden>
+      <button type="button" data-view="open" aria-pressed="true">To answer</button>
+      <button type="button" data-view="answered" aria-pressed="false">Answered</button>
+    </div>
+    <details id="tone-score" class="tone-score" hidden></details>
+    <p id="confirm-count" class="search-count"></p>
+    <div id="confirm-deck"></div>
+    <div id="import-panel" class="import-panel" hidden></div>
+    <div id="paste-panel" class="import-panel" hidden></div>
+    <div id="people-panel" class="rate-people" hidden></div>
+  </main>
+
+  <script src="status-store.js?v=75-public1"></script>
+  <script src="family.js?v=75-public1"></script>
+  <script src="family-glue.js?v=75-public1"></script>
+  <script src="card-glue.js?v=75-public1"></script>
+  <script src="ui.js?v=75-public1"></script>
+  <script src="rating-map.js?v=75-public1"></script>
+  <script src="tmdb-search.js?v=75-public1"></script>
+  <script src="import.js?v=75-public1"></script>
+  <script src="paste.js?v=75-public1"></script>
+  <script src="write-queue.js?v=75-public1"></script>
+  <script src="confirm-actions.js?v=75-public1"></script>
+  <script src="posters.js?v=75-public1"></script>
+  <script src="status-edit.js?v=75-public1"></script>
+  <script src="family-card.js?v=75-public1"></script>
+  <script src="family-rater.js?v=75-public1"></script>
+  <script src="rate-people.js?v=75-public1"></script>
+  <script src="confirm.js?v=75-public1"></script>
+</body>
+</html>

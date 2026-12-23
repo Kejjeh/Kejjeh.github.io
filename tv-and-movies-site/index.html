@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self' data: blob: https://images.metahub.space https://image.tmdb.org; style-src 'self' 'unsafe-inline'">
+  <meta name="referrer" content="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>TV &amp; Movies Brain</title>
+  <link rel="stylesheet" href="styles.css?v=75-public1">
+  <link rel="stylesheet" href="family.css?v=75-public1">
+  <link rel="stylesheet" href="family-card.css?v=75-public1">
+  <link rel="stylesheet" href="decide.css?v=75-public1">
+  <link rel="stylesheet" href="more-like.css?v=75-public1">
+  <link rel="stylesheet" href="driven-by.css?v=75-public1">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+  <header>
+    <div class="header-row">
+      <h1>TV &amp; Movies Brain</h1>
+      <nav class="site-nav" aria-label="Pages">
+        <a href="tonight.html">Tonight</a>
+        <a href="index.html" class="active" aria-current="page"><span class="nav-long">Recommendations</span><span class="nav-short">For you</span></a>
+        <a href="graph.html" class="nav-extra">Graph</a>
+        <a href="insights.html" class="nav-extra">Insights</a>
+        <a href="discovery.html" class="nav-extra">Discovery</a>
+        <a href="confirm.html">Confirm</a>
+        <a href="search.html">Search</a>
+        <button type="button" class="nav-more" aria-expanded="false">More</button>
+      </nav>
+      <div id="auth" class="auth"></div>
+      <div id="outbox" class="outbox" hidden></div>
+    </div>
+    <p class="subtitle" id="subtitle">Loading data&hellip;</p>
+    <small class="public-note">Public catalog &middot; Read only</small>
+  </header>
+  <main class="home">
+    <section class="moodbar" aria-label="Quick filters">
+      <span class="moodbar-label">In the mood for</span>
+      <div id="mood-chips"></div>
+      <div id="time-chips" role="group" aria-label="Time you have">
+        <button class="chip active" data-time="0">Any length</button>
+        <button class="chip" data-time="120">Up to 2 h</button>
+        <button class="chip" data-time="90">Up to 90 min</button>
+      </div>
+      <div id="service-chips" role="group" aria-label="Streaming">
+        <button class="chip" id="on-my-services">On Apple TV</button>
+        <button class="chip active" id="service-filter" hidden></button>
+        <button class="chip" id="together-chip">Watch together</button>
+      </div>
+      <div id="kind-chips" role="group" aria-label="Kind">
+        <button class="chip active" data-kind="all">All</button>
+        <button class="chip" data-kind="tv">TV</button>
+        <button class="chip" data-kind="movie">Film</button>
+      </div>
+    </section>
+    <aside id="controls">
+      <details class="filters filters-more">
+      <summary class="filters-summary">More filters <span class="filters-active" id="filters-active"></span></summary>
+      <div class="filters-grid">
+        <div class="f-block">
+          <h2>Min IMDb rating: <span id="rating-val">7.5</span></h2>
+          <input type="range" id="rating" min="0" max="10" step="0.1" value="7.5">
+          <h2>Top N: <span id="topn-val">10</span></h2>
+          <input type="range" id="topn" min="1" max="25" step="1" value="10">
+          <h2>Mode</h2>
+          <div id="mode-chips"></div>
+        </div>
+        <div class="f-block">
+          <h2>Lane</h2>
+          <div id="lane-chips"></div>
+        </div>
+        <div class="f-block">
+          <h2>Narratives</h2>
+          <div id="narrative-chips"></div>
+        </div>
+        <div class="f-block f-wide">
+          <h2>Themes <span class="hint" id="theme-toggle">show all</span></h2>
+          <div id="theme-chips"></div>
+        </div>
+      </div>
+      <p class="updated" id="updated"></p>
+      </details>
+    </aside>
+    <div class="results-col">
+      <section id="arrivals" hidden></section>
+      <section id="releases" hidden></section>
+      <section id="continue" hidden></section>
+      <section id="together" class="together" hidden></section>
+      <nav id="drive-tabs" class="drive-tabs" role="tablist" aria-label="Driven by"></nav>
+      <section id="drive-sub" class="drive-sub" aria-label="Narrow the picks"></section>
+      <section id="decide" class="decide" aria-live="polite" hidden></section>
+      <section id="services-nudge" class="services-nudge" hidden></section>
+      <section id="results"></section>
+    </div>
+  </main>
+  <script src="status-store.js?v=75-public1"></script>
+  <script src="family.js?v=75-public1"></script>
+  <script src="family-glue.js?v=75-public1"></script>
+  <script src="card-glue.js?v=75-public1"></script>
+  <script src="ui.js?v=75-public1"></script>
+  <script src="rating-map.js?v=75-public1"></script>
+  <script src="taste-profile.js?v=75-public1"></script>
+  <script src="scorer.js?v=75-public1"></script>
+  <script src="more-like.js?v=75-public1"></script>
+  <script src="write-queue.js?v=75-public1"></script>
+  <script src="status-edit.js?v=75-public1"></script>
+  <script src="posters.js?v=75-public1"></script>
+  <script src="quick-filters.js?v=75-public1"></script>
+  <script src="import.js?v=75-public1"></script>
+  <script src="together.js?v=75-public1"></script>
+  <script src="held-back.js?v=75-public1"></script>
+  <script src="diversify.js?v=75-public1"></script>
+  <script src="impressions.js?v=75-public1"></script>
+  <script src="driven-by.js?v=75-public1"></script>
+  <script src="tmdb-search.js?v=75-public1"></script>
+  <script src="quick-add.js?v=75-public1"></script>
+  <script src="decide.js?v=75-public1"></script>
+  <script src="family-card.js?v=75-public1"></script>
+  <script src="family-rater.js?v=75-public1"></script>
+  <script src="app.js?v=75-public1"></script>
+</body>
+</html>
