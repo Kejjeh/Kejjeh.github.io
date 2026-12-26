@@ -46,20 +46,6 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
-   "id": "tt1453159",
-   "type": "series",
-   "name": "The Pillars of the Earth",
-   "poster": "https://images.metahub.space/poster/medium/tt1453159/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Your people: Ian McShane, Matthew Macfadyen, Donald Sutherland.\nClose to Gladiator in cast and crew.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
    "id": "tt9174536",
    "type": "series",
    "name": "The Comey Rule",
@@ -73,6 +59,20 @@
    ],
    "description": "Close to Animals in cast and crew.\nYour people: Michael Kelly, Scoot McNairy.",
    "runtime": "Miniseries, 2 episodes"
+  },
+  {
+   "id": "tt1453159",
+   "type": "series",
+   "name": "The Pillars of the Earth",
+   "poster": "https://images.metahub.space/poster/medium/tt1453159/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Your people: Ian McShane, Matthew Macfadyen, Donald Sutherland.\nClose to Gladiator in cast and crew.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt2304589",
@@ -107,21 +107,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt3647998",
-   "type": "series",
-   "name": "Taboo",
-   "poster": "https://images.metahub.space/poster/medium/tt3647998/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Narrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+4 more).\nClose to Legend in cast and crew.\nStreaming on fuboTV, Peacock, Peacock Premium+.",
-   "runtime": "1 season, 8 episodes"
-  },
-  {
    "id": "tt23872886",
    "type": "series",
    "name": "Zero Day",
@@ -135,6 +120,21 @@
    ],
    "description": "Your people: Robert De Niro, Matthew Modine, Jesse Plemons (+2 more).\nClose to Children of Men in cast and crew.\nStreaming on Netflix.",
    "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt3647998",
+   "type": "series",
+   "name": "Taboo",
+   "poster": "https://images.metahub.space/poster/medium/tt3647998/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Narrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+4 more).\nClose to Legend in cast and crew.\nStreaming on fuboTV, Peacock, Peacock Premium+.",
+   "runtime": "1 season, 8 episodes"
   },
   {
    "id": "tt31121364",
@@ -152,19 +152,20 @@
    "runtime": "Miniseries, 4 episodes"
   },
   {
-   "id": "tt8550800",
+   "id": "tt0362192",
    "type": "series",
-   "name": "The Outsider",
-   "poster": "https://images.metahub.space/poster/medium/tt8550800/img",
+   "name": "State of Play",
+   "poster": "https://images.metahub.space/poster/medium/tt0362192/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
+   "releaseInfo": "2003",
+   "imdbRating": "8.3",
    "genres": [
     "Crime",
     "Drama",
     "Mystery"
    ],
-   "description": "Your people: Ben Mendelsohn, Julianne Nicholson.\nClose to The Wire in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "1 season, 10 episodes"
+   "description": "Narrative match: conspiracy-destroys-you, tradecraft.\nYour people: Bill Nighy, Kelly Macdonald, Benedict Wong.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt0120570",
@@ -180,6 +181,21 @@
    ],
    "description": "Close to Charlie Wilson's War in cast and crew.\nYour people: Tom Hanks, Stephen Root, Adam Baldwin (+6 more).\nStreaming on HBO Max.",
    "runtime": "Miniseries, 12 episodes"
+  },
+  {
+   "id": "tt8550800",
+   "type": "series",
+   "name": "The Outsider",
+   "poster": "https://images.metahub.space/poster/medium/tt8550800/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Your people: Ben Mendelsohn, Julianne Nicholson.\nClose to The Wire in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt9308346",
@@ -226,22 +242,6 @@
    ],
    "description": "Your people: Tom Hanks, Ron Livingston, Tom Hardy (+1 more).\nClose to Charlie Wilson's War in cast and crew.\nStreaming on HBO Max.",
    "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt0362192",
-   "type": "series",
-   "name": "State of Play",
-   "poster": "https://images.metahub.space/poster/medium/tt0362192/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Narrative match: conspiracy-destroys-you, tradecraft.\nYour people: Bill Nighy, Kelly Macdonald, Benedict Wong.",
-   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt2401256",
@@ -291,6 +291,38 @@
    "runtime": "Miniseries, 9 episodes"
   },
   {
+   "id": "tt2548418",
+   "type": "series",
+   "name": "Jonathan Strange & Mr Norrell",
+   "poster": "https://images.metahub.space/poster/medium/tt2548418/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: civilization-is-a-story.\nStays good on IMDb for 8.5 hours.\nStreaming on Prime Video.",
+   "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt16969708",
+   "type": "series",
+   "name": "Scott Pilgrim Takes Off",
+   "poster": "https://images.metahub.space/poster/medium/tt16969708/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Your people: Chris Evans, Michael Cera, Aubrey Plaza (+1 more).\nClose to Scott Pilgrim vs. the World in cast and crew.\nStreaming on Netflix.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
    "id": "tt0472027",
    "type": "series",
    "name": "John Adams",
@@ -316,40 +348,8 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to 12 Monkeys in cast and crew.\nStays good on IMDb for 7 hours.\nStreaming on Disney+.",
+   "description": "Close to 12 Monkeys in cast and crew.\nStays good on IMDb for 6.8 hours.\nStreaming on Disney+.",
    "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt16969708",
-   "type": "series",
-   "name": "Scott Pilgrim Takes Off",
-   "poster": "https://images.metahub.space/poster/medium/tt16969708/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Your people: Chris Evans, Michael Cera, Aubrey Plaza (+1 more).\nClose to Scott Pilgrim vs. the World in cast and crew.\nStreaming on Netflix.",
-   "runtime": "1 season, 8 episodes"
-  },
-  {
-   "id": "tt2548418",
-   "type": "series",
-   "name": "Jonathan Strange & Mr Norrell",
-   "poster": "https://images.metahub.space/poster/medium/tt2548418/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: civilization-is-a-story.\nStays good on IMDb for 8.5 hours.\nStreaming on Prime Video.",
-   "runtime": "Miniseries, 7 episodes"
   },
   {
    "id": "tt10160804",
@@ -411,6 +411,22 @@
    "runtime": "1 season, 8 episodes"
   },
   {
+   "id": "tt4230076",
+   "type": "series",
+   "name": "Marvel's The Defenders",
+   "poster": "https://images.metahub.space/poster/medium/tt4230076/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to The Martian in cast and crew.\nStays good on IMDb for 5.8 hours.\nStreaming on Disney+.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
    "id": "tt37196475",
    "type": "series",
    "name": "Frisco King",
@@ -424,21 +440,6 @@
    ],
    "description": "Close to Mayor of Kingstown in cast and crew.\nYour people: Samuel L. Jackson.\nStreaming on Paramount+.",
    "runtime": "1 season, 8 episodes"
-  },
-  {
-   "id": "tt13991232",
-   "type": "series",
-   "name": "1883",
-   "poster": "https://images.metahub.space/poster/medium/tt13991232/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 11.2 hours.\nStreaming on Paramount+.",
-   "runtime": "Miniseries, 10 episodes"
   },
   {
    "id": "tt9244556",
@@ -455,35 +456,35 @@
    "runtime": "Miniseries, 9 episodes"
   },
   {
-   "id": "tt5516154",
+   "id": "tt1701920",
    "type": "series",
-   "name": "Godless",
-   "poster": "https://images.metahub.space/poster/medium/tt5516154/img",
+   "name": "The Shadow Line",
+   "poster": "https://images.metahub.space/poster/medium/tt1701920/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.2",
+   "releaseInfo": "2011",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nYour people: Christopher Eccleston, Chiwetel Ejiofor.",
+   "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt13991232",
+   "type": "series",
+   "name": "1883",
+   "poster": "https://images.metahub.space/poster/medium/tt13991232/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.6",
    "genres": [
     "Drama",
     "Western"
    ],
-   "description": "Close to Minority Report in cast and crew.\nStays good on IMDb for 5.9 hours.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 7 episodes"
-  },
-  {
-   "id": "tt4230076",
-   "type": "series",
-   "name": "Marvel's The Defenders",
-   "poster": "https://images.metahub.space/poster/medium/tt4230076/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to The Martian in cast and crew.\nStays good on IMDb for 5.8 hours.\nStreaming on Disney+.",
-   "runtime": "Miniseries, 8 episodes"
+   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 11.2 hours.\nStreaming on Paramount+.",
+   "runtime": "Miniseries, 10 episodes"
   },
   {
    "id": "tt30460310",
@@ -502,19 +503,18 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt1701920",
+   "id": "tt5516154",
    "type": "series",
-   "name": "The Shadow Line",
-   "poster": "https://images.metahub.space/poster/medium/tt1701920/img",
+   "name": "Godless",
+   "poster": "https://images.metahub.space/poster/medium/tt5516154/img",
    "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.9",
+   "releaseInfo": "2017",
+   "imdbRating": "8.2",
    "genres": [
-    "Crime",
     "Drama",
-    "Mystery"
+    "Western"
    ],
-   "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nYour people: Christopher Eccleston, Chiwetel Ejiofor.",
+   "description": "Close to Minority Report in cast and crew.\nStays good on IMDb for 5.9 hours.\nStreaming on Netflix.",
    "runtime": "Miniseries, 7 episodes"
   },
   {
@@ -577,6 +577,21 @@
    "runtime": "Miniseries, 4 episodes"
   },
   {
+   "id": "tt16294384",
+   "type": "series",
+   "name": "Disclaimer",
+   "poster": "https://images.metahub.space/poster/medium/tt16294384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Close to Children of Men in cast and crew.\nYour people: Cate Blanchett.\nStreaming on Apple TV.",
+   "runtime": "Miniseries, 7 episodes"
+  },
+  {
    "id": "tt32420734",
    "type": "series",
    "name": "Rooster",
@@ -587,7 +602,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Close to Bad Monkey in cast and crew.\nStays good on IMDb for 4.8 hours.\nStreaming on HBO Max.",
+   "description": "Close to Bad Monkey in cast and crew.\nStays good on IMDb for 4.9 hours.\nStreaming on HBO Max.",
    "runtime": "1 season, 10 episodes"
   },
   {
@@ -605,21 +620,6 @@
    "runtime": "Miniseries, 4 episodes"
   },
   {
-   "id": "tt16294384",
-   "type": "series",
-   "name": "Disclaimer",
-   "poster": "https://images.metahub.space/poster/medium/tt16294384/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Close to Children of Men in cast and crew.\nYour people: Cate Blanchett.\nStreaming on Apple TV.",
-   "runtime": "Miniseries, 7 episodes"
-  },
-  {
    "id": "tt1178522",
    "type": "series",
    "name": "Little Dorrit",
@@ -632,21 +632,6 @@
    ],
    "description": "Your people: Andy Serkis, Eddie Marsan, Matthew Macfadyen.\nStays good on IMDb for 6.9 hours.\nStreaming on Prime Video, Peacock, Britbox, BritBox, Peacock Premium+.",
    "runtime": "Miniseries, 14 episodes"
-  },
-  {
-   "id": "tt14192504",
-   "type": "series",
-   "name": "We Own This City",
-   "poster": "https://images.metahub.space/poster/medium/tt14192504/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to The Wire in cast and crew.\nYour people: Jon Bernthal.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt5056196",
@@ -665,6 +650,21 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
+   "id": "tt0830361",
+   "type": "series",
+   "name": "The Lost Room",
+   "poster": "https://images.metahub.space/poster/medium/tt0830361/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.1",
+   "genres": [
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: gaslit-reality, puzzle-box, unknowable-truth.\nStays good on IMDb for 4.9 hours.\nStreaming on Howdy.",
+   "runtime": "Miniseries, 3 episodes"
+  },
+  {
    "id": "tt14417718",
    "type": "series",
    "name": "The Crowded Room",
@@ -679,6 +679,35 @@
    ],
    "description": "Close to Mr. & Mrs. Smith in cast and crew.\nYour people: Tom Holland, Jason Isaacs.\nStreaming on Apple TV.",
    "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt14192504",
+   "type": "series",
+   "name": "We Own This City",
+   "poster": "https://images.metahub.space/poster/medium/tt14192504/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to The Wire in cast and crew.\nYour people: Jon Bernthal.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt7157248",
+   "type": "series",
+   "name": "The New Pope",
+   "poster": "https://images.metahub.space/poster/medium/tt7157248/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty.\nStays good on IMDb for 8.4 hours.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 9 episodes"
   },
   {
    "id": "tt10574236",
@@ -696,18 +725,19 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
-   "id": "tt7157248",
+   "id": "tt31842126",
    "type": "series",
-   "name": "The New Pope",
-   "poster": "https://images.metahub.space/poster/medium/tt7157248/img",
+   "name": "The Good Daughter",
+   "poster": "https://images.metahub.space/poster/medium/tt31842126/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.0",
+   "releaseInfo": "2026",
    "genres": [
-    "Drama"
+    "Crime",
+    "Drama",
+    "Mystery"
    ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty.\nStays good on IMDb for 8.4 hours.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 9 episodes"
+   "description": "Stays good on IMDb for 39.2 hours.\nClose to Gone Girl in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt6866266",
@@ -723,21 +753,6 @@
    ],
    "description": "Your people: David Morse, Benicio del Toro.\nClose to Tropic Thunder in cast and crew.\nStreaming on fuboTV, Paramount+.",
    "runtime": "Miniseries, 7 episodes"
-  },
-  {
-   "id": "tt0830361",
-   "type": "series",
-   "name": "The Lost Room",
-   "poster": "https://images.metahub.space/poster/medium/tt0830361/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "8.1",
-   "genres": [
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: gaslit-reality, puzzle-box, unknowable-truth.\nStays good on IMDb for 4.9 hours.\nStreaming on Howdy.",
-   "runtime": "Miniseries, 3 episodes"
   },
   {
    "id": "tt6905542",
@@ -756,37 +771,6 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt0995832",
-   "type": "series",
-   "name": "Generation Kill",
-   "poster": "https://images.metahub.space/poster/medium/tt0995832/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Close to The Wire in cast and crew.\nStays good on IMDb for 6.5 hours.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 7 episodes"
-  },
-  {
-   "id": "tt8697870",
-   "type": "series",
-   "name": "The Nevers",
-   "poster": "https://images.metahub.space/poster/medium/tt8697870/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.4",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to The Avengers in cast and crew.\nStays good on IMDb for 5.6 hours.",
-   "runtime": "1 season, 6 episodes"
-  },
-  {
    "id": "tt8694364",
    "type": "series",
    "name": "Years and Years",
@@ -803,19 +787,20 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt26598805",
+   "id": "tt0995832",
    "type": "series",
-   "name": "Nocturne",
-   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+   "name": "Generation Kill",
+   "poster": "https://images.metahub.space/poster/medium/tt0995832/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "2008",
+   "imdbRating": "8.4",
    "genres": [
-    "Crime",
+    "Action & Adventure",
     "Drama",
-    "Mystery"
+    "War & Politics"
    ],
-   "description": "Your people: Liev Schreiber, Zazie Beetz.\nClose to The Man Who Fell to Earth in cast and crew.\nStreaming on Apple TV.",
-   "runtime": "1 season, 10 episodes"
+   "description": "Close to The Wire in cast and crew.\nStays good on IMDb for 6.5 hours.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 7 episodes"
   },
   {
    "id": "tt9208876",
@@ -834,35 +819,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt8001106",
-   "type": "series",
-   "name": "Giri/Haji",
-   "poster": "https://images.metahub.space/poster/medium/tt8001106/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Narrative match: tradecraft.\nStays good on IMDb for 5.5 hours.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt13918446",
-   "type": "series",
-   "name": "Harry Potter",
-   "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to The Man in the High Castle in cast and crew.\nYour people: John Lithgow.",
-   "runtime": "1 season, 8 episodes"
-  },
-  {
    "id": "tt3655448",
    "type": "series",
    "name": "The Young Pope",
@@ -877,19 +833,34 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
-   "id": "tt4301160",
+   "id": "tt8697870",
    "type": "series",
-   "name": "Black Bird",
-   "poster": "https://images.metahub.space/poster/medium/tt4301160/img",
+   "name": "The Nevers",
+   "poster": "https://images.metahub.space/poster/medium/tt8697870/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.1",
+   "releaseInfo": "2021",
+   "imdbRating": "7.4",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to The Avengers in cast and crew.\nStays good on IMDb for 5.6 hours.",
+   "runtime": "1 season, 6 episodes"
+  },
+  {
+   "id": "tt8001106",
+   "type": "series",
+   "name": "Giri/Haji",
+   "poster": "https://images.metahub.space/poster/medium/tt8001106/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
    "genres": [
     "Crime",
     "Drama"
    ],
-   "description": "Close to Shutter Island in cast and crew.\nStays good on IMDb for 5.4 hours.\nStreaming on Apple TV.",
-   "runtime": "Miniseries, 6 episodes"
+   "description": "Narrative match: tradecraft.\nStays good on IMDb for 5.5 hours.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt2640044",
@@ -907,35 +878,32 @@
    "runtime": "Miniseries, 9 episodes"
   },
   {
-   "id": "tt6821044",
+   "id": "tt13918446",
    "type": "series",
-   "name": "The Loudest Voice",
-   "poster": "https://images.metahub.space/poster/medium/tt6821044/img",
+   "name": "Harry Potter",
+   "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.9",
+   "releaseInfo": "2026",
    "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Close to 2012 in cast and crew.\nStays good on IMDb for 5.2 hours.",
-   "runtime": "Miniseries, 7 episodes"
-  },
-  {
-   "id": "tt0289830",
-   "type": "series",
-   "name": "Taken",
-   "poster": "https://images.metahub.space/poster/medium/tt0289830/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Mystery",
+    "Action & Adventure",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to Schindler's List in cast and crew.\nStays good on IMDb for 10.1 hours.",
-   "runtime": "1 season, 10 episodes"
+   "description": "Close to The Man in the High Castle in cast and crew.\nYour people: John Lithgow.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt12682218",
+   "type": "series",
+   "name": "Scenes from a Marriage",
+   "poster": "https://images.metahub.space/poster/medium/tt12682218/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Your people: Oscar Isaac, Jessica Chastain, Sunita Mani.\nClose to Moon Knight in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 5 episodes"
   },
   {
    "id": "tt0805661",
@@ -953,62 +921,50 @@
    "runtime": "Miniseries, 13 episodes"
   },
   {
-   "id": "tt12682218",
+   "id": "tt26598805",
    "type": "series",
-   "name": "Scenes from a Marriage",
-   "poster": "https://images.metahub.space/poster/medium/tt12682218/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Your people: Oscar Isaac, Jessica Chastain, Sunita Mani.\nClose to Moon Knight in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 5 episodes"
-  },
-  {
-   "id": "tt32149571",
-   "type": "series",
-   "name": "Golden Axe",
-   "poster": "https://images.metahub.space/poster/medium/tt32149571/img",
+   "name": "Nocturne",
+   "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
    "posterShape": "poster",
    "releaseInfo": "2026",
    "genres": [
-    "Animation",
-    "Sci-Fi & Fantasy"
+    "Crime",
+    "Drama",
+    "Mystery"
    ],
-   "description": "Close to Solar Opposites in cast and crew.\nYour people: Matthew Rhys.\nStreaming on Paramount+.",
+   "description": "Your people: Liev Schreiber, Zazie Beetz.\nClose to The Man Who Fell to Earth in cast and crew.\nStreaming on Apple TV.",
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt34991493",
+   "id": "tt4301160",
    "type": "series",
-   "name": "Dutton Ranch",
-   "poster": "https://images.metahub.space/poster/medium/tt34991493/img",
+   "name": "Black Bird",
+   "poster": "https://images.metahub.space/poster/medium/tt4301160/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 8 hours.\nStreaming on Paramount+.",
-   "runtime": "1 season, 9 episodes"
-  },
-  {
-   "id": "tt14586350",
-   "type": "series",
-   "name": "Love & Death",
-   "poster": "https://images.metahub.space/poster/medium/tt14586350/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.5",
+   "releaseInfo": "2022",
+   "imdbRating": "8.1",
    "genres": [
     "Crime",
     "Drama"
    ],
-   "description": "Your people: Jesse Plemons, Elizabeth Olsen.\nClose to The Newsroom in cast and crew.\nStreaming on Netflix, HBO Max.",
-   "runtime": "Miniseries, 7 episodes"
+   "description": "Close to Shutter Island in cast and crew.\nStays good on IMDb for 5.4 hours.\nStreaming on Apple TV.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt0289830",
+   "type": "series",
+   "name": "Taken",
+   "poster": "https://images.metahub.space/poster/medium/tt0289830/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to Schindler's List in cast and crew.\nStays good on IMDb for 10 hours.",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt26545355",
@@ -1027,19 +983,49 @@
    "runtime": "2 seasons, 8 episodes"
   },
   {
-   "id": "tt11621710",
+   "id": "tt14586350",
    "type": "series",
-   "name": "MacGruber",
-   "poster": "https://images.metahub.space/poster/medium/tt11621710/img",
+   "name": "Love & Death",
+   "poster": "https://images.metahub.space/poster/medium/tt14586350/img",
    "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.1",
+   "releaseInfo": "2023",
+   "imdbRating": "7.5",
    "genres": [
-    "Action & Adventure",
-    "Comedy"
+    "Crime",
+    "Drama"
    ],
-   "description": "Your people: Laurence Fishburne, Sam Elliott.\nClose to Palm Springs in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "1 season, 8 episodes"
+   "description": "Your people: Jesse Plemons, Elizabeth Olsen.\nClose to The Newsroom in cast and crew.\nStreaming on Netflix, HBO Max.",
+   "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt34991493",
+   "type": "series",
+   "name": "Dutton Ranch",
+   "poster": "https://images.metahub.space/poster/medium/tt34991493/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 8 hours.\nStreaming on Paramount+.",
+   "runtime": "1 season, 9 episodes"
+  },
+  {
+   "id": "tt6821044",
+   "type": "series",
+   "name": "The Loudest Voice",
+   "poster": "https://images.metahub.space/poster/medium/tt6821044/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Close to 2012 in cast and crew.\nStays good on IMDb for 5.2 hours.",
+   "runtime": "Miniseries, 7 episodes"
   },
   {
    "id": "tt10155688",
@@ -1073,63 +1059,6 @@
    "runtime": "2 seasons, 7 episodes"
   },
   {
-   "id": "tt1034007",
-   "type": "series",
-   "name": "Alias Grace",
-   "poster": "https://images.metahub.space/poster/medium/tt1034007/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Mr. Nobody in cast and crew.\nYour people: Anna Paquin.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt15320362",
-   "type": "series",
-   "name": "All the Light We Cannot See",
-   "poster": "https://images.metahub.space/poster/medium/tt15320362/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to Deadpool & Wolverine in cast and crew.\nYour people: Mark Ruffalo.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 4 episodes"
-  },
-  {
-   "id": "tt3216586",
-   "type": "series",
-   "name": "The Brink",
-   "poster": "https://images.metahub.space/poster/medium/tt3216586/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Close to Ocean's Eleven in cast and crew.\nYour people: Tim Robbins.",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
-   "id": "tt3910804",
-   "type": "series",
-   "name": "War and Peace",
-   "poster": "https://images.metahub.space/poster/medium/tt3910804/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to Inglourious Basterds in cast and crew.\nStays good on IMDb for 6.4 hours.\nStreaming on Prime Video, Peacock, Britbox, BritBox, Peacock Premium+.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt6682754",
    "type": "series",
    "name": "Jean-Claude Van Johnson",
@@ -1146,6 +1075,20 @@
    "runtime": "1 season, 6 episodes"
   },
   {
+   "id": "tt15320362",
+   "type": "series",
+   "name": "All the Light We Cannot See",
+   "poster": "https://images.metahub.space/poster/medium/tt15320362/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to Deadpool & Wolverine in cast and crew.\nYour people: Mark Ruffalo.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 4 episodes"
+  },
+  {
    "id": "tt11337908",
    "type": "series",
    "name": "Maid",
@@ -1158,6 +1101,80 @@
    ],
    "description": "Your people: Margot Robbie, Margaret Qualley.\nClose to Barbie in cast and crew.\nStreaming on Netflix.",
    "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt3910804",
+   "type": "series",
+   "name": "War and Peace",
+   "poster": "https://images.metahub.space/poster/medium/tt3910804/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to Inglourious Basterds in cast and crew.\nStays good on IMDb for 6.4 hours.\nStreaming on Prime Video, Peacock, Britbox, BritBox, Peacock Premium+.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt1034007",
+   "type": "series",
+   "name": "Alias Grace",
+   "poster": "https://images.metahub.space/poster/medium/tt1034007/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Mr. Nobody in cast and crew.\nYour people: Anna Paquin.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt11621710",
+   "type": "series",
+   "name": "MacGruber",
+   "poster": "https://images.metahub.space/poster/medium/tt11621710/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action & Adventure",
+    "Comedy"
+   ],
+   "description": "Your people: Laurence Fishburne, Sam Elliott.\nClose to Palm Springs in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt3216586",
+   "type": "series",
+   "name": "The Brink",
+   "poster": "https://images.metahub.space/poster/medium/tt3216586/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Close to Ocean's Eleven in cast and crew.\nYour people: Tim Robbins.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt36594331",
+   "type": "series",
+   "name": "Star Wars: Maul - Shadow Lord",
+   "poster": "https://images.metahub.space/poster/medium/tt36594331/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Your people: Wagner Moura, Chris Diamantopoulos, John Carroll Lynch (+1 more).\nStays good on IMDb for 12.2 hours.\nStreaming on Disney+.",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt11639414",
@@ -1192,22 +1209,6 @@
    "runtime": "2 seasons, 9 episodes"
   },
   {
-   "id": "tt36594331",
-   "type": "series",
-   "name": "Star Wars: Maul - Shadow Lord",
-   "poster": "https://images.metahub.space/poster/medium/tt36594331/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Your people: Wagner Moura, Chris Diamantopoulos, John Carroll Lynch (+1 more).\nStays good on IMDb for 12.2 hours.\nStreaming on Disney+.",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
    "id": "tt6586318",
    "type": "series",
    "name": "Patrick Melrose",
@@ -1220,6 +1221,20 @@
    ],
    "description": "Close to Conclave in cast and crew.\nStays good on IMDb for 6.1 hours.",
    "runtime": "Miniseries, 5 episodes"
+  },
+  {
+   "id": "tt7137906",
+   "type": "series",
+   "name": "When They See Us",
+   "poster": "https://images.metahub.space/poster/medium/tt7137906/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.8",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Your people: Robert De Niro, John Leguizamo, Jovan Adepo.\nClose to Charlie Wilson's War in cast and crew.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 4 episodes"
   },
   {
    "id": "tt0318997",
@@ -1248,7 +1263,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Close to Snatch in cast and crew.\nStays good on IMDb for 4.7 hours.\nStreaming on Netflix.",
+   "description": "Close to Snatch in cast and crew.\nYour people: Brad Pitt.\nStreaming on Netflix.",
    "runtime": "Miniseries, 4 episodes"
   },
   {
@@ -1266,33 +1281,18 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
-   "id": "tt7137906",
+   "id": "tt32149571",
    "type": "series",
-   "name": "When They See Us",
-   "poster": "https://images.metahub.space/poster/medium/tt7137906/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.8",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Your people: Robert De Niro, John Leguizamo, Jovan Adepo.\nClose to Charlie Wilson's War in cast and crew.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 4 episodes"
-  },
-  {
-   "id": "tt31842126",
-   "type": "series",
-   "name": "The Good Daughter",
-   "poster": "https://images.metahub.space/poster/medium/tt31842126/img",
+   "name": "Golden Axe",
+   "poster": "https://images.metahub.space/poster/medium/tt32149571/img",
    "posterShape": "poster",
    "releaseInfo": "2026",
    "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
+    "Animation",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Close to Gone Girl in cast and crew.\nStays good on IMDb for 5.1 hours.\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "Miniseries, 6 episodes"
+   "description": "Close to Solar Opposites in cast and crew.\nYour people: Matthew Rhys.\nStreaming on Paramount+.",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt6040674",
@@ -1306,8 +1306,22 @@
     "Crime",
     "Drama"
    ],
-   "description": "Your people: Michael Shannon, John Leguizamo.\nStays good on IMDb for 4.7 hours.\nStreaming on Paramount+.",
+   "description": "Your people: Michael Shannon, John Leguizamo.\nClose to Whiplash in cast and crew.\nStreaming on Paramount+.",
    "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt11016042",
+   "type": "series",
+   "name": "RIPLEY",
+   "poster": "https://images.metahub.space/poster/medium/tt11016042/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to American Gangster in cast and crew.\nStays good on IMDb for 5.9 hours.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt33539520",
@@ -1326,67 +1340,6 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt1227926",
-   "type": "series",
-   "name": "Dr. Horrible's Sing-Along Blog",
-   "poster": "https://images.metahub.space/poster/medium/tt1227926/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to The Avengers in cast and crew.\nStory like Doctor Strange.",
-   "runtime": "Miniseries, 3 episodes"
-  },
-  {
-   "id": "tt11016042",
-   "type": "series",
-   "name": "RIPLEY",
-   "poster": "https://images.metahub.space/poster/medium/tt11016042/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to American Gangster in cast and crew.\nStays good on IMDb for 5.9 hours.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt15574312",
-   "type": "series",
-   "name": "The Patient",
-   "poster": "https://images.metahub.space/poster/medium/tt15574312/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.0",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Your people: Steve Carell, Domhnall Gleeson.\nClose to The Big Short in cast and crew.\nStreaming on Hulu.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt2649356",
-   "type": "series",
-   "name": "Sharp Objects",
-   "poster": "https://images.metahub.space/poster/medium/tt2649356/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.0",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Close to Gone Girl in cast and crew.\nStays good on IMDb for 6.4 hours.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
    "id": "tt4258440",
    "type": "series",
    "name": "River",
@@ -1403,34 +1356,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt0425118",
-   "type": "series",
-   "name": "I Know This Much Is True",
-   "poster": "https://images.metahub.space/poster/medium/tt0425118/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to Conclave in cast and crew.\nStays good on IMDb for 7.6 hours.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt4878488",
-   "type": "series",
-   "name": "Stateless",
-   "poster": "https://images.metahub.space/poster/medium/tt4878488/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Your people: Cate Blanchett, Yvonne Strahovski.\nClose to The Curious Case of Benjamin Button in cast and crew.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt11252254",
    "type": "series",
    "name": "From Scratch",
@@ -1443,6 +1368,20 @@
    ],
    "description": "Your people: Zoe Saldaña, Keith David.\nClose to Gone Girl in cast and crew.\nStreaming on Netflix.",
    "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt0425118",
+   "type": "series",
+   "name": "I Know This Much Is True",
+   "poster": "https://images.metahub.space/poster/medium/tt0425118/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to Conclave in cast and crew.\nStays good on IMDb for 7.6 hours.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt1074206",
@@ -1461,34 +1400,94 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt0075520",
+   "id": "tt15574312",
    "type": "series",
-   "name": "Jesus of Nazareth",
-   "poster": "https://images.metahub.space/poster/medium/tt0075520/img",
+   "name": "The Patient",
+   "poster": "https://images.metahub.space/poster/medium/tt15574312/img",
    "posterShape": "poster",
-   "releaseInfo": "1977",
-   "imdbRating": "8.5",
+   "releaseInfo": "2022",
+   "imdbRating": "7.0",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Your people: Steve Carell, Domhnall Gleeson.\nClose to The Big Short in cast and crew.\nStreaming on Hulu.",
+   "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt1227926",
+   "type": "series",
+   "name": "Dr. Horrible's Sing-Along Blog",
+   "poster": "https://images.metahub.space/poster/medium/tt1227926/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to The Avengers in cast and crew.\nStory like Doctor Strange.",
+   "runtime": "Miniseries, 3 episodes"
+  },
+  {
+   "id": "tt4878488",
+   "type": "series",
+   "name": "Stateless",
+   "poster": "https://images.metahub.space/poster/medium/tt4878488/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.5",
    "genres": [
     "Drama"
    ],
-   "description": "Your people: Ian McShane, Stacy Keach.\nStays good on IMDb for 9.4 hours.\nStreaming on Peacock, Britbox, UP Faith & Family, Peacock Premium+, Wonder Project.",
-   "runtime": "Miniseries, 4 episodes"
+   "description": "Your people: Cate Blanchett, Yvonne Strahovski.\nClose to The Curious Case of Benjamin Button in cast and crew.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt3021686",
+   "id": "tt2649356",
    "type": "series",
-   "name": "The Honourable Woman",
-   "poster": "https://images.metahub.space/poster/medium/tt3021686/img",
+   "name": "Sharp Objects",
+   "poster": "https://images.metahub.space/poster/medium/tt2649356/img",
    "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.9",
+   "releaseInfo": "2018",
+   "imdbRating": "8.0",
    "genres": [
     "Crime",
     "Drama",
-    "War & Politics"
+    "Mystery"
    ],
-   "description": "Narrative match: complicity-by-inaction, conspiracy-destroys-you, tradecraft.\nStays good on IMDb for 4.6 hours.\nStreaming on Prime Video.",
+   "description": "Close to Gone Girl in cast and crew.\nStays good on IMDb for 6.4 hours.\nStreaming on HBO Max.",
    "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt8332438",
+   "type": "series",
+   "name": "ZeroZeroZero",
+   "poster": "https://images.metahub.space/poster/medium/tt8332438/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Narrative match: conspiracy-destroys-you, moral-injury, perfect-crime-undone (+2 more).\nStays good on IMDb for 7.8 hours.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt1554369",
+   "type": "series",
+   "name": "The Booth at the End",
+   "poster": "https://images.metahub.space/poster/medium/tt1554369/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Narrative match: gaslit-reality, puzzle-box, simulation (+1 more).\nClose to Gattaca in cast and crew.",
+   "runtime": "2 seasons, 10 episodes"
   },
   {
    "id": "tt30494226",
@@ -1502,7 +1501,7 @@
     "Action & Adventure",
     "Comedy"
    ],
-   "description": "Close to Cloverfield in cast and crew.\nStays good on IMDb for 4.6 hours.\nStreaming on Prime Video.",
+   "description": "Close to Cloverfield in cast and crew.\nStays good on IMDb for 4.7 hours.\nStreaming on Prime Video.",
    "runtime": "1 season, 8 episodes"
   }
  ]

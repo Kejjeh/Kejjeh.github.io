@@ -111,6 +111,22 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
+   "id": "tt0286486",
+   "type": "series",
+   "name": "The Shield",
+   "poster": "https://images.metahub.space/poster/medium/tt0286486/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Narrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStays good on IMDb for 82.5 hours.\nStreaming on Prime Video, Hulu.",
+   "runtime": "7 seasons, 88 episodes"
+  },
+  {
    "id": "tt31121364",
    "type": "series",
    "name": "Death by Lightning",
@@ -124,83 +140,6 @@
    ],
    "description": "Your people: Michael Shannon, Matt Ross, Bradley Whitford (+2 more).\nClose to Game of Thrones in cast and crew.\nStreaming on Netflix.",
    "runtime": "Miniseries, 4 episodes"
-  },
-  {
-   "id": "tt0286486",
-   "type": "series",
-   "name": "The Shield",
-   "poster": "https://images.metahub.space/poster/medium/tt0286486/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Narrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStays good on IMDb for 82.6 hours.\nStreaming on Prime Video, Hulu.",
-   "runtime": "7 seasons, 88 episodes"
-  },
-  {
-   "id": "tt8550800",
-   "type": "series",
-   "name": "The Outsider",
-   "poster": "https://images.metahub.space/poster/medium/tt8550800/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Your people: Ben Mendelsohn, Julianne Nicholson.\nClose to The Wire in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
-   "id": "tt0118421",
-   "type": "series",
-   "name": "Oz",
-   "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.7",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Your people: Steve Buscemi, Harold Perrineau, J.K. Simmons (+1 more).\nStays good on IMDb for 74.1 hours.\nStreaming on HBO Max.",
-   "runtime": "6 seasons, 56 episodes"
-  },
-  {
-   "id": "tt2017109",
-   "type": "series",
-   "name": "Banshee",
-   "poster": "https://images.metahub.space/poster/medium/tt2017109/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Narrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+5 more).\nStays good on IMDb for 48.4 hours.\nStreaming on Spectrum On Demand, HBO Max.",
-   "runtime": "4 seasons, 38 episodes"
-  },
-  {
-   "id": "tt3322312",
-   "type": "series",
-   "name": "Marvel's Daredevil",
-   "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to The Martian in cast and crew.\nStays good on IMDb for 53.6 hours.\nStreaming on Disney+.",
-   "runtime": "3 seasons, 39 episodes"
   },
   {
    "id": "tt0362192",
@@ -219,20 +158,65 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt2401256",
+   "id": "tt8550800",
    "type": "series",
-   "name": "The Night Of",
-   "poster": "https://images.metahub.space/poster/medium/tt2401256/img",
+   "name": "The Outsider",
+   "poster": "https://images.metahub.space/poster/medium/tt8550800/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.4",
+   "releaseInfo": "2020",
    "genres": [
     "Crime",
     "Drama",
     "Mystery"
    ],
-   "description": "Close to American Gangster in cast and crew.\nStays good on IMDb for 12.6 hours.\nStreaming on HBO Max, Pure Flix.",
-   "runtime": "Miniseries, 8 episodes"
+   "description": "Your people: Ben Mendelsohn, Julianne Nicholson.\nClose to The Wire in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt3322312",
+   "type": "series",
+   "name": "Marvel's Daredevil",
+   "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to The Martian in cast and crew.\nStays good on IMDb for 53.6 hours.\nStreaming on Disney+.",
+   "runtime": "3 seasons, 39 episodes"
+  },
+  {
+   "id": "tt0118421",
+   "type": "series",
+   "name": "Oz",
+   "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Your people: Steve Buscemi, Harold Perrineau, J.K. Simmons (+1 more).\nStays good on IMDb for 73.9 hours.\nStreaming on HBO Max.",
+   "runtime": "6 seasons, 56 episodes"
+  },
+  {
+   "id": "tt2017109",
+   "type": "series",
+   "name": "Banshee",
+   "poster": "https://images.metahub.space/poster/medium/tt2017109/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Narrative match: failed-fathers, man-against-the-world, masculinity-in-crisis (+5 more).\nStays good on IMDb for 48.3 hours.\nStreaming on Spectrum On Demand, HBO Max.",
+   "runtime": "4 seasons, 38 episodes"
   },
   {
    "id": "tt2887954",
@@ -248,6 +232,22 @@
    ],
    "description": "Narrative match: empires-decline, failed-fathers, man-against-the-world (+8 more).\nClose to Heat in cast and crew.\nStreaming on HBO Max.",
    "runtime": "2 seasons, 18 episodes"
+  },
+  {
+   "id": "tt2401256",
+   "type": "series",
+   "name": "The Night Of",
+   "poster": "https://images.metahub.space/poster/medium/tt2401256/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Close to American Gangster in cast and crew.\nStays good on IMDb for 12.6 hours.\nStreaming on HBO Max, Pure Flix.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt0106028",
@@ -266,6 +266,22 @@
    "runtime": "7 seasons, 122 episodes"
   },
   {
+   "id": "tt0914387",
+   "type": "series",
+   "name": "Damages",
+   "poster": "https://images.metahub.space/poster/medium/tt0914387/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Narrative match: corporate-hellscape, failed-fathers, obsession-that-consumes (+2 more).\nStays good on IMDb for 48.4 hours.\nStreaming on Prime Video, Hulu.",
+   "runtime": "5 seasons, 59 episodes"
+  },
+  {
    "id": "tt5011816",
    "type": "series",
    "name": "Sneaky Pete",
@@ -281,22 +297,6 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
-   "id": "tt0914387",
-   "type": "series",
-   "name": "Damages",
-   "poster": "https://images.metahub.space/poster/medium/tt0914387/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Narrative match: corporate-hellscape, failed-fathers, obsession-that-consumes (+2 more).\nStays good on IMDb for 48 hours.\nStreaming on Prime Video, Hulu.",
-   "runtime": "5 seasons, 59 episodes"
-  },
-  {
    "id": "tt7187044",
    "type": "series",
    "name": "City on a Hill",
@@ -310,6 +310,37 @@
    ],
    "description": "Your people: Ben Affleck, Matt Damon, Sarah Shahi.\nClose to Animals in cast and crew.",
    "runtime": "3 seasons, 26 episodes"
+  },
+  {
+   "id": "tt0160904",
+   "type": "series",
+   "name": "Spooks",
+   "poster": "https://images.metahub.space/poster/medium/tt0160904/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStays good on IMDb for 85.3 hours.\nStreaming on Prime Video, Peacock, Britbox, BritBox, Peacock Premium+.",
+   "runtime": "10 seasons, 86 episodes"
+  },
+  {
+   "id": "tt8912384",
+   "type": "series",
+   "name": "Perpetual Grace LTD",
+   "poster": "https://images.metahub.space/poster/medium/tt8912384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Narrative match: nihilist-comedy.\nYour people: Terry O'Quinn, Jimmi Simpson.",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt2077823",
@@ -328,19 +359,20 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
-   "id": "tt8912384",
+   "id": "tt4230076",
    "type": "series",
-   "name": "Perpetual Grace LTD",
-   "poster": "https://images.metahub.space/poster/medium/tt8912384/img",
+   "name": "Marvel's The Defenders",
+   "poster": "https://images.metahub.space/poster/medium/tt4230076/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.6",
+   "releaseInfo": "2017",
+   "imdbRating": "7.2",
    "genres": [
+    "Action & Adventure",
     "Crime",
-    "Drama"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: nihilist-comedy.\nYour people: Terry O'Quinn, Jimmi Simpson.",
-   "runtime": "1 season, 10 episodes"
+   "description": "Close to The Martian in cast and crew.\nStays good on IMDb for 5.8 hours.\nStreaming on Disney+.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt4998350",
@@ -358,22 +390,6 @@
    "runtime": "3 seasons, 25 episodes"
   },
   {
-   "id": "tt0160904",
-   "type": "series",
-   "name": "Spooks",
-   "poster": "https://images.metahub.space/poster/medium/tt0160904/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStays good on IMDb for 85.4 hours.\nStreaming on Prime Video, Peacock, Britbox, BritBox, Peacock Premium+.",
-   "runtime": "10 seasons, 86 episodes"
-  },
-  {
    "id": "tt3514324",
    "type": "series",
    "name": "Scorpion",
@@ -386,7 +402,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 42.1 hours.\nClose to Prison Break in cast and crew.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 42.9 hours.\nClose to Prison Break in cast and crew.\nStreaming on Paramount+.",
    "runtime": "4 seasons, 93 episodes"
   },
   {
@@ -405,19 +421,36 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt2183404",
+   "id": "tt5675620",
    "type": "series",
-   "name": "Rectify",
-   "poster": "https://images.metahub.space/poster/medium/tt2183404/img",
+   "name": "Marvel's The Punisher",
+   "poster": "https://images.metahub.space/poster/medium/tt5675620/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.3",
+   "releaseInfo": "2017",
+   "imdbRating": "8.4",
    "genres": [
+    "Action & Adventure",
     "Crime",
     "Drama"
    ],
-   "description": "Narrative match: failed-fathers, masculinity-in-crisis, moral-injury (+4 more).\nStays good on IMDb for 44.1 hours.\nStreaming on Netflix, Philo, AMC+, Spectrum On Demand.",
-   "runtime": "4 seasons, 30 episodes"
+   "description": "Stays good on IMDb for 34 hours.\nClose to Hannibal in cast and crew.\nStreaming on Disney+.",
+   "runtime": "2 seasons, 26 episodes"
+  },
+  {
+   "id": "tt1701920",
+   "type": "series",
+   "name": "The Shadow Line",
+   "poster": "https://images.metahub.space/poster/medium/tt1701920/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nYour people: Christopher Eccleston, Chiwetel Ejiofor.",
+   "runtime": "Miniseries, 7 episodes"
   },
   {
    "id": "tt3749900",
@@ -436,36 +469,19 @@
    "runtime": "5 seasons, 100 episodes"
   },
   {
-   "id": "tt5675620",
+   "id": "tt2183404",
    "type": "series",
-   "name": "Marvel's The Punisher",
-   "poster": "https://images.metahub.space/poster/medium/tt5675620/img",
+   "name": "Rectify",
+   "poster": "https://images.metahub.space/poster/medium/tt2183404/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.4",
+   "releaseInfo": "2013",
+   "imdbRating": "8.3",
    "genres": [
-    "Action & Adventure",
     "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 34 hours.\nClose to Hannibal in cast and crew.\nStreaming on Disney+.",
-   "runtime": "2 seasons, 26 episodes"
-  },
-  {
-   "id": "tt4230076",
-   "type": "series",
-   "name": "Marvel's The Defenders",
-   "poster": "https://images.metahub.space/poster/medium/tt4230076/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to The Martian in cast and crew.\nStays good on IMDb for 5.8 hours.\nStreaming on Disney+.",
-   "runtime": "Miniseries, 8 episodes"
+   "description": "Narrative match: failed-fathers, masculinity-in-crisis, moral-injury (+4 more).\nStays good on IMDb for 44.1 hours.\nStreaming on Netflix, Philo, AMC+, Spectrum On Demand.",
+   "runtime": "4 seasons, 30 episodes"
   },
   {
    "id": "tt30460310",
@@ -496,24 +512,8 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 92.6 hours.\nClose to Person of Interest in cast and crew.\nStreaming on YouTube TV.",
+   "description": "Stays good on IMDb for 92.5 hours.\nClose to Person of Interest in cast and crew.\nStreaming on YouTube TV.",
    "runtime": "7 seasons, 156 episodes"
-  },
-  {
-   "id": "tt1701920",
-   "type": "series",
-   "name": "The Shadow Line",
-   "poster": "https://images.metahub.space/poster/medium/tt1701920/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nYour people: Christopher Eccleston, Chiwetel Ejiofor.",
-   "runtime": "Miniseries, 7 episodes"
   },
   {
    "id": "tt0874936",
@@ -528,7 +528,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 20.5 hours.\nClose to House in cast and crew.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
+   "description": "Close to House in cast and crew.\nStays good on IMDb for 20.5 hours.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
    "runtime": "2 seasons, 32 episodes"
   },
   {
@@ -544,7 +544,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 122.9 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Disney+, Hulu.",
+   "description": "Stays good on IMDb for 122.8 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Disney+, Hulu.",
    "runtime": "11 seasons, 218 episodes"
   },
   {
@@ -562,6 +562,21 @@
    ],
    "description": "Narrative match: man-against-the-world, masculinity-in-crisis, moral-injury (+4 more).\nClose to True Detective in cast and crew.\nStreaming on Cinemax, Spectrum On Demand.",
    "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt2741602",
+   "type": "series",
+   "name": "The Blacklist",
+   "poster": "https://images.metahub.space/poster/medium/tt2741602/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 131.6 hours.\nClose to 12 Monkeys in cast and crew.\nStreaming on Netflix.",
+   "runtime": "10 seasons, 218 episodes"
   },
   {
    "id": "tt0810788",
@@ -596,21 +611,6 @@
    "runtime": "2 seasons, 18 episodes"
   },
   {
-   "id": "tt2741602",
-   "type": "series",
-   "name": "The Blacklist",
-   "poster": "https://images.metahub.space/poster/medium/tt2741602/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 131.6 hours.\nClose to 12 Monkeys in cast and crew.\nStreaming on Netflix.",
-   "runtime": "10 seasons, 218 episodes"
-  },
-  {
    "id": "tt0773262",
    "type": "series",
    "name": "Dexter",
@@ -642,21 +642,6 @@
    "runtime": "7 seasons, 92 episodes"
   },
   {
-   "id": "tt14192504",
-   "type": "series",
-   "name": "We Own This City",
-   "poster": "https://images.metahub.space/poster/medium/tt14192504/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to The Wire in cast and crew.\nYour people: Jon Bernthal.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt1255913",
    "type": "series",
    "name": "Bored to Death",
@@ -672,21 +657,6 @@
    ],
    "description": "Narrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+1 more).\nClose to The Good Place in cast and crew.\nStreaming on HBO Max.",
    "runtime": "3 seasons, 24 episodes"
-  },
-  {
-   "id": "tt2406376",
-   "type": "series",
-   "name": "The Bridge",
-   "poster": "https://images.metahub.space/poster/medium/tt2406376/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 14.1 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Prime Video, Hulu, Philo, AMC+, Mhz Choice, AcornTV, Sundance Now, Spectrum On Demand, Acorn TV.",
-   "runtime": "2 seasons, 26 episodes"
   },
   {
    "id": "tt14417718",
@@ -705,6 +675,36 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
+   "id": "tt14192504",
+   "type": "series",
+   "name": "We Own This City",
+   "poster": "https://images.metahub.space/poster/medium/tt14192504/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to The Wire in cast and crew.\nYour people: Jon Bernthal.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt31842126",
+   "type": "series",
+   "name": "The Good Daughter",
+   "poster": "https://images.metahub.space/poster/medium/tt31842126/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 39.2 hours.\nClose to Gone Girl in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa King",
@@ -717,8 +717,23 @@
     "Crime",
     "Drama"
    ],
-   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 20.7 hours.\nStreaming on Paramount+.",
+   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 21.2 hours.\nStreaming on Paramount+.",
    "runtime": "4 seasons, 39 episodes"
+  },
+  {
+   "id": "tt2406376",
+   "type": "series",
+   "name": "The Bridge",
+   "poster": "https://images.metahub.space/poster/medium/tt2406376/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 14 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Prime Video, Hulu, Philo, AMC+, Mhz Choice, AcornTV, Sundance Now, Spectrum On Demand, Acorn TV.",
+   "runtime": "2 seasons, 26 episodes"
   },
   {
    "id": "tt6866266",
@@ -752,22 +767,6 @@
    "runtime": "4 seasons, 44 episodes"
   },
   {
-   "id": "tt1836037",
-   "type": "series",
-   "name": "Longmire",
-   "poster": "https://images.metahub.space/poster/medium/tt1836037/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Western"
-   ],
-   "description": "Stays good on IMDb for 70.8 hours.\nClose to House in cast and crew.\nStreaming on Prime Video, Paramount+.",
-   "runtime": "6 seasons, 63 episodes"
-  },
-  {
    "id": "tt0247082",
    "type": "series",
    "name": "CSI: Crime Scene Investigation",
@@ -780,8 +779,39 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 169.4 hours.\nClose to Nikita in cast and crew.\nStreaming on Hulu, Paramount+.",
+   "description": "Stays good on IMDb for 169.3 hours.\nClose to Nikita in cast and crew.\nStreaming on Hulu, Paramount+.",
    "runtime": "15 seasons, 335 episodes"
+  },
+  {
+   "id": "tt1836037",
+   "type": "series",
+   "name": "Longmire",
+   "poster": "https://images.metahub.space/poster/medium/tt1836037/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Stays good on IMDb for 70.7 hours.\nClose to House in cast and crew.\nStreaming on Prime Video, Paramount+.",
+   "runtime": "6 seasons, 63 episodes"
+  },
+  {
+   "id": "tt6510950",
+   "type": "series",
+   "name": "Condor",
+   "poster": "https://images.metahub.space/poster/medium/tt6510950/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Narrative match: conspiracy-destroys-you, man-against-the-world, tradecraft.\nStays good on IMDb for 12.1 hours.\nStreaming on fuboTV, MGM+, Philo, Spectrum On Demand.",
+   "runtime": "2 seasons, 20 episodes"
   },
   {
    "id": "tt0197182",
@@ -811,7 +841,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 132.4 hours.\nClose to Cowboys & Aliens in cast and crew.\nStreaming on Netflix, Paramount+.",
+   "description": "Stays good on IMDb for 132.6 hours.\nClose to Cowboys & Aliens in cast and crew.\nStreaming on Netflix, Paramount+.",
    "runtime": "10 seasons, 240 episodes"
   },
   {
@@ -832,6 +862,21 @@
    "runtime": "1 season, 13 episodes"
   },
   {
+   "id": "tt8001106",
+   "type": "series",
+   "name": "Giri/Haji",
+   "poster": "https://images.metahub.space/poster/medium/tt8001106/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Narrative match: tradecraft.\nStays good on IMDb for 5.5 hours.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
    "id": "tt1493239",
    "type": "series",
    "name": "Terriers",
@@ -848,19 +893,50 @@
    "runtime": "1 season, 13 episodes"
   },
   {
-   "id": "tt6510950",
+   "id": "tt2467372",
    "type": "series",
-   "name": "Condor",
-   "poster": "https://images.metahub.space/poster/medium/tt6510950/img",
+   "name": "Brooklyn Nine-Nine",
+   "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
    "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.7",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Stays good on IMDb for 115.2 hours.\nClose to The Good Place in cast and crew.\nStreaming on Netflix, Peacock, Peacock Premium+.",
+   "runtime": "8 seasons, 152 episodes"
+  },
+  {
+   "id": "tt2193021",
+   "type": "series",
+   "name": "Arrow",
+   "poster": "https://images.metahub.space/poster/medium/tt2193021/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 147.9 hours.\nClose to Nikita in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "8 seasons, 170 episodes"
+  },
+  {
+   "id": "tt0805661",
+   "type": "series",
+   "name": "The Black Donnellys",
+   "poster": "https://images.metahub.space/poster/medium/tt0805661/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.1",
    "genres": [
     "Crime",
     "Drama"
    ],
-   "description": "Narrative match: conspiracy-destroys-you, man-against-the-world, tradecraft.\nStays good on IMDb for 12 hours.\nStreaming on fuboTV, MGM+, Philo, Spectrum On Demand.",
-   "runtime": "2 seasons, 20 episodes"
+   "description": "Stays good on IMDb for 13.1 hours.\nClose to Casino Royale in cast and crew.",
+   "runtime": "Miniseries, 13 episodes"
   },
   {
    "id": "tt26598805",
@@ -876,67 +952,6 @@
    ],
    "description": "Your people: Liev Schreiber, Zazie Beetz.\nClose to The Man Who Fell to Earth in cast and crew.\nStreaming on Apple TV.",
    "runtime": "1 season, 10 episodes"
-  },
-  {
-   "id": "tt2467372",
-   "type": "series",
-   "name": "Brooklyn Nine-Nine",
-   "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Stays good on IMDb for 114.9 hours.\nClose to The Good Place in cast and crew.\nStreaming on Netflix, Peacock, Peacock Premium+.",
-   "runtime": "8 seasons, 152 episodes"
-  },
-  {
-   "id": "tt8001106",
-   "type": "series",
-   "name": "Giri/Haji",
-   "poster": "https://images.metahub.space/poster/medium/tt8001106/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Narrative match: tradecraft.\nStays good on IMDb for 5.5 hours.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt4301160",
-   "type": "series",
-   "name": "Black Bird",
-   "poster": "https://images.metahub.space/poster/medium/tt4301160/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Shutter Island in cast and crew.\nStays good on IMDb for 5.4 hours.\nStreaming on Apple TV.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt1235099",
-   "type": "series",
-   "name": "Lie to Me",
-   "poster": "https://images.metahub.space/poster/medium/tt1235099/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.0",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 23.8 hours.\nClose to Prison Break in cast and crew.\nStreaming on Disney+, Hulu.",
-   "runtime": "3 seasons, 48 episodes"
   },
   {
    "id": "tt8064302",
@@ -955,6 +970,21 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
+   "id": "tt4301160",
+   "type": "series",
+   "name": "Black Bird",
+   "poster": "https://images.metahub.space/poster/medium/tt4301160/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Shutter Island in cast and crew.\nStays good on IMDb for 5.4 hours.\nStreaming on Apple TV.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt0289830",
    "type": "series",
    "name": "Taken",
@@ -967,39 +997,40 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to Schindler's List in cast and crew.\nStays good on IMDb for 10.1 hours.",
+   "description": "Close to Schindler's List in cast and crew.\nStays good on IMDb for 10 hours.",
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt0805661",
+   "id": "tt5460226",
    "type": "series",
-   "name": "The Black Donnellys",
-   "poster": "https://images.metahub.space/poster/medium/tt0805661/img",
+   "name": "Search Party",
+   "poster": "https://images.metahub.space/poster/medium/tt5460226/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.1",
+   "releaseInfo": "2016",
+   "imdbRating": "7.6",
    "genres": [
+    "Comedy",
     "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 13.1 hours.\nClose to Casino Royale in cast and crew.",
-   "runtime": "Miniseries, 13 episodes"
+   "description": "Narrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+3 more).\nStays good on IMDb for 13.8 hours.\nStreaming on Netflix.",
+   "runtime": "5 seasons, 50 episodes"
   },
   {
-   "id": "tt1358522",
+   "id": "tt1235099",
    "type": "series",
-   "name": "White Collar",
-   "poster": "https://images.metahub.space/poster/medium/tt1358522/img",
+   "name": "Lie to Me",
+   "poster": "https://images.metahub.space/poster/medium/tt1235099/img",
    "posterShape": "poster",
    "releaseInfo": "2009",
-   "imdbRating": "8.2",
+   "imdbRating": "8.0",
    "genres": [
     "Crime",
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 60.2 hours.\nClose to Halt and Catch Fire in cast and crew.\nStreaming on Disney+, Hulu.",
-   "runtime": "6 seasons, 81 episodes"
+   "description": "Stays good on IMDb for 23.5 hours.\nClose to Prison Break in cast and crew.\nStreaming on Disney+, Hulu.",
+   "runtime": "3 seasons, 48 episodes"
   },
   {
    "id": "tt0115270",
@@ -1015,7 +1046,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 24.1 hours.\nClose to The Man in the High Castle in cast and crew.",
+   "description": "Stays good on IMDb for 24.3 hours.\nClose to The Man in the High Castle in cast and crew.",
    "runtime": "3 seasons, 67 episodes"
   },
   {
@@ -1030,7 +1061,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 136.3 hours.\nClose to Prison Break in cast and crew.\nStreaming on Prime Video, Disney+, Hulu, Peacock, Peacock Premium+.",
+   "description": "Stays good on IMDb for 136.2 hours.\nClose to Prison Break in cast and crew.\nStreaming on Prime Video, Disney+, Hulu, Peacock, Peacock Premium+.",
    "runtime": "12 seasons, 246 episodes"
   },
   {
@@ -1061,40 +1092,24 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 184.3 hours.\nClose to Lanterns in cast and crew.\nStreaming on Prime Video, Disney+, Hulu, Paramount+, Philo, YouTube TV.",
+   "description": "Stays good on IMDb for 184.1 hours.\nClose to Lanterns in cast and crew.\nStreaming on Prime Video, Disney+, Hulu, Paramount+, Philo, YouTube TV.",
    "runtime": "19 seasons, 364 episodes"
   },
   {
-   "id": "tt2193021",
+   "id": "tt1358522",
    "type": "series",
-   "name": "Arrow",
-   "poster": "https://images.metahub.space/poster/medium/tt2193021/img",
+   "name": "White Collar",
+   "poster": "https://images.metahub.space/poster/medium/tt1358522/img",
    "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.5",
+   "releaseInfo": "2009",
+   "imdbRating": "8.2",
    "genres": [
-    "Action & Adventure",
     "Crime",
-    "Drama"
+    "Drama",
+    "Mystery"
    ],
-   "description": "Stays good on IMDb for 147.7 hours.\nClose to Nikita in cast and crew.\nStreaming on Prime Video.",
-   "runtime": "8 seasons, 170 episodes"
-  },
-  {
-   "id": "tt5460226",
-   "type": "series",
-   "name": "Search Party",
-   "poster": "https://images.metahub.space/poster/medium/tt5460226/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Narrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+3 more).\nStays good on IMDb for 13.8 hours.\nStreaming on Netflix.",
-   "runtime": "5 seasons, 50 episodes"
+   "description": "Stays good on IMDb for 60.2 hours.\nClose to Halt and Catch Fire in cast and crew.\nStreaming on Disney+, Hulu.",
+   "runtime": "6 seasons, 81 episodes"
   },
   {
    "id": "tt7440726",
@@ -1128,20 +1143,35 @@
    "runtime": "7 seasons, 154 episodes"
   },
   {
-   "id": "tt1196946",
+   "id": "tt5618256",
    "type": "series",
-   "name": "The Mentalist",
-   "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+   "name": "Manhunt",
+   "poster": "https://images.metahub.space/poster/medium/tt5618256/img",
    "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.2",
+   "releaseInfo": "2017",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Your people: Kevin Spacey, Sam Worthington.\nStays good on IMDb for 11.5 hours.\nStreaming on Prime Video, Lionsgate+, MovieSphere+.",
+   "runtime": "2 seasons, 18 episodes"
+  },
+  {
+   "id": "tt2303687",
+   "type": "series",
+   "name": "Line of Duty",
+   "poster": "https://images.metahub.space/poster/medium/tt2303687/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.7",
    "genres": [
     "Crime",
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 112.9 hours.\nClose to House in cast and crew.\nStreaming on Hulu.",
-   "runtime": "7 seasons, 151 episodes"
+   "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStays good on IMDb for 49.5 hours.\nStreaming on Prime Video, fuboTV, Peacock, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, Peacock Premium+, Howdy.",
+   "runtime": "7 seasons, 42 episodes"
   },
   {
    "id": "tt10155688",
@@ -1160,49 +1190,20 @@
    "runtime": "Miniseries, 7 episodes"
   },
   {
-   "id": "tt14269590",
+   "id": "tt1196946",
    "type": "series",
-   "name": "Poker Face",
-   "poster": "https://images.metahub.space/poster/medium/tt14269590/img",
+   "name": "The Mentalist",
+   "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.7",
+   "releaseInfo": "2008",
+   "imdbRating": "8.2",
    "genres": [
     "Crime",
+    "Drama",
     "Mystery"
    ],
-   "description": "Close to Knives Out in cast and crew.\nStays good on IMDb for 12.8 hours.\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "2 seasons, 22 episodes"
-  },
-  {
-   "id": "tt5618256",
-   "type": "series",
-   "name": "Manhunt",
-   "poster": "https://images.metahub.space/poster/medium/tt5618256/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Your people: Kevin Spacey, Sam Worthington.\nStays good on IMDb for 11.5 hours.\nStreaming on Prime Video, Lionsgate+, MovieSphere+.",
-   "runtime": "2 seasons, 18 episodes"
-  },
-  {
-   "id": "tt28013708",
-   "type": "series",
-   "name": "Task",
-   "poster": "https://images.metahub.space/poster/medium/tt28013708/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Collateral in cast and crew.\nStays good on IMDb for 6.9 hours.\nStreaming on HBO Max, Spectrum On Demand.",
-   "runtime": "2 seasons, 7 episodes"
+   "description": "Stays good on IMDb for 112.8 hours.\nClose to House in cast and crew.\nStreaming on Hulu.",
+   "runtime": "7 seasons, 151 episodes"
   },
   {
    "id": "tt0458253",
@@ -1221,52 +1222,6 @@
    "runtime": "7 seasons, 109 episodes"
   },
   {
-   "id": "tt1034007",
-   "type": "series",
-   "name": "Alias Grace",
-   "poster": "https://images.metahub.space/poster/medium/tt1034007/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Mr. Nobody in cast and crew.\nYour people: Anna Paquin.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt2303687",
-   "type": "series",
-   "name": "Line of Duty",
-   "poster": "https://images.metahub.space/poster/medium/tt2303687/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStays good on IMDb for 49.4 hours.\nStreaming on Prime Video, fuboTV, Peacock, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, Peacock Premium+, Howdy.",
-   "runtime": "7 seasons, 42 episodes"
-  },
-  {
-   "id": "tt26670955",
-   "type": "series",
-   "name": "A Man on the Inside",
-   "poster": "https://images.metahub.space/poster/medium/tt26670955/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Close to The Good Place in cast and crew.\nStays good on IMDb for 6.7 hours.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 16 episodes"
-  },
-  {
    "id": "tt4063800",
    "type": "series",
    "name": "The Bureau",
@@ -1282,20 +1237,80 @@
    "runtime": "5 seasons, 50 episodes"
   },
   {
-   "id": "tt1474684",
+   "id": "tt28013708",
    "type": "series",
-   "name": "Luther",
-   "poster": "https://images.metahub.space/poster/medium/tt1474684/img",
+   "name": "Task",
+   "poster": "https://images.metahub.space/poster/medium/tt28013708/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.4",
+   "releaseInfo": "2025",
+   "imdbRating": "7.9",
    "genres": [
     "Crime",
-    "Drama",
+    "Drama"
+   ],
+   "description": "Close to Collateral in cast and crew.\nStays good on IMDb for 6.9 hours.\nStreaming on HBO Max, Spectrum On Demand.",
+   "runtime": "2 seasons, 7 episodes"
+  },
+  {
+   "id": "tt14269590",
+   "type": "series",
+   "name": "Poker Face",
+   "poster": "https://images.metahub.space/poster/medium/tt14269590/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 18.9 hours.\nClose to Black Sails in cast and crew.\nStreaming on Hulu, HBO Max, Philo, AMC+, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, WETA+.",
-   "runtime": "5 seasons, 20 episodes"
+   "description": "Close to Knives Out in cast and crew.\nStays good on IMDb for 12.8 hours.\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "2 seasons, 22 episodes"
+  },
+  {
+   "id": "tt1034007",
+   "type": "series",
+   "name": "Alias Grace",
+   "poster": "https://images.metahub.space/poster/medium/tt1034007/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Mr. Nobody in cast and crew.\nYour people: Anna Paquin.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt18923754",
+   "type": "series",
+   "name": "Daredevil: Born Again",
+   "poster": "https://images.metahub.space/poster/medium/tt18923754/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Loki in cast and crew.\nStays good on IMDb for 20 hours.\nStreaming on Disney+.",
+   "runtime": "2 seasons, 17 episodes"
+  },
+  {
+   "id": "tt26670955",
+   "type": "series",
+   "name": "A Man on the Inside",
+   "poster": "https://images.metahub.space/poster/medium/tt26670955/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Close to The Good Place in cast and crew.\nStays good on IMDb for 6.7 hours.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 16 episodes"
   },
   {
    "id": "tt2183641",
@@ -1341,54 +1356,24 @@
     "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 273.5 hours.\nClose to House in cast and crew.\nStreaming on Netflix, Disney+, Hulu, fuboTV, Peacock, Philo, YouTube TV, NBC, Peacock Premium+.",
+   "description": "Stays good on IMDb for 274.5 hours.\nClose to House in cast and crew.\nStreaming on Netflix, Disney+, Hulu, fuboTV, Peacock, Philo, YouTube TV, NBC, Peacock Premium+.",
    "runtime": "26 seasons, 553 episodes"
   },
   {
-   "id": "tt31806037",
+   "id": "tt1474684",
    "type": "series",
-   "name": "Adolescence",
-   "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
+   "name": "Luther",
+   "poster": "https://images.metahub.space/poster/medium/tt1474684/img",
    "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Snatch in cast and crew.\nStays good on IMDb for 4.7 hours.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 4 episodes"
-  },
-  {
-   "id": "tt18923754",
-   "type": "series",
-   "name": "Daredevil: Born Again",
-   "poster": "https://images.metahub.space/poster/medium/tt18923754/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Loki in cast and crew.\nStays good on IMDb for 20 hours.\nStreaming on Disney+.",
-   "runtime": "2 seasons, 17 episodes"
-  },
-  {
-   "id": "tt31842126",
-   "type": "series",
-   "name": "The Good Daughter",
-   "poster": "https://images.metahub.space/poster/medium/tt31842126/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "2010",
+   "imdbRating": "8.4",
    "genres": [
     "Crime",
     "Drama",
     "Mystery"
    ],
-   "description": "Close to Gone Girl in cast and crew.\nStays good on IMDb for 5.1 hours.\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "Miniseries, 6 episodes"
+   "description": "Stays good on IMDb for 18.9 hours.\nClose to Black Sails in cast and crew.\nStreaming on Hulu, HBO Max, Philo, AMC+, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, WETA+.",
+   "runtime": "5 seasons, 20 episodes"
   },
   {
    "id": "tt5164196",
@@ -1406,6 +1391,21 @@
    ],
    "description": "Stays good on IMDb for 32.8 hours.\nClose to The Nice Guys in cast and crew.\nStreaming on Prime Video.",
    "runtime": "3 seasons, 55 episodes"
+  },
+  {
+   "id": "tt31806037",
+   "type": "series",
+   "name": "Adolescence",
+   "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Snatch in cast and crew.\nYour people: Brad Pitt.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 4 episodes"
   },
   {
    "id": "tt2393813",
@@ -1440,6 +1440,21 @@
    "runtime": "10 seasons, 232 episodes"
   },
   {
+   "id": "tt6040674",
+   "type": "series",
+   "name": "Waco",
+   "poster": "https://images.metahub.space/poster/medium/tt6040674/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Your people: Michael Shannon, John Leguizamo.\nClose to Whiplash in cast and crew.\nStreaming on Paramount+.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt3488298",
    "type": "series",
    "name": "American Crime",
@@ -1454,67 +1469,6 @@
    ],
    "description": "Stays good on IMDb for 26.2 hours.\nClose to The Man in the High Castle in cast and crew.",
    "runtime": "3 seasons, 29 episodes"
-  },
-  {
-   "id": "tt6040674",
-   "type": "series",
-   "name": "Waco",
-   "poster": "https://images.metahub.space/poster/medium/tt6040674/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Your people: Michael Shannon, John Leguizamo.\nStays good on IMDb for 4.7 hours.\nStreaming on Paramount+.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt8080122",
-   "type": "series",
-   "name": "Godfather of Harlem",
-   "poster": "https://images.metahub.space/poster/medium/tt8080122/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 31.6 hours.\nClose to Hannibal in cast and crew.\nStreaming on Hulu, fuboTV, MGM+, Philo, Spectrum On Demand.",
-   "runtime": "4 seasons, 40 episodes"
-  },
-  {
-   "id": "tt1219024",
-   "type": "series",
-   "name": "Castle",
-   "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 139 hours.\nClose to Prison Break in cast and crew.\nStreaming on Prime Video, Disney+, Hulu, Philo.",
-   "runtime": "8 seasons, 173 episodes"
-  },
-  {
-   "id": "tt1714204",
-   "type": "series",
-   "name": "Perception",
-   "poster": "https://images.metahub.space/poster/medium/tt1714204/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.5",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 29.7 hours.\nClose to 12 Monkeys in cast and crew.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 39 episodes"
   },
   {
    "id": "tt1103987",
@@ -1534,36 +1488,83 @@
    "runtime": "5 seasons, 77 episodes"
   },
   {
-   "id": "tt2402137",
+   "id": "tt1219024",
    "type": "series",
-   "name": "Legends",
-   "poster": "https://images.metahub.space/poster/medium/tt2402137/img",
+   "name": "Castle",
+   "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
    "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.4",
+   "releaseInfo": "2009",
+   "imdbRating": "8.1",
    "genres": [
-    "Action & Adventure",
     "Crime",
-    "Mystery"
+    "Drama"
    ],
-   "description": "Close to 24 in cast and crew.\nStays good on IMDb for 11.5 hours.",
-   "runtime": "2 seasons, 20 episodes"
+   "description": "Stays good on IMDb for 138.8 hours.\nClose to Prison Break in cast and crew.\nStreaming on Prime Video, Disney+, Hulu, Philo.",
+   "runtime": "8 seasons, 173 episodes"
   },
   {
-   "id": "tt5580540",
+   "id": "tt1178618",
    "type": "series",
-   "name": "Santa Clarita Diet",
-   "poster": "https://images.metahub.space/poster/medium/tt5580540/img",
+   "name": "Wallander",
+   "poster": "https://images.metahub.space/poster/medium/tt1178618/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
+   "releaseInfo": "2008",
    "imdbRating": "7.8",
    "genres": [
-    "Comedy",
     "Crime",
+    "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 24.7 hours.\nClose to Donnie Darko in cast and crew.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 30 episodes"
+   "description": "Close to Andor in cast and crew.\nYour people: Kenneth Branagh, Tom Hiddleston, Rebecca Ferguson.\nStreaming on Prime Video, Peacock, Britbox, BritBox, Peacock Premium+.",
+   "runtime": "4 seasons, 12 episodes"
+  },
+  {
+   "id": "tt1778108",
+   "type": "series",
+   "name": "The Hour",
+   "poster": "https://images.metahub.space/poster/medium/tt1778108/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 13.3 hours.\nYour people: Ben Whishaw, Hannah John-Kamen.\nStreaming on AcornTV, Spectrum On Demand, Acorn TV.",
+   "runtime": "2 seasons, 12 episodes"
+  },
+  {
+   "id": "tt5052460",
+   "type": "series",
+   "name": "Taken",
+   "poster": "https://images.metahub.space/poster/medium/tt5052460/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Person of Interest in cast and crew.\nStays good on IMDb for 7.4 hours.\nStreaming on Prime Video, Peacock, Peacock Premium+, Shout! Factory, Howdy.",
+   "runtime": "2 seasons, 26 episodes"
+  },
+  {
+   "id": "tt8080122",
+   "type": "series",
+   "name": "Godfather of Harlem",
+   "poster": "https://images.metahub.space/poster/medium/tt8080122/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 31.6 hours.\nClose to Hannibal in cast and crew.\nStreaming on Hulu, fuboTV, MGM+, Philo, Spectrum On Demand.",
+   "runtime": "4 seasons, 40 episodes"
   }
  ]
 }

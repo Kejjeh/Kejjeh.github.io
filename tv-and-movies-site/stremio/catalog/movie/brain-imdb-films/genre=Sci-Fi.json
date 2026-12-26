@@ -173,7 +173,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Close to Suicide Squad in cast and crew.\nStory like Loki.\nStreaming on HBO Max.",
+   "description": "Close to Suicide Squad in cast and crew.\nClose to Heroes in themes.\nStreaming on HBO Max.",
    "runtime": "81 min"
   },
   {
@@ -289,7 +289,7 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Story like Dune: Part Two.\nFans of Dune love it too.",
+   "description": "Story like Dune: Part Two.\nClose to Silo in themes.",
    "runtime": "155 min"
   },
   {
@@ -578,7 +578,7 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Story like The Butterfly Effect.\nClose to Solo Leveling in themes.",
+   "description": "Close to Solo Leveling in themes.\nStory like The Butterfly Effect.",
    "runtime": "90 min"
   },
   {
@@ -707,7 +707,7 @@
     "Romance",
     "Science Fiction"
    ],
-   "description": "Your people: Mark Ruffalo, Willem Dafoe, Emma Stone (+1 more).\nClose to Bugonia in cast and crew.\nStreaming on Disney+, Hulu.",
+   "description": "Your people: Mark Ruffalo, Willem Dafoe, Emma Stone (+1 more).\nClose to Bugonia in cast and crew.\nStreaming on Hulu.",
    "runtime": "141 min"
   },
   {
@@ -819,7 +819,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nStory like Shōgun.\nStreaming on Disney+, Hulu, Crunchyroll.",
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nClose to The Expanse in themes.\nStreaming on Disney+, Hulu, Crunchyroll.",
    "runtime": "101 min"
   },
   {
@@ -850,7 +850,7 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Story like The Butterfly Effect.\nClose to Heroes in themes.",
+   "description": "Close to Heroes in themes.\nStory like The Butterfly Effect.",
    "runtime": "179 min"
   },
   {
@@ -966,22 +966,6 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt0082694",
-   "type": "movie",
-   "name": "Mad Max 2",
-   "poster": "https://images.metahub.space/poster/medium/tt0082694/img",
-   "posterShape": "poster",
-   "releaseInfo": "1981",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of RoboCop love it too.\nClose to Mad Max: Fury Road in cast and crew.",
-   "runtime": "96 min"
-  },
-  {
    "id": "tt1323594",
    "type": "movie",
    "name": "Despicable Me",
@@ -1000,6 +984,22 @@
    "runtime": "95 min"
   },
   {
+   "id": "tt0082694",
+   "type": "movie",
+   "name": "Mad Max 2",
+   "poster": "https://images.metahub.space/poster/medium/tt0082694/img",
+   "posterShape": "poster",
+   "releaseInfo": "1981",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of RoboCop love it too.\nClose to Mad Max: Fury Road in cast and crew.",
+   "runtime": "96 min"
+  },
+  {
    "id": "tt0047034",
    "type": "movie",
    "name": "Godzilla",
@@ -1012,7 +1012,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Fans of RoboCop love it too.\nStory like Godzilla Minus One.\nStreaming on HBO Max, Criterion Channel, Cinemax, Shout! Factory.",
+   "description": "Fans of RoboCop love it too.\nClose to Godzilla Minus Zero in themes.\nStreaming on HBO Max, Criterion Channel, Cinemax, Shout! Factory.",
    "runtime": "96 min"
   },
   {
@@ -1415,7 +1415,7 @@
     "Action",
     "Science Fiction"
    ],
-   "description": "Story like Zack Snyder's Justice League.\nClose to X-Men '97 in themes.",
+   "description": "Close to X-Men '97 in themes.\nStory like Zack Snyder's Justice League.",
    "runtime": "116 min"
   },
   {
@@ -1448,7 +1448,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Fans of Dredd love it too.\nShares Takuya Kimura (actor) with Howl's Moving Castle (loved).\nStreaming on MovieSphere+.",
+   "description": "Fans of Dredd love it too.\nClose to War of the Worlds in themes.\nStreaming on MovieSphere+.",
    "runtime": "102 min"
   },
   {
@@ -1575,7 +1575,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Close to 28 Days Later in cast and crew.\nYour people: Cillian Murphy, Mark Strong, Cliff Curtis (+3 more).\nStreaming on Prime Video, Disney+.",
+   "description": "Close to 28 Days Later in cast and crew.\nYour people: Cillian Murphy, Mark Strong, Cliff Curtis (+3 more).\nStreaming on Prime Video.",
    "runtime": "108 min"
   },
   {

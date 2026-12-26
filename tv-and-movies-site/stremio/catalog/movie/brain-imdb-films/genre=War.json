@@ -184,7 +184,7 @@
     "History",
     "War"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nShares José Ferrer (actor) with Dune (loved).\nStreaming on Sony Pictures Core.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Charlie Wilson's War in themes.\nStreaming on Sony Pictures Core.",
    "runtime": "228 min"
   },
   {
@@ -317,22 +317,6 @@
    "runtime": "173 min"
   },
   {
-   "id": "tt0081059",
-   "type": "movie",
-   "name": "Lion of the Desert",
-   "poster": "https://images.metahub.space/poster/medium/tt0081059/img",
-   "posterShape": "poster",
-   "releaseInfo": "1981",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Shares Oliver Reed (actor) with Gladiator (loved).\nClose to Inglourious Basterds in themes.",
-   "runtime": "173 min"
-  },
-  {
    "id": "tt10295212",
    "type": "movie",
    "name": "Shershaah",
@@ -348,6 +332,22 @@
    ],
    "description": "Close to Legend in themes.\nStory like Tropic Thunder.\nStreaming on Prime Video.",
    "runtime": "135 min"
+  },
+  {
+   "id": "tt0081059",
+   "type": "movie",
+   "name": "Lion of the Desert",
+   "poster": "https://images.metahub.space/poster/medium/tt0081059/img",
+   "posterShape": "poster",
+   "releaseInfo": "1981",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to Inglourious Basterds in themes.\nShares Oliver Reed (actor) with Gladiator (loved).",
+   "runtime": "173 min"
   },
   {
    "id": "tt0059527",
@@ -518,24 +518,8 @@
     "History",
     "War"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like 1917.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Legend in themes.",
    "runtime": "162 min"
-  },
-  {
-   "id": "tt0035446",
-   "type": "movie",
-   "name": "To Be or Not to Be",
-   "poster": "https://images.metahub.space/poster/medium/tt0035446/img",
-   "posterShape": "poster",
-   "releaseInfo": "1942",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Romance",
-    "War"
-   ],
-   "description": "Shares Robert Stack (actor) with Airplane! (loved).\nClose to Downfall in themes.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "99 min"
   },
   {
    "id": "tt5813916",
@@ -553,20 +537,20 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt0017925",
+   "id": "tt0035446",
    "type": "movie",
-   "name": "The General",
-   "poster": "https://images.metahub.space/poster/medium/tt0017925/img",
+   "name": "To Be or Not to Be",
+   "poster": "https://images.metahub.space/poster/medium/tt0035446/img",
    "posterShape": "poster",
-   "releaseInfo": "1926",
+   "releaseInfo": "1942",
    "imdbRating": "8.1",
    "genres": [
     "Comedy",
     "Romance",
     "War"
    ],
-   "description": "Story like Source Code.\nClose to O Brother, Where Art Thou? in themes.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
-   "runtime": "79 min"
+   "description": "Close to Downfall in themes.\nShares Robert Stack (actor) with Airplane! (loved).\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "99 min"
   },
   {
    "id": "tt35511966",
@@ -599,6 +583,22 @@
    "runtime": "133 min"
   },
   {
+   "id": "tt0017925",
+   "type": "movie",
+   "name": "The General",
+   "poster": "https://images.metahub.space/poster/medium/tt0017925/img",
+   "posterShape": "poster",
+   "releaseInfo": "1926",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "War"
+   ],
+   "description": "Story like Source Code.\nClose to O Brother, Where Art Thou? in themes.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
+   "runtime": "79 min"
+  },
+  {
    "id": "tt0036868",
    "type": "movie",
    "name": "The Best Years of Our Lives",
@@ -628,7 +628,7 @@
     "Drama",
     "War"
    ],
-   "description": "Story like The Last Kingdom.\nClose to Iron Man in themes.\nStreaming on Netflix.",
+   "description": "Close to Iron Man in themes.\nStory like The Last Kingdom.\nStreaming on Netflix.",
    "runtime": "169 min"
   },
   {
@@ -659,7 +659,7 @@
     "Drama",
     "War"
    ],
-   "description": "Story like Tropic Thunder.\nClose to Mr. & Mrs. Smith in themes.\nStreaming on Prime Video.",
+   "description": "Close to Mr. & Mrs. Smith in themes.\nStory like Tropic Thunder.\nStreaming on Prime Video.",
    "runtime": "87 min"
   },
   {
@@ -730,21 +730,6 @@
    "runtime": "170 min"
   },
   {
-   "id": "tt0063611",
-   "type": "movie",
-   "name": "Shame",
-   "poster": "https://images.metahub.space/poster/medium/tt0063611/img",
-   "posterShape": "poster",
-   "releaseInfo": "1968",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Minority Report in cast and crew.\nStreaming on Criterion Channel.",
-   "runtime": "104 min"
-  },
-  {
    "id": "tt8633462",
    "type": "movie",
    "name": "Quo Vadis, Aida?",
@@ -758,6 +743,21 @@
     "War"
    ],
    "description": "Fans of Judas and the Black Messiah love it too.\nClose to Avengers: Infinity War in themes.\nStreaming on Klassiki.",
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt0063611",
+   "type": "movie",
+   "name": "Shame",
+   "poster": "https://images.metahub.space/poster/medium/tt0063611/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Minority Report in cast and crew.\nStreaming on Criterion Channel.",
    "runtime": "104 min"
   },
   {
@@ -795,22 +795,6 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt0028950",
-   "type": "movie",
-   "name": "Grand Illusion",
-   "poster": "https://images.metahub.space/poster/medium/tt0028950/img",
-   "posterShape": "poster",
-   "releaseInfo": "1937",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Story like Inglourious Basterds.\nClose to Prison Break in themes.\nStreaming on Darkroom.",
-   "runtime": "114 min"
-  },
-  {
    "id": "tt10554232",
    "type": "movie",
    "name": "Dara of Jasenovac",
@@ -825,6 +809,52 @@
    ],
    "description": "Close to The Man in the High Castle in themes.\nShared genres: Drama, History, War.",
    "runtime": "130 min"
+  },
+  {
+   "id": "tt0028950",
+   "type": "movie",
+   "name": "Grand Illusion",
+   "poster": "https://images.metahub.space/poster/medium/tt0028950/img",
+   "posterShape": "poster",
+   "releaseInfo": "1937",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to Prison Break in themes.\nStory like Inglourious Basterds.\nStreaming on Darkroom.",
+   "runtime": "114 min"
+  },
+  {
+   "id": "tt0056111",
+   "type": "movie",
+   "name": "Ivan's Childhood",
+   "poster": "https://images.metahub.space/poster/medium/tt0056111/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Close to Jojo Rabbit in themes.\nStory like No Time to Die.\nStreaming on Criterion Channel.",
+   "runtime": "95 min"
+  },
+  {
+   "id": "tt0092593",
+   "type": "movie",
+   "name": "Au Revoir les Enfants",
+   "poster": "https://images.metahub.space/poster/medium/tt0092593/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Close to Schindler's List in themes.\nStory like Inglourious Basterds.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "105 min"
   },
   {
    "id": "tt1171701",
@@ -843,19 +873,20 @@
    "runtime": "128 min"
   },
   {
-   "id": "tt0056111",
+   "id": "tt0036112",
    "type": "movie",
-   "name": "Ivan's Childhood",
-   "poster": "https://images.metahub.space/poster/medium/tt0056111/img",
+   "name": "The Life and Death of Colonel Blimp",
+   "poster": "https://images.metahub.space/poster/medium/tt0036112/img",
    "posterShape": "poster",
-   "releaseInfo": "1962",
+   "releaseInfo": "1943",
    "imdbRating": "8.0",
    "genres": [
     "Drama",
+    "Romance",
     "War"
    ],
-   "description": "Close to Jojo Rabbit in themes.\nStory like No Time to Die.\nStreaming on Criterion Channel.",
-   "runtime": "95 min"
+   "description": "Close to 1917 in themes.\nStory like Tinker Tailor Soldier Spy.\nStreaming on HBO Max, Criterion Channel, Artiflix.",
+   "runtime": "163 min"
   },
   {
    "id": "tt0118751",
@@ -871,39 +902,8 @@
     "History",
     "War"
    ],
-   "description": "Story like 1917.\nClose to GoodFellas in themes.",
+   "description": "Close to GoodFellas in themes.\nStory like 1917.",
    "runtime": "176 min"
-  },
-  {
-   "id": "tt0092593",
-   "type": "movie",
-   "name": "Au Revoir les Enfants",
-   "poster": "https://images.metahub.space/poster/medium/tt0092593/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Close to Schindler's List in themes.\nStory like Inglourious Basterds.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt0036112",
-   "type": "movie",
-   "name": "The Life and Death of Colonel Blimp",
-   "poster": "https://images.metahub.space/poster/medium/tt0036112/img",
-   "posterShape": "poster",
-   "releaseInfo": "1943",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Romance",
-    "War"
-   ],
-   "description": "Close to 1917 in themes.\nStory like Tinker Tailor Soldier Spy.\nStreaming on HBO Max, Criterion Channel, Artiflix.",
-   "runtime": "163 min"
   },
   {
    "id": "tt0038890",
@@ -933,7 +933,7 @@
     "History",
     "War"
    ],
-   "description": "Close to Darkest Hour in themes.\nStory like Schindler's List.",
+   "description": "Close to Darkest Hour in themes.\nStory like Schindler's List.\nStreaming on Shahid VIP.",
    "runtime": "92 min"
   },
   {
@@ -980,7 +980,7 @@
     "History",
     "War"
    ],
-   "description": "Story like Darkest Hour.\nShares George C. Scott (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nStreaming on fuboTV.",
+   "description": "Story like Darkest Hour.\nClose to Saving Private Ryan in themes.\nStreaming on fuboTV.",
    "runtime": "172 min"
   },
   {
@@ -996,7 +996,7 @@
     "Romance",
     "War"
    ],
-   "description": "Shares Adrienne Corri (actor) with A Clockwork Orange (loved).\nClose to Magnolia in themes.",
+   "description": "Close to Magnolia in themes.\nShares Adrienne Corri (actor) with A Clockwork Orange (loved).",
    "runtime": "200 min"
   },
   {
@@ -1139,7 +1139,7 @@
     "Drama",
     "War"
    ],
-   "description": "Your people: Donald Sutherland.\nShares Jason Robards (actor) with Magnolia (loved).\nStreaming on Prime Video.",
+   "description": "Your people: Donald Sutherland.\nClose to Magnolia in cast and crew.\nStreaming on Prime Video.",
    "runtime": "112 min"
   },
   {
@@ -1170,25 +1170,8 @@
     "History",
     "War"
    ],
-   "description": "Shares Louis Hofmann (actor) with Dark (loved).\nClose to Dark in cast and crew.",
+   "description": "Close to The Man in the High Castle in themes.\nShares Louis Hofmann (actor) with Dark (loved).",
    "runtime": "100 min"
-  },
-  {
-   "id": "tt0323013",
-   "type": "movie",
-   "name": "Lakshya",
-   "poster": "https://images.metahub.space/poster/medium/tt0323013/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Drama",
-    "Romance",
-    "War"
-   ],
-   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStreaming on Netflix.",
-   "runtime": "186 min"
   },
   {
    "id": "tt0060474",
@@ -1204,6 +1187,23 @@
    ],
    "description": "Story like 1917.\nClose to Napoleon in themes.\nStreaming on France Channel.",
    "runtime": "132 min"
+  },
+  {
+   "id": "tt0323013",
+   "type": "movie",
+   "name": "Lakshya",
+   "poster": "https://images.metahub.space/poster/medium/tt0323013/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Close to Charlie Wilson's War in cast and crew.\nShares Om Puri (actor) with Charlie Wilson's War (loved).\nStreaming on Netflix.",
+   "runtime": "186 min"
   },
   {
    "id": "tt4769824",
@@ -1223,6 +1223,21 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt0059274",
+   "type": "movie",
+   "name": "The Hill",
+   "poster": "https://images.metahub.space/poster/medium/tt0059274/img",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Close to Starship Troopers in themes.\nStory like 1917.\nStreaming on TCM.",
+   "runtime": "123 min"
+  },
+  {
    "id": "tt0059825",
    "type": "movie",
    "name": "The Train",
@@ -1236,37 +1251,6 @@
    ],
    "description": "Close to Super 8 in themes.\nStory like The Grand Budapest Hotel.\nStreaming on Prime Video, MGM+.",
    "runtime": "133 min"
-  },
-  {
-   "id": "tt0059274",
-   "type": "movie",
-   "name": "The Hill",
-   "poster": "https://images.metahub.space/poster/medium/tt0059274/img",
-   "posterShape": "poster",
-   "releaseInfo": "1965",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Story like 1917.\nClose to Starship Troopers in themes.\nStreaming on TCM.",
-   "runtime": "123 min"
-  },
-  {
-   "id": "tt0080310",
-   "type": "movie",
-   "name": "Breaker Morant",
-   "poster": "https://images.metahub.space/poster/medium/tt0080310/img",
-   "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Story like 1917.\nClose to The Accountant in themes.\nStreaming on Prime Video, HBO Max, Criterion Channel, Shout! Factory.",
-   "runtime": "107 min"
   },
   {
    "id": "tt0037382",
@@ -1283,6 +1267,22 @@
    ],
    "description": "Close to The Man in the High Castle in themes.\nStory like Black Sails.",
    "runtime": "100 min"
+  },
+  {
+   "id": "tt0080310",
+   "type": "movie",
+   "name": "Breaker Morant",
+   "poster": "https://images.metahub.space/poster/medium/tt0080310/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Story like 1917.\nClose to The Accountant in themes.\nStreaming on Prime Video, HBO Max, Criterion Channel, Shout! Factory.",
+   "runtime": "107 min"
   },
   {
    "id": "tt0092965",
@@ -1380,6 +1380,37 @@
    "runtime": "149 min"
   },
   {
+   "id": "tt4065552",
+   "type": "movie",
+   "name": "Unknown Soldier",
+   "poster": "https://images.metahub.space/poster/medium/tt4065552/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Close to The Man Who Fell to Earth in themes.\nFans of Downfall love it too.\nStreaming on Kino Film Collection.",
+   "runtime": "179 min"
+  },
+  {
+   "id": "tt0056197",
+   "type": "movie",
+   "name": "The Longest Day",
+   "poster": "https://images.metahub.space/poster/medium/tt0056197/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to Saving Private Ryan in themes.\nStory like Downfall.",
+   "runtime": "178 min"
+  },
+  {
    "id": "tt0041996",
    "type": "movie",
    "name": "Twelve O'Clock High",
@@ -1396,35 +1427,20 @@
    "runtime": "132 min"
   },
   {
-   "id": "tt0056197",
+   "id": "tt3901826",
    "type": "movie",
-   "name": "The Longest Day",
-   "poster": "https://images.metahub.space/poster/medium/tt0056197/img",
-   "posterShape": "poster",
-   "releaseInfo": "1962",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Story like Downfall.\nClose to Saving Private Ryan in themes.",
-   "runtime": "178 min"
-  },
-  {
-   "id": "tt4065552",
-   "type": "movie",
-   "name": "Unknown Soldier",
-   "poster": "https://images.metahub.space/poster/medium/tt4065552/img",
+   "name": "The Breadwinner",
+   "poster": "https://images.metahub.space/poster/medium/tt3901826/img",
    "posterShape": "poster",
    "releaseInfo": "2017",
    "imdbRating": "7.7",
    "genres": [
+    "Animation",
     "Drama",
     "War"
    ],
-   "description": "Close to The Man Who Fell to Earth in themes.\nFans of Downfall love it too.\nStreaming on Kino Film Collection.",
-   "runtime": "179 min"
+   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nClose to The Leftovers in themes.",
+   "runtime": "94 min"
   },
   {
    "id": "tt0043265",
@@ -1440,24 +1456,8 @@
     "Romance",
     "War"
    ],
-   "description": "Shares Peter Bull (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nClose to Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb in cast and crew.",
+   "description": "Shares Peter Bull (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nClose to The Great Gatsby in themes.",
    "runtime": "105 min"
-  },
-  {
-   "id": "tt3901826",
-   "type": "movie",
-   "name": "The Breadwinner",
-   "poster": "https://images.metahub.space/poster/medium/tt3901826/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.7",
-   "genres": [
-    "Animation",
-    "Drama",
-    "War"
-   ],
-   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nShares Angelina Jolie (producer) with Mr. & Mrs. Smith (loved), Eternals (liked).",
-   "runtime": "94 min"
   },
   {
    "id": "tt0023969",
@@ -1487,7 +1487,7 @@
     "History",
     "War"
    ],
-   "description": "Story like Shōgun.\nClose to GoodFellas in themes.",
+   "description": "Close to GoodFellas in themes.\nStory like Shōgun.",
    "runtime": "132 min"
   },
   {
@@ -1503,7 +1503,7 @@
     "History",
     "War"
    ],
-   "description": "Story like Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb.\nClose to Heroes in themes.",
+   "description": "Close to Heroes in themes.\nStory like Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb.",
    "runtime": "134 min"
   },
   {

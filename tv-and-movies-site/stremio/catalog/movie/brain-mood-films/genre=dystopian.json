@@ -28,7 +28,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Close to 28 Days Later in cast and crew.\nYour people: Cillian Murphy, Mark Strong, Cliff Curtis (+3 more).\nStreaming on Prime Video, Disney+.",
+   "description": "Close to 28 Days Later in cast and crew.\nYour people: Cillian Murphy, Mark Strong, Cliff Curtis (+3 more).\nStreaming on Prime Video.",
    "runtime": "108 min"
   },
   {
@@ -112,22 +112,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt2660888",
-   "type": "movie",
-   "name": "Star Trek Beyond",
-   "poster": "https://images.metahub.space/poster/medium/tt2660888/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Your people: Karl Urban, Zoe Saldaña, Idris Elba (+1 more).\nFans of Doctor Strange love it too.\nStreaming on Paramount+.",
-   "runtime": "122 min"
-  },
-  {
    "id": "tt0437086",
    "type": "movie",
    "name": "Alita: Battle Angel",
@@ -141,6 +125,22 @@
     "Science Fiction"
    ],
    "description": "Close to Avatar in cast and crew.\nYour people: Christoph Waltz, Mahershala Ali, Eiza González (+1 more).\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt2660888",
+   "type": "movie",
+   "name": "Star Trek Beyond",
+   "poster": "https://images.metahub.space/poster/medium/tt2660888/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Your people: Karl Urban, Zoe Saldaña, Idris Elba (+1 more).\nFans of Doctor Strange love it too.\nStreaming on Paramount+.",
    "runtime": "122 min"
   },
   {
@@ -174,6 +174,20 @@
    ],
    "description": "Your people: Christian Bale, Michael Ironside, Sam Worthington.\nClose to The Game in cast and crew.",
    "runtime": "115 min"
+  },
+  {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Close to Dune in cast and crew.\nYour people: Javier Bardem, Robert Pattinson, Jason Momoa (+4 more).",
+   "runtime": "151 min"
   },
   {
    "id": "tt1037705",
@@ -225,20 +239,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt31378509",
-   "type": "movie",
-   "name": "Dune: Part Three",
-   "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Close to Dune in cast and crew.\nYour people: Javier Bardem, Robert Pattinson, Jason Momoa (+4 more).",
-   "runtime": "151 min"
-  },
-  {
    "id": "tt1637688",
    "type": "movie",
    "name": "In Time",
@@ -253,22 +253,6 @@
    ],
    "description": "Fans of Oblivion love it too.\nClose to Gattaca in cast and crew.\nStreaming on fuboTV, Paramount+, YouTube TV.",
    "runtime": "109 min"
-  },
-  {
-   "id": "tt0405296",
-   "type": "movie",
-   "name": "A Scanner Darkly",
-   "poster": "https://images.metahub.space/poster/medium/tt0405296/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.0",
-   "genres": [
-    "Animation",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Your people: George Clooney, Robert Downey Jr., Woody Harrelson.\nClose to Michael Clayton in cast and crew.",
-   "runtime": "100 min"
   },
   {
    "id": "tt0114558",
@@ -286,6 +270,22 @@
    ],
    "description": "Close to Terminator 2: Judgment Day in cast and crew.\nFans of Twelve Monkeys love it too.\nStreaming on Prime Video, Disney+, Hulu, Criterion Channel.",
    "runtime": "145 min"
+  },
+  {
+   "id": "tt0405296",
+   "type": "movie",
+   "name": "A Scanner Darkly",
+   "poster": "https://images.metahub.space/poster/medium/tt0405296/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.0",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Your people: George Clooney, Robert Downey Jr., Woody Harrelson.\nClose to Michael Clayton in cast and crew.",
+   "runtime": "100 min"
   },
   {
    "id": "tt1104001",
@@ -593,22 +593,6 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt0093894",
-   "type": "movie",
-   "name": "The Running Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0093894/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of Total Recall love it too.\nClose to Alien in cast and crew.\nStreaming on fuboTV, Paramount+, YouTube TV, Starz.",
-   "runtime": "101 min"
-  },
-  {
    "id": "tt1188729",
    "type": "movie",
    "name": "Pandorum",
@@ -625,6 +609,22 @@
    ],
    "description": "Fans of Prometheus love it too.\nStory like Peep Show.\nStreaming on MovieSphere+.",
    "runtime": "108 min"
+  },
+  {
+   "id": "tt0093894",
+   "type": "movie",
+   "name": "The Running Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0093894/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of Total Recall love it too.\nClose to Alien in cast and crew.\nStreaming on fuboTV, Paramount+, YouTube TV, Starz.",
+   "runtime": "101 min"
   },
   {
    "id": "tt10545296",
@@ -686,7 +686,7 @@
     "Action",
     "Science Fiction"
    ],
-   "description": "Fans of Dune love it too.\nShares Richard Jordan (actor) with Dune (loved).\nStreaming on YouTube TV.",
+   "description": "Fans of Dune love it too.\nClose to Prison Break in themes.\nStreaming on YouTube TV.",
    "runtime": "118 min"
   },
   {
@@ -736,6 +736,22 @@
    "runtime": "98 min"
   },
   {
+   "id": "tt0067756",
+   "type": "movie",
+   "name": "Silent Running",
+   "poster": "https://images.metahub.space/poster/medium/tt0067756/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "6.6",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Fans of 2001: A Space Odyssey love it too.\nClose to The Expanse in themes.",
+   "runtime": "89 min"
+  },
+  {
    "id": "tt0082869",
    "type": "movie",
    "name": "Outland",
@@ -752,22 +768,6 @@
    ],
    "description": "Your people: Clarke Peters.\nFans of Escape from New York love it too.",
    "runtime": "110 min"
-  },
-  {
-   "id": "tt0067756",
-   "type": "movie",
-   "name": "Silent Running",
-   "poster": "https://images.metahub.space/poster/medium/tt0067756/img",
-   "posterShape": "poster",
-   "releaseInfo": "1972",
-   "imdbRating": "6.6",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Fans of 2001: A Space Odyssey love it too.\nStory like Project Hail Mary.",
-   "runtime": "89 min"
   },
   {
    "id": "tt0017136",

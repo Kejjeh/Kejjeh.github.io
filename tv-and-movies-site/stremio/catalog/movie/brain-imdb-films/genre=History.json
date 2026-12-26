@@ -63,22 +63,6 @@
    "runtime": "566 min"
   },
   {
-   "id": "tt27610832",
-   "type": "movie",
-   "name": "Maatrubhumi:  May War Rest in Peace",
-   "poster": "https://images.metahub.space/poster/medium/tt27610832/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action",
-    "Drama",
-    "History"
-   ],
-   "description": "Story like Black Hawk Down.\nClose to Starship Troopers in themes.",
-   "runtime": "152 min"
-  },
-  {
    "id": "tt28089784",
    "type": "movie",
    "name": "Satluj",
@@ -93,6 +77,22 @@
    ],
    "description": "Close to The Leftovers in themes.\nStory like One Battle After Another.",
    "runtime": "164 min"
+  },
+  {
+   "id": "tt27610832",
+   "type": "movie",
+   "name": "Maatrubhumi:  May War Rest in Peace",
+   "poster": "https://images.metahub.space/poster/medium/tt27610832/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Story like Black Hawk Down.\nClose to Starship Troopers in themes.",
+   "runtime": "152 min"
   },
   {
    "id": "tt9263550",
@@ -126,22 +126,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt8737152",
-   "type": "movie",
-   "name": "Toma",
-   "poster": "https://images.metahub.space/poster/medium/tt8737152/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama",
-    "History",
-    "Music"
-   ],
-   "description": "Shared genres: Drama, History, Music.",
-   "runtime": "140 min"
-  },
-  {
    "id": "tt15097216",
    "type": "movie",
    "name": "Jai Bhim",
@@ -157,6 +141,22 @@
    ],
    "description": "Story like Prisoners.\nClose to Fear and Loathing in Las Vegas in themes.\nStreaming on Prime Video.",
    "runtime": "164 min"
+  },
+  {
+   "id": "tt8737152",
+   "type": "movie",
+   "name": "Toma",
+   "poster": "https://images.metahub.space/poster/medium/tt8737152/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "History",
+    "Music"
+   ],
+   "description": "Shared genres: Drama, History, Music.",
+   "runtime": "140 min"
   },
   {
    "id": "tt0053114",
@@ -329,7 +329,7 @@
     "History",
     "War"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nShares José Ferrer (actor) with Dune (loved).\nStreaming on Sony Pictures Core.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Charlie Wilson's War in themes.\nStreaming on Sony Pictures Core.",
    "runtime": "228 min"
   },
   {
@@ -502,7 +502,7 @@
     "Drama",
     "History"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Last Kingdom.\nStreaming on Lionsgate+, BFI Player.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on Lionsgate+, BFI Player.",
    "runtime": "160 min"
   },
   {
@@ -548,7 +548,7 @@
     "History",
     "War"
    ],
-   "description": "Shares Oliver Reed (actor) with Gladiator (loved).\nClose to Inglourious Basterds in themes.",
+   "description": "Close to Inglourious Basterds in themes.\nShares Oliver Reed (actor) with Gladiator (loved).",
    "runtime": "173 min"
   },
   {
@@ -583,6 +583,21 @@
    "runtime": "155 min"
   },
   {
+   "id": "tt0048473",
+   "type": "movie",
+   "name": "Pather Panchali",
+   "poster": "https://images.metahub.space/poster/medium/tt0048473/img",
+   "posterShape": "poster",
+   "releaseInfo": "1955",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Thank You for Smoking in themes.\nShared genres: Drama, History.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "125 min"
+  },
+  {
    "id": "tt6316138",
    "type": "movie",
    "name": "Ayla: The Daughter of War",
@@ -597,21 +612,6 @@
    ],
    "description": "Story like Avatar: The Way of Water.\nShared genres: Drama, History, War.",
    "runtime": "124 min"
-  },
-  {
-   "id": "tt0048473",
-   "type": "movie",
-   "name": "Pather Panchali",
-   "poster": "https://images.metahub.space/poster/medium/tt0048473/img",
-   "posterShape": "poster",
-   "releaseInfo": "1955",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Close to Thank You for Smoking in themes.\nShared genres: Drama, History.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "125 min"
   },
   {
    "id": "tt1950186",
@@ -783,7 +783,7 @@
     "History",
     "War"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like 1917.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Legend in themes.",
    "runtime": "162 min"
   },
   {
@@ -834,6 +834,21 @@
    "runtime": "81 min"
   },
   {
+   "id": "tt14961016",
+   "type": "movie",
+   "name": "I'm Still Here",
+   "poster": "https://images.metahub.space/poster/medium/tt14961016/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Blade Runner in themes.\nShares Rodrigo Teixeira (producer) with The Lighthouse, Ad Astra.\nStreaming on Hulu.",
+   "runtime": "137 min"
+  },
+  {
    "id": "tt0058946",
    "type": "movie",
    "name": "The Battle of Algiers",
@@ -848,21 +863,6 @@
    ],
    "description": "Story like American Gangster.\nClose to Inglourious Basterds in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "122 min"
-  },
-  {
-   "id": "tt14961016",
-   "type": "movie",
-   "name": "I'm Still Here",
-   "poster": "https://images.metahub.space/poster/medium/tt14961016/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Close to Blade Runner in themes.\nShares Rodrigo Teixeira (producer) with The Lighthouse, Ad Astra.\nStreaming on Hulu.",
-   "runtime": "137 min"
   },
   {
    "id": "tt0056241",
@@ -1135,22 +1135,6 @@
    "runtime": "199 min"
   },
   {
-   "id": "tt0028950",
-   "type": "movie",
-   "name": "Grand Illusion",
-   "poster": "https://images.metahub.space/poster/medium/tt0028950/img",
-   "posterShape": "poster",
-   "releaseInfo": "1937",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Story like Inglourious Basterds.\nClose to Prison Break in themes.\nStreaming on Darkroom.",
-   "runtime": "114 min"
-  },
-  {
    "id": "tt8108268",
    "type": "movie",
    "name": "The Tashkent Files",
@@ -1184,38 +1168,20 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt2150209",
+   "id": "tt0028950",
    "type": "movie",
-   "name": "My Grandfather's People",
-   "poster": "https://images.metahub.space/poster/medium/tt2150209/img",
+   "name": "Grand Illusion",
+   "poster": "https://images.metahub.space/poster/medium/tt0028950/img",
    "posterShape": "poster",
-   "releaseInfo": "2011",
+   "releaseInfo": "1937",
    "imdbRating": "8.0",
    "genres": [
-    "Comedy",
-    "Drama",
-    "Family",
-    "History"
-   ],
-   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama, Family, History.",
-   "runtime": "123 min"
-  },
-  {
-   "id": "tt0118751",
-   "type": "movie",
-   "name": "Border",
-   "poster": "https://images.metahub.space/poster/medium/tt0118751/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
     "Drama",
     "History",
     "War"
    ],
-   "description": "Story like 1917.\nClose to GoodFellas in themes.",
-   "runtime": "176 min"
+   "description": "Close to Prison Break in themes.\nStory like Inglourious Basterds.\nStreaming on Darkroom.",
+   "runtime": "114 min"
   },
   {
    "id": "tt0050613",
@@ -1233,6 +1199,40 @@
    "runtime": "108 min"
   },
   {
+   "id": "tt0118751",
+   "type": "movie",
+   "name": "Border",
+   "poster": "https://images.metahub.space/poster/medium/tt0118751/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to GoodFellas in themes.\nStory like 1917.",
+   "runtime": "176 min"
+  },
+  {
+   "id": "tt2150209",
+   "type": "movie",
+   "name": "My Grandfather's People",
+   "poster": "https://images.metahub.space/poster/medium/tt2150209/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family",
+    "History"
+   ],
+   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama, Family, History.",
+   "runtime": "123 min"
+  },
+  {
    "id": "tt11555492",
    "type": "movie",
    "name": "Farha",
@@ -1245,7 +1245,7 @@
     "History",
     "War"
    ],
-   "description": "Close to Darkest Hour in themes.\nStory like Schindler's List.",
+   "description": "Close to Darkest Hour in themes.\nStory like Schindler's List.\nStreaming on Shahid VIP.",
    "runtime": "92 min"
   },
   {
@@ -1418,7 +1418,7 @@
     "History",
     "War"
    ],
-   "description": "Story like Darkest Hour.\nShares George C. Scott (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nStreaming on fuboTV.",
+   "description": "Story like Darkest Hour.\nClose to Saving Private Ryan in themes.\nStreaming on fuboTV.",
    "runtime": "172 min"
   },
   {
@@ -1451,7 +1451,7 @@
     "Drama",
     "History"
    ],
-   "description": "Story like Chernobyl.\nClose to 1917 in themes.\nStreaming on Criterion Channel.",
+   "description": "Close to 1917 in themes.\nStory like Chernobyl.\nStreaming on Criterion Channel.",
    "runtime": "123 min"
   },
   {

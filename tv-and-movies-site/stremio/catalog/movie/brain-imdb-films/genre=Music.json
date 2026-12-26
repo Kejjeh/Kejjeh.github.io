@@ -13,7 +13,7 @@
     "Music",
     "Romance"
    ],
-   "description": "Story like Babylon.\nFans of Parasite love it too.",
+   "description": "Story like Babylon.\nClose to Sherlock Holmes: A Game of Shadows in themes.",
    "runtime": "160 min"
   },
   {
@@ -168,7 +168,7 @@
     "Documentary",
     "Music"
    ],
-   "description": "Close to The Iron Giant in cast and crew.\nShares Pete Townshend (actor) with The Iron Giant (loved).",
+   "description": "Close to The Iron Giant in cast and crew.\nStory like The Trial of the Chicago 7.",
    "runtime": "224 min"
   },
   {
@@ -497,20 +497,6 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt18687124",
-   "type": "movie",
-   "name": "BTS: Permission to Dance on Stage - Seoul",
-   "poster": "https://images.metahub.space/poster/medium/tt18687124/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.9",
-   "genres": [
-    "Music"
-   ],
-   "description": "Story like Team America: World Police.\nShared genres: Music.",
-   "runtime": "195 min"
-  },
-  {
    "id": "tt2395469",
    "type": "movie",
    "name": "Gully Boy",
@@ -524,6 +510,20 @@
    ],
    "description": "Close to Pantheon in themes.\nShared genres: Drama, Music.\nStreaming on Netflix.",
    "runtime": "156 min"
+  },
+  {
+   "id": "tt18687124",
+   "type": "movie",
+   "name": "BTS: Permission to Dance on Stage - Seoul",
+   "poster": "https://images.metahub.space/poster/medium/tt18687124/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.9",
+   "genres": [
+    "Music"
+   ],
+   "description": "Story like Team America: World Police.\nShared genres: Music.",
+   "runtime": "195 min"
   },
   {
    "id": "tt0372824",
@@ -634,7 +634,7 @@
     "History",
     "Music"
    ],
-   "description": "Shares Asif Kapadia (producer) with MINDHUNTER (loved).\nClose to MINDHUNTER in cast and crew.\nStreaming on JustWatch TV+.",
+   "description": "Shares Asif Kapadia (producer) with MINDHUNTER (loved).\nClose to Legend in themes.\nStreaming on JustWatch TV+.",
    "runtime": "117 min"
   },
   {
@@ -698,7 +698,7 @@
     "Comedy",
     "Music"
    ],
-   "description": "Story like Dredd.\nClose to Get Out in themes.",
+   "description": "Close to Get Out in themes.\nStory like Dredd.",
    "runtime": "101 min"
   },
   {
@@ -713,7 +713,7 @@
     "Comedy",
     "Music"
    ],
-   "description": "Story like Casino.\nClose to 22 Jump Street in themes.\nStreaming on YouTube TV.",
+   "description": "Close to 22 Jump Street in themes.\nStory like Casino.\nStreaming on YouTube TV.",
    "runtime": "91 min"
   },
   {
@@ -729,7 +729,7 @@
     "Music",
     "Romance"
    ],
-   "description": "Story like Babylon.\nClose to The Curious Case of Benjamin Button in themes.",
+   "description": "Close to The Curious Case of Benjamin Button in themes.\nStory like Babylon.",
    "runtime": "124 min"
   },
   {
@@ -1049,21 +1049,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt1333667",
-   "type": "movie",
-   "name": "When You're Strange",
-   "poster": "https://images.metahub.space/poster/medium/tt1333667/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.6",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Shares Johnny Depp (actor) with Murder on the Orient Express (liked), Fear and Loathing in Las Vegas (loved).\nFans of Fear and Loathing in Las Vegas love it too.",
-   "runtime": "86 min"
-  },
-  {
    "id": "tt0101605",
    "type": "movie",
    "name": "The Commitments",
@@ -1078,6 +1063,21 @@
    ],
    "description": "Shares Armyan Bernstein (producer) with Children of Men (loved).\nClose to Children of Men in cast and crew.\nStreaming on fuboTV, Peacock, TCM, Peacock Premium+, BFI Player, Shout! Factory.",
    "runtime": "118 min"
+  },
+  {
+   "id": "tt1333667",
+   "type": "movie",
+   "name": "When You're Strange",
+   "poster": "https://images.metahub.space/poster/medium/tt1333667/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.6",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Shares Johnny Depp (actor) with Murder on the Orient Express (liked), Fear and Loathing in Las Vegas (loved).\nFans of Fear and Loathing in Las Vegas love it too.",
+   "runtime": "86 min"
   },
   {
    "id": "tt0084865",
@@ -1122,7 +1122,7 @@
     "Drama",
     "Music"
    ],
-   "description": "Story like Babylon.\nClose to F1 in themes.",
+   "description": "Close to F1 in themes.\nStory like Babylon.",
    "runtime": "126 min"
   },
   {
@@ -1153,7 +1153,7 @@
     "Drama",
     "Music"
    ],
-   "description": "Story like Cowboys & Aliens.\nShared genres: Drama, Music.",
+   "description": "Shared genres: Drama, Music.",
    "runtime": "136 min"
   },
   {
@@ -1265,19 +1265,20 @@
    "runtime": "88 min"
   },
   {
-   "id": "tt27726927",
+   "id": "tt0079261",
    "type": "movie",
-   "name": "WHAM!",
-   "poster": "https://images.metahub.space/poster/medium/tt27726927/img",
+   "name": "Hair",
+   "poster": "https://images.metahub.space/poster/medium/tt0079261/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
+   "releaseInfo": "1979",
    "imdbRating": "7.5",
    "genres": [
-    "Documentary",
+    "Comedy",
+    "Drama",
     "Music"
    ],
-   "description": "Shares David Bowie (actor) with The Prestige (loved).\nClose to The Prestige in cast and crew.\nStreaming on Netflix.",
-   "runtime": "92 min"
+   "description": "Shares Beverly D'Angelo (actor) with American History X (loved).\nClose to Full Metal Jacket in themes.\nStreaming on MGM+.",
+   "runtime": "121 min"
   },
   {
    "id": "tt0387412",
@@ -1291,24 +1292,23 @@
     "Documentary",
     "Music"
    ],
-   "description": "Fans of Adaptation. love it too.\nStory like Rogue One: A Star Wars Story.",
+   "description": "Fans of Adaptation. love it too.\nClose to Shrinking in themes.",
    "runtime": "140 min"
   },
   {
-   "id": "tt0079261",
+   "id": "tt27726927",
    "type": "movie",
-   "name": "Hair",
-   "poster": "https://images.metahub.space/poster/medium/tt0079261/img",
+   "name": "WHAM!",
+   "poster": "https://images.metahub.space/poster/medium/tt27726927/img",
    "posterShape": "poster",
-   "releaseInfo": "1979",
+   "releaseInfo": "2023",
    "imdbRating": "7.5",
    "genres": [
-    "Comedy",
-    "Drama",
+    "Documentary",
     "Music"
    ],
-   "description": "Shares Beverly D'Angelo (actor) with American History X (loved).\nClose to American History X in cast and crew.\nStreaming on MGM+.",
-   "runtime": "121 min"
+   "description": "Shares David Bowie (actor) with The Prestige (loved).\nClose to Chernobyl in themes.\nStreaming on Netflix.",
+   "runtime": "92 min"
   },
   {
    "id": "tt4229236",
@@ -1339,7 +1339,7 @@
     "Music",
     "Romance"
    ],
-   "description": "Close to John Wick in cast and crew.\nShares Michael Nyqvist (actor) with John Wick (loved).\nStreaming on Viaplay.",
+   "description": "Close to John Wick in cast and crew.\nClose to Being John Malkovich in themes.\nStreaming on Viaplay.",
    "runtime": "132 min"
   },
   {
@@ -1355,7 +1355,7 @@
     "Music",
     "Romance"
    ],
-   "description": "Story like The Studio.\nClose to Babylon in themes.\nStreaming on HBO Max.",
+   "description": "Close to Babylon in themes.\nStory like The Studio.\nStreaming on HBO Max.",
    "runtime": "176 min"
   },
   {
@@ -1374,6 +1374,21 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt0385277",
+   "type": "movie",
+   "name": "The Music Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0385277/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "description": "Story like Léon: The Professional.\nClose to Extraction in cast and crew.",
+   "runtime": "107 min"
+  },
+  {
    "id": "tt0058182",
    "type": "movie",
    "name": "A Hard Day's Night",
@@ -1387,21 +1402,6 @@
    ],
    "description": "Close to Jury Duty in themes.\nStory like Dream Scenario.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
    "runtime": "88 min"
-  },
-  {
-   "id": "tt0385277",
-   "type": "movie",
-   "name": "The Music Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0385277/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Music"
-   ],
-   "description": "Close to Extraction in cast and crew.\nShares Golshifteh Farahani (actor) with Extraction (liked).",
-   "runtime": "107 min"
   },
   {
    "id": "tt0172684",
@@ -1496,7 +1496,7 @@
     "Drama",
     "Music"
    ],
-   "description": "Close to Training Day in cast and crew.\nShares John Logan (writer) with Gladiator (loved), Skyfall (loved), Spectre (loved).\nStreaming on Philo, Starz.",
+   "description": "Close to Training Day in cast and crew.\nClose to Darkest Hour in themes.\nStreaming on Philo, Starz.",
    "runtime": "128 min"
   }
  ]

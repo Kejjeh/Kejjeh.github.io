@@ -126,8 +126,25 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Story like Jury Duty.\nClose to SpongeBob SquarePants in themes.\nStreaming on fuboTV, MGM+, Philo.",
+   "description": "Close to SpongeBob SquarePants in themes.\nStory like Jury Duty.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "116 min"
+  },
+  {
+   "id": "tt12361178",
+   "type": "movie",
+   "name": "Drishyam 2",
+   "poster": "https://images.metahub.space/poster/medium/tt12361178/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Money Heist in themes.\nStory like Avatar: The Way of Water.\nStreaming on Prime Video.",
+   "runtime": "153 min"
   },
   {
    "id": "tt0057565",
@@ -147,23 +164,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt12361178",
-   "type": "movie",
-   "name": "Drishyam 2",
-   "poster": "https://images.metahub.space/poster/medium/tt12361178/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like Avatar: The Way of Water.\nClose to Money Heist in themes.\nStreaming on Prime Video.",
-   "runtime": "153 min"
-  },
-  {
    "id": "tt0364569",
    "type": "movie",
    "name": "Oldboy",
@@ -175,7 +175,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nStory like Prison Break.",
+   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to The Nice Guys in themes.",
    "runtime": "120 min"
   },
   {
@@ -207,7 +207,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like MINDHUNTER.\nClose to True Detective in themes.\nStreaming on Prime Video, Sun Nxt.",
+   "description": "Close to True Detective in themes.\nStory like MINDHUNTER.\nStreaming on Prime Video, Sun Nxt.",
    "runtime": "170 min"
   },
   {
@@ -287,7 +287,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like True Detective.\nShares Juan José Campanella (writer) with Halt and Catch Fire (loved), House (loved).",
+   "description": "Fans of Prisoners love it too.\nClose to Halt and Catch Fire in cast and crew.",
    "runtime": "130 min"
   },
   {
@@ -322,23 +322,6 @@
    "runtime": "128 min"
   },
   {
-   "id": "tt8108198",
-   "type": "movie",
-   "name": "Andhadhun",
-   "poster": "https://images.metahub.space/poster/medium/tt8108198/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like Gone Girl.\nClose to Pineapple Express in themes.",
-   "runtime": "139 min"
-  },
-  {
    "id": "tt15501640",
    "type": "movie",
    "name": "Drishyam 2",
@@ -353,6 +336,23 @@
    ],
    "description": "Close to 12 Monkeys in themes.\nShared genres: Drama, Mystery, Thriller.\nStreaming on Prime Video.",
    "runtime": "140 min"
+  },
+  {
+   "id": "tt8108198",
+   "type": "movie",
+   "name": "Andhadhun",
+   "poster": "https://images.metahub.space/poster/medium/tt8108198/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Pineapple Express in themes.\nStory like Gone Girl.",
+   "runtime": "139 min"
   },
   {
    "id": "tt0071315",
@@ -435,21 +435,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt1821480",
-   "type": "movie",
-   "name": "Kahaani",
-   "poster": "https://images.metahub.space/poster/medium/tt1821480/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.1",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like Dark.\nClose to True Detective in themes.",
-   "runtime": "122 min"
-  },
-  {
    "id": "tt7822438",
    "type": "movie",
    "name": "Thadam",
@@ -464,6 +449,21 @@
    ],
    "description": "Close to Knives Out in themes.\nStory like Pineapple Express.\nStreaming on Sun Nxt.",
    "runtime": "138 min"
+  },
+  {
+   "id": "tt1821480",
+   "type": "movie",
+   "name": "Kahaani",
+   "poster": "https://images.metahub.space/poster/medium/tt1821480/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.1",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to True Detective in themes.\nStory like Dark.",
+   "runtime": "122 min"
   },
   {
    "id": "tt0042876",
@@ -494,24 +494,8 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Prisoners.\nClose to Bad Monkey in themes.\nStreaming on Netflix.",
+   "description": "Close to Bad Monkey in themes.\nStory like Prisoners.\nStreaming on Netflix.",
    "runtime": "132 min"
-  },
-  {
-   "id": "tt4432480",
-   "type": "movie",
-   "name": "Rangi Taranga",
-   "poster": "https://images.metahub.space/poster/medium/tt4432480/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.1",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like The Expanse.\nClose to Nocturnal Animals in themes.\nStreaming on Sun Nxt.",
-   "runtime": "149 min"
   },
   {
    "id": "tt0046478",
@@ -528,6 +512,22 @@
    ],
    "description": "Close to Shōgun in themes.\nStory like Shōgun.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "96 min"
+  },
+  {
+   "id": "tt4432480",
+   "type": "movie",
+   "name": "Rangi Taranga",
+   "poster": "https://images.metahub.space/poster/medium/tt4432480/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.1",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like The Expanse.\nClose to Nocturnal Animals in themes.\nStreaming on Sun Nxt.",
+   "runtime": "149 min"
   },
   {
    "id": "tt0046911",
@@ -577,6 +577,22 @@
    "runtime": "161 min"
   },
   {
+   "id": "tt10515086",
+   "type": "movie",
+   "name": "The Blue Elephant 2",
+   "poster": "https://images.metahub.space/poster/medium/tt10515086/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Superbad in themes.\nStory like Prison Break.\nStreaming on Shahid VIP.",
+   "runtime": "129 min"
+  },
+  {
    "id": "tt8108268",
    "type": "movie",
    "name": "The Tashkent Files",
@@ -610,22 +626,6 @@
    "runtime": "151 min"
   },
   {
-   "id": "tt10515086",
-   "type": "movie",
-   "name": "The Blue Elephant 2",
-   "poster": "https://images.metahub.space/poster/medium/tt10515086/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to Superbad in themes.\nStory like Prison Break.\nStreaming on Shahid VIP.",
-   "runtime": "129 min"
-  },
-  {
    "id": "tt0032976",
    "type": "movie",
    "name": "Rebecca",
@@ -654,7 +654,7 @@
     "Mystery",
     "Romance"
    ],
-   "description": "Story like The Lobster.\nClose to Oblivion in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Oblivion in themes.\nStory like The Lobster.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "100 min"
   },
   {
@@ -752,7 +752,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like True Detective.",
+   "description": "Close to The Nice Guys in themes.\nFans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.",
    "runtime": "100 min"
   },
   {
@@ -805,22 +805,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0025878",
-   "type": "movie",
-   "name": "The Thin Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0025878/img",
-   "posterShape": "poster",
-   "releaseInfo": "1934",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Story like Prisoners.\nClose to The Leftovers in themes.",
-   "runtime": "91 min"
-  },
-  {
    "id": "tt0038355",
    "type": "movie",
    "name": "The Big Sleep",
@@ -837,6 +821,22 @@
    "runtime": "114 min"
   },
   {
+   "id": "tt0025878",
+   "type": "movie",
+   "name": "The Thin Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0025878/img",
+   "posterShape": "poster",
+   "releaseInfo": "1934",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Story like Prisoners.\nClose to The Leftovers in themes.",
+   "runtime": "91 min"
+  },
+  {
    "id": "tt5221894",
    "type": "movie",
    "name": "The Other Me",
@@ -850,6 +850,21 @@
    ],
    "description": "Close to Primer in themes.\nShares Fenia Cossovitsa (producer) with Tehran.",
    "runtime": "101 min"
+  },
+  {
+   "id": "tt0037008",
+   "type": "movie",
+   "name": "Laura",
+   "poster": "https://images.metahub.space/poster/medium/tt0037008/img",
+   "posterShape": "poster",
+   "releaseInfo": "1944",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Close to True Detective in themes.\nStory like Black Doves.\nStreaming on Prime Video, YouTube TV, Criterion Channel.",
+   "runtime": "88 min"
   },
   {
    "id": "tt0023563",
@@ -900,21 +915,6 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt0037008",
-   "type": "movie",
-   "name": "Laura",
-   "poster": "https://images.metahub.space/poster/medium/tt0037008/img",
-   "posterShape": "poster",
-   "releaseInfo": "1944",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Close to True Detective in themes.\nStory like Black Doves.\nStreaming on Prime Video, YouTube TV, Criterion Channel.",
-   "runtime": "88 min"
-  },
-  {
    "id": "tt2375559",
    "type": "movie",
    "name": "1: Nenokkadine",
@@ -931,22 +931,6 @@
    "runtime": "176 min"
   },
   {
-   "id": "tt10717738",
-   "type": "movie",
-   "name": "Anjaam Pathiraa",
-   "poster": "https://images.metahub.space/poster/medium/tt10717738/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like MINDHUNTER.\nShared genres: Crime, Mystery, Thriller.\nStreaming on Sun Nxt.",
-   "runtime": "144 min"
-  },
-  {
    "id": "tt37333137",
    "type": "movie",
    "name": "Main Vaapas Aaunga",
@@ -961,6 +945,22 @@
    ],
    "description": "Close to Lanterns in themes.\nShared genres: Drama, Mystery, Romance.\nStreaming on Netflix.",
    "runtime": "167 min"
+  },
+  {
+   "id": "tt10717738",
+   "type": "movie",
+   "name": "Anjaam Pathiraa",
+   "poster": "https://images.metahub.space/poster/medium/tt10717738/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like MINDHUNTER.\nShared genres: Crime, Mystery, Thriller.\nStreaming on Sun Nxt.",
+   "runtime": "144 min"
   },
   {
    "id": "tt1568346",
@@ -1041,7 +1041,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Close to Godzilla Minus One in cast and crew.\nShares Minami Ichikawa (producer) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).\nStreaming on Prime Video, MUBI.",
+   "description": "Close to Godzilla Minus One in cast and crew.\nClose to Saltburn in themes.\nStreaming on Prime Video, MUBI.",
    "runtime": "125 min"
   },
   {
@@ -1058,24 +1058,8 @@
     "History",
     "Mystery"
    ],
-   "description": "Fans of Parasite love it too.\nStory like The Man from Earth.\nStreaming on Netflix.",
+   "description": "Fans of Parasite love it too.\nClose to Scavengers Reign in themes.\nStreaming on Netflix.",
    "runtime": "95 min"
-  },
-  {
-   "id": "tt32284154",
-   "type": "movie",
-   "name": "Rekhachithram",
-   "poster": "https://images.metahub.space/poster/medium/tt32284154/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like John Wick: Chapter 2.\nShared genres: Crime, Mystery, Thriller.\nStreaming on aha.",
-   "runtime": "139 min"
   },
   {
    "id": "tt1039960",
@@ -1107,25 +1091,24 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Howl's Moving Castle.\nClose to The French Dispatch of the Liberty, Kansas Evening Sun in themes.\nStreaming on Criterion Channel.",
+   "description": "Close to The French Dispatch of the Liberty, Kansas Evening Sun in themes.\nStory like Howl's Moving Castle.\nStreaming on Criterion Channel.",
    "runtime": "92 min"
   },
   {
-   "id": "tt13664684",
+   "id": "tt32284154",
    "type": "movie",
-   "name": "Karthikeya 2",
-   "poster": "https://images.metahub.space/poster/medium/tt13664684/img",
+   "name": "Rekhachithram",
+   "poster": "https://images.metahub.space/poster/medium/tt32284154/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
+   "releaseInfo": "2025",
    "imdbRating": "7.8",
    "genres": [
-    "Action",
-    "Adventure",
+    "Crime",
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Doctor Strange in the Multiverse of Madness.\nClose to Arcane in themes.",
-   "runtime": "145 min"
+   "description": "Story like John Wick: Chapter 2.\nShared genres: Crime, Mystery, Thriller.\nStreaming on aha.",
+   "runtime": "139 min"
   },
   {
    "id": "tt0056923",
@@ -1142,6 +1125,23 @@
    ],
    "description": "Close to Ocean's Twelve in themes.\nStory like Black Doves.\nStreaming on Prime Video, fuboTV, JustWatch TV+, Brew, Britbox, Pure Flix, Fandor, Great American Pure Flix, Shout! Factory, Bloodstream, Artiflix.",
    "runtime": "113 min"
+  },
+  {
+   "id": "tt13664684",
+   "type": "movie",
+   "name": "Karthikeya 2",
+   "poster": "https://images.metahub.space/poster/medium/tt13664684/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Arcane in themes.\nStory like Doctor Strange in the Multiverse of Madness.",
+   "runtime": "145 min"
   },
   {
    "id": "tt0036855",
@@ -1161,21 +1161,6 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt1149362",
-   "type": "movie",
-   "name": "The White Ribbon",
-   "poster": "https://images.metahub.space/poster/medium/tt1149362/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Story like Schindler's List.\nClose to Dune in themes.",
-   "runtime": "144 min"
-  },
-  {
    "id": "tt0041699",
    "type": "movie",
    "name": "Stray Dog",
@@ -1191,6 +1176,21 @@
    ],
    "description": "Close to Godzilla Minus Zero in themes.\nShared genres: Crime, Drama, Mystery, Thriller.\nStreaming on fuboTV, Criterion Channel.",
    "runtime": "122 min"
+  },
+  {
+   "id": "tt1149362",
+   "type": "movie",
+   "name": "The White Ribbon",
+   "poster": "https://images.metahub.space/poster/medium/tt1149362/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Story like Schindler's List.\nClose to Dune in themes.",
+   "runtime": "144 min"
   },
   {
    "id": "tt5362988",
@@ -1334,23 +1334,8 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Shutter Island.\nShares David Clennon (actor) with Gone Girl (loved).",
+   "description": "Story like Shutter Island.\nClose to The Leftovers in themes.",
    "runtime": "123 min"
-  },
-  {
-   "id": "tt2404461",
-   "type": "movie",
-   "name": "The Past",
-   "poster": "https://images.metahub.space/poster/medium/tt2404461/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Shares Tahar Rahim (actor) with Napoleon (loved).\nClose to Everything Everywhere All at Once in themes.",
-   "runtime": "130 min"
   },
   {
    "id": "tt32495687",
@@ -1367,6 +1352,21 @@
    ],
    "description": "Close to The Gentlemen in themes.\nStory like Under the Silver Lake.\nStreaming on aha.",
    "runtime": "142 min"
+  },
+  {
+   "id": "tt2404461",
+   "type": "movie",
+   "name": "The Past",
+   "poster": "https://images.metahub.space/poster/medium/tt2404461/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Close to Everything Everywhere All at Once in themes.\nShares Tahar Rahim (actor) with Napoleon (loved).",
+   "runtime": "130 min"
   },
   {
    "id": "tt0030341",

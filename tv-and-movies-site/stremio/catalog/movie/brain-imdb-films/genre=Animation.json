@@ -97,7 +97,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Shares Shunsuke Nakashige (director) with Solo Leveling (loved).\nShares Hiroki Touchi (actor) with Solo Leveling (loved).",
+   "description": "Shares Shunsuke Nakashige (director) with Solo Leveling (loved).\nClose to Solo Leveling in cast and crew.",
    "runtime": "116 min"
   },
   {
@@ -162,7 +162,7 @@
     "Drama",
     "Fantasy"
    ],
-   "description": "Story like The Odyssey.\nClose to Preacher in themes.\nStreaming on Netflix.",
+   "description": "Close to Preacher in themes.\nStory like The Odyssey.\nStreaming on Netflix.",
    "runtime": "131 min"
   },
   {
@@ -245,7 +245,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Story like Ferrari.\nClose to Ferrari in themes.",
+   "description": "Close to Ferrari in themes.\nStory like Ferrari.",
    "runtime": "88 min"
   },
   {
@@ -261,7 +261,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Shares Hiro Shimono (actor) with Attack on Titan.\nShared genres: Action, Animation, Fantasy.",
+   "description": "Shares Hiro Shimono (actor) with Attack on Titan.\nClose to Solo Leveling in themes.",
    "runtime": "87 min"
   },
   {
@@ -358,7 +358,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nClose to Preacher in themes.\nStreaming on Netflix, Prime Video, Disney+, Hulu, Crunchyroll.",
+   "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nClose to Preacher in themes.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
    "runtime": "156 min"
   },
   {
@@ -625,7 +625,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Close to Suicide Squad in cast and crew.\nStory like Loki.\nStreaming on HBO Max.",
+   "description": "Close to Suicide Squad in cast and crew.\nClose to Heroes in themes.\nStreaming on HBO Max.",
    "runtime": "81 min"
   },
   {
@@ -692,7 +692,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nStory like Prisoners.\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Nope in themes.\nStreaming on HBO Max.",
    "runtime": "117 min"
   },
   {
@@ -779,22 +779,19 @@
    "runtime": "124 min"
   },
   {
-   "id": "tt0092067",
+   "id": "tt0156887",
    "type": "movie",
-   "name": "Castle in the Sky",
-   "poster": "https://images.metahub.space/poster/medium/tt0092067/img",
+   "name": "Perfect Blue",
+   "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
    "posterShape": "poster",
-   "releaseInfo": "1986",
+   "releaseInfo": "1998",
    "imdbRating": "8.0",
    "genres": [
-    "Action",
-    "Adventure",
     "Animation",
-    "Family",
-    "Fantasy"
+    "Thriller"
    ],
-   "description": "Close to Howl's Moving Castle in cast and crew.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
-   "runtime": "125 min"
+   "description": "Narrative match: body-as-prison, dread-without-horror, ego-dissolution (+3 more).\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
+   "runtime": "82 min"
   },
   {
    "id": "tt0808417",
@@ -812,19 +809,22 @@
    "runtime": "95 min"
   },
   {
-   "id": "tt0156887",
+   "id": "tt0092067",
    "type": "movie",
-   "name": "Perfect Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
+   "name": "Castle in the Sky",
+   "poster": "https://images.metahub.space/poster/medium/tt0092067/img",
    "posterShape": "poster",
-   "releaseInfo": "1998",
+   "releaseInfo": "1986",
    "imdbRating": "8.0",
    "genres": [
+    "Action",
+    "Adventure",
     "Animation",
-    "Thriller"
+    "Family",
+    "Fantasy"
    ],
-   "description": "Narrative match: body-as-prison, dread-without-horror, ego-dissolution (+3 more).\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
-   "runtime": "82 min"
+   "description": "Close to Howl's Moving Castle in cast and crew.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
+   "runtime": "125 min"
   },
   {
    "id": "tt0087544",
@@ -874,25 +874,8 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of Dune love it too.\nClose to The Banshees of Inisherin in cast and crew.\nStreaming on Apple TV.",
+   "description": "Fans of Dune love it too.\nClose to How to Train Your Dragon in themes.\nStreaming on Apple TV.",
    "runtime": "102 min"
-  },
-  {
-   "id": "tt2458948",
-   "type": "movie",
-   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
-   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Animation",
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Story like Dune: Part Two.\nFans of Dune love it too.",
-   "runtime": "155 min"
   },
   {
    "id": "tt1865505",
@@ -909,6 +892,23 @@
    ],
    "description": "Close to The Banshees of Inisherin in cast and crew.\nFans of Howl's Moving Castle love it too.",
    "runtime": "94 min"
+  },
+  {
+   "id": "tt2458948",
+   "type": "movie",
+   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Story like Dune: Part Two.\nClose to Silo in themes.",
+   "runtime": "155 min"
   },
   {
    "id": "tt0101414",
@@ -1006,7 +1006,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Close to The Grand Budapest Hotel in cast and crew.\nFans of The Grand Budapest Hotel love it too.\nStreaming on Disney+.",
+   "description": "Fans of The Grand Budapest Hotel love it too.\nClose to The Grand Budapest Hotel in cast and crew.\nStreaming on Disney+.",
    "runtime": "87 min"
   },
   {
@@ -1342,7 +1342,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Story like Future Man.\nFans of Zack Snyder's Justice League love it too.\nStreaming on HBO Max.",
+   "description": "Story like Future Man.\nClose to Spider-Man: Into the Spider-Verse in themes.\nStreaming on HBO Max.",
    "runtime": "90 min"
   },
   {
@@ -1392,7 +1392,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Close to Godzilla Minus Zero in cast and crew.\nClose to Heroes in themes.\nStreaming on Netflix, Crunchyroll.",
+   "description": "Close to Heroes in themes.\nClose to Godzilla Minus Zero in cast and crew.\nStreaming on Netflix, Crunchyroll.",
    "runtime": "104 min"
   },
   {
@@ -1408,7 +1408,7 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Story like The Butterfly Effect.\nClose to Solo Leveling in themes.",
+   "description": "Close to Solo Leveling in themes.\nStory like The Butterfly Effect.",
    "runtime": "90 min"
   },
   {
@@ -1428,22 +1428,6 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt14331144",
-   "type": "movie",
-   "name": "Jujutsu Kaisen 0",
-   "poster": "https://images.metahub.space/poster/medium/tt14331144/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Animation",
-    "Fantasy"
-   ],
-   "description": "Fans of Spider-Man: Across the Spider-Verse love it too.\nClose to Howl's Moving Castle in themes.\nStreaming on Netflix, Prime Video, Disney+, Hulu, Crunchyroll.",
-   "runtime": "105 min"
-  },
-  {
    "id": "tt29474455",
    "type": "movie",
    "name": "South Park: Joining the Panderverse",
@@ -1461,21 +1445,20 @@
    "runtime": "49 min"
   },
   {
-   "id": "tt3262342",
+   "id": "tt14331144",
    "type": "movie",
-   "name": "Loving Vincent",
-   "poster": "https://images.metahub.space/poster/medium/tt3262342/img",
+   "name": "Jujutsu Kaisen 0",
+   "poster": "https://images.metahub.space/poster/medium/tt14331144/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
+   "releaseInfo": "2021",
    "imdbRating": "7.8",
    "genres": [
+    "Action",
     "Animation",
-    "Drama",
-    "History",
-    "Mystery"
+    "Fantasy"
    ],
-   "description": "Fans of Parasite love it too.\nStory like The Man from Earth.\nStreaming on Netflix.",
-   "runtime": "95 min"
+   "description": "Close to Howl's Moving Castle in themes.\nFans of Spider-Man: Across the Spider-Verse love it too.\nStreaming on Netflix, Prime Video, Disney+, Hulu, Crunchyroll.",
+   "runtime": "105 min"
   },
   {
    "id": "tt23770030",
@@ -1490,24 +1473,25 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Close to Black Hawk Down in cast and crew.\nStory like Peep Show.\nStreaming on Hulu, Philo, AMC+, Sundance Now.",
+   "description": "Close to Black Hawk Down in cast and crew.\nClose to Arcane in themes.\nStreaming on Hulu, Philo, AMC+, Sundance Now.",
    "runtime": "94 min"
   },
   {
-   "id": "tt2061702",
+   "id": "tt3262342",
    "type": "movie",
-   "name": "Hotarubi no Mori e",
-   "poster": "https://images.metahub.space/poster/medium/tt2061702/img",
+   "name": "Loving Vincent",
+   "poster": "https://images.metahub.space/poster/medium/tt3262342/img",
    "posterShape": "poster",
-   "releaseInfo": "2011",
+   "releaseInfo": "2017",
    "imdbRating": "7.8",
    "genres": [
     "Animation",
-    "Fantasy",
-    "Romance"
+    "Drama",
+    "History",
+    "Mystery"
    ],
-   "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nClose to Solo Leveling in cast and crew.",
-   "runtime": "45 min"
+   "description": "Fans of Parasite love it too.\nClose to Scavengers Reign in themes.\nStreaming on Netflix.",
+   "runtime": "95 min"
   },
   {
    "id": "tt0107692",
@@ -1542,6 +1526,22 @@
    ],
    "description": "Story like Bugonia.\nClose to Gattaca in themes.",
    "runtime": "68 min"
+  },
+  {
+   "id": "tt2061702",
+   "type": "movie",
+   "name": "Hotarubi no Mori e",
+   "poster": "https://images.metahub.space/poster/medium/tt2061702/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nClose to Solo Leveling in cast and crew.",
+   "runtime": "45 min"
   },
   {
    "id": "tt4769824",

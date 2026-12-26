@@ -151,6 +151,20 @@
    "runtime": "88 min"
   },
   {
+   "id": "tt1424432",
+   "type": "movie",
+   "name": "Senna",
+   "poster": "https://images.metahub.space/poster/medium/tt1424432/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.4",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Close to Tinker Tailor Soldier Spy in cast and crew.\nFans of Moneyball love it too.",
+   "runtime": "106 min"
+  },
+  {
    "id": "tt2380307",
    "type": "movie",
    "name": "Coco",
@@ -166,20 +180,6 @@
    ],
    "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Benjamin Bratt (actor) with Doctor Strange (loved).\nStreaming on Disney+, fuboTV.",
    "runtime": "105 min"
-  },
-  {
-   "id": "tt1424432",
-   "type": "movie",
-   "name": "Senna",
-   "poster": "https://images.metahub.space/poster/medium/tt1424432/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.4",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Close to Tinker Tailor Soldier Spy in cast and crew.\nFans of Moneyball love it too.",
-   "runtime": "106 min"
   },
   {
    "id": "tt5311514",
@@ -300,8 +300,25 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Story like Jury Duty.\nClose to SpongeBob SquarePants in themes.\nStreaming on fuboTV, MGM+, Philo.",
+   "description": "Close to SpongeBob SquarePants in themes.\nStory like Jury Duty.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "116 min"
+  },
+  {
+   "id": "tt12361178",
+   "type": "movie",
+   "name": "Drishyam 2",
+   "poster": "https://images.metahub.space/poster/medium/tt12361178/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Money Heist in themes.\nStory like Avatar: The Way of Water.\nStreaming on Prime Video.",
+   "runtime": "153 min"
   },
   {
    "id": "tt0057565",
@@ -335,23 +352,6 @@
    "runtime": "95 min"
   },
   {
-   "id": "tt12361178",
-   "type": "movie",
-   "name": "Drishyam 2",
-   "poster": "https://images.metahub.space/poster/medium/tt12361178/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like Avatar: The Way of Water.\nClose to Money Heist in themes.\nStreaming on Prime Video.",
-   "runtime": "153 min"
-  },
-  {
    "id": "tt4139928",
    "type": "movie",
    "name": "The Legend of Maula Jatt",
@@ -364,8 +364,24 @@
     "Drama",
     "Fantasy"
    ],
-   "description": "Story like Shōgun.\nClose to The Gentlemen in themes.",
+   "description": "Close to The Gentlemen in themes.\nStory like Shōgun.",
    "runtime": "153 min"
+  },
+  {
+   "id": "tt3417422",
+   "type": "movie",
+   "name": "Drishyam",
+   "poster": "https://images.metahub.space/poster/medium/tt3417422/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Jury Duty in themes.\nStory like Magnolia.",
+   "runtime": "164 min"
   },
   {
    "id": "tt0346336",
@@ -384,66 +400,18 @@
    "runtime": "367 min"
   },
   {
-   "id": "tt9900782",
+   "id": "tt1313104",
    "type": "movie",
-   "name": "Kaithi",
-   "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
+   "name": "The Cove",
+   "poster": "https://images.metahub.space/poster/medium/tt1313104/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
+   "releaseInfo": "2009",
    "imdbRating": "8.4",
    "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
+    "Documentary"
    ],
-   "description": "Story like Prisoners.\nClose to Superbad in themes.\nStreaming on Prime Video, Hulu.",
-   "runtime": "147 min"
-  },
-  {
-   "id": "tt3417422",
-   "type": "movie",
-   "name": "Drishyam",
-   "poster": "https://images.metahub.space/poster/medium/tt3417422/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Story like Magnolia.\nClose to Jury Duty in themes.",
-   "runtime": "164 min"
-  },
-  {
-   "id": "tt4987556",
-   "type": "movie",
-   "name": "Thani Oruvan",
-   "poster": "https://images.metahub.space/poster/medium/tt4987556/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "description": "Story like Minority Report.\nShared genres: Action, Thriller.\nStreaming on Sun Nxt.",
-   "runtime": "159 min"
-  },
-  {
-   "id": "tt10811166",
-   "type": "movie",
-   "name": "The Kashmir Files",
-   "poster": "https://images.metahub.space/poster/medium/tt10811166/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Close to End of Watch in themes.\nStory like Cloverfield.",
-   "runtime": "170 min"
+   "description": "Story like Kingsman: The Secret Service.\nShares Hayden Panettiere (actor) with Heroes (loved).\nStreaming on Philo, Fandor, DocuramaFilms.",
+   "runtime": "92 min"
   },
   {
    "id": "tt0400234",
@@ -457,7 +425,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Story like Godzilla Minus Zero.\nClose to Warfare in themes.",
+   "description": "Close to Warfare in themes.\nStory like Godzilla Minus Zero.",
    "runtime": "162 min"
   },
   {
@@ -477,36 +445,50 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt9477520",
+   "id": "tt10811166",
    "type": "movie",
-   "name": "Asuran",
-   "poster": "https://images.metahub.space/poster/medium/tt9477520/img",
+   "name": "The Kashmir Files",
+   "poster": "https://images.metahub.space/poster/medium/tt10811166/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to End of Watch in themes.\nStory like Cloverfield.",
+   "runtime": "170 min"
+  },
+  {
+   "id": "tt9900782",
+   "type": "movie",
+   "name": "Kaithi",
+   "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
    "posterShape": "poster",
    "releaseInfo": "2019",
    "imdbRating": "8.4",
    "genres": [
     "Action",
-    "Drama"
+    "Crime",
+    "Thriller"
    ],
-   "description": "Story like Prison Break.\nShared genres: Action, Drama.\nStreaming on Prime Video.",
-   "runtime": "141 min"
+   "description": "Story like Prisoners.\nClose to Superbad in themes.\nStreaming on Prime Video, Hulu.",
+   "runtime": "147 min"
   },
   {
-   "id": "tt0073000",
+   "id": "tt4987556",
    "type": "movie",
-   "name": "The Pinchcliffe Grand Prix",
-   "poster": "https://images.metahub.space/poster/medium/tt0073000/img",
+   "name": "Thani Oruvan",
+   "poster": "https://images.metahub.space/poster/medium/tt4987556/img",
    "posterShape": "poster",
-   "releaseInfo": "1975",
+   "releaseInfo": "2015",
    "imdbRating": "8.4",
    "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Family"
+    "Action",
+    "Thriller"
    ],
-   "description": "Story like Ferrari.\nClose to Ferrari in themes.",
-   "runtime": "88 min"
+   "description": "Story like Minority Report.\nShared genres: Action, Thriller.\nStreaming on Sun Nxt.",
+   "runtime": "159 min"
   },
   {
    "id": "tt7465992",
@@ -524,32 +506,67 @@
    "runtime": "176 min"
   },
   {
-   "id": "tt1313104",
+   "id": "tt0073000",
    "type": "movie",
-   "name": "The Cove",
-   "poster": "https://images.metahub.space/poster/medium/tt1313104/img",
+   "name": "The Pinchcliffe Grand Prix",
+   "poster": "https://images.metahub.space/poster/medium/tt0073000/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
+   "releaseInfo": "1975",
    "imdbRating": "8.4",
    "genres": [
-    "Documentary"
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
    ],
-   "description": "Story like Kingsman: The Secret Service.\nShares Hayden Panettiere (actor) with Heroes (loved).\nStreaming on Philo, Fandor, DocuramaFilms.",
-   "runtime": "92 min"
+   "description": "Close to Ferrari in themes.\nStory like Ferrari.",
+   "runtime": "88 min"
   },
   {
-   "id": "tt0383846",
+   "id": "tt9477520",
    "type": "movie",
-   "name": "When I Grow Up, I'll Be a Kangaroo",
-   "poster": "https://images.metahub.space/poster/medium/tt0383846/img",
+   "name": "Asuran",
+   "poster": "https://images.metahub.space/poster/medium/tt9477520/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
+   "releaseInfo": "2019",
    "imdbRating": "8.4",
    "genres": [
-    "Comedy"
+    "Action",
+    "Drama"
    ],
-   "description": "Story like Casino Royale.\nClose to The Good Place in themes.",
-   "runtime": "99 min"
+   "description": "Story like Prison Break.\nShared genres: Action, Drama.\nStreaming on Prime Video.",
+   "runtime": "141 min"
+  },
+  {
+   "id": "tt0058625",
+   "type": "movie",
+   "name": "Woman in the Dunes",
+   "poster": "https://images.metahub.space/poster/medium/tt0058625/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Dune in themes.\nShared genres: Drama, Thriller.\nStreaming on Criterion Channel, Darkroom.",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt5959980",
+   "type": "movie",
+   "name": "Vada Chennai",
+   "poster": "https://images.metahub.space/poster/medium/tt5959980/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Black Sails in themes.\nShared genres: Crime, Drama, Thriller.\nStreaming on Hulu.",
+   "runtime": "166 min"
   },
   {
    "id": "tt0376127",
@@ -569,64 +586,32 @@
    "runtime": "181 min"
   },
   {
-   "id": "tt0058625",
+   "id": "tt0383846",
    "type": "movie",
-   "name": "Woman in the Dunes",
-   "poster": "https://images.metahub.space/poster/medium/tt0058625/img",
-   "posterShape": "poster",
-   "releaseInfo": "1964",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Close to Dune in themes.\nShared genres: Drama, Thriller.\nStreaming on Criterion Channel, Darkroom.",
-   "runtime": "147 min"
-  },
-  {
-   "id": "tt7019842",
-   "type": "movie",
-   "name": "96",
-   "poster": "https://images.metahub.space/poster/medium/tt7019842/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.4",
-   "genres": [
-    "Romance"
-   ],
-   "description": "Shared genres: Romance.\nStreaming on Prime Video, Sun Nxt.",
-   "runtime": "159 min"
-  },
-  {
-   "id": "tt5959980",
-   "type": "movie",
-   "name": "Vada Chennai",
-   "poster": "https://images.metahub.space/poster/medium/tt5959980/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Close to Black Sails in themes.\nShared genres: Crime, Drama, Thriller.\nStreaming on Hulu.",
-   "runtime": "166 min"
-  },
-  {
-   "id": "tt0364647",
-   "type": "movie",
-   "name": "Virumaandi",
-   "poster": "https://images.metahub.space/poster/medium/tt0364647/img",
+   "name": "When I Grow Up, I'll Be a Kangaroo",
+   "poster": "https://images.metahub.space/poster/medium/tt0383846/img",
    "posterShape": "poster",
    "releaseInfo": "2004",
    "imdbRating": "8.4",
    "genres": [
-    "Action",
+    "Comedy"
+   ],
+   "description": "Story like Casino Royale.\nClose to The Good Place in themes.",
+   "runtime": "99 min"
+  },
+  {
+   "id": "tt0052572",
+   "type": "movie",
+   "name": "The World of Apu",
+   "poster": "https://images.metahub.space/poster/medium/tt0052572/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "imdbRating": "8.4",
+   "genres": [
     "Drama"
    ],
-   "description": "Story like Prison Break.\nShared genres: Action, Drama.",
-   "runtime": "175 min"
+   "description": "Close to Nocturnal Animals in themes.\nStory like Enemy.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "107 min"
   },
   {
    "id": "tt0263975",
@@ -644,6 +629,21 @@
    "runtime": "86 min"
   },
   {
+   "id": "tt0364647",
+   "type": "movie",
+   "name": "Virumaandi",
+   "poster": "https://images.metahub.space/poster/medium/tt0364647/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Story like Prison Break.\nShared genres: Action, Drama.",
+   "runtime": "175 min"
+  },
+  {
    "id": "tt16492678",
    "type": "movie",
    "name": "Demon Slayer: Kimetsu no Yaiba - Tsuzumi Mansion Arc",
@@ -656,22 +656,37 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Shares Hiro Shimono (actor) with Attack on Titan.\nShared genres: Action, Animation, Fantasy.",
+   "description": "Shares Hiro Shimono (actor) with Attack on Titan.\nClose to Solo Leveling in themes.",
    "runtime": "87 min"
   },
   {
-   "id": "tt0052572",
+   "id": "tt7019842",
    "type": "movie",
-   "name": "The World of Apu",
-   "poster": "https://images.metahub.space/poster/medium/tt0052572/img",
+   "name": "96",
+   "poster": "https://images.metahub.space/poster/medium/tt7019842/img",
    "posterShape": "poster",
-   "releaseInfo": "1959",
+   "releaseInfo": "2018",
    "imdbRating": "8.4",
    "genres": [
+    "Romance"
+   ],
+   "description": "Shared genres: Romance.\nStreaming on Prime Video, Sun Nxt.",
+   "runtime": "159 min"
+  },
+  {
+   "id": "tt0314067",
+   "type": "movie",
+   "name": "Philanthropy",
+   "poster": "https://images.metahub.space/poster/medium/tt0314067/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
     "Drama"
    ],
-   "description": "Close to Nocturnal Animals in themes.\nStory like Enemy.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "107 min"
+   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama.",
+   "runtime": "110 min"
   },
   {
    "id": "tt11580854",
@@ -703,21 +718,6 @@
    ],
    "description": "Shared genres: Action, Comedy.\nStreaming on Brew.",
    "runtime": "111 min"
-  },
-  {
-   "id": "tt0314067",
-   "type": "movie",
-   "name": "Philanthropy",
-   "poster": "https://images.metahub.space/poster/medium/tt0314067/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama.",
-   "runtime": "110 min"
   },
   {
    "id": "tt38063392",
@@ -792,6 +792,22 @@
    "runtime": "102 min"
   },
   {
+   "id": "tt0086190",
+   "type": "movie",
+   "name": "Return of the Jedi",
+   "poster": "https://images.metahub.space/poster/medium/tt0086190/img",
+   "posterShape": "poster",
+   "releaseInfo": "1983",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Matrix love it too.\nYour people: Harrison Ford.\nStreaming on Disney+.",
+   "runtime": "132 min"
+  },
+  {
    "id": "tt1049413",
    "type": "movie",
    "name": "Up",
@@ -807,22 +823,6 @@
    ],
    "description": "Fans of Inception love it too.\nClose to 2012 in cast and crew.\nStreaming on Disney+.",
    "runtime": "96 min"
-  },
-  {
-   "id": "tt0086190",
-   "type": "movie",
-   "name": "Return of the Jedi",
-   "poster": "https://images.metahub.space/poster/medium/tt0086190/img",
-   "posterShape": "poster",
-   "releaseInfo": "1983",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Fans of The Matrix love it too.\nYour people: Harrison Ford.\nStreaming on Disney+.",
-   "runtime": "132 min"
   },
   {
    "id": "tt0086250",
@@ -931,7 +931,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nStory like Prison Break.",
+   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to The Nice Guys in themes.",
    "runtime": "120 min"
   },
   {
@@ -1025,7 +1025,7 @@
     "History",
     "War"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nShares José Ferrer (actor) with Dune (loved).\nStreaming on Sony Pictures Core.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Charlie Wilson's War in themes.\nStreaming on Sony Pictures Core.",
    "runtime": "228 min"
   },
   {
@@ -1056,7 +1056,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nClose to Preacher in themes.\nStreaming on Netflix, Prime Video, Disney+, Hulu, Crunchyroll.",
+   "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nClose to Preacher in themes.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
    "runtime": "156 min"
   },
   {
@@ -1109,6 +1109,22 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt10280296",
+   "type": "movie",
+   "name": "Sardar Udham",
+   "poster": "https://images.metahub.space/poster/medium/tt10280296/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Legend in themes.\nShares Shaun Scott (actor) with Moon Knight (loved).\nStreaming on Prime Video.",
+   "runtime": "162 min"
+  },
+  {
    "id": "tt0085743",
    "type": "movie",
    "name": "Jaane Bhi Do Yaaro",
@@ -1124,20 +1140,20 @@
    "runtime": "132 min"
   },
   {
-   "id": "tt10280296",
+   "id": "tt7060344",
    "type": "movie",
-   "name": "Sardar Udham",
-   "poster": "https://images.metahub.space/poster/medium/tt10280296/img",
+   "name": "Ratsasan",
+   "poster": "https://images.metahub.space/poster/medium/tt7060344/img",
    "posterShape": "poster",
-   "releaseInfo": "2021",
+   "releaseInfo": "2018",
    "imdbRating": "8.3",
    "genres": [
     "Crime",
-    "Drama",
-    "History"
+    "Mystery",
+    "Thriller"
    ],
-   "description": "Close to Legend in themes.\nShares Shaun Scott (actor) with Moon Knight (loved).\nStreaming on Prime Video.",
-   "runtime": "162 min"
+   "description": "Close to True Detective in themes.\nStory like MINDHUNTER.\nStreaming on Prime Video, Sun Nxt.",
+   "runtime": "170 min"
   },
   {
    "id": "tt0045152",
@@ -1155,52 +1171,34 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0068519",
+   "id": "tt7681902",
    "type": "movie",
-   "name": "Gentlemen of Fortune",
-   "poster": "https://images.metahub.space/poster/medium/tt0068519/img",
-   "posterShape": "poster",
-   "releaseInfo": "1971",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Fans of Léon: The Professional love it too.\nStory like Heat.",
-   "runtime": "88 min"
-  },
-  {
-   "id": "tt7060344",
-   "type": "movie",
-   "name": "Ratsasan",
-   "poster": "https://images.metahub.space/poster/medium/tt7060344/img",
+   "name": "Won't You Be My Neighbor?",
+   "poster": "https://images.metahub.space/poster/medium/tt7681902/img",
    "posterShape": "poster",
    "releaseInfo": "2018",
    "imdbRating": "8.3",
    "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
+    "Documentary"
    ],
-   "description": "Story like MINDHUNTER.\nClose to True Detective in themes.\nStreaming on Prime Video, Sun Nxt.",
-   "runtime": "170 min"
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nClose to Joker in themes.",
+   "runtime": "95 min"
   },
   {
-   "id": "tt9006564",
+   "id": "tt26548265",
    "type": "movie",
-   "name": "2018 - Everyone Is a Hero",
-   "poster": "https://images.metahub.space/poster/medium/tt9006564/img",
+   "name": "Maharaja",
+   "poster": "https://images.metahub.space/poster/medium/tt26548265/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
+   "releaseInfo": "2024",
    "imdbRating": "8.3",
    "genres": [
     "Action",
-    "Adventure",
+    "Mystery",
     "Thriller"
    ],
-   "description": "Story like Cloverfield.\nShared genres: Action, Adventure, Thriller.\nStreaming on Prime Video.",
-   "runtime": "150 min"
+   "description": "Close to The Gentlemen in themes.\nStory like Bad Monkey.\nStreaming on Netflix.",
+   "runtime": "141 min"
   },
   {
    "id": "tt9179430",
@@ -1217,6 +1215,22 @@
    ],
    "description": "Story like The Creator.\nClose to The Bourne Supremacy in themes.",
    "runtime": "174 min"
+  },
+  {
+   "id": "tt0068519",
+   "type": "movie",
+   "name": "Gentlemen of Fortune",
+   "poster": "https://images.metahub.space/poster/medium/tt0068519/img",
+   "posterShape": "poster",
+   "releaseInfo": "1971",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Fans of Léon: The Professional love it too.\nStory like Heat.",
+   "runtime": "88 min"
   },
   {
    "id": "tt0063794",
@@ -1236,20 +1250,19 @@
    "runtime": "422 min"
   },
   {
-   "id": "tt26548265",
+   "id": "tt0213969",
    "type": "movie",
-   "name": "Maharaja",
-   "poster": "https://images.metahub.space/poster/medium/tt26548265/img",
+   "name": "Padayappa",
+   "poster": "https://images.metahub.space/poster/medium/tt0213969/img",
    "posterShape": "poster",
-   "releaseInfo": "2024",
+   "releaseInfo": "1999",
    "imdbRating": "8.3",
    "genres": [
     "Action",
-    "Mystery",
-    "Thriller"
+    "Drama"
    ],
-   "description": "Close to The Gentlemen in themes.\nStory like Bad Monkey.\nStreaming on Netflix.",
-   "runtime": "141 min"
+   "description": "Close to Iron Man 2 in themes.\nShared genres: Action, Drama.",
+   "runtime": "172 min"
   },
   {
    "id": "tt9881586",
@@ -1269,18 +1282,35 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt7681902",
+   "id": "tt9006564",
    "type": "movie",
-   "name": "Won't You Be My Neighbor?",
-   "poster": "https://images.metahub.space/poster/medium/tt7681902/img",
+   "name": "2018 - Everyone Is a Hero",
+   "poster": "https://images.metahub.space/poster/medium/tt9006564/img",
    "posterShape": "poster",
-   "releaseInfo": "2018",
+   "releaseInfo": "2023",
    "imdbRating": "8.3",
    "genres": [
-    "Documentary"
+    "Action",
+    "Adventure",
+    "Thriller"
    ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nClose to Joker in themes.",
-   "runtime": "95 min"
+   "description": "Story like Cloverfield.\nShared genres: Action, Adventure, Thriller.\nStreaming on Prime Video.",
+   "runtime": "150 min"
+  },
+  {
+   "id": "tt0055031",
+   "type": "movie",
+   "name": "Judgment at Nuremberg",
+   "poster": "https://images.metahub.space/poster/medium/tt0055031/img",
+   "posterShape": "poster",
+   "releaseInfo": "1961",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Downfall in themes.\nStory like Jury Duty.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "191 min"
   },
   {
    "id": "tt2358592",
@@ -1315,67 +1345,6 @@
    "runtime": "133 min"
   },
   {
-   "id": "tt0055031",
-   "type": "movie",
-   "name": "Judgment at Nuremberg",
-   "poster": "https://images.metahub.space/poster/medium/tt0055031/img",
-   "posterShape": "poster",
-   "releaseInfo": "1961",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Close to Downfall in themes.\nStory like Jury Duty.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "191 min"
-  },
-  {
-   "id": "tt0213969",
-   "type": "movie",
-   "name": "Padayappa",
-   "poster": "https://images.metahub.space/poster/medium/tt0213969/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "description": "Close to Iron Man 2 in themes.\nShared genres: Action, Drama.",
-   "runtime": "172 min"
-  },
-  {
-   "id": "tt4851630",
-   "type": "movie",
-   "name": "Maheshinte Prathikaaram",
-   "poster": "https://images.metahub.space/poster/medium/tt4851630/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Story like Dredd.\nClose to The French Dispatch of the Liberty, Kansas Evening Sun in themes.",
-   "runtime": "121 min"
-  },
-  {
-   "id": "tt0072783",
-   "type": "movie",
-   "name": "Chupke Chupke",
-   "poster": "https://images.metahub.space/poster/medium/tt0072783/img",
-   "posterShape": "poster",
-   "releaseInfo": "1975",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStory like Mr. & Mrs. Smith.",
-   "runtime": "145 min"
-  },
-  {
    "id": "tt8652818",
    "type": "movie",
    "name": "Violet Evergarden: The Movie",
@@ -1393,6 +1362,36 @@
    "runtime": "140 min"
   },
   {
+   "id": "tt4851630",
+   "type": "movie",
+   "name": "Maheshinte Prathikaaram",
+   "poster": "https://images.metahub.space/poster/medium/tt4851630/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Story like Dredd.\nClose to The French Dispatch of the Liberty, Kansas Evening Sun in themes.",
+   "runtime": "121 min"
+  },
+  {
+   "id": "tt8110330",
+   "type": "movie",
+   "name": "Dil Bechara",
+   "poster": "https://images.metahub.space/poster/medium/tt8110330/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Future Man in themes.\nStory like Mr. & Mrs. Smith.\nStreaming on Hulu.",
+   "runtime": "101 min"
+  },
+  {
    "id": "tt6725014",
    "type": "movie",
    "name": "Scenes from a Marriage",
@@ -1404,8 +1403,24 @@
     "Drama",
     "Romance"
    ],
-   "description": "Story like Mr. & Mrs. Smith.\nClose to American Beauty in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to American Beauty in themes.\nStory like Mr. & Mrs. Smith.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "169 min"
+  },
+  {
+   "id": "tt0072783",
+   "type": "movie",
+   "name": "Chupke Chupke",
+   "poster": "https://images.metahub.space/poster/medium/tt0072783/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nClose to The Great Gatsby in cast and crew.",
+   "runtime": "145 min"
   },
   {
    "id": "tt0091251",
@@ -1425,51 +1440,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt8110330",
-   "type": "movie",
-   "name": "Dil Bechara",
-   "poster": "https://images.metahub.space/poster/medium/tt8110330/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to Future Man in themes.\nStory like Mr. & Mrs. Smith.\nStreaming on Hulu.",
-   "runtime": "101 min"
-  },
-  {
-   "id": "tt0104860",
-   "type": "movie",
-   "name": "We Are Not Angels",
-   "poster": "https://images.metahub.space/poster/medium/tt0104860/img",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Close to Neighbors in themes.\nStory like Preacher.",
-   "runtime": "98 min"
-  },
-  {
-   "id": "tt4679210",
-   "type": "movie",
-   "name": "Premam",
-   "poster": "https://images.metahub.space/poster/medium/tt4679210/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Close to Barbie in themes.\nStory like Dark.",
-   "runtime": "157 min"
-  },
-  {
    "id": "tt0053604",
    "type": "movie",
    "name": "The Apartment",
@@ -1486,19 +1456,19 @@
    "runtime": "126 min"
   },
   {
-   "id": "tt0301634",
+   "id": "tt0104860",
    "type": "movie",
-   "name": "Frozen Stiff",
-   "poster": "https://images.metahub.space/poster/medium/tt0301634/img",
+   "name": "We Are Not Angels",
+   "poster": "https://images.metahub.space/poster/medium/tt0104860/img",
    "posterShape": "poster",
-   "releaseInfo": "2002",
+   "releaseInfo": "1992",
    "imdbRating": "8.3",
    "genres": [
     "Comedy",
-    "Drama"
+    "Romance"
    ],
-   "description": "Story like Avatar: The Way of Water.\nShared genres: Comedy, Drama.",
-   "runtime": "104 min"
+   "description": "Close to Neighbors in themes.\nStory like Preacher.",
+   "runtime": "98 min"
   },
   {
    "id": "tt0022100",
@@ -1517,20 +1487,19 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt9052870",
+   "id": "tt4679210",
    "type": "movie",
-   "name": "Chhichhore",
-   "poster": "https://images.metahub.space/poster/medium/tt9052870/img",
+   "name": "Premam",
+   "poster": "https://images.metahub.space/poster/medium/tt4679210/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
+   "releaseInfo": "2015",
    "imdbRating": "8.3",
    "genres": [
     "Comedy",
-    "Drama",
     "Romance"
    ],
-   "description": "Close to 22 Jump Street in themes.\nStory like House.\nStreaming on Hulu.",
-   "runtime": "146 min"
+   "description": "Close to Barbie in themes.\nStory like Dark.",
+   "runtime": "157 min"
   },
   {
    "id": "tt5074352",
@@ -1547,6 +1516,37 @@
    ],
    "description": "Close to Barbie in themes.\nStory like Avatar: The Way of Water.\nStreaming on Netflix.",
    "runtime": "161 min"
+  },
+  {
+   "id": "tt5312232",
+   "type": "movie",
+   "name": "Sairat",
+   "poster": "https://images.metahub.space/poster/medium/tt5312232/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Edge of Tomorrow in themes.\nShared genres: Drama, Romance.",
+   "runtime": "170 min"
+  },
+  {
+   "id": "tt9052870",
+   "type": "movie",
+   "name": "Chhichhore",
+   "poster": "https://images.metahub.space/poster/medium/tt9052870/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to 22 Jump Street in themes.\nStory like House.\nStreaming on Hulu.",
+   "runtime": "146 min"
   }
  ]
 }

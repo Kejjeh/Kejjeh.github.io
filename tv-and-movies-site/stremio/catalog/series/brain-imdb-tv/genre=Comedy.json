@@ -14,7 +14,7 @@
     "Family",
     "Kids"
    ],
-   "description": "Stays good on IMDb for 23.4 hours.\nClose to John Wick in themes.\nStreaming on Disney+, fuboTV, YouTube TV, DisneyNOW.",
+   "description": "Stays good on IMDb for 23.3 hours.\nClose to John Wick in themes.\nStreaming on Disney+, fuboTV, YouTube TV, DisneyNOW.",
    "runtime": "4 seasons, 154 episodes"
   },
   {
@@ -89,7 +89,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 357 hours.\nClose to The Legend of Vox Machina in cast and crew.",
+   "description": "Stays good on IMDb for 358.2 hours.\nClose to The Legend of Vox Machina in cast and crew.",
    "runtime": "4 seasons, 424 episodes"
   },
   {
@@ -119,7 +119,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 129.2 hours.\nClose to Squid Game in themes.\nStreaming on Hulu.",
+   "description": "Stays good on IMDb for 129.1 hours.\nClose to Squid Game in themes.\nStreaming on Hulu.",
    "runtime": "23 seasons, 212 episodes"
   },
   {
@@ -134,7 +134,7 @@
     "Comedy",
     "Reality"
    ],
-   "description": "Stays good on IMDb for 51.7 hours.\nStory like Baby Driver.\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 51.7 hours.\nClose to In Bruges in themes.\nStreaming on Prime Video.",
    "runtime": "5 seasons, 40 episodes"
   },
   {
@@ -150,6 +150,20 @@
    ],
    "description": "Stays good on IMDb for 40.7 hours.\nClose to Peep Show in themes.\nStreaming on Britbox, BritBox.",
    "runtime": "7 seasons, 45 episodes"
+  },
+  {
+   "id": "tt13675832",
+   "type": "series",
+   "name": "As If",
+   "poster": "https://images.metahub.space/poster/medium/tt13675832/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "9.0",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 42.1 hours.\nClose to Peep Show in themes.",
+   "runtime": "6 seasons, 68 episodes"
   },
   {
    "id": "tt1831164",
@@ -169,20 +183,6 @@
    "runtime": "7 seasons, 144 episodes"
   },
   {
-   "id": "tt13675832",
-   "type": "series",
-   "name": "As If",
-   "poster": "https://images.metahub.space/poster/medium/tt13675832/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "9.0",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 42 hours.\nClose to Peep Show in themes.",
-   "runtime": "6 seasons, 68 episodes"
-  },
-  {
    "id": "tt5182866",
    "type": "series",
    "name": "Reply 1988",
@@ -197,6 +197,21 @@
    "runtime": "1 season, 20 episodes"
   },
   {
+   "id": "tt12004706",
+   "type": "series",
+   "name": "Panchayat",
+   "poster": "https://images.metahub.space/poster/medium/tt12004706/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "9.0",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 31.6 hours.\nClose to Portlandia in themes.\nStreaming on Prime Video.",
+   "runtime": "5 seasons, 40 episodes"
+  },
+  {
    "id": "tt10530900",
    "type": "series",
    "name": "Gullak",
@@ -209,23 +224,8 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 23.9 hours.\nStory like Avatar: The Way of Water.",
+   "description": "Stays good on IMDb for 24 hours.\nStory like Avatar: The Way of Water.",
    "runtime": "5 seasons, 27 episodes"
-  },
-  {
-   "id": "tt12004706",
-   "type": "series",
-   "name": "Panchayat",
-   "poster": "https://images.metahub.space/poster/medium/tt12004706/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "9.0",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 31.8 hours.\nClose to Portlandia in themes.\nStreaming on Prime Video.",
-   "runtime": "5 seasons, 40 episodes"
   },
   {
    "id": "tt4742876",
@@ -291,6 +291,21 @@
    "runtime": "19 seasons, 437 episodes"
   },
   {
+   "id": "tt2297757",
+   "type": "series",
+   "name": "Nathan for You",
+   "poster": "https://images.metahub.space/poster/medium/tt2297757/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.9",
+   "genres": [
+    "Comedy",
+    "Documentary"
+   ],
+   "description": "Stays good on IMDb for 17.6 hours.\nClose to Jury Duty in themes.\nStreaming on HBO Max, Paramount+.",
+   "runtime": "4 seasons, 31 episodes"
+  },
+  {
    "id": "tt0281491",
    "type": "series",
    "name": "Still Game",
@@ -303,21 +318,6 @@
    ],
    "description": "Stays good on IMDb for 35.4 hours.\nStory like Babylon.\nStreaming on Prime Video.",
    "runtime": "9 seasons, 58 episodes"
-  },
-  {
-   "id": "tt2297757",
-   "type": "series",
-   "name": "Nathan for You",
-   "poster": "https://images.metahub.space/poster/medium/tt2297757/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.9",
-   "genres": [
-    "Comedy",
-    "Documentary"
-   ],
-   "description": "Stays good on IMDb for 17.7 hours.\nClose to Jury Duty in themes.\nStreaming on HBO Max, Paramount+.",
-   "runtime": "4 seasons, 31 episodes"
   },
   {
    "id": "tt0264235",
@@ -358,7 +358,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 31 hours.\nClose to Fear and Loathing in Las Vegas in cast and crew.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "description": "Stays good on IMDb for 31.1 hours.\nClose to Portlandia in themes.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
    "runtime": "4 seasons, 45 episodes"
   },
   {
@@ -386,7 +386,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 11.3 hours.\nStory like The Eric Andre Show.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 11.3 hours.\nClose to Key & Peele in themes.\nStreaming on Paramount+.",
    "runtime": "3 seasons, 28 episodes"
   },
   {
@@ -400,7 +400,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 42.6 hours.\nClose to Portlandia in themes.",
+   "description": "Stays good on IMDb for 43.3 hours.\nClose to Portlandia in themes.",
    "runtime": "2 seasons, 80 episodes"
   },
   {
@@ -479,21 +479,6 @@
    "runtime": "4 seasons, 21 episodes"
   },
   {
-   "id": "tt10801534",
-   "type": "series",
-   "name": "How To with John Wilson",
-   "poster": "https://images.metahub.space/poster/medium/tt10801534/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.7",
-   "genres": [
-    "Comedy",
-    "Documentary"
-   ],
-   "description": "Stays good on IMDb for 10.9 hours.\nClose to Adaptation. in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "3 seasons, 18 episodes"
-  },
-  {
    "id": "tt5712554",
    "type": "series",
    "name": "The Grand Tour",
@@ -508,6 +493,21 @@
    ],
    "description": "Stays good on IMDb for 46 hours.\nClose to The Social Network in cast and crew.\nStreaming on Prime Video.",
    "runtime": "6 seasons, 45 episodes"
+  },
+  {
+   "id": "tt10801534",
+   "type": "series",
+   "name": "How To with John Wilson",
+   "poster": "https://images.metahub.space/poster/medium/tt10801534/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.7",
+   "genres": [
+    "Comedy",
+    "Documentary"
+   ],
+   "description": "Stays good on IMDb for 10.9 hours.\nClose to Adaptation. in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 18 episodes"
   },
   {
    "id": "tt1305826",
@@ -538,7 +538,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 125.9 hours.\nClose to The Hangover in themes.\nStreaming on ViX.",
+   "description": "Stays good on IMDb for 116.4 hours.\nClose to The Hangover in themes.\nStreaming on ViX.",
    "runtime": "7 seasons, 314 episodes"
   },
   {
@@ -554,7 +554,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 51.1 hours.\nClose to 21 Jump Street in themes.\nStreaming on Netflix, Hulu, Crunchyroll, Tencent Video.",
+   "description": "Stays good on IMDb for 51.2 hours.\nClose to 21 Jump Street in themes.\nStreaming on Netflix, Hulu, Crunchyroll, Tencent Video.",
    "runtime": "4 seasons, 85 episodes"
   },
   {
@@ -569,7 +569,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 47.2 hours.\nClose to House in themes.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 46.9 hours.\nClose to House in themes.\nStreaming on Netflix.",
    "runtime": "2 seasons, 24 episodes"
   },
   {
@@ -617,7 +617,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 2.8 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on Prime Video, Hulu.",
+   "description": "Stays good on IMDb for 2.8 hours.\nClose to Widow's Bay in themes.\nStreaming on Prime Video, Hulu.",
    "runtime": "Miniseries, 10 episodes"
   },
   {
@@ -660,7 +660,7 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 193.4 hours.\nClose to Pineapple Express in cast and crew.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, FOX One.",
+   "description": "Stays good on IMDb for 193.2 hours.\nClose to Pineapple Express in cast and crew.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, FOX One.",
    "runtime": "46 seasons, 816 episodes"
   },
   {
@@ -740,21 +740,6 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt0380136",
-   "type": "series",
-   "name": "QI",
-   "poster": "https://images.metahub.space/poster/medium/tt0380136/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "Talk"
-   ],
-   "description": "Stays good on IMDb for 61.5 hours.\nClose to Sherlock Holmes: A Game of Shadows in cast and crew.\nStreaming on BritBox.",
-   "runtime": "24 seasons, 372 episodes"
-  },
-  {
    "id": "tt8050756",
    "type": "series",
    "name": "The Owl House",
@@ -784,8 +769,23 @@
     "Comedy",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 175.4 hours.\nStory like Source Code.\nStreaming on fuboTV, Peacock, Peacock Premium+.",
+   "description": "Stays good on IMDb for 175.3 hours.\nStory like Source Code.\nStreaming on fuboTV, Peacock, Peacock Premium+.",
    "runtime": "10 seasons, 176 episodes"
+  },
+  {
+   "id": "tt0380136",
+   "type": "series",
+   "name": "QI",
+   "poster": "https://images.metahub.space/poster/medium/tt0380136/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Talk"
+   ],
+   "description": "Stays good on IMDb for 61.7 hours.\nClose to Sherlock Holmes: A Game of Shadows in cast and crew.\nStreaming on BritBox.",
+   "runtime": "24 seasons, 372 episodes"
   },
   {
    "id": "tt1710308",
@@ -801,7 +801,7 @@
     "Comedy",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 62.1 hours.\nClose to Peep Show in themes.\nStreaming on Hulu, YouTube TV.",
+   "description": "Stays good on IMDb for 62 hours.\nClose to Peep Show in themes.\nStreaming on Hulu, YouTube TV.",
    "runtime": "8 seasons, 245 episodes"
   },
   {
@@ -819,7 +819,7 @@
     "Family",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 5.1 hours.\nYour people: Stephen Root, Bill Hader.\nStreaming on Hulu, HBO Max.",
+   "description": "Stays good on IMDb for 5.1 hours.\nClose to Heroes in themes.\nStreaming on Hulu, HBO Max.",
    "runtime": "Miniseries, 4 episodes"
   },
   {
@@ -851,8 +851,22 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 50.9 hours.\nClose to Darkest Hour in cast and crew.\nStreaming on PBS Masterpiece, Thirteen, WETA+.",
+   "description": "Stays good on IMDb for 51 hours.\nClose to Darkest Hour in cast and crew.\nStreaming on PBS Masterpiece, Thirteen, WETA+.",
    "runtime": "7 seasons, 49 episodes"
+  },
+  {
+   "id": "tt0111958",
+   "type": "series",
+   "name": "Father Ted",
+   "poster": "https://images.metahub.space/poster/medium/tt0111958/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 12.9 hours.\nClose to The Banshees of Inisherin in themes.\nStreaming on Prime Video, Britbox, Howdy.",
+   "runtime": "3 seasons, 24 episodes"
   },
   {
    "id": "tt2311418",
@@ -869,20 +883,6 @@
    "runtime": "1 season, 41 episodes"
   },
   {
-   "id": "tt0111958",
-   "type": "series",
-   "name": "Father Ted",
-   "poster": "https://images.metahub.space/poster/medium/tt0111958/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 12.8 hours.\nClose to The Banshees of Inisherin in themes.\nStreaming on Prime Video, Britbox, Howdy.",
-   "runtime": "3 seasons, 24 episodes"
-  },
-  {
    "id": "tt4082744",
    "type": "series",
    "name": "Detectorists",
@@ -893,7 +893,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 10.3 hours.\nStory like Mr. & Mrs. Smith.\nStreaming on fuboTV, Acorn TV, AcornTV, Spectrum On Demand.",
+   "description": "Stays good on IMDb for 10.3 hours.\nClose to Scavengers Reign in themes.\nStreaming on fuboTV, Acorn TV, AcornTV, Spectrum On Demand.",
    "runtime": "3 seasons, 18 episodes"
   },
   {
@@ -928,21 +928,6 @@
    "runtime": "2 seasons, 35 episodes"
   },
   {
-   "id": "tt18249282",
-   "type": "series",
-   "name": "Shoresy",
-   "poster": "https://images.metahub.space/poster/medium/tt18249282/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 38.3 hours.\nStory like Warrior.\nStreaming on Hulu.",
-   "runtime": "5 seasons, 30 episodes"
-  },
-  {
    "id": "tt0421291",
    "type": "series",
    "name": "The European Side",
@@ -954,7 +939,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Stays good on IMDb for 14.7 hours.\nClose to Peep Show in themes.",
+   "description": "Stays good on IMDb for 15.1 hours.\nClose to Peep Show in themes.",
    "runtime": "6 seasons, 190 episodes"
   },
   {
@@ -991,6 +976,21 @@
    "runtime": "1 season, 62 episodes"
   },
   {
+   "id": "tt18249282",
+   "type": "series",
+   "name": "Shoresy",
+   "poster": "https://images.metahub.space/poster/medium/tt18249282/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 38.3 hours.\nStory like Warrior.\nStreaming on Hulu.",
+   "runtime": "5 seasons, 30 episodes"
+  },
+  {
    "id": "tt0086831",
    "type": "series",
    "name": "Yes, Prime Minister",
@@ -1002,7 +1002,7 @@
     "Comedy",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 11 hours.\nStory like Person of Interest.\nStreaming on Britbox.",
+   "description": "Stays good on IMDb for 11.1 hours.\nStory like Person of Interest.\nStreaming on Britbox.",
    "runtime": "2 seasons, 16 episodes"
   },
   {
@@ -1022,20 +1022,6 @@
    "runtime": "1 season, 22 episodes"
   },
   {
-   "id": "tt4156586",
-   "type": "series",
-   "name": "Permanent Roommates",
-   "poster": "https://images.metahub.space/poster/medium/tt4156586/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 11.4 hours.\nStory like The Lobster.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 17 episodes"
-  },
-  {
    "id": "tt0080306",
    "type": "series",
    "name": "Yes Minister",
@@ -1051,6 +1037,20 @@
    "runtime": "3 seasons, 21 episodes"
   },
   {
+   "id": "tt4156586",
+   "type": "series",
+   "name": "Permanent Roommates",
+   "poster": "https://images.metahub.space/poster/medium/tt4156586/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 11.4 hours.\nStory like The Lobster.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 17 episodes"
+  },
+  {
    "id": "tt0075537",
    "type": "series",
    "name": "Mind Your Language",
@@ -1061,7 +1061,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 13.9 hours.\nClose to Peep Show in themes.",
+   "description": "Stays good on IMDb for 14 hours.\nClose to Peep Show in themes.",
    "runtime": "4 seasons, 42 episodes"
   },
   {
@@ -1075,7 +1075,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 9.9 hours.\nStory like The Butterfly Effect.\nStreaming on Prime Video, Britbox, BritBox, Wonder Project.",
+   "description": "Stays good on IMDb for 9.9 hours.\nClose to Movie 43 in themes.\nStreaming on Prime Video, Britbox, BritBox, Wonder Project.",
    "runtime": "1 season, 14 episodes"
   },
   {
@@ -1090,7 +1090,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 24.5 hours.\nShared genres: Comedy, Drama.",
+   "description": "Stays good on IMDb for 23.9 hours.\nShared genres: Comedy, Drama.",
    "runtime": "2 seasons, 22 episodes"
   },
   {
@@ -1118,7 +1118,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 5.9 hours.\nStory like Neighbors.",
+   "description": "Stays good on IMDb for 6 hours.\nStory like Neighbors.",
    "runtime": "2 seasons, 20 episodes"
   },
   {
@@ -1146,7 +1146,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 41.3 hours.\nClose to The Studio in cast and crew.\nStreaming on HBO Max.",
+   "description": "Stays good on IMDb for 41.2 hours.\nClose to The Studio in cast and crew.\nStreaming on HBO Max.",
    "runtime": "6 seasons, 90 episodes"
   },
   {
@@ -1160,7 +1160,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 140.6 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Disney+, Hulu, Peacock, YouTube TV, Peacock Premium+.",
+   "description": "Stays good on IMDb for 140.9 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Disney+, Hulu, Peacock, YouTube TV, Peacock Premium+.",
    "runtime": "11 seasons, 250 episodes"
   },
   {
@@ -1269,21 +1269,6 @@
    "runtime": "5 seasons, 60 episodes"
   },
   {
-   "id": "tt10802170",
-   "type": "series",
-   "name": "The Rehearsal",
-   "poster": "https://images.metahub.space/poster/medium/tt10802170/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Documentary"
-   ],
-   "description": "Stays good on IMDb for 16.8 hours.\nStory like Blade Runner.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 12 episodes"
-  },
-  {
    "id": "tt0237123",
    "type": "series",
    "name": "Coupling",
@@ -1298,6 +1283,21 @@
    "runtime": "4 seasons, 28 episodes"
   },
   {
+   "id": "tt10802170",
+   "type": "series",
+   "name": "The Rehearsal",
+   "poster": "https://images.metahub.space/poster/medium/tt10802170/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Documentary"
+   ],
+   "description": "Stays good on IMDb for 16.7 hours.\nStory like Blade Runner.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 12 episodes"
+  },
+  {
    "id": "tt0149460",
    "type": "series",
    "name": "Futurama",
@@ -1310,54 +1310,8 @@
     "Comedy",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 81 hours.\nClose to Silicon Valley in cast and crew.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow.",
+   "description": "Stays good on IMDb for 81.1 hours.\nClose to Solar Opposites in themes.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow.",
    "runtime": "11 seasons, 164 episodes"
-  },
-  {
-   "id": "tt0290978",
-   "type": "series",
-   "name": "The Office",
-   "poster": "https://images.metahub.space/poster/medium/tt0290978/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 13.7 hours.\nShares Stephen Merchant (creator) with Jojo Rabbit (loved).\nStreaming on Hulu, HBO Max, Peacock, Britbox, BritBox, Peacock Premium+.",
-   "runtime": "2 seasons, 12 episodes"
-  },
-  {
-   "id": "tt0098825",
-   "type": "series",
-   "name": "House of Cards",
-   "poster": "https://images.metahub.space/poster/medium/tt0098825/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 5.2 hours.\nShares Andrew Davies (creator) with House of Cards (loved).\nStreaming on Prime Video, Peacock, BritBox, Peacock Premium+.",
-   "runtime": "Miniseries, 4 episodes"
-  },
-  {
-   "id": "tt0423731",
-   "type": "series",
-   "name": "Samurai Champloo",
-   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Narrative match: found-family, world-as-character.\nStays good on IMDb for 11.4 hours.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 26 episodes"
   },
   {
    "id": "tt0397150",
@@ -1377,6 +1331,52 @@
    "runtime": "1 season, 6 episodes"
   },
   {
+   "id": "tt0423731",
+   "type": "series",
+   "name": "Samurai Champloo",
+   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Narrative match: found-family, world-as-character.\nStays good on IMDb for 11.5 hours.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 26 episodes"
+  },
+  {
+   "id": "tt0098825",
+   "type": "series",
+   "name": "House of Cards",
+   "poster": "https://images.metahub.space/poster/medium/tt0098825/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 5.2 hours.\nShares Andrew Davies (creator) with House of Cards (loved).\nStreaming on Prime Video, Peacock, BritBox, Peacock Premium+.",
+   "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt0290978",
+   "type": "series",
+   "name": "The Office",
+   "poster": "https://images.metahub.space/poster/medium/tt0290978/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 13.7 hours.\nShares Stephen Merchant (creator) with Jojo Rabbit (loved).\nStreaming on Hulu, HBO Max, Peacock, Britbox, BritBox, Peacock Premium+.",
+   "runtime": "2 seasons, 12 episodes"
+  },
+  {
    "id": "tt0043208",
    "type": "series",
    "name": "I Love Lucy",
@@ -1388,7 +1388,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Stays good on IMDb for 165.8 hours.\nStory like Léon: The Professional.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 165.6 hours.\nStory like Léon: The Professional.\nStreaming on Paramount+.",
    "runtime": "6 seasons, 180 episodes"
   },
   {
@@ -1403,7 +1403,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 53.5 hours.\nStory like American Beauty.",
+   "description": "Stays good on IMDb for 53.5 hours.\nClose to Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb in themes.",
    "runtime": "5 seasons, 61 episodes"
   },
   {
@@ -1418,7 +1418,7 @@
     "Comedy",
     "Documentary"
    ],
-   "description": "Stays good on IMDb for 97.8 hours.\nClose to Silicon Valley in themes.",
+   "description": "Stays good on IMDb for 98 hours.\nClose to Silicon Valley in themes.",
    "runtime": "20 seasons, 237 episodes"
   },
   {
@@ -1462,7 +1462,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 46.8 hours.\nClose to Tropic Thunder in cast and crew.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 47 hours.\nClose to Tropic Thunder in cast and crew.\nStreaming on Netflix.",
    "runtime": "12 seasons, 105 episodes"
   },
   {
@@ -1495,23 +1495,22 @@
     "Crime",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 315.7 hours.\nClose to Knives Out in themes.\nStreaming on Netflix, Crunchyroll.",
+   "description": "Stays good on IMDb for 307.7 hours.\nClose to Knives Out in themes.\nStreaming on Netflix, Crunchyroll.",
    "runtime": "1 season, 1225 episodes"
   },
   {
-   "id": "tt0493331",
+   "id": "tt0487831",
    "type": "series",
-   "name": "Barareh Nights",
-   "poster": "https://images.metahub.space/poster/medium/tt0493331/img",
+   "name": "The IT Crowd",
+   "poster": "https://images.metahub.space/poster/medium/tt0487831/img",
    "posterShape": "poster",
-   "releaseInfo": "2005",
+   "releaseInfo": "2006",
    "imdbRating": "8.5",
    "genres": [
-    "Comedy",
-    "Family"
+    "Comedy"
    ],
-   "description": "Stays good on IMDb for 146.1 hours.\nStory like Magnolia.",
-   "runtime": "1 season, 92 episodes"
+   "description": "Stays good on IMDb for 20.7 hours.\nStory like The Newsroom.\nStreaming on Prime Video, Britbox, BritBox.",
+   "runtime": "4 seasons, 24 episodes"
   }
  ]
 }

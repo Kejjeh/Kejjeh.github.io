@@ -154,6 +154,22 @@
    "runtime": "6 seasons, 120 episodes"
   },
   {
+   "id": "tt8694364",
+   "type": "series",
+   "name": "Years and Years",
+   "poster": "https://images.metahub.space/poster/medium/tt8694364/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy",
+    "War & Politics"
+   ],
+   "description": "Narrative match: civilization-is-a-story, complicity-by-inaction, conspiracy-destroys-you (+4 more).\nStays good on IMDb for 7.6 hours.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt4181172",
    "type": "series",
    "name": "Shooter",
@@ -184,22 +200,6 @@
    ],
    "description": "Close to The Wire in cast and crew.\nStays good on IMDb for 6.5 hours.\nStreaming on HBO Max.",
    "runtime": "Miniseries, 7 episodes"
-  },
-  {
-   "id": "tt8694364",
-   "type": "series",
-   "name": "Years and Years",
-   "poster": "https://images.metahub.space/poster/medium/tt8694364/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy",
-    "War & Politics"
-   ],
-   "description": "Narrative match: civilization-is-a-story, complicity-by-inaction, conspiracy-destroys-you (+4 more).\nStays good on IMDb for 7.6 hours.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt2640044",
@@ -308,7 +308,7 @@
     "Sci-Fi & Fantasy",
     "War & Politics"
    ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, revolution-last-resort.\nStays good on IMDb for 69.3 hours.",
+   "description": "Narrative match: civilization-is-a-story, empires-decline, revolution-last-resort.\nStays good on IMDb for 69.5 hours.",
    "runtime": "4 seasons, 110 episodes"
   },
   {
@@ -361,22 +361,6 @@
    "runtime": "2 seasons, 48 episodes"
   },
   {
-   "id": "tt4565380",
-   "type": "series",
-   "name": "Fauda",
-   "poster": "https://images.metahub.space/poster/medium/tt4565380/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Narrative match: complicity-by-inaction, moral-injury, radicalization-arc (+1 more).\nStays good on IMDb for 43.5 hours.\nStreaming on Netflix.",
-   "runtime": "5 seasons, 59 episodes"
-  },
-  {
    "id": "tt3159736",
    "type": "series",
    "name": "The Game",
@@ -392,6 +376,22 @@
    ],
    "description": "Narrative match: conspiracy-destroys-you, gaslit-reality, tradecraft.\nStays good on IMDb for 4.5 hours.",
    "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt4565380",
+   "type": "series",
+   "name": "Fauda",
+   "poster": "https://images.metahub.space/poster/medium/tt4565380/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Narrative match: complicity-by-inaction, moral-injury, radicalization-arc (+1 more).\nStays good on IMDb for 43.2 hours.\nStreaming on Netflix.",
+   "runtime": "5 seasons, 59 episodes"
   },
   {
    "id": "tt0098769",
@@ -421,7 +421,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 92.3 hours.\nClose to 24 in cast and crew.\nStreaming on Netflix, Paramount+, Wonder Project.",
+   "description": "Stays good on IMDb for 92.2 hours.\nClose to 24 in cast and crew.\nStreaming on Netflix, Paramount+, Wonder Project.",
    "runtime": "7 seasons, 112 episodes"
   },
   {
@@ -490,21 +490,6 @@
    "runtime": "2 seasons, 12 episodes"
   },
   {
-   "id": "tt2372220",
-   "type": "series",
-   "name": "The White Queen",
-   "poster": "https://images.metahub.space/poster/medium/tt2372220/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 5.1 hours.\nYour people: Rebecca Ferguson.\nStreaming on Philo, Starz, Spectrum On Demand, Howdy.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
    "id": "tt0074006",
    "type": "series",
    "name": "I, Claudius",
@@ -535,6 +520,21 @@
    "runtime": "3 seasons, 24 episodes"
   },
   {
+   "id": "tt2372220",
+   "type": "series",
+   "name": "The White Queen",
+   "poster": "https://images.metahub.space/poster/medium/tt2372220/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 5.1 hours.\nYour people: Rebecca Ferguson.\nStreaming on Philo, Starz, Spectrum On Demand, Howdy.",
+   "runtime": "Miniseries, 10 episodes"
+  },
+  {
    "id": "tt27987047",
    "type": "series",
    "name": "Boots",
@@ -562,7 +562,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 7.8 hours.\nYour people: Liev Schreiber.\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 7.7 hours.\nYour people: Liev Schreiber.\nStreaming on Prime Video.",
    "runtime": "Miniseries, 8 episodes"
   },
   {
@@ -642,8 +642,25 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 18.6 hours.\nShares Laura Grace (writer) with The Last Kingdom (loved).\nStreaming on Hulu, MZ Choice, Mhz Choice.",
+   "description": "Stays good on IMDb for 18.8 hours.\nShares Laura Grace (writer) with The Last Kingdom (loved).\nStreaming on Hulu, MZ Choice, Mhz Choice.",
    "runtime": "4 seasons, 32 episodes"
+  },
+  {
+   "id": "tt1795096",
+   "type": "series",
+   "name": "Behzat Ç.: An Ankara Policeman",
+   "poster": "https://images.metahub.space/poster/medium/tt1795096/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.8",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 136.9 hours.\nClose to Mayor of Kingstown in themes.",
+   "runtime": "4 seasons, 105 episodes"
   },
   {
    "id": "tt0080274",
@@ -662,23 +679,6 @@
    "runtime": "Miniseries, 5 episodes"
   },
   {
-   "id": "tt1795096",
-   "type": "series",
-   "name": "Behzat Ç.: An Ankara Policeman",
-   "poster": "https://images.metahub.space/poster/medium/tt1795096/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.8",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 136.5 hours.\nClose to Mayor of Kingstown in themes.",
-   "runtime": "4 seasons, 105 episodes"
-  },
-  {
    "id": "tt0058812",
    "type": "series",
    "name": "Hogan's Heroes",
@@ -690,7 +690,7 @@
     "Comedy",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 59.8 hours.\nStory like Oppenheimer.\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 59.7 hours.\nStory like Oppenheimer.\nStreaming on Prime Video.",
    "runtime": "6 seasons, 168 episodes"
   },
   {
@@ -711,21 +711,6 @@
    "runtime": "1 season, 23 episodes"
   },
   {
-   "id": "tt5705956",
-   "type": "series",
-   "name": "The White Princess",
-   "poster": "https://images.metahub.space/poster/medium/tt5705956/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 5.3 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Philo, Britbox, BritBox, Starz, Spectrum On Demand, Howdy.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
    "id": "tt0071075",
    "type": "series",
    "name": "The World at War",
@@ -741,6 +726,21 @@
    "runtime": "1 season, 26 episodes"
   },
   {
+   "id": "tt5705956",
+   "type": "series",
+   "name": "The White Princess",
+   "poster": "https://images.metahub.space/poster/medium/tt5705956/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 5.4 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Philo, Britbox, BritBox, Starz, Spectrum On Demand, Howdy.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
    "id": "tt0086659",
    "type": "series",
    "name": "'Allo 'Allo!",
@@ -752,7 +752,7 @@
     "Comedy",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 40.3 hours.\nStory like The French Dispatch of the Liberty, Kansas Evening Sun.\nStreaming on Prime Video, Peacock, Britbox, BritBox, Peacock Premium+.",
+   "description": "Stays good on IMDb for 40.2 hours.\nClose to House of Lies in themes.\nStreaming on Prime Video, Peacock, Britbox, BritBox, Peacock Premium+.",
    "runtime": "9 seasons, 82 episodes"
   },
   {
@@ -768,7 +768,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 542 hours.\nStory like The Last Kingdom.\nStreaming on FILMBOX+ Now.",
+   "description": "Stays good on IMDb for 543.9 hours.\nStory like The Last Kingdom.\nStreaming on FILMBOX+ Now.",
    "runtime": "5 seasons, 150 episodes"
   },
   {
@@ -787,6 +787,21 @@
    "runtime": "1 season, 31 episodes"
   },
   {
+   "id": "tt9103932",
+   "type": "series",
+   "name": "Greatest Events of World War II in Colour",
+   "poster": "https://images.metahub.space/poster/medium/tt9103932/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.6",
+   "genres": [
+    "Documentary",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 11.2 hours.\nClose to Inglourious Basterds in themes.\nStreaming on Netflix.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
    "id": "tt6108262",
    "type": "series",
    "name": "Shadows over the Balkans",
@@ -799,7 +814,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 50.2 hours.\nStory like The Expanse.\nStreaming on fuboTV.",
+   "description": "Stays good on IMDb for 50.1 hours.\nStory like The Expanse.\nStreaming on fuboTV.",
    "runtime": "3 seasons, 29 episodes"
   },
   {
@@ -820,21 +835,6 @@
    "runtime": "4 seasons, 97 episodes"
   },
   {
-   "id": "tt9103932",
-   "type": "series",
-   "name": "Greatest Events of World War II in Colour",
-   "poster": "https://images.metahub.space/poster/medium/tt9103932/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.6",
-   "genres": [
-    "Documentary",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 11.1 hours.\nStory like 1917.\nStreaming on Netflix.",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
    "id": "tt0086831",
    "type": "series",
    "name": "Yes, Prime Minister",
@@ -846,7 +846,7 @@
     "Comedy",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 11 hours.\nStory like Person of Interest.\nStreaming on Britbox.",
+   "description": "Stays good on IMDb for 11.1 hours.\nStory like Person of Interest.\nStreaming on Britbox.",
    "runtime": "2 seasons, 16 episodes"
   },
   {
@@ -864,6 +864,21 @@
    ],
    "description": "Stays good on IMDb for 30.2 hours.\nClose to The Last Kingdom in themes.\nStreaming on Rakuten Viki.",
    "runtime": "1 season, 20 episodes"
+  },
+  {
+   "id": "tt1494191",
+   "type": "series",
+   "name": "Oliver Stone's Untold History of the United States",
+   "poster": "https://images.metahub.space/poster/medium/tt1494191/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.6",
+   "genres": [
+    "Documentary",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 16.1 hours.\nClose to The West Wing in themes.\nStreaming on JustWatch TV+.",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt13304700",
@@ -896,22 +911,6 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
-   "id": "tt7450814",
-   "type": "series",
-   "name": "Koombiyo",
-   "poster": "https://images.metahub.space/poster/medium/tt7450814/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "9.0",
-   "genres": [
-    "Crime",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 29.9 hours.\nClose to Catch Me If You Can in themes.",
-   "runtime": "2 seasons, 57 episodes"
-  },
-  {
    "id": "tt0080306",
    "type": "series",
    "name": "Yes Minister",
@@ -927,19 +926,20 @@
    "runtime": "3 seasons, 21 episodes"
   },
   {
-   "id": "tt1494191",
+   "id": "tt7450814",
    "type": "series",
-   "name": "Oliver Stone's Untold History of the United States",
-   "poster": "https://images.metahub.space/poster/medium/tt1494191/img",
+   "name": "Koombiyo",
+   "poster": "https://images.metahub.space/poster/medium/tt7450814/img",
    "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.6",
+   "releaseInfo": "2017",
+   "imdbRating": "9.0",
    "genres": [
-    "Documentary",
+    "Crime",
+    "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 16.1 hours.\nClose to The West Wing in themes.\nStreaming on JustWatch TV+.",
-   "runtime": "1 season, 10 episodes"
+   "description": "Stays good on IMDb for 30 hours.\nClose to Catch Me If You Can in themes.",
+   "runtime": "2 seasons, 57 episodes"
   },
   {
    "id": "tt9022422",
@@ -953,7 +953,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 4.1 hours.\nClose to Reservoir Dogs in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
+   "description": "Stays good on IMDb for 4.1 hours.\nClose to Schindler's List in themes.\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "Miniseries, 6 episodes"
   },
   {
@@ -969,7 +969,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 28.4 hours.\nClose to The Hunger Games: Mockingjay - Part 2 in themes.",
+   "description": "Stays good on IMDb for 29.2 hours.\nClose to The Hunger Games: Mockingjay - Part 2 in themes.",
    "runtime": "1 season, 40 episodes"
   },
   {
@@ -1019,6 +1019,36 @@
    "runtime": "2 seasons, 12 episodes"
   },
   {
+   "id": "tt1508238",
+   "type": "series",
+   "name": "Apocalypse: The Second World War",
+   "poster": "https://images.metahub.space/poster/medium/tt1508238/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.9",
+   "genres": [
+    "Documentary",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 7.2 hours.\nClose to Schindler's List in themes.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt28681409",
+   "type": "series",
+   "name": "Ranneeti: Balakot & Beyond",
+   "poster": "https://images.metahub.space/poster/medium/tt28681409/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 6.3 hours.\nClose to Arcane in themes.",
+   "runtime": "1 season, 9 episodes"
+  },
+  {
    "id": "tt7078180",
    "type": "series",
    "name": "Violet Evergarden",
@@ -1034,21 +1064,6 @@
    ],
    "description": "Stays good on IMDb for 8.7 hours.\nClose to Howl's Moving Castle in themes.\nStreaming on Netflix.",
    "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt1508238",
-   "type": "series",
-   "name": "Apocalypse: The Second World War",
-   "poster": "https://images.metahub.space/poster/medium/tt1508238/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.9",
-   "genres": [
-    "Documentary",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 7.2 hours.\nClose to Schindler's List in themes.",
-   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt15441160",
@@ -1067,19 +1082,20 @@
    "runtime": "3 seasons, 18 episodes"
   },
   {
-   "id": "tt28681409",
+   "id": "tt1883092",
    "type": "series",
-   "name": "Ranneeti: Balakot & Beyond",
-   "poster": "https://images.metahub.space/poster/medium/tt28681409/img",
+   "name": "Generation War",
+   "poster": "https://images.metahub.space/poster/medium/tt1883092/img",
    "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.8",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
    "genres": [
     "Action & Adventure",
+    "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 6.3 hours.\nClose to Arcane in themes.",
-   "runtime": "1 season, 9 episodes"
+   "description": "Stays good on IMDb for 2.8 hours.\nClose to Inglourious Basterds in themes.\nStreaming on Prime Video.",
+   "runtime": "Miniseries, 3 episodes"
   },
   {
    "id": "tt1321865",
@@ -1095,22 +1111,6 @@
     "War & Politics"
    ],
    "description": "Stays good on IMDb for 1.6 hours.\nShares Edgar Ramírez (actor) with The Bourne Ultimatum (loved).",
-   "runtime": "Miniseries, 3 episodes"
-  },
-  {
-   "id": "tt1883092",
-   "type": "series",
-   "name": "Generation War",
-   "poster": "https://images.metahub.space/poster/medium/tt1883092/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 2.8 hours.\nStory like Downfall.\nStreaming on Prime Video.",
    "runtime": "Miniseries, 3 episodes"
   },
   {

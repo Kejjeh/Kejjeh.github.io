@@ -26,7 +26,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Stays good on IMDb for 29.2 hours.\nStory like Peep Show.\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 29.1 hours.\nStory like Peep Show.\nStreaming on Prime Video.",
    "runtime": "2 seasons, 10 episodes"
   },
   {
@@ -58,7 +58,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 68.2 hours.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 67.7 hours.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "1 season, 64 episodes"
   },
   {
@@ -74,7 +74,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 95.1 hours.\nStory like Dune: Part Two.\nStreaming on Prime Video, fuboTV, Pure Flix.",
+   "description": "Stays good on IMDb for 94.4 hours.\nClose to Super 8 in themes.\nStreaming on Prime Video, fuboTV, Pure Flix.",
    "runtime": "7 seasons, 47 episodes"
   },
   {
@@ -103,7 +103,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Stays good on IMDb for 20.3 hours.\nShared genres: Drama.\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 20.1 hours.\nShared genres: Drama.\nStreaming on Prime Video.",
    "runtime": "3 seasons, 15 episodes"
   },
   {
@@ -120,7 +120,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 357 hours.\nClose to The Legend of Vox Machina in cast and crew.",
+   "description": "Stays good on IMDb for 358.2 hours.\nClose to The Legend of Vox Machina in cast and crew.",
    "runtime": "4 seasons, 424 episodes"
   },
   {
@@ -137,7 +137,7 @@
     "Sci-Fi & Fantasy",
     "War & Politics"
    ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, revolution-last-resort.\nStays good on IMDb for 69.3 hours.",
+   "description": "Narrative match: civilization-is-a-story, empires-decline, revolution-last-resort.\nStays good on IMDb for 69.5 hours.",
    "runtime": "4 seasons, 110 episodes"
   },
   {
@@ -153,7 +153,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 31.7 hours.\nClose to Jury Duty in cast and crew.\nStreaming on fuboTV, Paramount+.",
+   "description": "Stays good on IMDb for 31.9 hours.\nClose to Jury Duty in cast and crew.\nStreaming on fuboTV, Paramount+.",
    "runtime": "2 seasons, 20 episodes"
   },
   {
@@ -186,7 +186,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 56.6 hours.\nStory like The Dark Knight.\nStreaming on Prime Video, HBO Max.",
+   "description": "Stays good on IMDb for 57.1 hours.\nStory like The Dark Knight.\nStreaming on Prime Video, HBO Max.",
    "runtime": "4 seasons, 85 episodes"
   },
   {
@@ -239,22 +239,6 @@
    "runtime": "1 season, 79 episodes"
   },
   {
-   "id": "tt10530900",
-   "type": "series",
-   "name": "Gullak",
-   "poster": "https://images.metahub.space/poster/medium/tt10530900/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "9.0",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Family"
-   ],
-   "description": "Stays good on IMDb for 23.9 hours.\nStory like Avatar: The Way of Water.",
-   "runtime": "5 seasons, 27 episodes"
-  },
-  {
    "id": "tt12004706",
    "type": "series",
    "name": "Panchayat",
@@ -266,7 +250,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 31.8 hours.\nClose to Portlandia in themes.\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 31.6 hours.\nClose to Portlandia in themes.\nStreaming on Prime Video.",
    "runtime": "5 seasons, 40 episodes"
   },
   {
@@ -284,6 +268,22 @@
    "runtime": "1 season, 16 episodes"
   },
   {
+   "id": "tt10530900",
+   "type": "series",
+   "name": "Gullak",
+   "poster": "https://images.metahub.space/poster/medium/tt10530900/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "9.0",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "description": "Stays good on IMDb for 24 hours.\nStory like Avatar: The Way of Water.",
+   "runtime": "5 seasons, 27 episodes"
+  },
+  {
    "id": "tt7450814",
    "type": "series",
    "name": "Koombiyo",
@@ -296,7 +296,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 29.9 hours.\nClose to Catch Me If You Can in themes.",
+   "description": "Stays good on IMDb for 30 hours.\nClose to Catch Me If You Can in themes.",
    "runtime": "2 seasons, 57 episodes"
   },
   {
@@ -370,8 +370,22 @@
     "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 92.2 hours.\nStory like Gattaca.",
+   "description": "Stays good on IMDb for 92.3 hours.\nClose to The Departed in themes.",
    "runtime": "6 seasons, 72 episodes"
+  },
+  {
+   "id": "tt7923710",
+   "type": "series",
+   "name": "My Mister",
+   "poster": "https://images.metahub.space/poster/medium/tt7923710/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.9",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 40.6 hours.\nClose to Utopia in themes.\nStreaming on Netflix, Tencent Video.",
+   "runtime": "1 season, 16 episodes"
   },
   {
    "id": "tt5851616",
@@ -389,18 +403,19 @@
    "runtime": "19 seasons, 437 episodes"
   },
   {
-   "id": "tt7923710",
+   "id": "tt2063241",
    "type": "series",
-   "name": "My Mister",
-   "poster": "https://images.metahub.space/poster/medium/tt7923710/img",
+   "name": "Omar",
+   "poster": "https://images.metahub.space/poster/medium/tt2063241/img",
    "posterShape": "poster",
-   "releaseInfo": "2018",
+   "releaseInfo": "2012",
    "imdbRating": "8.9",
    "genres": [
-    "Drama"
+    "Drama",
+    "War & Politics"
    ],
-   "description": "Stays good on IMDb for 40.6 hours.\nShares Lee Sun-kyun (actor) with Parasite (loved).\nStreaming on Netflix, Tencent Video.",
-   "runtime": "1 season, 16 episodes"
+   "description": "Stays good on IMDb for 46.4 hours.\nClose to Legend in themes.\nStreaming on Shahid VIP.",
+   "runtime": "1 season, 31 episodes"
   },
   {
    "id": "tt22248376",
@@ -420,21 +435,6 @@
    "runtime": "1 season, 38 episodes"
   },
   {
-   "id": "tt2063241",
-   "type": "series",
-   "name": "Omar",
-   "poster": "https://images.metahub.space/poster/medium/tt2063241/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.9",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 46.4 hours.\nClose to Legend in themes.\nStreaming on Shahid VIP.",
-   "runtime": "1 season, 31 episodes"
-  },
-  {
    "id": "tt8595766",
    "type": "series",
    "name": "Yeh Meri Family",
@@ -446,7 +446,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 22 hours.\nClose to The Leftovers in themes.",
+   "description": "Stays good on IMDb for 22.1 hours.\nClose to The Leftovers in themes.",
    "runtime": "4 seasons, 22 episodes"
   },
   {
@@ -490,7 +490,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 23.1 hours.\nShared genres: Crime, Drama, Mystery.",
+   "description": "Stays good on IMDb for 23 hours.\nShared genres: Crime, Drama, Mystery.",
    "runtime": "2 seasons, 22 episodes"
   },
   {
@@ -539,20 +539,6 @@
    "runtime": "2 seasons, 48 episodes"
   },
   {
-   "id": "tt0112130",
-   "type": "series",
-   "name": "Pride and Prejudice",
-   "poster": "https://images.metahub.space/poster/medium/tt0112130/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "8.8",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 8.2 hours.\nYour people: Colin Firth.\nStreaming on Hulu, Peacock, Britbox, BritBox, Peacock Premium+, Passionflix, Wonder Project.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt0074006",
    "type": "series",
    "name": "I, Claudius",
@@ -568,6 +554,20 @@
    "runtime": "Miniseries, 12 episodes"
   },
   {
+   "id": "tt0112130",
+   "type": "series",
+   "name": "Pride and Prejudice",
+   "poster": "https://images.metahub.space/poster/medium/tt0112130/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "8.8",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 8.2 hours.\nYour people: Colin Firth.\nStreaming on Hulu, Peacock, Britbox, BritBox, Peacock Premium+, Passionflix, Wonder Project.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt1795096",
    "type": "series",
    "name": "Behzat Ç.: An Ankara Policeman",
@@ -581,24 +581,8 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 136.5 hours.\nClose to Mayor of Kingstown in themes.",
+   "description": "Stays good on IMDb for 136.9 hours.\nClose to Mayor of Kingstown in themes.",
    "runtime": "4 seasons, 105 episodes"
-  },
-  {
-   "id": "tt6108262",
-   "type": "series",
-   "name": "Shadows over the Balkans",
-   "poster": "https://images.metahub.space/poster/medium/tt6108262/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.8",
-   "genres": [
-    "Crime",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 50.2 hours.\nStory like The Expanse.\nStreaming on fuboTV.",
-   "runtime": "3 seasons, 29 episodes"
   },
   {
    "id": "tt0481256",
@@ -616,6 +600,22 @@
    ],
    "description": "Stays good on IMDb for 38 hours.\nClose to F1 in themes.\nStreaming on Netflix, JustWatch TV+, Crunchyroll, RetroCrush, Cineverse.",
    "runtime": "3 seasons, 126 episodes"
+  },
+  {
+   "id": "tt6108262",
+   "type": "series",
+   "name": "Shadows over the Balkans",
+   "poster": "https://images.metahub.space/poster/medium/tt6108262/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 50.1 hours.\nStory like The Expanse.\nStreaming on fuboTV.",
+   "runtime": "3 seasons, 29 episodes"
   },
   {
    "id": "tt27446493",
@@ -689,23 +689,8 @@
     "Crime",
     "Drama"
    ],
-   "description": "Narrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStays good on IMDb for 82.6 hours.\nStreaming on Prime Video, Hulu.",
+   "description": "Narrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStays good on IMDb for 82.5 hours.\nStreaming on Prime Video, Hulu.",
    "runtime": "7 seasons, 88 episodes"
-  },
-  {
-   "id": "tt0118421",
-   "type": "series",
-   "name": "Oz",
-   "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.7",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Your people: Steve Buscemi, Harold Perrineau, J.K. Simmons (+1 more).\nStays good on IMDb for 74.1 hours.\nStreaming on HBO Max.",
-   "runtime": "6 seasons, 56 episodes"
   },
   {
    "id": "tt0384766",
@@ -721,6 +706,21 @@
    ],
    "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
    "runtime": "2 seasons, 22 episodes"
+  },
+  {
+   "id": "tt0118421",
+   "type": "series",
+   "name": "Oz",
+   "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Your people: Steve Buscemi, Harold Perrineau, J.K. Simmons (+1 more).\nStays good on IMDb for 73.9 hours.\nStreaming on HBO Max.",
+   "runtime": "6 seasons, 56 episodes"
   },
   {
    "id": "tt0106028",
@@ -779,7 +779,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Stays good on IMDb for 65.4 hours.\nYour people: Kyle Chandler, Jesse Plemons.\nStreaming on Prime Video, Paramount+.",
+   "description": "Stays good on IMDb for 65.2 hours.\nYour people: Kyle Chandler, Jesse Plemons.\nStreaming on Prime Video, Paramount+.",
    "runtime": "5 seasons, 76 episodes"
   },
   {
@@ -825,7 +825,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStays good on IMDb for 49.4 hours.\nStreaming on Prime Video, fuboTV, Peacock, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, Peacock Premium+, Howdy.",
+   "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStays good on IMDb for 49.5 hours.\nStreaming on Prime Video, fuboTV, Peacock, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, Peacock Premium+, Howdy.",
    "runtime": "7 seasons, 42 episodes"
   },
   {
@@ -933,7 +933,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 125.9 hours.\nClose to The Hangover in themes.\nStreaming on ViX.",
+   "description": "Stays good on IMDb for 116.4 hours.\nClose to The Hangover in themes.\nStreaming on ViX.",
    "runtime": "7 seasons, 314 episodes"
   },
   {
@@ -965,7 +965,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 51.1 hours.\nClose to 21 Jump Street in themes.\nStreaming on Netflix, Hulu, Crunchyroll, Tencent Video.",
+   "description": "Stays good on IMDb for 51.2 hours.\nClose to 21 Jump Street in themes.\nStreaming on Netflix, Hulu, Crunchyroll, Tencent Video.",
    "runtime": "4 seasons, 85 episodes"
   },
   {
@@ -979,7 +979,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Stays good on IMDb for 47.4 hours.\nStory like Warrior.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 47.4 hours.\nClose to Black Sails in themes.\nStreaming on Netflix.",
    "runtime": "1 season, 24 episodes"
   },
   {
@@ -1010,23 +1010,8 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 116.6 hours.\nShared genres: Drama, Family.\nStreaming on Hulu.",
+   "description": "Stays good on IMDb for 115.7 hours.\nShared genres: Drama, Family.\nStreaming on Hulu.",
    "runtime": "28 seasons, 267 episodes"
-  },
-  {
-   "id": "tt11769304",
-   "type": "series",
-   "name": "Hospital Playlist",
-   "poster": "https://images.metahub.space/poster/medium/tt11769304/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.7",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 47.2 hours.\nClose to House in themes.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 24 episodes"
   },
   {
    "id": "tt20859920",
@@ -1042,8 +1027,39 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 62.3 hours.\nClose to John Wick: Chapter 2 in themes.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 62.4 hours.\nClose to John Wick: Chapter 2 in themes.\nStreaming on Netflix.",
    "runtime": "2 seasons, 30 episodes"
+  },
+  {
+   "id": "tt11769304",
+   "type": "series",
+   "name": "Hospital Playlist",
+   "poster": "https://images.metahub.space/poster/medium/tt11769304/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.7",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 46.9 hours.\nClose to House in themes.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 24 episodes"
+  },
+  {
+   "id": "tt36988358",
+   "type": "series",
+   "name": "Takopi's Original Sin",
+   "poster": "https://images.metahub.space/poster/medium/tt36988358/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 10.9 hours.\nClose to Dream Scenario in themes.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 6 episodes"
   },
   {
    "id": "tt14650074",
@@ -1061,20 +1077,20 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
-   "id": "tt36988358",
+   "id": "tt0086661",
    "type": "series",
-   "name": "Takopi's Original Sin",
-   "poster": "https://images.metahub.space/poster/medium/tt36988358/img",
+   "name": "Sherlock Holmes",
+   "poster": "https://images.metahub.space/poster/medium/tt0086661/img",
    "posterShape": "poster",
-   "releaseInfo": "2025",
+   "releaseInfo": "1984",
    "imdbRating": "8.7",
    "genres": [
-    "Animation",
+    "Crime",
     "Drama",
-    "Sci-Fi & Fantasy"
+    "Mystery"
    ],
-   "description": "Stays good on IMDb for 10.9 hours.\nShares Reina Ueda (actor) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 6 episodes"
+   "description": "Stays good on IMDb for 11.9 hours.\nClose to Sherlock Holmes: A Game of Shadows in themes.\nStreaming on Prime Video, Britbox, BritBox, Best tv ever, Shout! Factory.",
+   "runtime": "7 seasons, 41 episodes"
   },
   {
    "id": "tt4269716",
@@ -1090,22 +1106,6 @@
    ],
    "description": "Stays good on IMDb for 25.2 hours.\nStory like Sinners.\nStreaming on HBO Max.",
    "runtime": "3 seasons, 21 episodes"
-  },
-  {
-   "id": "tt0086661",
-   "type": "series",
-   "name": "Sherlock Holmes",
-   "poster": "https://images.metahub.space/poster/medium/tt0086661/img",
-   "posterShape": "poster",
-   "releaseInfo": "1984",
-   "imdbRating": "8.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 11.9 hours.\nStory like Sherlock Holmes.\nStreaming on Prime Video, Britbox, BritBox, Best tv ever, Shout! Factory.",
-   "runtime": "7 seasons, 41 episodes"
   },
   {
    "id": "tt10850932",
@@ -1245,6 +1245,20 @@
    "runtime": "8 seasons, 96 episodes"
   },
   {
+   "id": "tt4786824",
+   "type": "series",
+   "name": "The Crown",
+   "poster": "https://images.metahub.space/poster/medium/tt4786824/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 56.7 hours.\nYour people: Ben Miles, John Lithgow, Gillian Anderson (+2 more).\nStreaming on Netflix.",
+   "runtime": "6 seasons, 60 episodes"
+  },
+  {
    "id": "tt4236770",
    "type": "series",
    "name": "Yellowstone",
@@ -1258,20 +1272,6 @@
    ],
    "description": "Stays good on IMDb for 42.8 hours.\nClose to Mayor of Kingstown in cast and crew.\nStreaming on fuboTV, Peacock, Philo, YouTube TV, Peacock Premium+.",
    "runtime": "5 seasons, 53 episodes"
-  },
-  {
-   "id": "tt4786824",
-   "type": "series",
-   "name": "The Crown",
-   "poster": "https://images.metahub.space/poster/medium/tt4786824/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 56.8 hours.\nYour people: Ben Miles, John Lithgow, Gillian Anderson (+2 more).\nStreaming on Netflix.",
-   "runtime": "6 seasons, 60 episodes"
   },
   {
    "id": "tt5788792",
@@ -1304,21 +1304,6 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
-   "id": "tt5421602",
-   "type": "series",
-   "name": "Anne with an E",
-   "poster": "https://images.metahub.space/poster/medium/tt5421602/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "description": "Stays good on IMDb for 36 hours.\nClose to The Man Who Fell to Earth in cast and crew.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 27 episodes"
-  },
-  {
    "id": "tt2049116",
    "type": "series",
    "name": "Gomorrah",
@@ -1332,6 +1317,21 @@
    ],
    "description": "Narrative match: empires-decline, moral-injury, power-demands-cruelty (+2 more).\nStays good on IMDb for 51.7 hours.\nStreaming on HBO Max.",
    "runtime": "5 seasons, 58 episodes"
+  },
+  {
+   "id": "tt5421602",
+   "type": "series",
+   "name": "Anne with an E",
+   "poster": "https://images.metahub.space/poster/medium/tt5421602/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Stays good on IMDb for 36 hours.\nClose to The Man Who Fell to Earth in cast and crew.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 27 episodes"
   },
   {
    "id": "tt2701582",
@@ -1376,7 +1376,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 38.1 hours.\nStory like Sherlock Holmes.\nStreaming on Hulu, Britbox, PBS, Acorn TV, BritBox, PBS Masterpiece, AcornTV, Spectrum On Demand, Thirteen, WETA+.",
+   "description": "Stays good on IMDb for 38.1 hours.\nClose to Knives Out in themes.\nStreaming on Hulu, Britbox, PBS, Acorn TV, BritBox, PBS Masterpiece, AcornTV, Spectrum On Demand, Thirteen, WETA+.",
    "runtime": "13 seasons, 70 episodes"
   },
   {
@@ -1392,20 +1392,6 @@
    ],
    "description": "Stays good on IMDb for 161.1 hours.\nClose to 1917 in cast and crew.\nStreaming on Netflix.",
    "runtime": "15 seasons, 117 episodes"
-  },
-  {
-   "id": "tt7562112",
-   "type": "series",
-   "name": "POSE",
-   "poster": "https://images.metahub.space/poster/medium/tt7562112/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 32.2 hours.\nStory like Babylon.\nStreaming on Hulu.",
-   "runtime": "3 seasons, 26 episodes"
   },
   {
    "id": "tt0310455",
@@ -1425,6 +1411,20 @@
    "runtime": "9 seasons, 28 episodes"
   },
   {
+   "id": "tt7562112",
+   "type": "series",
+   "name": "POSE",
+   "poster": "https://images.metahub.space/poster/medium/tt7562112/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 32.2 hours.\nStory like Babylon.\nStreaming on Hulu.",
+   "runtime": "3 seasons, 26 episodes"
+  },
+  {
    "id": "tt2433738",
    "type": "series",
    "name": "Wentworth",
@@ -1436,7 +1436,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 126.8 hours.\nClose to Mayor of Kingstown in themes.\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 126.7 hours.\nClose to Mayor of Kingstown in themes.\nStreaming on Prime Video.",
    "runtime": "9 seasons, 100 episodes"
   },
   {
@@ -1465,7 +1465,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 50.9 hours.\nClose to Darkest Hour in cast and crew.\nStreaming on PBS Masterpiece, Thirteen, WETA+.",
+   "description": "Stays good on IMDb for 51 hours.\nClose to Darkest Hour in cast and crew.\nStreaming on PBS Masterpiece, Thirteen, WETA+.",
    "runtime": "7 seasons, 49 episodes"
   },
   {
@@ -1516,20 +1516,19 @@
    "runtime": "Miniseries, 5 episodes"
   },
   {
-   "id": "tt3671754",
+   "id": "tt9544034",
    "type": "series",
-   "name": "Kardeş Payı",
-   "poster": "https://images.metahub.space/poster/medium/tt3671754/img",
+   "name": "The Family Man",
+   "poster": "https://images.metahub.space/poster/medium/tt9544034/img",
    "posterShape": "poster",
-   "releaseInfo": "2014",
+   "releaseInfo": "2019",
    "imdbRating": "8.6",
    "genres": [
-    "Comedy",
-    "Drama",
-    "Family"
+    "Action & Adventure",
+    "Drama"
    ],
-   "description": "Stays good on IMDb for 33.8 hours.\nStory like The Eric Andre Show.",
-   "runtime": "2 seasons, 35 episodes"
+   "description": "Stays good on IMDb for 25 hours.\nStory like Kingsman: The Secret Service.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 26 episodes"
   }
  ]
 }

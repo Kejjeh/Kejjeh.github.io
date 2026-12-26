@@ -109,20 +109,20 @@
    "runtime": "136 min"
   },
   {
-   "id": "tt5052474",
+   "id": "tt0452623",
    "type": "movie",
-   "name": "Sicario: Day of the Soldado",
-   "poster": "https://images.metahub.space/poster/medium/tt5052474/img",
+   "name": "Gone Baby Gone",
+   "poster": "https://images.metahub.space/poster/medium/tt0452623/img",
    "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.1",
+   "releaseInfo": "2007",
+   "imdbRating": "7.6",
    "genres": [
-    "Action",
     "Crime",
-    "Thriller"
+    "Drama",
+    "Mystery"
    ],
-   "description": "Your people: Benicio del Toro, Catherine Keener, Matthew Modine (+1 more).\nClose to Sicario in cast and crew.\nStreaming on Starz, Sony Pictures Core.",
-   "runtime": "122 min"
+   "description": "Fans of The Town love it too.\nYour people: Morgan Freeman, Ed Harris, Ben Affleck (+1 more).\nStreaming on fuboTV, Paramount+.",
+   "runtime": "113 min"
   },
   {
    "id": "tt0257044",
@@ -141,22 +141,6 @@
    "runtime": "117 min"
   },
   {
-   "id": "tt0452623",
-   "type": "movie",
-   "name": "Gone Baby Gone",
-   "poster": "https://images.metahub.space/poster/medium/tt0452623/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Fans of The Town love it too.\nYour people: Morgan Freeman, Ed Harris, Ben Affleck (+1 more).\nStreaming on fuboTV, Paramount+.",
-   "runtime": "113 min"
-  },
-  {
    "id": "tt0108399",
    "type": "movie",
    "name": "True Romance",
@@ -171,6 +155,22 @@
    ],
    "description": "Fans of Reservoir Dogs love it too.\nClose to Inglourious Basterds in cast and crew.\nStreaming on Sundance Now, Sony Pictures Core.",
    "runtime": "119 min"
+  },
+  {
+   "id": "tt5052474",
+   "type": "movie",
+   "name": "Sicario: Day of the Soldado",
+   "poster": "https://images.metahub.space/poster/medium/tt5052474/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Your people: Benicio del Toro, Catherine Keener, Matthew Modine (+1 more).\nClose to Sicario in cast and crew.\nStreaming on Starz, Sony Pictures Core.",
+   "runtime": "122 min"
   },
   {
    "id": "tt5027774",
@@ -235,21 +235,6 @@
    "runtime": "154 min"
   },
   {
-   "id": "tt0120735",
-   "type": "movie",
-   "name": "Lock, Stock and Two Smoking Barrels",
-   "poster": "https://images.metahub.space/poster/medium/tt0120735/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Fans of Snatch love it too.\nClose to Snatch in cast and crew.",
-   "runtime": "105 min"
-  },
-  {
    "id": "tt0454848",
    "type": "movie",
    "name": "Inside Man",
@@ -280,6 +265,21 @@
    ],
    "description": "Fans of Se7en love it too.\nClose to Adaptation. in cast and crew.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "119 min"
+  },
+  {
+   "id": "tt0120735",
+   "type": "movie",
+   "name": "Lock, Stock and Two Smoking Barrels",
+   "poster": "https://images.metahub.space/poster/medium/tt0120735/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Fans of Snatch love it too.\nClose to Snatch in cast and crew.",
+   "runtime": "105 min"
   },
   {
    "id": "tt0217505",
@@ -456,6 +456,21 @@
    "runtime": "114 min"
   },
   {
+   "id": "tt0117951",
+   "type": "movie",
+   "name": "Trainspotting",
+   "poster": "https://images.metahub.space/poster/medium/tt0117951/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Fans of Reservoir Dogs love it too.\nClose to 28 Days Later in cast and crew.\nStreaming on Criterion Channel.",
+   "runtime": "94 min"
+  },
+  {
    "id": "tt5362988",
    "type": "movie",
    "name": "Wind River",
@@ -472,21 +487,6 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt0117951",
-   "type": "movie",
-   "name": "Trainspotting",
-   "poster": "https://images.metahub.space/poster/medium/tt0117951/img",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Fans of Reservoir Dogs love it too.\nClose to 28 Days Later in cast and crew.\nStreaming on Criterion Channel.",
-   "runtime": "94 min"
-  },
-  {
    "id": "tt1650554",
    "type": "movie",
    "name": "Kick-Ass 2",
@@ -501,21 +501,6 @@
    ],
    "description": "Your people: Aaron Taylor-Johnson, John Leguizamo, Benedict Wong (+1 more).\nFans of Kingsman: The Secret Service love it too.\nStreaming on Netflix.",
    "runtime": "103 min"
-  },
-  {
-   "id": "tt0307901",
-   "type": "movie",
-   "name": "25th Hour",
-   "poster": "https://images.metahub.space/poster/medium/tt0307901/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Your people: Edward Norton, Philip Seymour Hoffman, Tobey Maguire (+1 more).\nFans of Adaptation. love it too.\nStreaming on Prime Video.",
-   "runtime": "135 min"
   },
   {
    "id": "tt0425210",
@@ -535,19 +520,19 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt0243133",
+   "id": "tt0307901",
    "type": "movie",
-   "name": "The Man Who Wasn't There",
-   "poster": "https://images.metahub.space/poster/medium/tt0243133/img",
+   "name": "25th Hour",
+   "poster": "https://images.metahub.space/poster/medium/tt0307901/img",
    "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.5",
+   "releaseInfo": "2002",
+   "imdbRating": "7.6",
    "genres": [
     "Crime",
     "Drama"
    ],
-   "description": "Close to Burn After Reading in cast and crew.\nFans of Adaptation. love it too.",
-   "runtime": "116 min"
+   "description": "Your people: Edward Norton, Philip Seymour Hoffman, Tobey Maguire (+1 more).\nFans of Adaptation. love it too.\nStreaming on Prime Video.",
+   "runtime": "135 min"
   },
   {
    "id": "tt1245526",
@@ -568,6 +553,21 @@
    "runtime": "111 min"
   },
   {
+   "id": "tt0243133",
+   "type": "movie",
+   "name": "The Man Who Wasn't There",
+   "poster": "https://images.metahub.space/poster/medium/tt0243133/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Burn After Reading in cast and crew.\nFans of Adaptation. love it too.",
+   "runtime": "116 min"
+  },
+  {
    "id": "tt0114558",
    "type": "movie",
    "name": "Strange Days",
@@ -583,6 +583,23 @@
    ],
    "description": "Close to Terminator 2: Judgment Day in cast and crew.\nFans of Twelve Monkeys love it too.\nStreaming on Prime Video, Disney+, Hulu, Criterion Channel.",
    "runtime": "145 min"
+  },
+  {
+   "id": "tt0963178",
+   "type": "movie",
+   "name": "The International",
+   "poster": "https://images.metahub.space/poster/medium/tt0963178/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "6.5",
+   "genres": [
+    "Action",
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Suicide Squad in cast and crew.\nYour people: Clive Owen, Ben Whishaw.\nStreaming on Sony Pictures Core.",
+   "runtime": "118 min"
   },
   {
    "id": "tt2199571",
@@ -618,21 +635,20 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0963178",
+   "id": "tt1212450",
    "type": "movie",
-   "name": "The International",
-   "poster": "https://images.metahub.space/poster/medium/tt0963178/img",
+   "name": "Lawless",
+   "poster": "https://images.metahub.space/poster/medium/tt1212450/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "6.5",
+   "releaseInfo": "2012",
+   "imdbRating": "7.2",
    "genres": [
-    "Action",
     "Crime",
-    "Mystery",
-    "Thriller"
+    "Drama",
+    "Western"
    ],
-   "description": "Close to Suicide Squad in cast and crew.\nYour people: Clive Owen, Ben Whishaw.\nStreaming on Sony Pictures Core.",
-   "runtime": "118 min"
+   "description": "Your people: Gary Oldman, Tom Hardy, Jason Clarke (+1 more).\nClose to The Great Gatsby in cast and crew.\nStreaming on Peacock, Lionsgate+, Peacock Premium+, Howdy.",
+   "runtime": "115 min"
   },
   {
    "id": "tt0117913",
@@ -651,20 +667,19 @@
    "runtime": "149 min"
   },
   {
-   "id": "tt1212450",
+   "id": "tt0071562",
    "type": "movie",
-   "name": "Lawless",
-   "poster": "https://images.metahub.space/poster/medium/tt1212450/img",
+   "name": "The Godfather Part II",
+   "poster": "https://images.metahub.space/poster/medium/tt0071562/img",
    "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.2",
+   "releaseInfo": "1974",
+   "imdbRating": "9.0",
    "genres": [
     "Crime",
-    "Drama",
-    "Western"
+    "Drama"
    ],
-   "description": "Your people: Gary Oldman, Tom Hardy, Jason Clarke (+1 more).\nClose to The Great Gatsby in cast and crew.\nStreaming on Peacock, Lionsgate+, Peacock Premium+, Howdy.",
-   "runtime": "115 min"
+   "description": "Fans of GoodFellas love it too.\nYour people: Robert De Niro, Harry Dean Stanton.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "202 min"
   },
   {
    "id": "tt5537002",
@@ -683,19 +698,19 @@
    "runtime": "206 min"
   },
   {
-   "id": "tt0071562",
+   "id": "tt35866986",
    "type": "movie",
-   "name": "The Godfather Part II",
-   "poster": "https://images.metahub.space/poster/medium/tt0071562/img",
+   "name": "How to Rob a Bank",
+   "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
    "posterShape": "poster",
-   "releaseInfo": "1974",
-   "imdbRating": "9.0",
+   "releaseInfo": "2026",
    "genres": [
+    "Action",
     "Crime",
-    "Drama"
+    "Thriller"
    ],
-   "description": "Fans of GoodFellas love it too.\nYour people: Robert De Niro, Harry Dean Stanton.\nStreaming on fuboTV, Paramount+.",
-   "runtime": "202 min"
+   "description": "Close to Bullet Train in cast and crew.\nYour people: John C. Reilly, Zoë Kravitz.",
+   "runtime": "126 min"
   },
   {
    "id": "tt0119008",
@@ -794,22 +809,6 @@
    "runtime": "144 min"
   },
   {
-   "id": "tt15799564",
-   "type": "movie",
-   "name": "Wild Horse Nine",
-   "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Your people: Steve Buscemi, Sam Rockwell, John Malkovich.\nClose to The Banshees of Inisherin in cast and crew.",
-   "runtime": "117 min"
-  },
-  {
    "id": "tt0117665",
    "type": "movie",
    "name": "Sleepers",
@@ -841,20 +840,20 @@
    "runtime": "124 min"
   },
   {
-   "id": "tt4540710",
+   "id": "tt15799564",
    "type": "movie",
-   "name": "Miss Sloane",
-   "poster": "https://images.metahub.space/poster/medium/tt4540710/img",
+   "name": "Wild Horse Nine",
+   "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.5",
+   "releaseInfo": "2026",
+   "imdbRating": "8.1",
    "genres": [
+    "Comedy",
     "Crime",
-    "Drama",
     "Thriller"
    ],
-   "description": "Your people: Mark Strong, Michael Stuhlbarg, Jessica Chastain (+1 more).\nClose to Donnie Darko in cast and crew.\nStreaming on HBO Max, Cinemax.",
-   "runtime": "133 min"
+   "description": "Your people: Steve Buscemi, Sam Rockwell, John Malkovich.\nClose to The Banshees of Inisherin in cast and crew.",
+   "runtime": "117 min"
   },
   {
    "id": "tt1823672",
@@ -873,6 +872,22 @@
    "runtime": "120 min"
   },
   {
+   "id": "tt0315733",
+   "type": "movie",
+   "name": "21 Grams",
+   "poster": "https://images.metahub.space/poster/medium/tt0315733/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Your people: Benicio del Toro, Sean Penn, Eddie Marsan.\nFans of Magnolia love it too.",
+   "runtime": "124 min"
+  },
+  {
    "id": "tt6019206",
    "type": "movie",
    "name": "Kill Bill: The Whole Bloody Affair",
@@ -888,20 +903,20 @@
    "runtime": "254 min"
   },
   {
-   "id": "tt0315733",
+   "id": "tt4540710",
    "type": "movie",
-   "name": "21 Grams",
-   "poster": "https://images.metahub.space/poster/medium/tt0315733/img",
+   "name": "Miss Sloane",
+   "poster": "https://images.metahub.space/poster/medium/tt4540710/img",
    "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.6",
+   "releaseInfo": "2016",
+   "imdbRating": "7.5",
    "genres": [
     "Crime",
     "Drama",
     "Thriller"
    ],
-   "description": "Your people: Benicio del Toro, Sean Penn, Eddie Marsan.\nFans of Magnolia love it too.",
-   "runtime": "124 min"
+   "description": "Your people: Mark Strong, Michael Stuhlbarg, Jessica Chastain (+1 more).\nClose to Donnie Darko in cast and crew.\nStreaming on HBO Max, Cinemax.",
+   "runtime": "133 min"
   },
   {
    "id": "tt14257582",
@@ -919,19 +934,36 @@
    "runtime": "108 min"
   },
   {
-   "id": "tt35866986",
+   "id": "tt18270542",
    "type": "movie",
-   "name": "How to Rob a Bank",
-   "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
+   "name": "Ray Gunn",
+   "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
    "posterShape": "poster",
    "releaseInfo": "2026",
    "genres": [
-    "Action",
+    "Animation",
     "Crime",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Your people: Scarlett Johansson, Sam Rockwell, Bobby Cannavale.\nClose to The Iron Giant in cast and crew.\nStreaming on Netflix.",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt0090756",
+   "type": "movie",
+   "name": "Blue Velvet",
+   "poster": "https://images.metahub.space/poster/medium/tt0090756/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Mystery",
     "Thriller"
    ],
-   "description": "Close to Bullet Train in cast and crew.\nYour people: John C. Reilly, Zoë Kravitz.",
-   "runtime": "126 min"
+   "description": "Narrative match: dread-without-horror, gaslit-reality, return-of-the-repressed (+1 more).\nFans of A Clockwork Orange love it too.",
+   "runtime": "120 min"
   },
   {
    "id": "tt0094226",
@@ -964,22 +996,6 @@
    ],
    "description": "Fans of Full Metal Jacket love it too.\nClose to Se7en in cast and crew.",
    "runtime": "113 min"
-  },
-  {
-   "id": "tt0090756",
-   "type": "movie",
-   "name": "Blue Velvet",
-   "poster": "https://images.metahub.space/poster/medium/tt0090756/img",
-   "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Narrative match: dread-without-horror, gaslit-reality, return-of-the-repressed (+1 more).\nFans of A Clockwork Orange love it too.",
-   "runtime": "120 min"
   },
   {
    "id": "tt1821694",
@@ -1016,20 +1032,20 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt18270542",
+   "id": "tt0122690",
    "type": "movie",
-   "name": "Ray Gunn",
-   "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
+   "name": "Ronin",
+   "poster": "https://images.metahub.space/poster/medium/tt0122690/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "1998",
+   "imdbRating": "7.2",
    "genres": [
-    "Animation",
+    "Action",
     "Crime",
-    "Mystery",
-    "Science Fiction"
+    "Thriller"
    ],
-   "description": "Your people: Scarlett Johansson, Sam Rockwell, Bobby Cannavale.\nClose to The Iron Giant in cast and crew.\nStreaming on Netflix.",
-   "runtime": "120 min"
+   "description": "Fans of Heat love it too.\nYour people: Robert De Niro, Stellan Skarsgård.\nStreaming on fuboTV, MGM+, Philo, Criterion Channel.",
+   "runtime": "122 min"
   },
   {
    "id": "tt1568338",
@@ -1064,20 +1080,20 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt12263384",
+   "id": "tt2582782",
    "type": "movie",
-   "name": "Extraction 2",
-   "poster": "https://images.metahub.space/poster/medium/tt12263384/img",
+   "name": "Hell or High Water",
+   "poster": "https://images.metahub.space/poster/medium/tt2582782/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.0",
+   "releaseInfo": "2016",
+   "imdbRating": "7.6",
    "genres": [
-    "Action",
     "Crime",
-    "Thriller"
+    "Drama",
+    "Western"
    ],
-   "description": "Close to Avengers: Infinity War in cast and crew.\nYour people: Idris Elba.\nStreaming on Netflix.",
-   "runtime": "122 min"
+   "description": "Fans of Sicario love it too.\nClose to Mayor of Kingstown in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "102 min"
   },
   {
    "id": "tt0289992",
@@ -1096,35 +1112,19 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt2582782",
+   "id": "tt12263384",
    "type": "movie",
-   "name": "Hell or High Water",
-   "poster": "https://images.metahub.space/poster/medium/tt2582782/img",
+   "name": "Extraction 2",
+   "poster": "https://images.metahub.space/poster/medium/tt12263384/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Western"
-   ],
-   "description": "Fans of Sicario love it too.\nClose to Mayor of Kingstown in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "102 min"
-  },
-  {
-   "id": "tt0122690",
-   "type": "movie",
-   "name": "Ronin",
-   "poster": "https://images.metahub.space/poster/medium/tt0122690/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "7.2",
+   "releaseInfo": "2023",
+   "imdbRating": "7.0",
    "genres": [
     "Action",
     "Crime",
     "Thriller"
    ],
-   "description": "Fans of Heat love it too.\nYour people: Robert De Niro, Stellan Skarsgård.\nStreaming on fuboTV, MGM+, Philo, Criterion Channel.",
+   "description": "Close to Avengers: Infinity War in cast and crew.\nYour people: Idris Elba.\nStreaming on Netflix.",
    "runtime": "122 min"
   },
   {
@@ -1160,21 +1160,6 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt0103074",
-   "type": "movie",
-   "name": "Thelma & Louise",
-   "poster": "https://images.metahub.space/poster/medium/tt0103074/img",
-   "posterShape": "poster",
-   "releaseInfo": "1991",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Gladiator in cast and crew.\nYour people: Brad Pitt.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "130 min"
-  },
-  {
    "id": "tt0086250",
    "type": "movie",
    "name": "Scarface",
@@ -1206,6 +1191,36 @@
    "runtime": "175 min"
   },
   {
+   "id": "tt0103074",
+   "type": "movie",
+   "name": "Thelma & Louise",
+   "poster": "https://images.metahub.space/poster/medium/tt0103074/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Gladiator in cast and crew.\nYour people: Brad Pitt.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "130 min"
+  },
+  {
+   "id": "tt34379051",
+   "type": "movie",
+   "name": "By Any Means",
+   "poster": "https://images.metahub.space/poster/medium/tt34379051/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Crime",
+    "History",
+    "Thriller"
+   ],
+   "description": "Your people: Giancarlo Esposito, David Strathairn, Yahya Abdul-Mateen II.\nClose to Prisoners in cast and crew.\nStreaming on Paramount+.",
+   "runtime": "107 min"
+  },
+  {
    "id": "tt0104348",
    "type": "movie",
    "name": "Glengarry Glen Ross",
@@ -1220,6 +1235,38 @@
    ],
    "description": "Your people: Ed Harris, Kevin Spacey.\nClose to Dune in cast and crew.\nStreaming on Prime Video, Shout! Factory.",
    "runtime": "100 min"
+  },
+  {
+   "id": "tt1833116",
+   "type": "movie",
+   "name": "The Informer",
+   "poster": "https://images.metahub.space/poster/medium/tt1833116/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "6.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Your people: Clive Owen, Rosamund Pike, Joel Kinnaman.\nClose to John Wick: Chapter 2 in cast and crew.\nStreaming on Prime Video, Starz.",
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt0096895",
+   "type": "movie",
+   "name": "Batman",
+   "poster": "https://images.metahub.space/poster/medium/tt0096895/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Crime",
+    "Fantasy"
+   ],
+   "description": "Fans of Terminator 2: Judgment Day love it too.\nClose to The Dark Knight Rises in cast and crew.\nStreaming on HBO Max, Cinemax.",
+   "runtime": "126 min"
   },
   {
    "id": "tt4916630",
@@ -1253,38 +1300,6 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt0096895",
-   "type": "movie",
-   "name": "Batman",
-   "poster": "https://images.metahub.space/poster/medium/tt0096895/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Crime",
-    "Fantasy"
-   ],
-   "description": "Fans of Terminator 2: Judgment Day love it too.\nClose to The Dark Knight Rises in cast and crew.\nStreaming on HBO Max, Cinemax.",
-   "runtime": "126 min"
-  },
-  {
-   "id": "tt1833116",
-   "type": "movie",
-   "name": "The Informer",
-   "poster": "https://images.metahub.space/poster/medium/tt1833116/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "6.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Your people: Clive Owen, Rosamund Pike, Joel Kinnaman.\nClose to John Wick: Chapter 2 in cast and crew.\nStreaming on Prime Video, Starz.",
-   "runtime": "109 min"
-  },
-  {
    "id": "tt0387564",
    "type": "movie",
    "name": "Saw",
@@ -1316,21 +1331,19 @@
    "runtime": "134 min"
   },
   {
-   "id": "tt0365907",
+   "id": "tt36482679",
    "type": "movie",
-   "name": "A Walk Among the Tombstones",
-   "poster": "https://images.metahub.space/poster/medium/tt0365907/img",
+   "name": "The Only Living Pickpocket in New York",
+   "poster": "https://images.metahub.space/poster/medium/tt36482679/img",
    "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "6.5",
+   "releaseInfo": "2026",
    "genres": [
     "Crime",
     "Drama",
-    "Mystery",
     "Thriller"
    ],
-   "description": "Close to Minority Report in cast and crew.\nYour people: Dan Stevens.",
-   "runtime": "114 min"
+   "description": "Your people: Steve Buscemi, John Turturro, Giancarlo Esposito.\nClose to Knives Out in cast and crew.",
+   "runtime": "88 min"
   },
   {
    "id": "tt0096438",
@@ -1350,6 +1363,23 @@
    "runtime": "104 min"
   },
   {
+   "id": "tt0365907",
+   "type": "movie",
+   "name": "A Walk Among the Tombstones",
+   "poster": "https://images.metahub.space/poster/medium/tt0365907/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "6.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Minority Report in cast and crew.\nYour people: Dan Stevens.",
+   "runtime": "114 min"
+  },
+  {
    "id": "tt0824747",
    "type": "movie",
    "name": "Changeling",
@@ -1364,53 +1394,6 @@
    ],
    "description": "Your people: John Malkovich, Michael Kelly.\nClose to American Gangster in cast and crew.",
    "runtime": "142 min"
-  },
-  {
-   "id": "tt36482679",
-   "type": "movie",
-   "name": "The Only Living Pickpocket in New York",
-   "poster": "https://images.metahub.space/poster/medium/tt36482679/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Your people: Steve Buscemi, John Turturro, Giancarlo Esposito.\nClose to Knives Out in cast and crew.",
-   "runtime": "88 min"
-  },
-  {
-   "id": "tt2404463",
-   "type": "movie",
-   "name": "The Heat",
-   "poster": "https://images.metahub.space/poster/medium/tt2404463/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Close to Widow's Bay in cast and crew.\nFans of We're the Millers love it too.\nStreaming on Netflix.",
-   "runtime": "117 min"
-  },
-  {
-   "id": "tt0117381",
-   "type": "movie",
-   "name": "Primal Fear",
-   "poster": "https://images.metahub.space/poster/medium/tt0117381/img",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Your people: Edward Norton, Terry O'Quinn.\nFans of Heat love it too.\nStreaming on fuboTV, MGM+, Paramount+, Philo.",
-   "runtime": "130 min"
   },
   {
    "id": "tt0144117",
@@ -1429,6 +1412,38 @@
    "runtime": "108 min"
   },
   {
+   "id": "tt0117381",
+   "type": "movie",
+   "name": "Primal Fear",
+   "poster": "https://images.metahub.space/poster/medium/tt0117381/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Your people: Edward Norton, Terry O'Quinn.\nFans of Heat love it too.\nStreaming on fuboTV, MGM+, Paramount+, Philo.",
+   "runtime": "130 min"
+  },
+  {
+   "id": "tt2404463",
+   "type": "movie",
+   "name": "The Heat",
+   "poster": "https://images.metahub.space/poster/medium/tt2404463/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Close to Widow's Bay in cast and crew.\nFans of We're the Millers love it too.\nStreaming on Netflix.",
+   "runtime": "117 min"
+  },
+  {
    "id": "tt0106489",
    "type": "movie",
    "name": "A Bronx Tale",
@@ -1442,36 +1457,6 @@
    ],
    "description": "Close to Casino in cast and crew.\nFans of Casino love it too.\nStreaming on Philo, AMC+, Kanopy, YouTube TV.",
    "runtime": "121 min"
-  },
-  {
-   "id": "tt34379051",
-   "type": "movie",
-   "name": "By Any Means",
-   "poster": "https://images.metahub.space/poster/medium/tt34379051/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Crime",
-    "History",
-    "Thriller"
-   ],
-   "description": "Your people: Giancarlo Esposito, David Strathairn, Yahya Abdul-Mateen II.\nClose to Prisoners in cast and crew.\nStreaming on Paramount+.",
-   "runtime": "107 min"
-  },
-  {
-   "id": "tt0342258",
-   "type": "movie",
-   "name": "Unleashed",
-   "poster": "https://images.metahub.space/poster/medium/tt0342258/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.0",
-   "genres": [
-    "Action",
-    "Crime"
-   ],
-   "description": "Your people: Morgan Freeman, Kerry Condon.\nClose to Léon: The Professional in cast and crew.",
-   "runtime": "103 min"
   },
   {
    "id": "tt0396171",
@@ -1488,6 +1473,21 @@
    ],
    "description": "Your people: John Hurt, Ben Whishaw.\nFans of The Prestige love it too.",
    "runtime": "147 min"
+  },
+  {
+   "id": "tt0342258",
+   "type": "movie",
+   "name": "Unleashed",
+   "poster": "https://images.metahub.space/poster/medium/tt0342258/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Crime"
+   ],
+   "description": "Your people: Morgan Freeman, Kerry Condon.\nClose to Léon: The Professional in cast and crew.",
+   "runtime": "103 min"
   },
   {
    "id": "tt11561116",
@@ -1568,20 +1568,19 @@
    "runtime": "115 min"
   },
   {
-   "id": "tt0276919",
+   "id": "tt0101507",
    "type": "movie",
-   "name": "Dogville",
-   "poster": "https://images.metahub.space/poster/medium/tt0276919/img",
+   "name": "Boyz n the Hood",
+   "poster": "https://images.metahub.space/poster/medium/tt0101507/img",
    "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.0",
+   "releaseInfo": "1991",
+   "imdbRating": "7.7",
    "genres": [
     "Crime",
-    "Drama",
-    "Thriller"
+    "Drama"
    ],
-   "description": "Your people: Stellan Skarsgård, John Hurt.\nClose to Magnolia in cast and crew.\nStreaming on MUBI.",
-   "runtime": "178 min"
+   "description": "Fans of GoodFellas love it too.\nClose to American Gangster in cast and crew.\nStreaming on Starz.",
+   "runtime": "112 min"
   }
  ]
 }

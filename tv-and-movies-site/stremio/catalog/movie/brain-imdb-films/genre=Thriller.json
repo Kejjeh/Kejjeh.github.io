@@ -44,7 +44,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Story like The Departed.\nClose to Counterpart in themes.",
+   "description": "Story like The Departed.\nClose to Counterpart in themes.\nStreaming on Netflix.",
    "runtime": "178 min"
   },
   {
@@ -92,7 +92,7 @@
     "Drama",
     "Thriller"
    ],
-   "description": "Story like Prison Break.\nClose to Prison Break in themes.\nStreaming on Criterion Channel.",
+   "description": "Close to Prison Break in themes.\nStory like Prison Break.\nStreaming on Criterion Channel.",
    "runtime": "132 min"
   },
   {
@@ -142,6 +142,23 @@
    "runtime": "113 min"
   },
   {
+   "id": "tt12361178",
+   "type": "movie",
+   "name": "Drishyam 2",
+   "poster": "https://images.metahub.space/poster/medium/tt12361178/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Money Heist in themes.\nStory like Avatar: The Way of Water.\nStreaming on Prime Video.",
+   "runtime": "153 min"
+  },
+  {
    "id": "tt0057565",
    "type": "movie",
    "name": "High and Low",
@@ -159,39 +176,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt12361178",
-   "type": "movie",
-   "name": "Drishyam 2",
-   "poster": "https://images.metahub.space/poster/medium/tt12361178/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like Avatar: The Way of Water.\nClose to Money Heist in themes.\nStreaming on Prime Video.",
-   "runtime": "153 min"
-  },
-  {
-   "id": "tt9900782",
-   "type": "movie",
-   "name": "Kaithi",
-   "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Story like Prisoners.\nClose to Superbad in themes.\nStreaming on Prime Video, Hulu.",
-   "runtime": "147 min"
-  },
-  {
    "id": "tt3417422",
    "type": "movie",
    "name": "Drishyam",
@@ -204,23 +188,8 @@
     "Drama",
     "Thriller"
    ],
-   "description": "Story like Magnolia.\nClose to Jury Duty in themes.",
+   "description": "Close to Jury Duty in themes.\nStory like Magnolia.",
    "runtime": "164 min"
-  },
-  {
-   "id": "tt4987556",
-   "type": "movie",
-   "name": "Thani Oruvan",
-   "poster": "https://images.metahub.space/poster/medium/tt4987556/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "description": "Story like Minority Report.\nShared genres: Action, Thriller.\nStreaming on Sun Nxt.",
-   "runtime": "159 min"
   },
   {
    "id": "tt4991384",
@@ -239,21 +208,35 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt0376127",
+   "id": "tt9900782",
    "type": "movie",
-   "name": "Anniyan",
-   "poster": "https://images.metahub.space/poster/medium/tt0376127/img",
+   "name": "Kaithi",
+   "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
    "posterShape": "poster",
-   "releaseInfo": "2005",
+   "releaseInfo": "2019",
    "imdbRating": "8.4",
    "genres": [
     "Action",
     "Crime",
-    "Drama",
     "Thriller"
    ],
-   "description": "Close to Moon Knight in themes.\nShared genres: Action, Crime, Drama, Thriller.\nStreaming on Sun Nxt.",
-   "runtime": "181 min"
+   "description": "Story like Prisoners.\nClose to Superbad in themes.\nStreaming on Prime Video, Hulu.",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt4987556",
+   "type": "movie",
+   "name": "Thani Oruvan",
+   "poster": "https://images.metahub.space/poster/medium/tt4987556/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Story like Minority Report.\nShared genres: Action, Thriller.\nStreaming on Sun Nxt.",
+   "runtime": "159 min"
   },
   {
    "id": "tt0058625",
@@ -287,6 +270,23 @@
    "runtime": "166 min"
   },
   {
+   "id": "tt0376127",
+   "type": "movie",
+   "name": "Anniyan",
+   "poster": "https://images.metahub.space/poster/medium/tt0376127/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Moon Knight in themes.\nShared genres: Action, Crime, Drama, Thriller.\nStreaming on Sun Nxt.",
+   "runtime": "181 min"
+  },
+  {
    "id": "tt0364569",
    "type": "movie",
    "name": "Oldboy",
@@ -298,7 +298,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nStory like Prison Break.",
+   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to The Nice Guys in themes.",
    "runtime": "120 min"
   },
   {
@@ -314,24 +314,24 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like MINDHUNTER.\nClose to True Detective in themes.\nStreaming on Prime Video, Sun Nxt.",
+   "description": "Close to True Detective in themes.\nStory like MINDHUNTER.\nStreaming on Prime Video, Sun Nxt.",
    "runtime": "170 min"
   },
   {
-   "id": "tt9006564",
+   "id": "tt26548265",
    "type": "movie",
-   "name": "2018 - Everyone Is a Hero",
-   "poster": "https://images.metahub.space/poster/medium/tt9006564/img",
+   "name": "Maharaja",
+   "poster": "https://images.metahub.space/poster/medium/tt26548265/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
+   "releaseInfo": "2024",
    "imdbRating": "8.3",
    "genres": [
     "Action",
-    "Adventure",
+    "Mystery",
     "Thriller"
    ],
-   "description": "Story like Cloverfield.\nShared genres: Action, Adventure, Thriller.\nStreaming on Prime Video.",
-   "runtime": "150 min"
+   "description": "Close to The Gentlemen in themes.\nStory like Bad Monkey.\nStreaming on Netflix.",
+   "runtime": "141 min"
   },
   {
    "id": "tt9179430",
@@ -350,20 +350,20 @@
    "runtime": "174 min"
   },
   {
-   "id": "tt26548265",
+   "id": "tt9006564",
    "type": "movie",
-   "name": "Maharaja",
-   "poster": "https://images.metahub.space/poster/medium/tt26548265/img",
+   "name": "2018 - Everyone Is a Hero",
+   "poster": "https://images.metahub.space/poster/medium/tt9006564/img",
    "posterShape": "poster",
-   "releaseInfo": "2024",
+   "releaseInfo": "2023",
    "imdbRating": "8.3",
    "genres": [
     "Action",
-    "Mystery",
+    "Adventure",
     "Thriller"
    ],
-   "description": "Close to The Gentlemen in themes.\nStory like Bad Monkey.\nStreaming on Netflix.",
-   "runtime": "141 min"
+   "description": "Story like Cloverfield.\nShared genres: Action, Adventure, Thriller.\nStreaming on Prime Video.",
+   "runtime": "150 min"
   },
   {
    "id": "tt2358592",
@@ -488,7 +488,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like True Detective.\nShares Juan José Campanella (writer) with Halt and Catch Fire (loved), House (loved).",
+   "description": "Fans of Prisoners love it too.\nClose to Halt and Catch Fire in cast and crew.",
    "runtime": "130 min"
   },
   {
@@ -535,7 +535,7 @@
     "Drama",
     "Thriller"
    ],
-   "description": "Story like Mad Max: Fury Road.\nClose to F1 in themes.\nStreaming on Hulu, fuboTV.",
+   "description": "Story like Mad Max: Fury Road.\nClose to F1 in themes.\nStreaming on Hulu.",
    "runtime": "135 min"
   },
   {
@@ -572,21 +572,6 @@
    "runtime": "138 min"
   },
   {
-   "id": "tt10698680",
-   "type": "movie",
-   "name": "K.G.F: Chapter 2",
-   "poster": "https://images.metahub.space/poster/medium/tt10698680/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "description": "Story like Snatch.\nClose to The Legend of Vox Machina in themes.\nStreaming on Prime Video.",
-   "runtime": "168 min"
-  },
-  {
    "id": "tt7019942",
    "type": "movie",
    "name": "Super Deluxe",
@@ -604,6 +589,22 @@
    "runtime": "176 min"
   },
   {
+   "id": "tt39139925",
+   "type": "movie",
+   "name": "Dhurandhar: The Revenge",
+   "poster": "https://images.metahub.space/poster/medium/tt39139925/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Story like Avatar: The Way of Water.\nClose to Tinker Tailor Soldier Spy in themes.\nStreaming on Netflix.",
+   "runtime": "235 min"
+  },
+  {
    "id": "tt4430212",
    "type": "movie",
    "name": "Drishyam",
@@ -619,6 +620,22 @@
    "runtime": "163 min"
   },
   {
+   "id": "tt15501640",
+   "type": "movie",
+   "name": "Drishyam 2",
+   "poster": "https://images.metahub.space/poster/medium/tt15501640/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to 12 Monkeys in themes.\nShared genres: Drama, Mystery, Thriller.\nStreaming on Prime Video.",
+   "runtime": "140 min"
+  },
+  {
    "id": "tt8108198",
    "type": "movie",
    "name": "Andhadhun",
@@ -632,23 +649,23 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Gone Girl.\nClose to Pineapple Express in themes.",
+   "description": "Close to Pineapple Express in themes.\nStory like Gone Girl.",
    "runtime": "139 min"
   },
   {
-   "id": "tt7060460",
+   "id": "tt10698680",
    "type": "movie",
-   "name": "Theeran Adhigaaram Ondru",
-   "poster": "https://images.metahub.space/poster/medium/tt7060460/img",
+   "name": "K.G.F: Chapter 2",
+   "poster": "https://images.metahub.space/poster/medium/tt10698680/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
+   "releaseInfo": "2022",
    "imdbRating": "8.2",
    "genres": [
     "Action",
     "Thriller"
    ],
-   "description": "Story like Pineapple Express.\nClose to MINDHUNTER in themes.",
-   "runtime": "157 min"
+   "description": "Close to The Legend of Vox Machina in themes.\nStory like Snatch.\nStreaming on Prime Video.",
+   "runtime": "168 min"
   },
   {
    "id": "tt0055630",
@@ -681,36 +698,19 @@
    "runtime": "120 min"
   },
   {
-   "id": "tt15501640",
+   "id": "tt7060460",
    "type": "movie",
-   "name": "Drishyam 2",
-   "poster": "https://images.metahub.space/poster/medium/tt15501640/img",
+   "name": "Theeran Adhigaaram Ondru",
+   "poster": "https://images.metahub.space/poster/medium/tt7060460/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
+   "releaseInfo": "2017",
    "imdbRating": "8.2",
    "genres": [
-    "Drama",
-    "Mystery",
+    "Action",
     "Thriller"
    ],
-   "description": "Close to 12 Monkeys in themes.\nShared genres: Drama, Mystery, Thriller.\nStreaming on Prime Video.",
-   "runtime": "140 min"
-  },
-  {
-   "id": "tt3569782",
-   "type": "movie",
-   "name": "Jigarthanda",
-   "poster": "https://images.metahub.space/poster/medium/tt3569782/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Story like Kingsman: The Secret Service.\nClose to The Gentlemen in themes.",
-   "runtime": "170 min"
+   "description": "Story like Pineapple Express.\nClose to MINDHUNTER in themes.",
+   "runtime": "157 min"
   },
   {
    "id": "tt0471571",
@@ -729,20 +729,20 @@
    "runtime": "175 min"
   },
   {
-   "id": "tt39139925",
+   "id": "tt3569782",
    "type": "movie",
-   "name": "Dhurandhar: The Revenge",
-   "poster": "https://images.metahub.space/poster/medium/tt39139925/img",
+   "name": "Jigarthanda",
+   "poster": "https://images.metahub.space/poster/medium/tt3569782/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "2014",
    "imdbRating": "8.2",
    "genres": [
-    "Action",
+    "Comedy",
     "Crime",
     "Thriller"
    ],
-   "description": "Close to Tinker Tailor Soldier Spy in themes.\nStory like The Last Kingdom.\nStreaming on Netflix.",
-   "runtime": "235 min"
+   "description": "Story like Kingsman: The Secret Service.\nClose to The Gentlemen in themes.",
+   "runtime": "170 min"
   },
   {
    "id": "tt33014583",
@@ -885,7 +885,7 @@
     "Romance",
     "Thriller"
    ],
-   "description": "Fans of Parasite love it too.\nShares Miky Lee (producer) with Snowpiercer, Parasite (loved), Bugonia (loved).\nStreaming on Prime Video.",
+   "description": "Fans of Parasite love it too.\nClose to Bugonia in cast and crew.\nStreaming on Prime Video.",
    "runtime": "145 min"
   },
   {
@@ -984,19 +984,20 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt2187153",
+   "id": "tt7822438",
    "type": "movie",
-   "name": "Thuppakki",
-   "poster": "https://images.metahub.space/poster/medium/tt2187153/img",
+   "name": "Thadam",
+   "poster": "https://images.metahub.space/poster/medium/tt7822438/img",
    "posterShape": "poster",
-   "releaseInfo": "2012",
+   "releaseInfo": "2019",
    "imdbRating": "8.1",
    "genres": [
-    "Action",
+    "Crime",
+    "Mystery",
     "Thriller"
    ],
-   "description": "Story like Charlie Wilson's War.\nClose to Tenet in themes.\nStreaming on Hulu, Sun Nxt.",
-   "runtime": "170 min"
+   "description": "Close to Knives Out in themes.\nStory like Pineapple Express.\nStreaming on Sun Nxt.",
+   "runtime": "138 min"
   },
   {
    "id": "tt1821480",
@@ -1010,7 +1011,23 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Dark.\nClose to True Detective in themes.",
+   "description": "Close to True Detective in themes.\nStory like Dark.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt0065234",
+   "type": "movie",
+   "name": "Z",
+   "poster": "https://images.metahub.space/poster/medium/tt0065234/img",
+   "posterShape": "poster",
+   "releaseInfo": "1969",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Story like The Trial of the Chicago 7.\nClose to Jason Bourne in themes.\nStreaming on HBO Max.",
    "runtime": "122 min"
   },
   {
@@ -1030,36 +1047,19 @@
    "runtime": "73 min"
   },
   {
-   "id": "tt0065234",
+   "id": "tt2187153",
    "type": "movie",
-   "name": "Z",
-   "poster": "https://images.metahub.space/poster/medium/tt0065234/img",
+   "name": "Thuppakki",
+   "poster": "https://images.metahub.space/poster/medium/tt2187153/img",
    "posterShape": "poster",
-   "releaseInfo": "1969",
+   "releaseInfo": "2012",
    "imdbRating": "8.1",
    "genres": [
-    "Crime",
-    "Drama",
+    "Action",
     "Thriller"
    ],
-   "description": "Story like The Trial of the Chicago 7.\nClose to Jason Bourne in themes.\nStreaming on HBO Max.",
-   "runtime": "122 min"
-  },
-  {
-   "id": "tt7822438",
-   "type": "movie",
-   "name": "Thadam",
-   "poster": "https://images.metahub.space/poster/medium/tt7822438/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to Knives Out in themes.\nStory like Pineapple Express.\nStreaming on Sun Nxt.",
-   "runtime": "138 min"
+   "description": "Story like Charlie Wilson's War.\nClose to Tenet in themes.\nStreaming on Hulu, Sun Nxt.",
+   "runtime": "170 min"
   },
   {
    "id": "tt4934950",
@@ -1074,7 +1074,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Prisoners.\nClose to Bad Monkey in themes.\nStreaming on Netflix.",
+   "description": "Close to Bad Monkey in themes.\nStory like Prisoners.\nStreaming on Netflix.",
    "runtime": "132 min"
   },
   {
@@ -1089,23 +1089,8 @@
     "Drama",
     "Thriller"
    ],
-   "description": "Story like Jason Bourne.\nClose to Mr. & Mrs. Smith in themes.",
+   "description": "Close to Mr. & Mrs. Smith in themes.\nStory like Jason Bourne.",
    "runtime": "103 min"
-  },
-  {
-   "id": "tt0049902",
-   "type": "movie",
-   "name": "A Man Escaped",
-   "poster": "https://images.metahub.space/poster/medium/tt0049902/img",
-   "posterShape": "poster",
-   "releaseInfo": "1956",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Close to Schindler's List in themes.\nStory like Inglourious Basterds.\nStreaming on Criterion Channel.",
-   "runtime": "101 min"
   },
   {
    "id": "tt0046912",
@@ -1124,52 +1109,19 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt0116630",
+   "id": "tt0049902",
    "type": "movie",
-   "name": "Indian",
-   "poster": "https://images.metahub.space/poster/medium/tt0116630/img",
+   "name": "A Man Escaped",
+   "poster": "https://images.metahub.space/poster/medium/tt0049902/img",
    "posterShape": "poster",
-   "releaseInfo": "1996",
+   "releaseInfo": "1956",
    "imdbRating": "8.1",
    "genres": [
-    "Action",
     "Drama",
     "Thriller"
    ],
-   "description": "Close to Pantheon in themes.\nStory like House of Lies.\nStreaming on Netflix, Eros Now Select.",
-   "runtime": "185 min"
-  },
-  {
-   "id": "tt0046268",
-   "type": "movie",
-   "name": "The Wages of Fear",
-   "poster": "https://images.metahub.space/poster/medium/tt0046268/img",
-   "posterShape": "poster",
-   "releaseInfo": "1953",
-   "imdbRating": "8.1",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Story like Cowboys & Aliens.\nClose to SpongeBob SquarePants in themes.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "148 min"
-  },
-  {
-   "id": "tt4432480",
-   "type": "movie",
-   "name": "Rangi Taranga",
-   "poster": "https://images.metahub.space/poster/medium/tt4432480/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.1",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like The Expanse.\nClose to Nocturnal Animals in themes.\nStreaming on Sun Nxt.",
-   "runtime": "149 min"
+   "description": "Close to Schindler's List in themes.\nStory like John Wick: Chapter 2.\nStreaming on Criterion Channel.",
+   "runtime": "101 min"
   },
   {
    "id": "tt0064040",
@@ -1185,6 +1137,22 @@
    ],
    "description": "Close to Schindler's List in themes.\nShared genres: Drama, Thriller.\nStreaming on Criterion Channel.",
    "runtime": "145 min"
+  },
+  {
+   "id": "tt0116630",
+   "type": "movie",
+   "name": "Indian",
+   "poster": "https://images.metahub.space/poster/medium/tt0116630/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Pantheon in themes.\nStory like House of Lies.\nStreaming on Netflix, Eros Now Select.",
+   "runtime": "185 min"
   },
   {
    "id": "tt0048021",
@@ -1203,36 +1171,20 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt15327088",
+   "id": "tt0046268",
    "type": "movie",
-   "name": "Kantara",
-   "poster": "https://images.metahub.space/poster/medium/tt15327088/img",
+   "name": "The Wages of Fear",
+   "poster": "https://images.metahub.space/poster/medium/tt0046268/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
+   "releaseInfo": "1953",
    "imdbRating": "8.1",
    "genres": [
-    "Action",
     "Adventure",
-    "Thriller"
-   ],
-   "description": "Story like Castlevania.\nClose to Primer in themes.\nStreaming on Netflix, Prime Video.",
-   "runtime": "147 min"
-  },
-  {
-   "id": "tt0116231",
-   "type": "movie",
-   "name": "The Bandit",
-   "poster": "https://images.metahub.space/poster/medium/tt0116231/img",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
     "Drama",
     "Thriller"
    ],
-   "description": "Story like Cowboys & Aliens.\nShared genres: Crime, Drama, Thriller.",
-   "runtime": "128 min"
+   "description": "Story like Cowboys & Aliens.\nClose to SpongeBob SquarePants in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "148 min"
   },
   {
    "id": "tt10324144",
@@ -1266,20 +1218,52 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt11396310",
+   "id": "tt0116231",
    "type": "movie",
-   "name": "Viduthalai: Part I",
-   "poster": "https://images.metahub.space/poster/medium/tt11396310/img",
+   "name": "The Bandit",
+   "poster": "https://images.metahub.space/poster/medium/tt0116231/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
+   "releaseInfo": "1996",
    "imdbRating": "8.1",
    "genres": [
-    "Action",
+    "Crime",
     "Drama",
     "Thriller"
    ],
-   "description": "Story like Extraction.\nShared genres: Action, Drama, Thriller.\nStreaming on Prime Video.",
-   "runtime": "146 min"
+   "description": "Story like Cowboys & Aliens.\nShared genres: Crime, Drama, Thriller.",
+   "runtime": "128 min"
+  },
+  {
+   "id": "tt4432480",
+   "type": "movie",
+   "name": "Rangi Taranga",
+   "poster": "https://images.metahub.space/poster/medium/tt4432480/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.1",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like The Expanse.\nClose to Nocturnal Animals in themes.\nStreaming on Sun Nxt.",
+   "runtime": "149 min"
+  },
+  {
+   "id": "tt15327088",
+   "type": "movie",
+   "name": "Kantara",
+   "poster": "https://images.metahub.space/poster/medium/tt15327088/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "description": "Close to Primer in themes.\nFans of Avatar: The Way of Water love it too.\nStreaming on Netflix, Prime Video.",
+   "runtime": "147 min"
   },
   {
    "id": "tt0046911",
@@ -1295,6 +1279,22 @@
    ],
    "description": "Close to Reservoir Dogs in themes.\nShared genres: Mystery, Thriller.\nStreaming on HBO Max, Criterion Channel, Artify.",
    "runtime": "118 min"
+  },
+  {
+   "id": "tt11396310",
+   "type": "movie",
+   "name": "Viduthalai: Part I",
+   "poster": "https://images.metahub.space/poster/medium/tt11396310/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Story like Extraction.\nShared genres: Action, Drama, Thriller.\nStreaming on Prime Video.",
+   "runtime": "146 min"
   },
   {
    "id": "tt0378194",
@@ -1451,7 +1451,7 @@
     "Drama",
     "Thriller"
    ],
-   "description": "Story like The Town.\nFans of GoodFellas love it too.",
+   "description": "Fans of GoodFellas love it too.\nStory like The Town.",
    "runtime": "124 min"
   },
   {
@@ -1549,21 +1549,6 @@
    "runtime": "151 min"
   },
   {
-   "id": "tt5571734",
-   "type": "movie",
-   "name": "Pink",
-   "poster": "https://images.metahub.space/poster/medium/tt5571734/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Story like Prison Break.\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).",
-   "runtime": "136 min"
-  },
-  {
    "id": "tt2377938",
    "type": "movie",
    "name": "Special 26",
@@ -1578,6 +1563,22 @@
    ],
    "description": "Close to Ocean's Eleven in themes.\nStory like The Departed.",
    "runtime": "144 min"
+  },
+  {
+   "id": "tt10515086",
+   "type": "movie",
+   "name": "The Blue Elephant 2",
+   "poster": "https://images.metahub.space/poster/medium/tt10515086/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Superbad in themes.\nStory like Prison Break.\nStreaming on Shahid VIP.",
+   "runtime": "129 min"
   }
  ]
 }

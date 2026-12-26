@@ -138,7 +138,7 @@
     "Fantasy",
     "Horror"
    ],
-   "description": "Story like Schindler's List.\nClose to 12 Monkeys in themes.\nStreaming on MUBI, Kino Film Collection.",
+   "description": "Close to 12 Monkeys in themes.\nStory like Schindler's List.\nStreaming on MUBI, Kino Film Collection.",
    "runtime": "106 min"
   },
   {
@@ -267,7 +267,7 @@
     "Fantasy",
     "Horror"
    ],
-   "description": "Fans of Alien love it too.\nClose to Jurassic Park in themes.",
+   "description": "Close to Jurassic Park in themes.\nFans of Alien love it too.",
    "runtime": "100 min"
   },
   {
@@ -407,7 +407,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Close to Whiplash in cast and crew.\nShares Jason Blum (producer) with Whiplash (loved), Get Out (loved), The Invisible Man (liked).\nStreaming on Netflix.",
+   "description": "Close to Whiplash in cast and crew.\nClose to Widow's Bay in themes.\nStreaming on Netflix.",
    "runtime": "109 min"
   },
   {
@@ -423,23 +423,8 @@
     "History",
     "Horror"
    ],
-   "description": "Shares Oliver Reed (actor) with Gladiator (loved).\nClose to Shōgun in themes.",
+   "description": "Story like Howl's Moving Castle.\nClose to Shōgun in themes.",
    "runtime": "112 min"
-  },
-  {
-   "id": "tt0013442",
-   "type": "movie",
-   "name": "Nosferatu",
-   "poster": "https://images.metahub.space/poster/medium/tt0013442/img",
-   "posterShape": "poster",
-   "releaseInfo": "1922",
-   "imdbRating": "7.8",
-   "genres": [
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Preacher in themes.\nStreaming on Prime Video, JustWatch TV+, AMC+, Night Flight+, Shudder, Screambox, FlixFling, Eternal Family, Cultpix, Kino Film Collection, IndieFlix Shorts, Bloodstream, Cineverse.",
-   "runtime": "94 min"
   },
   {
    "id": "tt0107692",
@@ -456,6 +441,21 @@
     "Horror"
    ],
    "description": "Fans of Howl's Moving Castle love it too.\nClose to Castlevania in themes.\nStreaming on HiDive, Hidive.",
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt0013442",
+   "type": "movie",
+   "name": "Nosferatu",
+   "poster": "https://images.metahub.space/poster/medium/tt0013442/img",
+   "posterShape": "poster",
+   "releaseInfo": "1922",
+   "imdbRating": "7.8",
+   "genres": [
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Preacher in themes.\nStreaming on Prime Video, JustWatch TV+, AMC+, Night Flight+, Shudder, Screambox, FlixFling, Eternal Family, Cultpix, Kino Film Collection, IndieFlix Shorts, Bloodstream, Cineverse.",
    "runtime": "94 min"
   },
   {
@@ -519,6 +519,22 @@
    "runtime": "91 min"
   },
   {
+   "id": "tt0216651",
+   "type": "movie",
+   "name": "Vampire Hunter D: Bloodlust",
+   "poster": "https://images.metahub.space/poster/medium/tt0216651/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Deadpool & Wolverine in themes.",
+   "runtime": "103 min"
+  },
+  {
    "id": "tt0049366",
    "type": "movie",
    "name": "Invasion of the Body Snatchers",
@@ -535,22 +551,6 @@
    "runtime": "80 min"
   },
   {
-   "id": "tt0216651",
-   "type": "movie",
-   "name": "Vampire Hunter D: Bloodlust",
-   "poster": "https://images.metahub.space/poster/medium/tt0216651/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.7",
-   "genres": [
-    "Animation",
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Fans of Howl's Moving Castle love it too.\nStory like Cowboys & Aliens.",
-   "runtime": "103 min"
-  },
-  {
    "id": "tt0062467",
    "type": "movie",
    "name": "Wait Until Dark",
@@ -563,7 +563,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Shares Alan Arkin (actor) with Gattaca (loved).\nStory like Under the Silver Lake.",
+   "description": "Close to The Lobster in themes.\nShares Alan Arkin (actor) with Gattaca (loved).",
    "runtime": "108 min"
   },
   {
@@ -783,23 +783,8 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Fans of RoboCop love it too.\nStory like Godzilla Minus One.\nStreaming on HBO Max, Criterion Channel, Cinemax, Shout! Factory.",
+   "description": "Fans of RoboCop love it too.\nClose to Godzilla Minus Zero in themes.\nStreaming on HBO Max, Criterion Channel, Cinemax, Shout! Factory.",
    "runtime": "96 min"
-  },
-  {
-   "id": "tt0024184",
-   "type": "movie",
-   "name": "The Invisible Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
-   "posterShape": "poster",
-   "releaseInfo": "1933",
-   "imdbRating": "7.6",
-   "genres": [
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
-   "runtime": "71 min"
   },
   {
    "id": "tt1189073",
@@ -815,8 +800,23 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of The Lobster love it too.\nStory like Doctor Strange.",
+   "description": "Fans of The Lobster love it too.\nClose to The Great Gatsby in themes.",
    "runtime": "120 min"
+  },
+  {
+   "id": "tt0024184",
+   "type": "movie",
+   "name": "The Invisible Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
+   "posterShape": "poster",
+   "releaseInfo": "1933",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
+   "runtime": "71 min"
   },
   {
    "id": "tt7914416",
@@ -861,7 +861,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Story like Gone Girl.\nClose to Mr. Robot in themes.\nStreaming on Cultpix, Lionsgate+, BFI Player.",
+   "description": "Close to Mr. Robot in themes.\nStory like Gone Girl.\nStreaming on Cultpix, Lionsgate+, BFI Player.",
    "runtime": "101 min"
   },
   {
@@ -881,22 +881,6 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt0013257",
-   "type": "movie",
-   "name": "Häxan",
-   "poster": "https://images.metahub.space/poster/medium/tt0013257/img",
-   "posterShape": "poster",
-   "releaseInfo": "1922",
-   "imdbRating": "7.6",
-   "genres": [
-    "Documentary",
-    "History",
-    "Horror"
-   ],
-   "description": "Close to WandaVision in themes.\nStory like Se7en.\nStreaming on HBO Max, JustWatch TV+, Brew, Criterion Channel, Night Flight+, Eternal Family, Cultpix, Bloodstream.",
-   "runtime": "105 min"
-  },
-  {
    "id": "tt0022835",
    "type": "movie",
    "name": "Dr. Jekyll and Mr. Hyde",
@@ -913,6 +897,22 @@
    "runtime": "96 min"
   },
   {
+   "id": "tt0013257",
+   "type": "movie",
+   "name": "Häxan",
+   "poster": "https://images.metahub.space/poster/medium/tt0013257/img",
+   "posterShape": "poster",
+   "releaseInfo": "1922",
+   "imdbRating": "7.6",
+   "genres": [
+    "Documentary",
+    "History",
+    "Horror"
+   ],
+   "description": "Close to WandaVision in themes.\nStory like Se7en.\nStreaming on HBO Max, JustWatch TV+, Brew, Criterion Channel, Night Flight+, Eternal Family, Cultpix, Bloodstream.",
+   "runtime": "105 min"
+  },
+  {
    "id": "tt0053459",
    "type": "movie",
    "name": "Eyes Without a Face",
@@ -925,7 +925,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Story like Hannibal.\nClose to Utopia in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Utopia in themes.\nStory like Hannibal.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "84 min"
   },
   {
@@ -1049,7 +1049,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Fans of Alien love it too.\nShares Richard Donner (director) with X-Men (liked).",
+   "description": "Fans of Alien love it too.\nClose to The Bourne Ultimatum in themes.",
    "runtime": "111 min"
   },
   {
@@ -1129,21 +1129,6 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt0037635",
-   "type": "movie",
-   "name": "Dead of Night",
-   "poster": "https://images.metahub.space/poster/medium/tt0037635/img",
-   "posterShape": "poster",
-   "releaseInfo": "1945",
-   "imdbRating": "7.5",
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "description": "Close to Dream Scenario in themes.\nStory like Lovecraft Country.\nStreaming on Philo, AMC+, Fandor, Shudder, Screambox, BFI Player, IndieFlix Shorts.",
-   "runtime": "103 min"
-  },
-  {
    "id": "tt0123948",
    "type": "movie",
    "name": "Cure",
@@ -1158,6 +1143,21 @@
    ],
    "description": "Close to Hannibal in themes.\nStory like Se7en.\nStreaming on Criterion Channel.",
    "runtime": "111 min"
+  },
+  {
+   "id": "tt0037635",
+   "type": "movie",
+   "name": "Dead of Night",
+   "poster": "https://images.metahub.space/poster/medium/tt0037635/img",
+   "posterShape": "poster",
+   "releaseInfo": "1945",
+   "imdbRating": "7.5",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "description": "Close to Dream Scenario in themes.\nStory like Lovecraft Country.\nStreaming on Philo, AMC+, Fandor, Shudder, Screambox, BFI Player, IndieFlix Shorts.",
+   "runtime": "103 min"
   },
   {
    "id": "tt0037988",
@@ -1176,22 +1176,6 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt0995031",
-   "type": "movie",
-   "name": "Bhool Bhulaiyaa",
-   "poster": "https://images.metahub.space/poster/medium/tt0995031/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Horror",
-    "Thriller"
-   ],
-   "description": "Close to Widow's Bay in themes.\nShared genres: Comedy, Horror, Thriller.\nStreaming on Netflix.",
-   "runtime": "158 min"
-  },
-  {
    "id": "tt0073582",
    "type": "movie",
    "name": "Deep Red",
@@ -1208,21 +1192,6 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt0016220",
-   "type": "movie",
-   "name": "The Phantom of the Opera",
-   "poster": "https://images.metahub.space/poster/medium/tt0016220/img",
-   "posterShape": "poster",
-   "releaseInfo": "1925",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Horror"
-   ],
-   "description": "Story like Joker.\nClose to Sherlock Holmes: A Game of Shadows in themes.\nStreaming on fuboTV, MGM+, AMC+, Shudder, Screambox, FlixFling, IndieFlix, Eternal Family, IndieFlix Shorts, Bloodstream, Artiflix, Cineverse.",
-   "runtime": "107 min"
-  },
-  {
    "id": "tt0059646",
    "type": "movie",
    "name": "Repulsion",
@@ -1237,6 +1206,37 @@
    ],
    "description": "Close to Twelve Monkeys in themes.\nShared genres: Drama, Horror, Thriller.\nStreaming on fuboTV, JustWatch TV+, Brew, Midnight Pulp.",
    "runtime": "105 min"
+  },
+  {
+   "id": "tt0995031",
+   "type": "movie",
+   "name": "Bhool Bhulaiyaa",
+   "poster": "https://images.metahub.space/poster/medium/tt0995031/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Thriller"
+   ],
+   "description": "Close to Widow's Bay in themes.\nShared genres: Comedy, Horror, Thriller.\nStreaming on Netflix.",
+   "runtime": "158 min"
+  },
+  {
+   "id": "tt0016220",
+   "type": "movie",
+   "name": "The Phantom of the Opera",
+   "poster": "https://images.metahub.space/poster/medium/tt0016220/img",
+   "posterShape": "poster",
+   "releaseInfo": "1925",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Horror"
+   ],
+   "description": "Story like Joker.\nClose to Sherlock Holmes: A Game of Shadows in themes.\nStreaming on fuboTV, MGM+, AMC+, Shudder, Screambox, FlixFling, IndieFlix, Eternal Family, IndieFlix Shorts, Bloodstream, Artiflix, Cineverse.",
+   "runtime": "107 min"
   },
   {
    "id": "tt20249418",
@@ -1297,7 +1297,7 @@
     "Horror",
     "Science Fiction"
    ],
-   "description": "Close to Napoleon in cast and crew.\nStory like Prometheus.\nStreaming on Disney+, Peacock, Peacock Premium+.",
+   "description": "Close to Napoleon in cast and crew.\nStory like Prometheus.\nStreaming on HBO Max.",
    "runtime": "119 min"
   },
   {

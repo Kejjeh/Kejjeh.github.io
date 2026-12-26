@@ -48,21 +48,6 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt0765833",
-   "type": "movie",
-   "name": "Neşeli Günler",
-   "poster": "https://images.metahub.space/poster/medium/tt0765833/img",
-   "posterShape": "poster",
-   "releaseInfo": "1978",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "description": "Story like Sinners.\nShared genres: Comedy, Family.",
-   "runtime": "95 min"
-  },
-  {
    "id": "tt0038650",
    "type": "movie",
    "name": "It's a Wonderful Life",
@@ -79,6 +64,21 @@
    "runtime": "131 min"
   },
   {
+   "id": "tt0765833",
+   "type": "movie",
+   "name": "Neşeli Günler",
+   "poster": "https://images.metahub.space/poster/medium/tt0765833/img",
+   "posterShape": "poster",
+   "releaseInfo": "1978",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Story like Sinners.\nShared genres: Comedy, Family.",
+   "runtime": "95 min"
+  },
+  {
    "id": "tt7738784",
    "type": "movie",
    "name": "Peranbu",
@@ -90,7 +90,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Story like Prisoners.\nClose to Interstellar in themes.\nStreaming on Prime Video.",
+   "description": "Close to Interstellar in themes.\nShared genres: Drama, Family.\nStreaming on Prime Video.",
    "runtime": "147 min"
   },
   {
@@ -187,7 +187,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Story like Ferrari.\nClose to Ferrari in themes.",
+   "description": "Close to Ferrari in themes.\nStory like Ferrari.",
    "runtime": "88 min"
   },
   {
@@ -547,7 +547,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nStory like Prisoners.\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Nope in themes.\nStreaming on HBO Max.",
    "runtime": "117 min"
   },
   {
@@ -716,7 +716,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of Dune love it too.\nClose to The Banshees of Inisherin in cast and crew.\nStreaming on Apple TV.",
+   "description": "Fans of Dune love it too.\nClose to How to Train Your Dragon in themes.\nStreaming on Apple TV.",
    "runtime": "102 min"
   },
   {
@@ -816,7 +816,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Close to The Grand Budapest Hotel in cast and crew.\nFans of The Grand Budapest Hotel love it too.\nStreaming on Disney+.",
+   "description": "Fans of The Grand Budapest Hotel love it too.\nClose to The Grand Budapest Hotel in cast and crew.\nStreaming on Disney+.",
    "runtime": "87 min"
   },
   {
@@ -1207,7 +1207,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Story like Dark.\nClose to The Hangover in themes.\nStreaming on Disney+, BroadwayHD, Broadway HD.",
+   "description": "Close to The Hangover in themes.\nStory like Dark.\nStreaming on Disney+, BroadwayHD, Broadway HD.",
    "runtime": "139 min"
   },
   {
@@ -1327,23 +1327,6 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt26743210",
-   "type": "movie",
-   "name": "How to Train Your Dragon",
-   "poster": "https://images.metahub.space/poster/medium/tt26743210/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Close to The Departed in cast and crew.\nStory like 28 Years Later.\nStreaming on Netflix.",
-   "runtime": "125 min"
-  },
-  {
    "id": "tt0398286",
    "type": "movie",
    "name": "Tangled",
@@ -1358,6 +1341,23 @@
    ],
    "description": "Fans of The Avengers love it too.\nYour people: Jeffrey Tambor.\nStreaming on Disney+.",
    "runtime": "100 min"
+  },
+  {
+   "id": "tt26743210",
+   "type": "movie",
+   "name": "How to Train Your Dragon",
+   "poster": "https://images.metahub.space/poster/medium/tt26743210/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Close to The Departed in cast and crew.\nStory like 28 Years Later.\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "125 min"
   },
   {
    "id": "tt0112757",
@@ -1404,7 +1404,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Story like Dune: Part Two.\nFans of Howl's Moving Castle love it too.",
+   "description": "Story like Dune: Part Two.\nClose to Gladiator in themes.",
    "runtime": "82 min"
   },
   {
@@ -1441,6 +1441,22 @@
    "runtime": "124 min"
   },
   {
+   "id": "tt0765128",
+   "type": "movie",
+   "name": "Oceans",
+   "poster": "https://images.metahub.space/poster/medium/tt0765128/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.7",
+   "genres": [
+    "Documentary",
+    "Drama",
+    "Family"
+   ],
+   "description": "Fans of Mr. Nobody love it too.\nClose to Deadpool in themes.\nStreaming on Disney+.",
+   "runtime": "104 min"
+  },
+  {
    "id": "tt4900716",
    "type": "movie",
    "name": "Kapoor & Sons",
@@ -1456,22 +1472,6 @@
    ],
    "description": "Story like Sinners.\nClose to American Beauty in themes.\nStreaming on Netflix, Prime Video.",
    "runtime": "137 min"
-  },
-  {
-   "id": "tt0765128",
-   "type": "movie",
-   "name": "Oceans",
-   "poster": "https://images.metahub.space/poster/medium/tt0765128/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.7",
-   "genres": [
-    "Documentary",
-    "Drama",
-    "Family"
-   ],
-   "description": "Fans of Mr. Nobody love it too.\nClose to Deadpool in themes.\nStreaming on Disney+.",
-   "runtime": "104 min"
   },
   {
    "id": "tt0095800",
