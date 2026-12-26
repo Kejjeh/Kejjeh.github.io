@@ -1,0 +1,1544 @@
+{
+ "metas": [
+  {
+   "id": "tt0111161",
+   "type": "movie",
+   "name": "The Shawshank Redemption",
+   "poster": "https://images.metahub.space/poster/medium/tt0111161/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "9.3",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Fans of Schindler's List love it too.\nYour people: Morgan Freeman, Tim Robbins, Clancy Brown.",
+   "runtime": "142 min"
+  },
+  {
+   "id": "tt0068646",
+   "type": "movie",
+   "name": "The Godfather",
+   "poster": "https://images.metahub.space/poster/medium/tt0068646/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "9.2",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Fans of GoodFellas love it too.\nClose to Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb in cast and crew.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "175 min"
+  },
+  {
+   "id": "tt0252487",
+   "type": "movie",
+   "name": "The Chaos Class",
+   "poster": "https://images.metahub.space/poster/medium/tt0252487/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "9.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Story like It's Always Sunny in Philadelphia.\nShared genres: Comedy, Drama.",
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt0071562",
+   "type": "movie",
+   "name": "The Godfather Part II",
+   "poster": "https://images.metahub.space/poster/medium/tt0071562/img",
+   "posterShape": "poster",
+   "releaseInfo": "1974",
+   "imdbRating": "9.0",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Fans of GoodFellas love it too.\nYour people: Robert De Niro, Harry Dean Stanton.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "202 min"
+  },
+  {
+   "id": "tt0050083",
+   "type": "movie",
+   "name": "12 Angry Men",
+   "poster": "https://images.metahub.space/poster/medium/tt0050083/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "9.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like Jury Duty.\nStreaming on Prime Video, fuboTV, MGM+.",
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt33175825",
+   "type": "movie",
+   "name": "Attack on Titan: THE LAST ATTACK",
+   "poster": "https://images.metahub.space/poster/medium/tt33175825/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Drama"
+   ],
+   "description": "Story like The Terminator.\nClose to Pacific Rim in themes.\nStreaming on Crunchyroll.",
+   "runtime": "145 min"
+  },
+  {
+   "id": "tt11989890",
+   "type": "movie",
+   "name": "David Attenborough: A Life on Our Planet",
+   "poster": "https://images.metahub.space/poster/medium/tt11989890/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.9",
+   "genres": [
+    "Documentary",
+    "Drama"
+   ],
+   "description": "Fans of The Trial of the Chicago 7 love it too.\nStory like Dune.\nStreaming on Netflix.",
+   "runtime": "83 min"
+  },
+  {
+   "id": "tt0075143",
+   "type": "movie",
+   "name": "The Message",
+   "poster": "https://images.metahub.space/poster/medium/tt0075143/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "8.9",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Iron Man in themes.\nShared genres: Adventure, Drama, History.",
+   "runtime": "206 min"
+  },
+  {
+   "id": "tt0109830",
+   "type": "movie",
+   "name": "Forrest Gump",
+   "poster": "https://images.metahub.space/poster/medium/tt0109830/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Fans of Schindler's List love it too.\nClose to Flight in cast and crew.\nStreaming on fuboTV, Paramount+, YouTube TV.",
+   "runtime": "142 min"
+  },
+  {
+   "id": "tt2077886",
+   "type": "movie",
+   "name": "The Phantom of the Opera at the Royal Albert Hall",
+   "poster": "https://images.metahub.space/poster/medium/tt2077886/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.8",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "description": "Story like Babylon.\nFans of Parasite love it too.",
+   "runtime": "160 min"
+  },
+  {
+   "id": "tt0237376",
+   "type": "movie",
+   "name": "Kireedam",
+   "poster": "https://images.metahub.space/poster/medium/tt0237376/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.8",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Close to The Matrix Reloaded in themes.\nStory like Training Day.\nStreaming on Eros Now Select.",
+   "runtime": "127 min"
+  },
+  {
+   "id": "tt0084302",
+   "type": "movie",
+   "name": "The Marathon Family",
+   "poster": "https://images.metahub.space/poster/medium/tt0084302/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "8.8",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to The Curious Case of Benjamin Button in themes.\nShared genres: Comedy, Drama.",
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0086935",
+   "type": "movie",
+   "name": "Balkan Spy",
+   "poster": "https://images.metahub.space/poster/medium/tt0086935/img",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "imdbRating": "8.7",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to The Death of Stalin in themes.\nStory like Andor.",
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt10534500",
+   "type": "movie",
+   "name": "#Home",
+   "poster": "https://images.metahub.space/poster/medium/tt10534500/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Story like Mr. Robot.\nShared genres: Drama, Family.\nStreaming on Prime Video.",
+   "runtime": "162 min"
+  },
+  {
+   "id": "tt27610832",
+   "type": "movie",
+   "name": "Maatrubhumi:  May War Rest in Peace",
+   "poster": "https://images.metahub.space/poster/medium/tt27610832/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Story like Black Hawk Down.\nClose to Starship Troopers in themes.",
+   "runtime": "152 min"
+  },
+  {
+   "id": "tt1621830",
+   "type": "movie",
+   "name": "Monpura",
+   "poster": "https://images.metahub.space/poster/medium/tt1621830/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "description": "Story like The Adjustment Bureau.\nShared genres: Drama, Music, Romance.",
+   "runtime": "136 min"
+  },
+  {
+   "id": "tt28089784",
+   "type": "movie",
+   "name": "Satluj",
+   "poster": "https://images.metahub.space/poster/medium/tt28089784/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ],
+   "description": "Close to The Leftovers in themes.\nStory like One Battle After Another.",
+   "runtime": "164 min"
+  },
+  {
+   "id": "tt0076276",
+   "type": "movie",
+   "name": "Who's Singin' Over There?",
+   "poster": "https://images.metahub.space/poster/medium/tt0076276/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "8.7",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Snatch in themes.\nShared genres: Adventure, Comedy, Drama.",
+   "runtime": "84 min"
+  },
+  {
+   "id": "tt7391996",
+   "type": "movie",
+   "name": "C/o Kancharapalem",
+   "poster": "https://images.metahub.space/poster/medium/tt7391996/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Story like The Lobster.\nShared genres: Drama, Romance.",
+   "runtime": "152 min"
+  },
+  {
+   "id": "tt10300570",
+   "type": "movie",
+   "name": "Kadaisi Vivasayi",
+   "poster": "https://images.metahub.space/poster/medium/tt10300570/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Story like Cowboys & Aliens.\nShared genres: Drama.\nStreaming on Prime Video.",
+   "runtime": "145 min"
+  },
+  {
+   "id": "tt0120689",
+   "type": "movie",
+   "name": "The Green Mile",
+   "poster": "https://images.metahub.space/poster/medium/tt0120689/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "Fans of Saving Private Ryan love it too.\nYour people: Tom Hanks, David Morse, Sam Rockwell (+1 more).",
+   "runtime": "189 min"
+  },
+  {
+   "id": "tt0102926",
+   "type": "movie",
+   "name": "The Silence of the Lambs",
+   "poster": "https://images.metahub.space/poster/medium/tt0102926/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Fans of Se7en love it too.\nClose to Adaptation. in cast and crew.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "119 min"
+  },
+  {
+   "id": "tt0073486",
+   "type": "movie",
+   "name": "One Flew Over the Cuckoo's Nest",
+   "poster": "https://images.metahub.space/poster/medium/tt0073486/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Fans of GoodFellas love it too.\nClose to The Game in cast and crew.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt0317248",
+   "type": "movie",
+   "name": "City of God",
+   "poster": "https://images.metahub.space/poster/medium/tt0317248/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Fans of American History X love it too.\nClose to American Gangster in themes.",
+   "runtime": "129 min"
+  },
+  {
+   "id": "tt0118799",
+   "type": "movie",
+   "name": "Life Is Beautiful",
+   "poster": "https://images.metahub.space/poster/medium/tt0118799/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Fans of American Beauty love it too.\nClose to Schindler's List in themes.\nStreaming on Paramount+.",
+   "runtime": "116 min"
+  },
+  {
+   "id": "tt0047478",
+   "type": "movie",
+   "name": "Seven Samurai",
+   "poster": "https://images.metahub.space/poster/medium/tt0047478/img",
+   "posterShape": "poster",
+   "releaseInfo": "1954",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like Cowboys & Aliens.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "207 min"
+  },
+  {
+   "id": "tt9263550",
+   "type": "movie",
+   "name": "Rocketry: The Nambi Effect",
+   "poster": "https://images.metahub.space/poster/medium/tt9263550/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Legend in themes.\nStory like Man of Steel.\nStreaming on Prime Video.",
+   "runtime": "154 min"
+  },
+  {
+   "id": "tt0271383",
+   "type": "movie",
+   "name": "A Dog's Will",
+   "poster": "https://images.metahub.space/poster/medium/tt0271383/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Fans of Mad Max: Fury Road love it too.\nShared genres: Comedy, Drama, Fantasy, Romance.",
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt0116860",
+   "type": "movie",
+   "name": "Pretty Village, Pretty Flame",
+   "poster": "https://images.metahub.space/poster/medium/tt0116860/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Close to Money Heist in themes.\nStory like Warfare.",
+   "runtime": "130 min"
+  },
+  {
+   "id": "tt23849204",
+   "type": "movie",
+   "name": "12th Fail",
+   "poster": "https://images.metahub.space/poster/medium/tt23849204/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to Judas and the Black Messiah in themes.\nStory like Whiplash.\nStreaming on Netflix, Hulu.",
+   "runtime": "146 min"
+  },
+  {
+   "id": "tt0056058",
+   "type": "movie",
+   "name": "Harakiri",
+   "poster": "https://images.metahub.space/poster/medium/tt0056058/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Shōgun in themes.\nShared genres: Action, Drama, History.\nStreaming on Criterion Channel.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt0038650",
+   "type": "movie",
+   "name": "It's a Wonderful Life",
+   "poster": "https://images.metahub.space/poster/medium/tt0038650/img",
+   "posterShape": "poster",
+   "releaseInfo": "1946",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Close to Doctor Strange in the Multiverse of Madness in themes.\nStory like The Gentlemen.\nStreaming on Prime Video, Paramount+, Peacock, Peacock Premium+.",
+   "runtime": "131 min"
+  },
+  {
+   "id": "tt0093603",
+   "type": "movie",
+   "name": "Nayakan",
+   "poster": "https://images.metahub.space/poster/medium/tt0093603/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to John Wick in themes.\nStory like Pineapple Express.",
+   "runtime": "156 min"
+  },
+  {
+   "id": "tt7738784",
+   "type": "movie",
+   "name": "Peranbu",
+   "poster": "https://images.metahub.space/poster/medium/tt7738784/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Story like Prisoners.\nClose to Interstellar in themes.\nStreaming on Prime Video.",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt10189514",
+   "type": "movie",
+   "name": "Soorarai Pottru",
+   "poster": "https://images.metahub.space/poster/medium/tt10189514/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Story like Tropic Thunder.\nClose to The Martian in themes.\nStreaming on Prime Video.",
+   "runtime": "149 min"
+  },
+  {
+   "id": "tt0267351",
+   "type": "movie",
+   "name": "My Dear Brother",
+   "poster": "https://images.metahub.space/poster/medium/tt0267351/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Story like Sinners.\nShared genres: Drama.",
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt7466810",
+   "type": "movie",
+   "name": "777 Charlie",
+   "poster": "https://images.metahub.space/poster/medium/tt7466810/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.6",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to John Wick: Chapter 3 - Parabellum in themes.\nShared genres: Adventure, Comedy, Drama.",
+   "runtime": "166 min"
+  },
+  {
+   "id": "tt8737152",
+   "type": "movie",
+   "name": "Toma",
+   "poster": "https://images.metahub.space/poster/medium/tt8737152/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "History",
+    "Music"
+   ],
+   "description": "Shared genres: Drama, History, Music.",
+   "runtime": "140 min"
+  },
+  {
+   "id": "tt15097216",
+   "type": "movie",
+   "name": "Jai Bhim",
+   "poster": "https://images.metahub.space/poster/medium/tt15097216/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History",
+    "Mystery"
+   ],
+   "description": "Story like Prisoners.\nClose to Fear and Loathing in Las Vegas in themes.\nStreaming on Prime Video.",
+   "runtime": "164 min"
+  },
+  {
+   "id": "tt0367495",
+   "type": "movie",
+   "name": "Anbe Sivam",
+   "poster": "https://images.metahub.space/poster/medium/tt0367495/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to The Death of Stalin in themes.\nShared genres: Comedy, Drama.\nStreaming on Sun Nxt, Eros Now Select.",
+   "runtime": "160 min"
+  },
+  {
+   "id": "tt8176054",
+   "type": "movie",
+   "name": "Pariyerum Perumal",
+   "poster": "https://images.metahub.space/poster/medium/tt8176054/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shared genres: Drama, Romance.\nStreaming on Prime Video.",
+   "runtime": "155 min"
+  },
+  {
+   "id": "tt0252489",
+   "type": "movie",
+   "name": "The Chaos Class Is on Vacation",
+   "poster": "https://images.metahub.space/poster/medium/tt0252489/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.6",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shared genres: Adventure, Comedy, Drama.",
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt0201368",
+   "type": "movie",
+   "name": "The Broken Landlord",
+   "poster": "https://images.metahub.space/poster/medium/tt0201368/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shared genres: Comedy, Drama.",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt0253474",
+   "type": "movie",
+   "name": "The Pianist",
+   "poster": "https://images.metahub.space/poster/medium/tt0253474/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Fans of Schindler's List love it too.\nClose to The Grand Budapest Hotel in cast and crew.\nStreaming on Peacock, Lionsgate+, Peacock Premium+, Howdy.",
+   "runtime": "150 min"
+  },
+  {
+   "id": "tt1675434",
+   "type": "movie",
+   "name": "The Intouchables",
+   "poster": "https://images.metahub.space/poster/medium/tt1675434/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Fans of Inception love it too.\nClose to The Death of Stalin in cast and crew.\nStreaming on Lionsgate+, Howdy.",
+   "runtime": "113 min"
+  },
+  {
+   "id": "tt0110357",
+   "type": "movie",
+   "name": "The Lion King",
+   "poster": "https://images.metahub.space/poster/medium/tt0110357/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.5",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Family"
+   ],
+   "description": "Fans of Jurassic Park love it too.\nClose to How to Train Your Dragon in cast and crew.\nStreaming on Disney+.",
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt0064116",
+   "type": "movie",
+   "name": "Once Upon a Time in the West",
+   "poster": "https://images.metahub.space/poster/medium/tt0064116/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb in cast and crew.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "166 min"
+  },
+  {
+   "id": "tt1014762",
+   "type": "movie",
+   "name": "Home",
+   "poster": "https://images.metahub.space/poster/medium/tt1014762/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.5",
+   "genres": [
+    "Documentary",
+    "Drama",
+    "Family"
+   ],
+   "description": "Close to Léon: The Professional in cast and crew.\nStory like The Leftovers.",
+   "runtime": "95 min"
+  },
+  {
+   "id": "tt0034583",
+   "type": "movie",
+   "name": "Casablanca",
+   "poster": "https://images.metahub.space/poster/medium/tt0034583/img",
+   "posterShape": "poster",
+   "releaseInfo": "1943",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to The Man in the High Castle in themes.\nStreaming on HBO Max.",
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt0095327",
+   "type": "movie",
+   "name": "Grave of the Fireflies",
+   "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.5",
+   "genres": [
+    "Animation",
+    "Drama",
+    "War"
+   ],
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to The Grand Budapest Hotel in themes.\nStreaming on Netflix.",
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt0027977",
+   "type": "movie",
+   "name": "Modern Times",
+   "poster": "https://images.metahub.space/poster/medium/tt0027977/img",
+   "posterShape": "poster",
+   "releaseInfo": "1936",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Butterfly Effect.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
+   "runtime": "87 min"
+  },
+  {
+   "id": "tt0095765",
+   "type": "movie",
+   "name": "Cinema Paradiso",
+   "poster": "https://images.metahub.space/poster/medium/tt0095765/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Story like Synecdoche, New York.\nClose to Once Upon a Time... in Hollywood in themes.",
+   "runtime": "124 min"
+  },
+  {
+   "id": "tt0253997",
+   "type": "movie",
+   "name": "The King of the Street Cleaners",
+   "poster": "https://images.metahub.space/poster/medium/tt0253997/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
+   "runtime": "80 min"
+  },
+  {
+   "id": "tt0054407",
+   "type": "movie",
+   "name": "Le Trou",
+   "poster": "https://images.metahub.space/poster/medium/tt0054407/img",
+   "posterShape": "poster",
+   "releaseInfo": "1960",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Story like Prison Break.\nClose to Prison Break in themes.\nStreaming on Criterion Channel.",
+   "runtime": "132 min"
+  },
+  {
+   "id": "tt26758372",
+   "type": "movie",
+   "name": "Meiyazhagan",
+   "poster": "https://images.metahub.space/poster/medium/tt26758372/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Close to WandaVision in themes.\nShared genres: Drama, Family.\nStreaming on Netflix.",
+   "runtime": "177 min"
+  },
+  {
+   "id": "tt0053114",
+   "type": "movie",
+   "name": "The Human Condition I: No Greater Love",
+   "poster": "https://images.metahub.space/poster/medium/tt0053114/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to Castlevania: Nocturne in themes.\nShared genres: Drama, History, War.\nStreaming on Criterion Channel.",
+   "runtime": "204 min"
+  },
+  {
+   "id": "tt20850406",
+   "type": "movie",
+   "name": "Sita Ramam",
+   "poster": "https://images.metahub.space/poster/medium/tt20850406/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "History",
+    "Romance"
+   ],
+   "description": "Close to Skyfall in themes.\nShared genres: Drama, History, Romance.\nStreaming on Prime Video.",
+   "runtime": "158 min"
+  },
+  {
+   "id": "tt0101649",
+   "type": "movie",
+   "name": "Thalapathi",
+   "poster": "https://images.metahub.space/poster/medium/tt0101649/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Legend in themes.\nStory like Shōgun.",
+   "runtime": "157 min"
+  },
+  {
+   "id": "tt34365591",
+   "type": "movie",
+   "name": "Mahavatar Narsimha",
+   "poster": "https://images.metahub.space/poster/medium/tt34365591/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "Story like The Odyssey.\nClose to Preacher in themes.\nStreaming on Netflix.",
+   "runtime": "131 min"
+  },
+  {
+   "id": "tt44090278",
+   "type": "movie",
+   "name": "Baththa",
+   "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Person of Interest in themes.\nShared genres: Comedy, Drama.\nStreaming on Netflix.",
+   "runtime": "159 min"
+  },
+  {
+   "id": "tt0021749",
+   "type": "movie",
+   "name": "City Lights",
+   "poster": "https://images.metahub.space/poster/medium/tt0021749/img",
+   "posterShape": "poster",
+   "releaseInfo": "1931",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Eternal Sunshine of the Spotless Mind in themes.\nShared genres: Comedy, Drama, Romance.\nStreaming on Prime Video, HBO Max, Criterion Channel.",
+   "runtime": "87 min"
+  },
+  {
+   "id": "tt17592606",
+   "type": "movie",
+   "name": "DAMaN",
+   "poster": "https://images.metahub.space/poster/medium/tt17592606/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.5",
+   "genres": [
+    "Adventure",
+    "Drama"
+   ],
+   "description": "Story like In Bruges.\nClose to House in themes.",
+   "runtime": "121 min"
+  },
+  {
+   "id": "tt8413338",
+   "type": "movie",
+   "name": "Kumbalangi Nights",
+   "poster": "https://images.metahub.space/poster/medium/tt8413338/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Story like Sinners.\nShared genres: Comedy, Drama, Romance.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt8948790",
+   "type": "movie",
+   "name": "Jersey",
+   "poster": "https://images.metahub.space/poster/medium/tt8948790/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Story like The Butterfly Effect.\nShared genres: Drama.\nStreaming on Sun Nxt.",
+   "runtime": "160 min"
+  },
+  {
+   "id": "tt0119217",
+   "type": "movie",
+   "name": "Good Will Hunting",
+   "poster": "https://images.metahub.space/poster/medium/tt0119217/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Fans of Saving Private Ryan love it too.\nClose to Animals in cast and crew.\nStreaming on Prime Video, Paramount+.",
+   "runtime": "127 min"
+  },
+  {
+   "id": "tt0078788",
+   "type": "movie",
+   "name": "Apocalypse Now",
+   "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Fans of Full Metal Jacket love it too.\nYour people: Harrison Ford, Laurence Fishburne, Martin Sheen (+1 more).\nStreaming on Paramount+, Lionsgate+, Howdy.",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt0405094",
+   "type": "movie",
+   "name": "The Lives of Others",
+   "poster": "https://images.metahub.space/poster/medium/tt0405094/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Fans of Downfall love it too.\nShares Max Wiedemann (producer) with Dark (loved).",
+   "runtime": "137 min"
+  },
+  {
+   "id": "tt0050825",
+   "type": "movie",
+   "name": "Paths of Glory",
+   "poster": "https://images.metahub.space/poster/medium/tt0050825/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Close to 2001: A Space Odyssey in cast and crew.\nShares Stanley Kubrick (writer) with 2001: A Space Odyssey (loved)…\nStreaming on Prime Video, YouTube TV.",
+   "runtime": "88 min"
+  },
+  {
+   "id": "tt5311514",
+   "type": "movie",
+   "name": "Your Name.",
+   "poster": "https://images.metahub.space/poster/medium/tt5311514/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Fans of Parasite love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt0086879",
+   "type": "movie",
+   "name": "Amadeus",
+   "poster": "https://images.metahub.space/poster/medium/tt0086879/img",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "History",
+    "Music"
+   ],
+   "description": "Fans of 2001: A Space Odyssey love it too.\nYour people: F. Murray Abraham.",
+   "runtime": "160 min"
+  },
+  {
+   "id": "tt8267604",
+   "type": "movie",
+   "name": "Capernaum",
+   "poster": "https://images.metahub.space/poster/medium/tt8267604/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Your people: Danny Glover.\nClose to Under the Silver Lake in cast and crew.",
+   "runtime": "126 min"
+  },
+  {
+   "id": "tt0047396",
+   "type": "movie",
+   "name": "Rear Window",
+   "poster": "https://images.metahub.space/poster/medium/tt0047396/img",
+   "posterShape": "poster",
+   "releaseInfo": "1954",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Under the Silver Lake in themes.\nStreaming on YouTube TV.",
+   "runtime": "113 min"
+  },
+  {
+   "id": "tt0043014",
+   "type": "movie",
+   "name": "Sunset Boulevard",
+   "poster": "https://images.metahub.space/poster/medium/tt0043014/img",
+   "posterShape": "poster",
+   "releaseInfo": "1950",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Story like Babylon.\nFans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStreaming on Kanopy.",
+   "runtime": "110 min"
+  },
+  {
+   "id": "tt1187043",
+   "type": "movie",
+   "name": "3 Idiots",
+   "poster": "https://images.metahub.space/poster/medium/tt1187043/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Fans of The Prestige love it too.\nClose to Squid Game in themes.",
+   "runtime": "171 min"
+  },
+  {
+   "id": "tt0051201",
+   "type": "movie",
+   "name": "Witness for the Prosecution",
+   "poster": "https://images.metahub.space/poster/medium/tt0051201/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Story like Jury Duty.\nClose to SpongeBob SquarePants in themes.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "116 min"
+  },
+  {
+   "id": "tt0057565",
+   "type": "movie",
+   "name": "High and Low",
+   "poster": "https://images.metahub.space/poster/medium/tt0057565/img",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like Animals.\nClose to Warrior in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "142 min"
+  },
+  {
+   "id": "tt12361178",
+   "type": "movie",
+   "name": "Drishyam 2",
+   "poster": "https://images.metahub.space/poster/medium/tt12361178/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like Avatar: The Way of Water.\nClose to Money Heist in themes.\nStreaming on Prime Video.",
+   "runtime": "153 min"
+  },
+  {
+   "id": "tt4139928",
+   "type": "movie",
+   "name": "The Legend of Maula Jatt",
+   "poster": "https://images.metahub.space/poster/medium/tt4139928/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "Story like Shōgun.\nClose to The Gentlemen in themes.",
+   "runtime": "153 min"
+  },
+  {
+   "id": "tt0346336",
+   "type": "movie",
+   "name": "The Best of Youth",
+   "poster": "https://images.metahub.space/poster/medium/tt0346336/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "History",
+    "Romance"
+   ],
+   "description": "Story like Avatar: The Way of Water.\nClose to The Man in the High Castle in themes.",
+   "runtime": "367 min"
+  },
+  {
+   "id": "tt3417422",
+   "type": "movie",
+   "name": "Drishyam",
+   "poster": "https://images.metahub.space/poster/medium/tt3417422/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Story like Magnolia.\nClose to Jury Duty in themes.",
+   "runtime": "164 min"
+  },
+  {
+   "id": "tt10811166",
+   "type": "movie",
+   "name": "The Kashmir Files",
+   "poster": "https://images.metahub.space/poster/medium/tt10811166/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to End of Watch in themes.\nStory like Cloverfield.",
+   "runtime": "170 min"
+  },
+  {
+   "id": "tt0400234",
+   "type": "movie",
+   "name": "Black Friday",
+   "poster": "https://images.metahub.space/poster/medium/tt0400234/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Story like Godzilla Minus Zero.\nClose to Warfare in themes.",
+   "runtime": "162 min"
+  },
+  {
+   "id": "tt4991384",
+   "type": "movie",
+   "name": "Visaranai",
+   "poster": "https://images.metahub.space/poster/medium/tt4991384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to X-Men '97 in themes.\nShared genres: Crime, Drama, Thriller.",
+   "runtime": "118 min"
+  },
+  {
+   "id": "tt9477520",
+   "type": "movie",
+   "name": "Asuran",
+   "poster": "https://images.metahub.space/poster/medium/tt9477520/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Story like Prison Break.\nShared genres: Action, Drama.\nStreaming on Prime Video.",
+   "runtime": "141 min"
+  },
+  {
+   "id": "tt7465992",
+   "type": "movie",
+   "name": "Mahanati",
+   "poster": "https://images.metahub.space/poster/medium/tt7465992/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Burn After Reading in themes.\nShared genres: Drama, History.\nStreaming on Prime Video.",
+   "runtime": "176 min"
+  },
+  {
+   "id": "tt0376127",
+   "type": "movie",
+   "name": "Anniyan",
+   "poster": "https://images.metahub.space/poster/medium/tt0376127/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Moon Knight in themes.\nShared genres: Action, Crime, Drama, Thriller.\nStreaming on Sun Nxt.",
+   "runtime": "181 min"
+  },
+  {
+   "id": "tt0058625",
+   "type": "movie",
+   "name": "Woman in the Dunes",
+   "poster": "https://images.metahub.space/poster/medium/tt0058625/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Dune in themes.\nShared genres: Drama, Thriller.\nStreaming on Criterion Channel, Darkroom.",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt5959980",
+   "type": "movie",
+   "name": "Vada Chennai",
+   "poster": "https://images.metahub.space/poster/medium/tt5959980/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Black Sails in themes.\nShared genres: Crime, Drama, Thriller.\nStreaming on Hulu.",
+   "runtime": "166 min"
+  },
+  {
+   "id": "tt0364647",
+   "type": "movie",
+   "name": "Virumaandi",
+   "poster": "https://images.metahub.space/poster/medium/tt0364647/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Story like Prison Break.\nShared genres: Action, Drama.",
+   "runtime": "175 min"
+  },
+  {
+   "id": "tt0263975",
+   "type": "movie",
+   "name": "The Girl with the Red Scarf",
+   "poster": "https://images.metahub.space/poster/medium/tt0263975/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Ferrari in themes.\nShared genres: Drama, Romance.",
+   "runtime": "86 min"
+  },
+  {
+   "id": "tt0052572",
+   "type": "movie",
+   "name": "The World of Apu",
+   "poster": "https://images.metahub.space/poster/medium/tt0052572/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to Nocturnal Animals in themes.\nStory like Enemy.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt11580854",
+   "type": "movie",
+   "name": "Sarpatta Parambarai",
+   "poster": "https://images.metahub.space/poster/medium/tt11580854/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Shared genres: Action, Drama, History.\nStreaming on Prime Video.",
+   "runtime": "174 min"
+  },
+  {
+   "id": "tt0314067",
+   "type": "movie",
+   "name": "Philanthropy",
+   "poster": "https://images.metahub.space/poster/medium/tt0314067/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama.",
+   "runtime": "110 min"
+  },
+  {
+   "id": "tt38063392",
+   "type": "movie",
+   "name": "Mission Muh Dikhayi",
+   "poster": "https://images.metahub.space/poster/medium/tt38063392/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "description": "Shared genres: Comedy, Drama, Family.",
+   "runtime": "53 min"
+  },
+  {
+   "id": "tt0184756",
+   "type": "movie",
+   "name": "Mr. Muhsin",
+   "poster": "https://images.metahub.space/poster/medium/tt0184756/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Shared genres: Drama.",
+   "runtime": "119 min"
+  },
+  {
+   "id": "tt0180093",
+   "type": "movie",
+   "name": "Requiem for a Dream",
+   "poster": "https://images.metahub.space/poster/medium/tt0180093/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Fans of Donnie Darko love it too.\nYour people: Keith David.\nStreaming on Peacock, Sundance Now, Lionsgate+, Peacock Premium+, Howdy.",
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt0086250",
+   "type": "movie",
+   "name": "Scarface",
+   "poster": "https://images.metahub.space/poster/medium/tt0086250/img",
+   "posterShape": "poster",
+   "releaseInfo": "1983",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Fans of GoodFellas love it too.\nYour people: F. Murray Abraham.\nStreaming on Netflix.",
+   "runtime": "170 min"
+  },
+  {
+   "id": "tt0112573",
+   "type": "movie",
+   "name": "Braveheart",
+   "poster": "https://images.metahub.space/poster/medium/tt0112573/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Fans of Terminator 2: Judgment Day love it too.\nClose to 28 Days Later in cast and crew.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "178 min"
+  },
+  {
+   "id": "tt0087843",
+   "type": "movie",
+   "name": "Once Upon a Time in America",
+   "poster": "https://images.metahub.space/poster/medium/tt0087843/img",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Casino in cast and crew.\nFans of GoodFellas love it too.\nStreaming on Prime Video.",
+   "runtime": "139 min"
+  },
+  {
+   "id": "tt2106476",
+   "type": "movie",
+   "name": "The Hunt",
+   "poster": "https://images.metahub.space/poster/medium/tt2106476/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Fans of Prisoners love it too.\nYour people: Mads Mikkelsen.\nStreaming on JustWatch TV+, Magnolia Selects.",
+   "runtime": "116 min"
+  }
+ ]
+}

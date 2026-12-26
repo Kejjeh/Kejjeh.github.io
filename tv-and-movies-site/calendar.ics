@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tv-and-movies-brain//calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TV & Movies
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:radar-movie-1170608@tv-and-movies-brain
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Dune: Part Three (movie)
+DESCRIPTION:Directed by Denis Villeneuve\, who you follow · Next in the Du
+ ne Collection\, which you've partly seen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-1003596@tv-and-movies-brain
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Avengers: Doomsday (movie)
+DESCRIPTION:Directed by Joe Russo\, who you follow · Written by Stephen Mc
+ Feely\, who you follow · Directed by Anthony Russo\, who you follow · Ne
+ xt in The Avengers Collection\, which you've partly seen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-1260649@tv-and-movies-brain
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Jumanji: Open World (movie)
+DESCRIPTION:Next in the Jumanji Collection\, which you've partly seen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-tv-97951@tv-and-movies-brain
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Mayor of Kingstown (TV)
+DESCRIPTION:Season 5 of a show you loved
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-1290000@tv-and-movies-brain
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Wife & Dog (movie)
+DESCRIPTION:Directed by Guy Ritchie\, who you follow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-tv-247767@tv-and-movies-brain
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:The Studio (TV)
+DESCRIPTION:Season 2 of a show you loved
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-458896@tv-and-movies-brain
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:The Nightingale (movie)
+DESCRIPTION:Directed by Michael Morris\, who you follow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-tv-135934@tv-and-movies-brain
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:The Legend of Vox Machina (TV)
+DESCRIPTION:Season 5 of a show you loved
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-tv-291368@tv-and-movies-brain
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Wild Things (TV)
+DESCRIPTION:Directed by Matt Shakman\, who you follow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-911916@tv-and-movies-brain
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Spider-Man: Beyond the Spider-Verse (movie)
+DESCRIPTION:Written by Phil Lord\, who you follow · Next in the Spider-Man
+ : Spider-Verse Collection\, which you've partly seen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-1523140@tv-and-movies-brain
+DTSTAMP:20270707T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Man of Tomorrow (movie)
+DESCRIPTION:Directed by James Gunn\, who you follow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-tv-125988@tv-and-movies-brain
+DTSTAMP:20270708T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Silo (TV)
+DESCRIPTION:Season 4 of a show you loved
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-1324923@tv-and-movies-brain
+DTSTAMP:20270728T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:A Quiet Place Part III (movie)
+DESCRIPTION:Next in the A Quiet Place Collection\, which you've partly seen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-1156621@tv-and-movies-brain
+DTSTAMP:20270812T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Teenage Mutant Ninja Turtles: Mutant Mayhem 2 (movie)
+DESCRIPTION:Written by Seth Rogen\, who you follow · Written by Evan Goldb
+ erg\, who you follow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-1710881@tv-and-movies-brain
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Treasure Island (movie)
+DESCRIPTION:Directed by Ridley Scott\, who you follow
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-1712303@tv-and-movies-brain
+DTSTAMP:20271209T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:24 Jump Street (movie)
+DESCRIPTION:Next in the Jump Street Collection\, which you've partly seen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radar-movie-1003598@tv-and-movies-brain
+DTSTAMP:20271215T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Avengers: Secret Wars (movie)
+DESCRIPTION:Directed by Joe Russo\, who you follow · Written by Stephen Mc
+ Feely\, who you follow · Directed by Anthony Russo\, who you follow · Ne
+ xt in The Avengers Collection\, which you've partly seen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1615 @@
+{
+ "metas": [
+  {
+   "id": "tt0080684",
+   "type": "movie",
+   "name": "The Empire Strikes Back",
+   "poster": "https://images.metahub.space/poster/medium/tt0080684/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Matrix love it too.\nYour people: Harrison Ford.\nStreaming on Disney+, YouTube TV.",
+   "runtime": "124 min"
+  },
+  {
+   "id": "tt0076759",
+   "type": "movie",
+   "name": "Star Wars",
+   "poster": "https://images.metahub.space/poster/medium/tt0076759/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Matrix love it too.\nYour people: Harrison Ford.\nStreaming on Disney+.",
+   "runtime": "121 min"
+  },
+  {
+   "id": "tt0088763",
+   "type": "movie",
+   "name": "Back to the Future",
+   "poster": "https://images.metahub.space/poster/medium/tt0088763/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "8.5",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Terminator love it too.\nClose to Flight in cast and crew.",
+   "runtime": "116 min"
+  },
+  {
+   "id": "tt0910970",
+   "type": "movie",
+   "name": "WALL·E",
+   "poster": "https://images.metahub.space/poster/medium/tt0910970/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Family",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Dark Knight love it too.\nClose to Legion in cast and crew.\nStreaming on Disney+.",
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt2166834",
+   "type": "movie",
+   "name": "Batman: The Dark Knight Returns, Part 2",
+   "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Animation",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Close to The Dark Knight Rises in cast and crew.\nStory like The Dark Knight.",
+   "runtime": "78 min"
+  },
+  {
+   "id": "tt0086190",
+   "type": "movie",
+   "name": "Return of the Jedi",
+   "poster": "https://images.metahub.space/poster/medium/tt0086190/img",
+   "posterShape": "poster",
+   "releaseInfo": "1983",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Matrix love it too.\nYour people: Harrison Ford.\nStreaming on Disney+.",
+   "runtime": "132 min"
+  },
+  {
+   "id": "tt0084787",
+   "type": "movie",
+   "name": "The Thing",
+   "poster": "https://images.metahub.space/poster/medium/tt0084787/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "8.2",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Fans of Alien love it too.\nClose to Escape from New York in cast and crew.",
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt0017136",
+   "type": "movie",
+   "name": "Metropolis",
+   "poster": "https://images.metahub.space/poster/medium/tt0017136/img",
+   "posterShape": "poster",
+   "releaseInfo": "1927",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Fans of 2001: A Space Odyssey love it too.\nStory like The Adjustment Bureau.\nStreaming on fuboTV, Brew, Screambox, FlixFling, Eternal Family, Kino Film Collection, Artiflix.",
+   "runtime": "148 min"
+  },
+  {
+   "id": "tt0070233",
+   "type": "movie",
+   "name": "Ivan Vasilyevich Changes His Profession",
+   "poster": "https://images.metahub.space/poster/medium/tt0070233/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Grand Budapest Hotel love it too.\nClose to Ocean's Twelve in themes.",
+   "runtime": "88 min"
+  },
+  {
+   "id": "tt29623480",
+   "type": "movie",
+   "name": "The Wild Robot",
+   "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.1",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Science Fiction"
+   ],
+   "description": "Your people: Bill Nighy, Pedro Pascal.\nClose to How to Train Your Dragon in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt2820466",
+   "type": "movie",
+   "name": "Justice League: The Flashpoint Paradox",
+   "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Close to Suicide Squad in cast and crew.\nStory like Loki.\nStreaming on HBO Max.",
+   "runtime": "81 min"
+  },
+  {
+   "id": "tt0169858",
+   "type": "movie",
+   "name": "Neon Genesis Evangelion: The End of Evangelion",
+   "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Synecdoche, New York in themes.\nStreaming on Netflix, Criterion Channel.",
+   "runtime": "87 min"
+  },
+  {
+   "id": "tt0000417",
+   "type": "movie",
+   "name": "A Trip to the Moon",
+   "poster": "https://images.metahub.space/poster/medium/tt0000417/img",
+   "posterShape": "poster",
+   "releaseInfo": "1902",
+   "imdbRating": "8.1",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Story like Interstellar.\nClose to Don't Look Up in themes.\nStreaming on HBO Max, Artiflix.",
+   "runtime": "15 min"
+  },
+  {
+   "id": "tt4983780",
+   "type": "movie",
+   "name": "Maanaadu",
+   "poster": "https://images.metahub.space/poster/medium/tt4983780/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Close to Animals in themes.\nStory like The Trial of the Chicago 7.\nStreaming on Prime Video.",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt2338151",
+   "type": "movie",
+   "name": "PK",
+   "poster": "https://images.metahub.space/poster/medium/tt2338151/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Close to Portlandia in themes.\nStory like Gone Girl.\nStreaming on Netflix.",
+   "runtime": "153 min"
+  },
+  {
+   "id": "tt0063442",
+   "type": "movie",
+   "name": "Planet of the Apes",
+   "poster": "https://images.metahub.space/poster/medium/tt0063442/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Fans of Alien love it too.\nStory like Dawn of the Planet of the Apes.",
+   "runtime": "112 min"
+  },
+  {
+   "id": "tt0094625",
+   "type": "movie",
+   "name": "Akira",
+   "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Fans of Blade Runner love it too.\nClose to The Matrix in themes.\nStreaming on Crunchyroll.",
+   "runtime": "124 min"
+  },
+  {
+   "id": "tt2458948",
+   "type": "movie",
+   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Story like Dune: Part Two.\nFans of Dune love it too.",
+   "runtime": "155 min"
+  },
+  {
+   "id": "tt0384116",
+   "type": "movie",
+   "name": "G.O.R.A.",
+   "poster": "https://images.metahub.space/poster/medium/tt0384116/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.0",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Story like Bugonia.\nClose to Oblivion in themes.",
+   "runtime": "127 min"
+  },
+  {
+   "id": "tt0079944",
+   "type": "movie",
+   "name": "Stalker",
+   "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Close to Pantheon in themes.\nFans of 2001: A Space Odyssey love it too.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "162 min"
+  },
+  {
+   "id": "tt1798709",
+   "type": "movie",
+   "name": "Her",
+   "poster": "https://images.metahub.space/poster/medium/tt1798709/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Grand Budapest Hotel love it too.\nYour people: Scarlett Johansson, Bill Hader, Amy Adams (+1 more).",
+   "runtime": "126 min"
+  },
+  {
+   "id": "tt0083866",
+   "type": "movie",
+   "name": "E.T. the Extra-Terrestrial",
+   "poster": "https://images.metahub.space/poster/medium/tt0083866/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "7.9",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Science Fiction"
+   ],
+   "description": "Close to Schindler's List in cast and crew.\nFans of The Terminator love it too.\nStreaming on Peacock, Starz, Peacock Premium+.",
+   "runtime": "115 min"
+  },
+  {
+   "id": "tt0113568",
+   "type": "movie",
+   "name": "Ghost in the Shell",
+   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Narrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nFans of Blade Runner love it too.\nStreaming on MovieSphere+, Howdy.",
+   "runtime": "83 min"
+  },
+  {
+   "id": "tt14636186",
+   "type": "movie",
+   "name": "The Venture Bros.: Radiant Is the Blood of the Baboon Heart",
+   "poster": "https://images.metahub.space/poster/medium/tt14636186/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Your people: Clancy Brown, J.K. Simmons.\nClose to The Legend of Vox Machina in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "84 min"
+  },
+  {
+   "id": "tt0860906",
+   "type": "movie",
+   "name": "Evangelion: 2.0 You Can (Not) Advance",
+   "poster": "https://images.metahub.space/poster/medium/tt0860906/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Close to Pacific Rim in themes.\nStory like The Creator.\nStreaming on Netflix, Prime Video.",
+   "runtime": "112 min"
+  },
+  {
+   "id": "tt4981966",
+   "type": "movie",
+   "name": "24",
+   "poster": "https://images.metahub.space/poster/medium/tt4981966/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Close to Future Man in themes.\nStory like Terminator 2: Judgment Day.\nStreaming on Hulu.",
+   "runtime": "164 min"
+  },
+  {
+   "id": "tt0069293",
+   "type": "movie",
+   "name": "Solaris",
+   "poster": "https://images.metahub.space/poster/medium/tt0069293/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Story like Project Hail Mary.\nClose to Dream Scenario in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "167 min"
+  },
+  {
+   "id": "tt0379786",
+   "type": "movie",
+   "name": "Serenity",
+   "poster": "https://images.metahub.space/poster/medium/tt0379786/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of Iron Man love it too.\nYour people: Adam Baldwin, Chiwetel Ejiofor, Morena Baccarin.",
+   "runtime": "119 min"
+  },
+  {
+   "id": "tt0088846",
+   "type": "movie",
+   "name": "Brazil",
+   "poster": "https://images.metahub.space/poster/medium/tt0088846/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Fans of Blade Runner love it too.\nClose to Fear and Loathing in Las Vegas in cast and crew.",
+   "runtime": "143 min"
+  },
+  {
+   "id": "tt0093773",
+   "type": "movie",
+   "name": "Predator",
+   "poster": "https://images.metahub.space/poster/medium/tt0093773/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of The Terminator love it too.\nClose to The Nice Guys in cast and crew.\nStreaming on YouTube TV.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt0096874",
+   "type": "movie",
+   "name": "Back to the Future Part II",
+   "poster": "https://images.metahub.space/poster/medium/tt0096874/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "7.8",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Terminator love it too.\nClose to Flight in cast and crew.",
+   "runtime": "108 min"
+  },
+  {
+   "id": "tt0077402",
+   "type": "movie",
+   "name": "Dawn of the Dead",
+   "poster": "https://images.metahub.space/poster/medium/tt0077402/img",
+   "posterShape": "poster",
+   "releaseInfo": "1978",
+   "imdbRating": "7.8",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Fans of 28 Days Later love it too.\nShares Richard P. Rubinstein (producer) with Dune (loved), Dune: Part Two (loved).",
+   "runtime": "127 min"
+  },
+  {
+   "id": "tt0063350",
+   "type": "movie",
+   "name": "Night of the Living Dead",
+   "poster": "https://images.metahub.space/poster/medium/tt0063350/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "7.8",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Fans of Alien love it too.\nClose to Zombieland in themes.\nStreaming on fuboTV, HBO Max, JustWatch TV+, MGM+, Peacock, Brew, AMC+, Criterion Channel, Night Flight+, Shudder, Starz, Screambox, FlixFling, Peacock Premium+, Midnight Pulp, Bloodstream, Sony Pictures Core.",
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt1260502",
+   "type": "movie",
+   "name": "Ghost in the Shell 2.0",
+   "poster": "https://images.metahub.space/poster/medium/tt1260502/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Animation",
+    "Crime",
+    "Science Fiction"
+   ],
+   "description": "Fans of Howl's Moving Castle love it too.\nStory like The Night Agent.",
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt0275277",
+   "type": "movie",
+   "name": "Cowboy Bebop: The Movie",
+   "poster": "https://images.metahub.space/poster/medium/tt0275277/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Story like John Wick: Chapter 3 - Parabellum.\nFans of Howl's Moving Castle love it too.",
+   "runtime": "115 min"
+  },
+  {
+   "id": "tt2967286",
+   "type": "movie",
+   "name": "Steins;Gate: The Movie - Load Region of Déjà Vu",
+   "poster": "https://images.metahub.space/poster/medium/tt2967286/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Story like The Butterfly Effect.\nClose to Solo Leveling in themes.",
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt29474455",
+   "type": "movie",
+   "name": "South Park: Joining the Panderverse",
+   "poster": "https://images.metahub.space/poster/medium/tt29474455/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Science Fiction",
+    "TV Movie"
+   ],
+   "description": "Close to Spider-Man: Into the Spider-Verse in themes.\nClose to Team America: World Police in cast and crew.\nStreaming on HBO Max, Paramount+.",
+   "runtime": "49 min"
+  },
+  {
+   "id": "tt0368667",
+   "type": "movie",
+   "name": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
+   "poster": "https://images.metahub.space/poster/medium/tt0368667/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.8",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Music",
+    "Science Fiction"
+   ],
+   "description": "Story like Bugonia.\nClose to Gattaca in themes.",
+   "runtime": "68 min"
+  },
+  {
+   "id": "tt0091341",
+   "type": "movie",
+   "name": "Kin-dza-dza!",
+   "poster": "https://images.metahub.space/poster/medium/tt0091341/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "7.8",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Close to Alien in themes.\nFans of Snatch love it too.\nStreaming on Philo, Fandor, Night Flight+, OVID, Eternal Family, Midnight Pulp, Bloodstream, ARROW.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt0061065",
+   "type": "movie",
+   "name": "The Face of Another",
+   "poster": "https://images.metahub.space/poster/medium/tt0061065/img",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Close to Primer in themes.\nStory like Enemy.\nStreaming on Criterion Channel.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt1408101",
+   "type": "movie",
+   "name": "Star Trek Into Darkness",
+   "poster": "https://images.metahub.space/poster/medium/tt1408101/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Avengers love it too.\nClose to Cowboys & Aliens in cast and crew.\nStreaming on Paramount+.",
+   "runtime": "132 min"
+  },
+  {
+   "id": "tt1270798",
+   "type": "movie",
+   "name": "X-Men: First Class",
+   "poster": "https://images.metahub.space/poster/medium/tt1270798/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Avengers love it too.\nYour people: Michael Fassbender, Zoë Kravitz, Jennifer Lawrence (+2 more).\nStreaming on Disney+, HBO Max, Cinemax.",
+   "runtime": "132 min"
+  },
+  {
+   "id": "tt2488496",
+   "type": "movie",
+   "name": "Star Wars: The Force Awakens",
+   "poster": "https://images.metahub.space/poster/medium/tt2488496/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of Rogue One: A Star Wars Story love it too.\nYour people: Harrison Ford, Andy Serkis, Oscar Isaac (+4 more).\nStreaming on Disney+, Philo, YouTube TV, Starz.",
+   "runtime": "136 min"
+  },
+  {
+   "id": "tt14230458",
+   "type": "movie",
+   "name": "Poor Things",
+   "poster": "https://images.metahub.space/poster/medium/tt14230458/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Science Fiction"
+   ],
+   "description": "Your people: Mark Ruffalo, Willem Dafoe, Emma Stone (+1 more).\nClose to Bugonia in cast and crew.\nStreaming on Disney+, Hulu.",
+   "runtime": "141 min"
+  },
+  {
+   "id": "tt0121766",
+   "type": "movie",
+   "name": "Star Wars: Episode III - Revenge of the Sith",
+   "poster": "https://images.metahub.space/poster/medium/tt0121766/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Matrix Reloaded love it too.\nYour people: Natalie Portman, Samuel L. Jackson.\nStreaming on Disney+, YouTube TV.",
+   "runtime": "140 min"
+  },
+  {
+   "id": "tt0084726",
+   "type": "movie",
+   "name": "Star Trek II: The Wrath of Khan",
+   "poster": "https://images.metahub.space/poster/medium/tt0084726/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Terminator love it too.\nStory like Rogue One: A Star Wars Story.\nStreaming on fuboTV, Paramount+, MGM+.",
+   "runtime": "113 min"
+  },
+  {
+   "id": "tt0851578",
+   "type": "movie",
+   "name": "Paprika",
+   "poster": "https://images.metahub.space/poster/medium/tt0851578/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Narrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+1 more).\nFans of Howl's Moving Castle love it too.\nStreaming on Sony Pictures Core.",
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt0043456",
+   "type": "movie",
+   "name": "The Day the Earth Stood Still",
+   "poster": "https://images.metahub.space/poster/medium/tt0043456/img",
+   "posterShape": "poster",
+   "releaseInfo": "1951",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of 2001: A Space Odyssey love it too.\nStory like Pacific Rim.\nStreaming on fuboTV, Cultpix.",
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0125659",
+   "type": "movie",
+   "name": "Open Your Eyes",
+   "poster": "https://images.metahub.space/poster/medium/tt0125659/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of Magnolia love it too.\nShares Penélope Cruz (actor) with Ferrari (loved), The Invite (liked).\nStreaming on Prime Video, HBO Max, Criterion Channel, Lionsgate+, BFI Player.",
+   "runtime": "117 min"
+  },
+  {
+   "id": "tt0049366",
+   "type": "movie",
+   "name": "Invasion of the Body Snatchers",
+   "poster": "https://images.metahub.space/poster/medium/tt0049366/img",
+   "posterShape": "poster",
+   "releaseInfo": "1956",
+   "imdbRating": "7.7",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of Alien love it too.\nClose to House in themes.\nStreaming on fuboTV, MGM+, Paramount+, Philo.",
+   "runtime": "80 min"
+  },
+  {
+   "id": "tt7961060",
+   "type": "movie",
+   "name": "Dragon Ball Super: Broly",
+   "poster": "https://images.metahub.space/poster/medium/tt7961060/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nStory like Shōgun.\nStreaming on Disney+, Hulu, Crunchyroll.",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt0026138",
+   "type": "movie",
+   "name": "Bride of Frankenstein",
+   "poster": "https://images.metahub.space/poster/medium/tt0026138/img",
+   "posterShape": "poster",
+   "releaseInfo": "1935",
+   "imdbRating": "7.7",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Story like The Odyssey.\nClose to Godzilla Minus One in themes.",
+   "runtime": "75 min"
+  },
+  {
+   "id": "tt0093578",
+   "type": "movie",
+   "name": "Mr. India",
+   "poster": "https://images.metahub.space/poster/medium/tt0093578/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Story like The Butterfly Effect.\nClose to Heroes in themes.",
+   "runtime": "179 min"
+  },
+  {
+   "id": "tt0021884",
+   "type": "movie",
+   "name": "Frankenstein",
+   "poster": "https://images.metahub.space/poster/medium/tt0021884/img",
+   "posterShape": "poster",
+   "releaseInfo": "1931",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Close to Godzilla Minus One in themes.\nStory like The Creator.",
+   "runtime": "70 min"
+  },
+  {
+   "id": "tt1318514",
+   "type": "movie",
+   "name": "Rise of the Planet of the Apes",
+   "poster": "https://images.metahub.space/poster/medium/tt1318514/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Drama",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of Dawn of the Planet of the Apes love it too.\nClose to Dawn of the Planet of the Apes in cast and crew.\nStreaming on HBO Max, Cinemax.",
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt0075860",
+   "type": "movie",
+   "name": "Close Encounters of the Third Kind",
+   "poster": "https://images.metahub.space/poster/medium/tt0075860/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Fans of Alien love it too.\nClose to Schindler's List in cast and crew.\nStreaming on Sony Pictures Core.",
+   "runtime": "137 min"
+  },
+  {
+   "id": "tt0118929",
+   "type": "movie",
+   "name": "Dark City",
+   "poster": "https://images.metahub.space/poster/medium/tt0118929/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.6",
+   "genres": [
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Fans of Gattaca love it too.\nClose to The Dark Knight Rises in cast and crew.",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt8864596",
+   "type": "movie",
+   "name": "Transformers One",
+   "poster": "https://images.metahub.space/poster/medium/tt8864596/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Science Fiction"
+   ],
+   "description": "Your people: Steve Buscemi, Scarlett Johansson, Laurence Fishburne (+2 more).\nClose to Key & Peele in cast and crew.\nStreaming on Netflix, Prime Video, MGM+, Paramount+.",
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt0117731",
+   "type": "movie",
+   "name": "Star Trek: First Contact",
+   "poster": "https://images.metahub.space/poster/medium/tt0117731/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of The Terminator love it too.\nYour people: Patrick Stewart.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "111 min"
+  },
+  {
+   "id": "tt0091064",
+   "type": "movie",
+   "name": "The Fly",
+   "poster": "https://images.metahub.space/poster/medium/tt0091064/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Fans of RoboCop love it too.\nYour people: Jeff Goldblum.",
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt0082694",
+   "type": "movie",
+   "name": "Mad Max 2",
+   "poster": "https://images.metahub.space/poster/medium/tt0082694/img",
+   "posterShape": "poster",
+   "releaseInfo": "1981",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of RoboCop love it too.\nClose to Mad Max: Fury Road in cast and crew.",
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt1323594",
+   "type": "movie",
+   "name": "Despicable Me",
+   "poster": "https://images.metahub.space/poster/medium/tt1323594/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Family",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Avengers love it too.\nClose to Shrinking in cast and crew.\nStreaming on HBO Max, Peacock, Cinemax, Peacock Premium+.",
+   "runtime": "95 min"
+  },
+  {
+   "id": "tt0047034",
+   "type": "movie",
+   "name": "Godzilla",
+   "poster": "https://images.metahub.space/poster/medium/tt0047034/img",
+   "posterShape": "poster",
+   "releaseInfo": "1954",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of RoboCop love it too.\nStory like Godzilla Minus One.\nStreaming on HBO Max, Criterion Channel, Cinemax, Shout! Factory.",
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt0024184",
+   "type": "movie",
+   "name": "The Invisible Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
+   "posterShape": "poster",
+   "releaseInfo": "1933",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
+   "runtime": "71 min"
+  },
+  {
+   "id": "tt0070544",
+   "type": "movie",
+   "name": "Fantastic Planet",
+   "poster": "https://images.metahub.space/poster/medium/tt0070544/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Fans of 2001: A Space Odyssey love it too.\nClose to The Man Who Fell to Earth in themes.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
+   "runtime": "72 min"
+  },
+  {
+   "id": "tt0050539",
+   "type": "movie",
+   "name": "The Incredible Shrinking Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0050539/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Story like Spider-Man: Into the Spider-Verse.\nClose to Ant-Man in themes.\nStreaming on Darkroom.",
+   "runtime": "81 min"
+  },
+  {
+   "id": "tt0808506",
+   "type": "movie",
+   "name": "The Girl Who Leapt Through Time",
+   "poster": "https://images.metahub.space/poster/medium/tt0808506/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Donnie Darko in themes.\nStreaming on HBO Max.",
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt35522483",
+   "type": "movie",
+   "name": "Nirvanna the Band the Show the Movie",
+   "poster": "https://images.metahub.space/poster/medium/tt35522483/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Close to Backrooms in themes.\nStory like The Bourne Ultimatum.\nStreaming on Hulu.",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt0029162",
+   "type": "movie",
+   "name": "Lost Horizon",
+   "poster": "https://images.metahub.space/poster/medium/tt0029162/img",
+   "posterShape": "poster",
+   "releaseInfo": "1937",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Romance",
+    "Science Fiction"
+   ],
+   "description": "Close to War of the Worlds in themes.\nStory like Black Hawk Down.",
+   "runtime": "132 min"
+  },
+  {
+   "id": "tt0060955",
+   "type": "movie",
+   "name": "Seconds",
+   "poster": "https://images.metahub.space/poster/medium/tt0060955/img",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Close to Iron Man 2 in themes.\nStory like Mickey 17.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt0022835",
+   "type": "movie",
+   "name": "Dr. Jekyll and Mr. Hyde",
+   "poster": "https://images.metahub.space/poster/medium/tt0022835/img",
+   "posterShape": "poster",
+   "releaseInfo": "1931",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Story like The Wire.\nClose to Spider-Man: Across the Spider-Verse in themes.\nStreaming on HBO Max.",
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt0142236",
+   "type": "movie",
+   "name": "Dragon Ball Z: Fusion Reborn",
+   "poster": "https://images.metahub.space/poster/medium/tt0142236/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Close to Warrior in themes.\nShared genres: Action, Animation, Science Fiction.\nStreaming on Crunchyroll.",
+   "runtime": "55 min"
+  },
+  {
+   "id": "tt13429870",
+   "type": "movie",
+   "name": "Robot Dreams",
+   "poster": "https://images.metahub.space/poster/medium/tt13429870/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Close to The Iron Giant in themes.\nShared genres: Animation, Comedy, Drama, Science Fiction.",
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt0145487",
+   "type": "movie",
+   "name": "Spider-Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0145487/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Science Fiction"
+   ],
+   "description": "Fans of Ocean's Eleven love it too.\nClose to Doctor Strange in cast and crew.\nStreaming on Disney+, fuboTV, YouTube TV, FXNow.",
+   "runtime": "121 min"
+  },
+  {
+   "id": "tt0316654",
+   "type": "movie",
+   "name": "Spider-Man 2",
+   "poster": "https://images.metahub.space/poster/medium/tt0316654/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of Iron Man love it too.\nClose to Doctor Strange in cast and crew.\nStreaming on Disney+, fuboTV, YouTube TV, FXNow.",
+   "runtime": "127 min"
+  },
+  {
+   "id": "tt1951264",
+   "type": "movie",
+   "name": "The Hunger Games: Catching Fire",
+   "poster": "https://images.metahub.space/poster/medium/tt1951264/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Avengers love it too.\nYour people: Philip Seymour Hoffman, Stanley Tucci, Jeffrey Wright (+4 more).\nStreaming on Philo, AMC+.",
+   "runtime": "146 min"
+  },
+  {
+   "id": "tt0118884",
+   "type": "movie",
+   "name": "Contact",
+   "poster": "https://images.metahub.space/poster/medium/tt0118884/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Fans of Gattaca love it too.\nYour people: David Morse, William Fichtner, John Hurt (+1 more).\nStreaming on Prime Video, Apple TV.",
+   "runtime": "150 min"
+  },
+  {
+   "id": "tt0096754",
+   "type": "movie",
+   "name": "The Abyss",
+   "poster": "https://images.metahub.space/poster/medium/tt0096754/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of The Terminator love it too.\nClose to Terminator 2: Judgment Day in cast and crew.\nStreaming on Prime Video, Disney+.",
+   "runtime": "140 min"
+  },
+  {
+   "id": "tt31450459",
+   "type": "movie",
+   "name": "Digger",
+   "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Your people: John Goodman, Robert John Burke, Michael Stuhlbarg (+1 more).\nClose to The Agency in cast and crew.",
+   "runtime": "129 min"
+  },
+  {
+   "id": "tt6499752",
+   "type": "movie",
+   "name": "Upgrade",
+   "poster": "https://images.metahub.space/poster/medium/tt6499752/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of John Wick love it too.\nClose to The Invisible Man in cast and crew.\nStreaming on Netflix.",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt0099088",
+   "type": "movie",
+   "name": "Back to the Future Part III",
+   "poster": "https://images.metahub.space/poster/medium/tt0099088/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Close to Flight in cast and crew.\nFans of The Terminator love it too.",
+   "runtime": "119 min"
+  },
+  {
+   "id": "tt0054387",
+   "type": "movie",
+   "name": "The Time Machine",
+   "poster": "https://images.metahub.space/poster/medium/tt0054387/img",
+   "posterShape": "poster",
+   "releaseInfo": "1960",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Romance",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of Total Recall love it too.\nStory like Prometheus.",
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt19500164",
+   "type": "movie",
+   "name": "Nimona",
+   "poster": "https://images.metahub.space/poster/medium/tt19500164/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Close to The Departed in cast and crew.\nFans of Spider-Man: Across the Spider-Verse love it too.\nStreaming on Netflix.",
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt0101700",
+   "type": "movie",
+   "name": "Delicatessen",
+   "poster": "https://images.metahub.space/poster/medium/tt0101700/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Fans of A Clockwork Orange love it too.\nClose to War of the Worlds in themes.\nStreaming on Lionsgate+.",
+   "runtime": "99 min"
+  },
+  {
+   "id": "tt26915336",
+   "type": "movie",
+   "name": "Mars Express",
+   "poster": "https://images.metahub.space/poster/medium/tt26915336/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.5",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Your people: Mathieu Amalric.\nStory like The Agency.",
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt0049223",
+   "type": "movie",
+   "name": "Forbidden Planet",
+   "poster": "https://images.metahub.space/poster/medium/tt0049223/img",
+   "posterShape": "poster",
+   "releaseInfo": "1956",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of 2001: A Space Odyssey love it too.\nStory like Interstellar.",
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt0923811",
+   "type": "movie",
+   "name": "Evangelion: 1.0 You Are (Not) Alone",
+   "poster": "https://images.metahub.space/poster/medium/tt0923811/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Close to Pacific Rim in themes.\nShares Akira Ishida (actor) with Solo Leveling (loved).\nStreaming on Netflix.",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt0839995",
+   "type": "movie",
+   "name": "Superman II: The Richard Donner Cut",
+   "poster": "https://images.metahub.space/poster/medium/tt0839995/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Science Fiction"
+   ],
+   "description": "Story like Zack Snyder's Justice League.\nClose to X-Men '97 in themes.",
+   "runtime": "116 min"
+  },
+  {
+   "id": "tt0929629",
+   "type": "movie",
+   "name": "Stargate: Continuum",
+   "poster": "https://images.metahub.space/poster/medium/tt0929629/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction",
+    "TV Movie"
+   ],
+   "description": "Close to Avengers: Endgame in themes.\nStory like Terminator 2: Judgment Day.\nStreaming on Prime Video.",
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt1483797",
+   "type": "movie",
+   "name": "Redline",
+   "poster": "https://images.metahub.space/poster/medium/tt1483797/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Fans of Dredd love it too.\nShares Takuya Kimura (actor) with Howl's Moving Castle (loved).\nStreaming on MovieSphere+.",
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt0088083",
+   "type": "movie",
+   "name": "Sexmission",
+   "poster": "https://images.metahub.space/poster/medium/tt0088083/img",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Close to Oblivion in themes.\nFans of Léon: The Professional love it too.",
+   "runtime": "117 min"
+  },
+  {
+   "id": "tt0113799",
+   "type": "movie",
+   "name": "Memories",
+   "poster": "https://images.metahub.space/poster/medium/tt0113799/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.5",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Close to Chernobyl in themes.\nStory like Movie 43.\nStreaming on Prime Video.",
+   "runtime": "113 min"
+  },
+  {
+   "id": "tt17163970",
+   "type": "movie",
+   "name": "Wallace & Gromit: Vengeance Most Fowl",
+   "poster": "https://images.metahub.space/poster/medium/tt17163970/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.5",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ],
+   "description": "Story like Halt and Catch Fire.\nClose to John Wick in themes.\nStreaming on Netflix.",
+   "runtime": "79 min"
+  },
+  {
+   "id": "tt0186151",
+   "type": "movie",
+   "name": "Frequency",
+   "poster": "https://images.metahub.space/poster/medium/tt0186151/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "7.4",
+   "genres": [
+    "Crime",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Close to We're the Millers in cast and crew.\nFans of Gladiator love it too.",
+   "runtime": "118 min"
+  },
+  {
+   "id": "tt1825683",
+   "type": "movie",
+   "name": "Black Panther",
+   "poster": "https://images.metahub.space/poster/medium/tt1825683/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of Avengers: Infinity War love it too.\nClose to Sinners in cast and crew.\nStreaming on Disney+.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt0437086",
+   "type": "movie",
+   "name": "Alita: Battle Angel",
+   "poster": "https://images.metahub.space/poster/medium/tt0437086/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Close to Avatar in cast and crew.\nYour people: Christoph Waltz, Mahershala Ali, Eiza González (+1 more).\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt2884206",
+   "type": "movie",
+   "name": "I Origins",
+   "poster": "https://images.metahub.space/poster/medium/tt2884206/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Fans of Mr. Nobody love it too.\nYour people: Steven Yeun.",
+   "runtime": "106 min"
+  },
+  {
+   "id": "tt0448134",
+   "type": "movie",
+   "name": "Sunshine",
+   "poster": "https://images.metahub.space/poster/medium/tt0448134/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.2",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Close to 28 Days Later in cast and crew.\nYour people: Cillian Murphy, Mark Strong, Cliff Curtis (+3 more).\nStreaming on Prime Video, Disney+.",
+   "runtime": "108 min"
+  },
+  {
+   "id": "tt1757678",
+   "type": "movie",
+   "name": "Avatar: Fire and Ash",
+   "poster": "https://images.metahub.space/poster/medium/tt1757678/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.2",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Close to Avatar: The Way of Water in cast and crew.\nYour people: Cliff Curtis, Zoe Saldaña, Stephen Lang (+1 more).\nStreaming on Disney+.",
+   "runtime": "198 min"
+  },
+  {
+   "id": "tt1179933",
+   "type": "movie",
+   "name": "10 Cloverfield Lane",
+   "poster": "https://images.metahub.space/poster/medium/tt1179933/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.2",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of Get Out love it too.\nClose to Cloverfield in cast and crew.",
+   "runtime": "104 min"
+  }
+ ]
+}

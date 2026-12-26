@@ -1,0 +1,731 @@
+{
+ "metas": [
+  {
+   "id": "tt0060196",
+   "type": "movie",
+   "name": "The Good, the Bad and the Ugly",
+   "poster": "https://images.metahub.space/poster/medium/tt0060196/img",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "imdbRating": "8.8",
+   "genres": [
+    "Western"
+   ],
+   "description": "Fans of Full Metal Jacket love it too.\nStory like O Brother, Where Art Thou?.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
+   "runtime": "161 min"
+  },
+  {
+   "id": "tt0064116",
+   "type": "movie",
+   "name": "Once Upon a Time in the West",
+   "poster": "https://images.metahub.space/poster/medium/tt0064116/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb in cast and crew.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "166 min"
+  },
+  {
+   "id": "tt0105695",
+   "type": "movie",
+   "name": "Unforgiven",
+   "poster": "https://images.metahub.space/poster/medium/tt0105695/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "8.2",
+   "genres": [
+    "Western"
+   ],
+   "description": "Fans of GoodFellas love it too.\nClose to Twelve Monkeys in cast and crew.",
+   "runtime": "130 min"
+  },
+  {
+   "id": "tt0059578",
+   "type": "movie",
+   "name": "For a Few Dollars More",
+   "poster": "https://images.metahub.space/poster/medium/tt0059578/img",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "imdbRating": "8.2",
+   "genres": [
+    "Western"
+   ],
+   "description": "Fans of Full Metal Jacket love it too.\nStory like The Hateful Eight.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
+   "runtime": "132 min"
+  },
+  {
+   "id": "tt0040897",
+   "type": "movie",
+   "name": "The Treasure of the Sierra Madre",
+   "poster": "https://images.metahub.space/poster/medium/tt0040897/img",
+   "posterShape": "poster",
+   "releaseInfo": "1948",
+   "imdbRating": "8.2",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Story like Cowboys & Aliens.\nClose to House of Lies in themes.",
+   "runtime": "126 min"
+  },
+  {
+   "id": "tt0056217",
+   "type": "movie",
+   "name": "The Man Who Shot Liberty Valance",
+   "poster": "https://images.metahub.space/poster/medium/tt0056217/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "8.1",
+   "genres": [
+    "Western"
+   ],
+   "description": "Story like Cowboys & Aliens.\nClose to The Hateful Eight in themes.\nStreaming on AMC+.",
+   "runtime": "123 min"
+  },
+  {
+   "id": "tt1663202",
+   "type": "movie",
+   "name": "The Revenant",
+   "poster": "https://images.metahub.space/poster/medium/tt1663202/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.0",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Fans of The Hateful Eight love it too.\nYour people: Tom Hardy, Leonardo DiCaprio, Domhnall Gleeson.\nStreaming on HBO Max.",
+   "runtime": "157 min"
+  },
+  {
+   "id": "tt0099348",
+   "type": "movie",
+   "name": "Dances with Wolves",
+   "poster": "https://images.metahub.space/poster/medium/tt0099348/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "8.0",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Fans of Jurassic Park love it too.\nShares Mary McDonnell (actor) with Battlestar Galactica, Donnie Darko (loved).\nStreaming on fuboTV, MGM+, Philo, YouTube TV.",
+   "runtime": "181 min"
+  },
+  {
+   "id": "tt0064115",
+   "type": "movie",
+   "name": "Butch Cassidy and the Sundance Kid",
+   "poster": "https://images.metahub.space/poster/medium/tt0064115/img",
+   "posterShape": "poster",
+   "releaseInfo": "1969",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Your people: Sam Elliott.\nClose to The Iron Giant in cast and crew.\nStreaming on A&E Crime Central.",
+   "runtime": "111 min"
+  },
+  {
+   "id": "tt0036244",
+   "type": "movie",
+   "name": "The Ox-Bow Incident",
+   "poster": "https://images.metahub.space/poster/medium/tt0036244/img",
+   "posterShape": "poster",
+   "releaseInfo": "1943",
+   "imdbRating": "8.0",
+   "genres": [
+    "Western"
+   ],
+   "description": "Story like The Town.\nClose to Tombstone in themes.\nStreaming on fuboTV.",
+   "runtime": "76 min"
+  },
+  {
+   "id": "tt0058461",
+   "type": "movie",
+   "name": "A Fistful of Dollars",
+   "poster": "https://images.metahub.space/poster/medium/tt0058461/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "imdbRating": "7.9",
+   "genres": [
+    "Western"
+   ],
+   "description": "Fans of Full Metal Jacket love it too.\nStory like Cowboys & Aliens.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
+   "runtime": "99 min"
+  },
+  {
+   "id": "tt0065214",
+   "type": "movie",
+   "name": "The Wild Bunch",
+   "poster": "https://images.metahub.space/poster/medium/tt0065214/img",
+   "posterShape": "poster",
+   "releaseInfo": "1969",
+   "imdbRating": "7.9",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shares Walon Green (writer) with The Man in the High Castle (loved).\nClose to The Man in the High Castle in cast and crew.",
+   "runtime": "145 min"
+  },
+  {
+   "id": "tt0044706",
+   "type": "movie",
+   "name": "High Noon",
+   "poster": "https://images.metahub.space/poster/medium/tt0044706/img",
+   "posterShape": "poster",
+   "releaseInfo": "1952",
+   "imdbRating": "7.9",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shares Lloyd Bridges (actor) with Airplane! (loved).\nStory like Blazing Saddles.\nStreaming on MGM+.",
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt0051411",
+   "type": "movie",
+   "name": "The Big Country",
+   "poster": "https://images.metahub.space/poster/medium/tt0051411/img",
+   "posterShape": "poster",
+   "releaseInfo": "1958",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Western"
+   ],
+   "description": "Shares Carroll Baker (actor) with The Game (loved).\nClose to The Game in cast and crew.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
+   "runtime": "167 min"
+  },
+  {
+   "id": "tt0053221",
+   "type": "movie",
+   "name": "Rio Bravo",
+   "poster": "https://images.metahub.space/poster/medium/tt0053221/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Story like Blazing Saddles.\nClose to Tombstone in themes.",
+   "runtime": "141 min"
+  },
+  {
+   "id": "tt0075029",
+   "type": "movie",
+   "name": "The Outlaw Josey Wales",
+   "poster": "https://images.metahub.space/poster/medium/tt0075029/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "7.8",
+   "genres": [
+    "Western"
+   ],
+   "description": "Fans of Blazing Saddles love it too.\nClose to Django Unchained in themes.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt0031971",
+   "type": "movie",
+   "name": "Stagecoach",
+   "poster": "https://images.metahub.space/poster/medium/tt0031971/img",
+   "posterShape": "poster",
+   "releaseInfo": "1939",
+   "imdbRating": "7.8",
+   "genres": [
+    "Western"
+   ],
+   "description": "Story like Prometheus.\nClose to The Hateful Eight in themes.\nStreaming on Prime Video, fuboTV, HBO Max, Philo, Criterion Channel, Fandor, Starz, Dove.",
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt0049730",
+   "type": "movie",
+   "name": "The Searchers",
+   "poster": "https://images.metahub.space/poster/medium/tt0049730/img",
+   "posterShape": "poster",
+   "releaseInfo": "1956",
+   "imdbRating": "7.8",
+   "genres": [
+    "Western"
+   ],
+   "description": "Close to Get Out in themes.\nStory like Django Unchained.\nStreaming on YouTube TV.",
+   "runtime": "119 min"
+  },
+  {
+   "id": "tt0057163",
+   "type": "movie",
+   "name": "Hud",
+   "poster": "https://images.metahub.space/poster/medium/tt0057163/img",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Close to Preacher in themes.\nStory like How to Train Your Dragon.",
+   "runtime": "112 min"
+  },
+  {
+   "id": "tt0038762",
+   "type": "movie",
+   "name": "My Darling Clementine",
+   "poster": "https://images.metahub.space/poster/medium/tt0038762/img",
+   "posterShape": "poster",
+   "releaseInfo": "1946",
+   "imdbRating": "7.7",
+   "genres": [
+    "Western"
+   ],
+   "description": "Story like Sinners.\nClose to Tombstone in themes.",
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt0054047",
+   "type": "movie",
+   "name": "The Magnificent Seven",
+   "poster": "https://images.metahub.space/poster/medium/tt0054047/img",
+   "posterShape": "poster",
+   "releaseInfo": "1960",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Drama",
+    "Western"
+   ],
+   "description": "Fans of Blazing Saddles love it too.\nStory like Game of Thrones.\nStreaming on fuboTV, MGM+, Philo, AMC+, YouTube TV, IndieFlix Shorts.",
+   "runtime": "128 min"
+  },
+  {
+   "id": "tt0063032",
+   "type": "movie",
+   "name": "The Great Silence",
+   "poster": "https://images.metahub.space/poster/medium/tt0063032/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Story like Cowboys & Aliens.\nClose to House of Lies in themes.\nStreaming on MUBI, Film Movement+.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt0042531",
+   "type": "movie",
+   "name": "The Gunfighter",
+   "poster": "https://images.metahub.space/poster/medium/tt0042531/img",
+   "posterShape": "poster",
+   "releaseInfo": "1950",
+   "imdbRating": "7.7",
+   "genres": [
+    "Western"
+   ],
+   "description": "Close to Tombstone in themes.\nStory like John Wick: Chapter 4.\nStreaming on fuboTV.",
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt0040724",
+   "type": "movie",
+   "name": "Red River",
+   "poster": "https://images.metahub.space/poster/medium/tt0040724/img",
+   "posterShape": "poster",
+   "releaseInfo": "1948",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Close to Avatar: The Way of Water in themes.\nStory like Tombstone.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
+   "runtime": "133 min"
+  },
+  {
+   "id": "tt1403865",
+   "type": "movie",
+   "name": "True Grit",
+   "poster": "https://images.metahub.space/poster/medium/tt1403865/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Fans of Inglourious Basterds love it too.\nYour people: Matt Damon, Josh Brolin, Domhnall Gleeson (+2 more).\nStreaming on fuboTV, Paramount+.",
+   "runtime": "110 min"
+  },
+  {
+   "id": "tt0381849",
+   "type": "movie",
+   "name": "3:10 to Yuma",
+   "poster": "https://images.metahub.space/poster/medium/tt0381849/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.6",
+   "genres": [
+    "Western"
+   ],
+   "description": "Fans of American Gangster love it too.\nYour people: Russell Crowe, Christian Bale.\nStreaming on fuboTV, Lionsgate+, Outside TV Features Amzon Channel.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt2582782",
+   "type": "movie",
+   "name": "Hell or High Water",
+   "poster": "https://images.metahub.space/poster/medium/tt2582782/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Fans of Sicario love it too.\nClose to Mayor of Kingstown in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt0047849",
+   "type": "movie",
+   "name": "Bad Day at Black Rock",
+   "poster": "https://images.metahub.space/poster/medium/tt0047849/img",
+   "posterShape": "poster",
+   "releaseInfo": "1955",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller",
+    "Western"
+   ],
+   "description": "Story like Blazing Saddles.\nClose to Escape from New York in cast and crew.",
+   "runtime": "81 min"
+  },
+  {
+   "id": "tt0068762",
+   "type": "movie",
+   "name": "Jeremiah Johnson",
+   "poster": "https://images.metahub.space/poster/medium/tt0068762/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "7.6",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shares Sydney Pollack (director) with Michael Clayton (loved).\nClose to Michael Clayton in cast and crew.\nStreaming on Howdy.",
+   "runtime": "108 min"
+  },
+  {
+   "id": "tt0047136",
+   "type": "movie",
+   "name": "Johnny Guitar",
+   "poster": "https://images.metahub.space/poster/medium/tt0047136/img",
+   "posterShape": "poster",
+   "releaseInfo": "1954",
+   "imdbRating": "7.6",
+   "genres": [
+    "Western"
+   ],
+   "description": "Close to Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb in cast and crew.\nShares Sterling Hayden (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).",
+   "runtime": "110 min"
+  },
+  {
+   "id": "tt0075213",
+   "type": "movie",
+   "name": "The Shootist",
+   "poster": "https://images.metahub.space/poster/medium/tt0075213/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "7.6",
+   "genres": [
+    "Western"
+   ],
+   "description": "Shares Ron Howard (actor) with Cowboys & Aliens (loved).\nStory like John Wick: Chapter 2.\nStreaming on AMC+, MGM+.",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt0049261",
+   "type": "movie",
+   "name": "Giant",
+   "poster": "https://images.metahub.space/poster/medium/tt0049261/img",
+   "posterShape": "poster",
+   "releaseInfo": "1956",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Carroll Baker (actor) with The Game (loved).\nClose to The Game in cast and crew.",
+   "runtime": "201 min"
+  },
+  {
+   "id": "tt0067411",
+   "type": "movie",
+   "name": "McCabe & Mrs. Miller",
+   "poster": "https://images.metahub.space/poster/medium/tt0067411/img",
+   "posterShape": "poster",
+   "releaseInfo": "1971",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Keith Carradine (actor) with Cowboys & Aliens (loved).\nStory like Casino.",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt1692190",
+   "type": "movie",
+   "name": "El Infierno",
+   "poster": "https://images.metahub.space/poster/medium/tt1692190/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Close to Mayor of Kingstown in themes.\nStory like We're the Millers.\nStreaming on Prime Video, fuboTV, Howdy.",
+   "runtime": "148 min"
+  },
+  {
+   "id": "tt0043137",
+   "type": "movie",
+   "name": "Winchester '73",
+   "poster": "https://images.metahub.space/poster/medium/tt0043137/img",
+   "posterShape": "poster",
+   "releaseInfo": "1950",
+   "imdbRating": "7.6",
+   "genres": [
+    "Western"
+   ],
+   "description": "Story like Cowboys & Aliens.\nClose to Squid Game in themes.",
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0050086",
+   "type": "movie",
+   "name": "3:10 to Yuma",
+   "poster": "https://images.metahub.space/poster/medium/tt0050086/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Western"
+   ],
+   "description": "Close to Cowboys & Aliens in themes.\nStory like Cowboys & Aliens.\nStreaming on Sony Pictures Core.",
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt0046303",
+   "type": "movie",
+   "name": "Shane",
+   "poster": "https://images.metahub.space/poster/medium/tt0046303/img",
+   "posterShape": "poster",
+   "releaseInfo": "1953",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Story like Cowboys & Aliens.\nClose to Mr. & Mrs. Smith in themes.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "118 min"
+  },
+  {
+   "id": "tt0031225",
+   "type": "movie",
+   "name": "Destry Rides Again",
+   "poster": "https://images.metahub.space/poster/medium/tt0031225/img",
+   "posterShape": "poster",
+   "releaseInfo": "1939",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Western"
+   ],
+   "description": "Close to Tropic Thunder in themes.\nShared genres: Comedy, Western.",
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt0443680",
+   "type": "movie",
+   "name": "The Assassination of Jesse James by the Coward Robert Ford",
+   "poster": "https://images.metahub.space/poster/medium/tt0443680/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Your people: Brad Pitt, Casey Affleck, Sam Rockwell.\nClose to The Departed in cast and crew.\nStreaming on Howdy.",
+   "runtime": "160 min"
+  },
+  {
+   "id": "tt0112817",
+   "type": "movie",
+   "name": "Dead Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0112817/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Western"
+   ],
+   "description": "Your people: John Hurt, Jared Harris.\nFans of A Clockwork Orange love it too.\nStreaming on fuboTV, HBO Max, Criterion Channel.",
+   "runtime": "122 min"
+  },
+  {
+   "id": "tt0110322",
+   "type": "movie",
+   "name": "Legends of the Fall",
+   "poster": "https://images.metahub.space/poster/medium/tt0110322/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War",
+    "Western"
+   ],
+   "description": "Fans of Tombstone love it too.\nClose to The Curious Case of Benjamin Button in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "133 min"
+  },
+  {
+   "id": "tt0061619",
+   "type": "movie",
+   "name": "El Dorado",
+   "poster": "https://images.metahub.space/poster/medium/tt0061619/img",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Ed Asner (actor) with Too Big to Fail (loved).\nStory like Cowboys & Aliens.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "126 min"
+  },
+  {
+   "id": "tt0065988",
+   "type": "movie",
+   "name": "Little Big Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0065988/img",
+   "posterShape": "poster",
+   "releaseInfo": "1970",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Western"
+   ],
+   "description": "Story like SpongeBob SquarePants.\nClose to Cowboys & Aliens in themes.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "139 min"
+  },
+  {
+   "id": "tt0067140",
+   "type": "movie",
+   "name": "Duck, You Sucker",
+   "poster": "https://images.metahub.space/poster/medium/tt0067140/img",
+   "posterShape": "poster",
+   "releaseInfo": "1971",
+   "imdbRating": "7.5",
+   "genres": [
+    "Western"
+   ],
+   "description": "Story like American Gangster.\nClose to Prison Break in themes.\nStreaming on MGM+.",
+   "runtime": "157 min"
+  },
+  {
+   "id": "tt0056195",
+   "type": "movie",
+   "name": "Lonely are the Brave",
+   "poster": "https://images.metahub.space/poster/medium/tt0056195/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Story like Cowboys & Aliens.\nClose to Prison Break in themes.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt1212450",
+   "type": "movie",
+   "name": "Lawless",
+   "poster": "https://images.metahub.space/poster/medium/tt1212450/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Your people: Gary Oldman, Tom Hardy, Jason Clarke (+1 more).\nClose to The Great Gatsby in cast and crew.\nStreaming on Peacock, Lionsgate+, Peacock Premium+, Howdy.",
+   "runtime": "115 min"
+  },
+  {
+   "id": "tt0070909",
+   "type": "movie",
+   "name": "Westworld",
+   "poster": "https://images.metahub.space/poster/medium/tt0070909/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "6.9",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Western"
+   ],
+   "description": "Narrative match: body-as-prison, civilization-is-a-story, forbidden-knowledge (+6 more).\nFans of Escape from New York love it too.",
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt0082869",
+   "type": "movie",
+   "name": "Outland",
+   "poster": "https://images.metahub.space/poster/medium/tt0082869/img",
+   "posterShape": "poster",
+   "releaseInfo": "1981",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Crime",
+    "Science Fiction",
+    "Thriller",
+    "Western"
+   ],
+   "description": "Your people: Clarke Peters.\nFans of Escape from New York love it too.",
+   "runtime": "110 min"
+  }
+ ]
+}

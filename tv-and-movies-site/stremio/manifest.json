@@ -1,0 +1,223 @@
+{
+ "id": "io.github.kejjeh.tv-and-movies-brain",
+ "version": "1.5.0",
+ "name": "TV & Movies Brain",
+ "description": "Picks ranked by your TV & Movies Brain taste model, refreshed nightly. Catalogs only; streams come from your other add-ons.",
+ "logo": "https://kejjeh.github.io/tv-and-movies-site/icon-512.png",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie",
+  "series"
+ ],
+ "idPrefixes": [
+  "tt"
+ ],
+ "catalogs": [
+  {
+   "type": "series",
+   "id": "brain-top-tv",
+   "name": "Top TV for you",
+   "extra": [
+    {
+     "name": "genre",
+     "options": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Family",
+      "Fantasy",
+      "Mystery",
+      "Sci-Fi",
+      "War",
+      "Western"
+     ]
+    },
+    {
+     "name": "skip"
+    }
+   ],
+   "extraSupported": [
+    "genre",
+    "skip"
+   ]
+  },
+  {
+   "type": "movie",
+   "id": "brain-top-films",
+   "name": "Top films for you",
+   "extra": [
+    {
+     "name": "genre",
+     "options": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Family",
+      "Fantasy",
+      "History",
+      "Horror",
+      "Music",
+      "Mystery",
+      "Romance",
+      "Sci-Fi",
+      "Thriller",
+      "War",
+      "Western"
+     ]
+    },
+    {
+     "name": "skip"
+    }
+   ],
+   "extraSupported": [
+    "genre",
+    "skip"
+   ]
+  },
+  {
+   "type": "series",
+   "id": "brain-imdb-tv",
+   "name": "Highest rated TV you haven't seen",
+   "extra": [
+    {
+     "name": "genre",
+     "options": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Family",
+      "Fantasy",
+      "Mystery",
+      "Sci-Fi",
+      "War",
+      "Western"
+     ]
+    },
+    {
+     "name": "skip"
+    }
+   ],
+   "extraSupported": [
+    "genre",
+    "skip"
+   ]
+  },
+  {
+   "type": "movie",
+   "id": "brain-imdb-films",
+   "name": "Highest rated films you haven't seen",
+   "extra": [
+    {
+     "name": "genre",
+     "options": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Family",
+      "Fantasy",
+      "History",
+      "Horror",
+      "Music",
+      "Mystery",
+      "Romance",
+      "Sci-Fi",
+      "Thriller",
+      "War",
+      "Western"
+     ]
+    },
+    {
+     "name": "skip"
+    }
+   ],
+   "extraSupported": [
+    "genre",
+    "skip"
+   ]
+  },
+  {
+   "type": "movie",
+   "id": "brain-quick-films",
+   "name": "Quick watch: films up to 100 min"
+  },
+  {
+   "type": "series",
+   "id": "brain-quick-tv",
+   "name": "Quick watch: short series"
+  },
+  {
+   "type": "series",
+   "id": "brain-mood-tv",
+   "name": "TV by mood",
+   "extra": [
+    {
+     "name": "genre",
+     "options": [
+      "surreal",
+      "cerebral",
+      "dystopian",
+      "paranoid",
+      "antihero",
+      "animation-dark"
+     ],
+     "isRequired": true
+    }
+   ],
+   "extraRequired": [
+    "genre"
+   ],
+   "extraSupported": [
+    "genre"
+   ]
+  },
+  {
+   "type": "movie",
+   "id": "brain-mood-films",
+   "name": "Films by mood",
+   "extra": [
+    {
+     "name": "genre",
+     "options": [
+      "surreal",
+      "cerebral",
+      "dystopian",
+      "paranoid",
+      "antihero",
+      "animation-dark"
+     ],
+     "isRequired": true
+    }
+   ],
+   "extraRequired": [
+    "genre"
+   ],
+   "extraSupported": [
+    "genre"
+   ]
+  },
+  {
+   "type": "series",
+   "id": "brain-rotation",
+   "name": "In rotation"
+  }
+ ],
+ "behaviorHints": {
+  "adult": false,
+  "p2p": false,
+  "configurable": true
+ }
+}
