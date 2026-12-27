@@ -90,7 +90,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Fans of GoodFellas love it too.\nYour people: Robert De Niro, Harry Dean Stanton.\nStreaming on fuboTV, Paramount+.",
+   "description": "Fans of GoodFellas love it too.\nYour people: Robert De Niro, Harry Dean Stanton.\nStreaming on fuboTV, Paramount+, Philo.",
    "runtime": "202 min"
   },
   {
@@ -104,7 +104,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like Jury Duty.\nStreaming on Prime Video, fuboTV, MGM+.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Pineapple Express in themes.\nStreaming on Prime Video, fuboTV, MGM+.",
    "runtime": "97 min"
   },
   {
@@ -261,7 +261,7 @@
    "genres": [
     "Western"
    ],
-   "description": "Fans of Full Metal Jacket love it too.\nStory like O Brother, Where Art Thou?.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
+   "description": "Fans of Full Metal Jacket love it too.\nClose to John Wick: Chapter 2 in themes.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
    "runtime": "161 min"
   },
   {
@@ -277,7 +277,7 @@
     "Music",
     "Romance"
    ],
-   "description": "Story like Babylon.\nClose to Sherlock Holmes: A Game of Shadows in themes.",
+   "description": "Close to Sherlock Holmes: A Game of Shadows in themes.\nStory like Babylon.",
    "runtime": "160 min"
   },
   {
@@ -449,21 +449,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt16747572",
-   "type": "movie",
-   "name": "The Silence of Swastika",
-   "poster": "https://images.metahub.space/poster/medium/tt16747572/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.7",
-   "genres": [
-    "Documentary",
-    "History"
-   ],
-   "description": "Story like Schindler's List.\nShared genres: History.",
-   "runtime": "56 min"
-  },
-  {
    "id": "tt0090015",
    "type": "movie",
    "name": "Shoah",
@@ -477,21 +462,6 @@
    ],
    "description": "Close to Schindler's List in themes.\nStory like Schindler's List.\nStreaming on Philo.",
    "runtime": "566 min"
-  },
-  {
-   "id": "tt10534500",
-   "type": "movie",
-   "name": "#Home",
-   "poster": "https://images.metahub.space/poster/medium/tt10534500/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.7",
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "description": "Story like Mr. Robot.\nShared genres: Drama, Family.\nStreaming on Prime Video.",
-   "runtime": "162 min"
   },
   {
    "id": "tt28089784",
@@ -510,6 +480,21 @@
    "runtime": "164 min"
   },
   {
+   "id": "tt16747572",
+   "type": "movie",
+   "name": "The Silence of Swastika",
+   "poster": "https://images.metahub.space/poster/medium/tt16747572/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.7",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "description": "Story like Schindler's List.\nShared genres: History.",
+   "runtime": "56 min"
+  },
+  {
    "id": "tt27610832",
    "type": "movie",
    "name": "Maatrubhumi:  May War Rest in Peace",
@@ -526,34 +511,19 @@
    "runtime": "152 min"
   },
   {
-   "id": "tt1621830",
+   "id": "tt10534500",
    "type": "movie",
-   "name": "Monpura",
-   "poster": "https://images.metahub.space/poster/medium/tt1621830/img",
+   "name": "#Home",
+   "poster": "https://images.metahub.space/poster/medium/tt10534500/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
+   "releaseInfo": "2021",
    "imdbRating": "8.7",
    "genres": [
     "Drama",
-    "Music",
-    "Romance"
+    "Family"
    ],
-   "description": "Story like The Adjustment Bureau.\nShared genres: Drama, Music, Romance.",
-   "runtime": "136 min"
-  },
-  {
-   "id": "tt45368240",
-   "type": "movie",
-   "name": "You Can See Everything",
-   "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.7",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Story like The Expanse.\nClose to Halt and Catch Fire in themes.",
-   "runtime": "175 min"
+   "description": "Story like Mr. Robot.\nShared genres: Drama, Family.\nStreaming on Prime Video.",
+   "runtime": "162 min"
   },
   {
    "id": "tt0252490",
@@ -568,6 +538,22 @@
    ],
    "description": "Close to Superbad in themes.\nStory like Whiplash.",
    "runtime": "94 min"
+  },
+  {
+   "id": "tt1621830",
+   "type": "movie",
+   "name": "Monpura",
+   "poster": "https://images.metahub.space/poster/medium/tt1621830/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "description": "Story like The Adjustment Bureau.\nShared genres: Drama, Music, Romance.",
+   "runtime": "136 min"
   },
   {
    "id": "tt0214915",
@@ -600,6 +586,20 @@
    ],
    "description": "Close to Snatch in themes.\nShared genres: Adventure, Comedy, Drama.",
    "runtime": "84 min"
+  },
+  {
+   "id": "tt45368240",
+   "type": "movie",
+   "name": "You Can See Everything",
+   "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.7",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Story like The Expanse.\nClose to Halt and Catch Fire in themes.",
+   "runtime": "175 min"
   },
   {
    "id": "tt7391996",
@@ -782,7 +782,7 @@
     "Action",
     "Drama"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like Cowboys & Aliens.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "207 min"
   },
   {
@@ -892,6 +892,22 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt0038650",
+   "type": "movie",
+   "name": "It's a Wonderful Life",
+   "poster": "https://images.metahub.space/poster/medium/tt0038650/img",
+   "posterShape": "poster",
+   "releaseInfo": "1946",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Close to Doctor Strange in the Multiverse of Madness in themes.\nStory like The Gentlemen.\nStreaming on Prime Video, Paramount+, Peacock, Peacock Premium+.",
+   "runtime": "131 min"
+  },
+  {
    "id": "tt0093603",
    "type": "movie",
    "name": "Nayakan",
@@ -907,20 +923,20 @@
    "runtime": "156 min"
   },
   {
-   "id": "tt0038650",
+   "id": "tt7466810",
    "type": "movie",
-   "name": "It's a Wonderful Life",
-   "poster": "https://images.metahub.space/poster/medium/tt0038650/img",
+   "name": "777 Charlie",
+   "poster": "https://images.metahub.space/poster/medium/tt7466810/img",
    "posterShape": "poster",
-   "releaseInfo": "1946",
+   "releaseInfo": "2022",
    "imdbRating": "8.6",
    "genres": [
-    "Drama",
-    "Family",
-    "Fantasy"
+    "Adventure",
+    "Comedy",
+    "Drama"
    ],
-   "description": "Close to Doctor Strange in the Multiverse of Madness in themes.\nStory like The Gentlemen.\nStreaming on Prime Video, Paramount+, Peacock, Peacock Premium+.",
-   "runtime": "131 min"
+   "description": "Close to John Wick: Chapter 3 - Parabellum in themes.\nShared genres: Adventure, Comedy, Drama.",
+   "runtime": "166 min"
   },
   {
    "id": "tt0765833",
@@ -951,22 +967,6 @@
    ],
    "description": "Story like Tropic Thunder.\nClose to The Martian in themes.\nStreaming on Prime Video.",
    "runtime": "149 min"
-  },
-  {
-   "id": "tt7466810",
-   "type": "movie",
-   "name": "777 Charlie",
-   "poster": "https://images.metahub.space/poster/medium/tt7466810/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.6",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to John Wick: Chapter 3 - Parabellum in themes.\nShared genres: Adventure, Comedy, Drama.",
-   "runtime": "166 min"
   },
   {
    "id": "tt0267351",
@@ -1227,7 +1227,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Close to Léon: The Professional in cast and crew.\nStory like The Leftovers.",
+   "description": "Close to Léon: The Professional in cast and crew.\nFans of Mr. Nobody love it too.",
    "runtime": "95 min"
   },
   {
@@ -1276,18 +1276,19 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt0079221",
+   "id": "tt1152758",
    "type": "movie",
-   "name": "Gol Maal",
-   "poster": "https://images.metahub.space/poster/medium/tt0079221/img",
+   "name": "Dear Zachary: A Letter to a Son About His Father",
+   "poster": "https://images.metahub.space/poster/medium/tt1152758/img",
    "posterShape": "poster",
-   "releaseInfo": "1979",
+   "releaseInfo": "2008",
    "imdbRating": "8.5",
    "genres": [
-    "Comedy"
+    "Crime",
+    "Documentary"
    ],
-   "description": "Story like Gone Girl.\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).",
-   "runtime": "144 min"
+   "description": "Fans of Zodiac love it too.\nClose to Bad Monkey in themes.\nStreaming on Prime Video, JustWatch TV+.",
+   "runtime": "94 min"
   },
   {
    "id": "tt0027977",
@@ -1302,23 +1303,22 @@
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Butterfly Effect.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Movie 43 in themes.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
    "runtime": "87 min"
   },
   {
-   "id": "tt1152758",
+   "id": "tt0079221",
    "type": "movie",
-   "name": "Dear Zachary: A Letter to a Son About His Father",
-   "poster": "https://images.metahub.space/poster/medium/tt1152758/img",
+   "name": "Gol Maal",
+   "poster": "https://images.metahub.space/poster/medium/tt0079221/img",
    "posterShape": "poster",
-   "releaseInfo": "2008",
+   "releaseInfo": "1979",
    "imdbRating": "8.5",
    "genres": [
-    "Crime",
-    "Documentary"
+    "Comedy"
    ],
-   "description": "Fans of Zodiac love it too.\nClose to Bad Monkey in themes.\nStreaming on Prime Video, JustWatch TV+.",
-   "runtime": "94 min"
+   "description": "Story like Gone Girl.\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).",
+   "runtime": "144 min"
   },
   {
    "id": "tt24082438",
@@ -1366,22 +1366,6 @@
    "runtime": "124 min"
   },
   {
-   "id": "tt0054407",
-   "type": "movie",
-   "name": "Le Trou",
-   "poster": "https://images.metahub.space/poster/medium/tt0054407/img",
-   "posterShape": "poster",
-   "releaseInfo": "1960",
-   "imdbRating": "8.5",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Close to Prison Break in themes.\nStory like Prison Break.\nStreaming on Criterion Channel.",
-   "runtime": "132 min"
-  },
-  {
    "id": "tt0053114",
    "type": "movie",
    "name": "The Human Condition I: No Greater Love",
@@ -1396,20 +1380,6 @@
    ],
    "description": "Close to Castlevania: Nocturne in themes.\nShared genres: Drama, History, War.\nStreaming on Criterion Channel.",
    "runtime": "204 min"
-  },
-  {
-   "id": "tt0253991",
-   "type": "movie",
-   "name": "Zübük",
-   "poster": "https://images.metahub.space/poster/medium/tt0253991/img",
-   "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Story like House of Lies.\nShared genres: Comedy.",
-   "runtime": "88 min"
   },
   {
    "id": "tt20850406",
@@ -1428,6 +1398,22 @@
    "runtime": "158 min"
   },
   {
+   "id": "tt0054407",
+   "type": "movie",
+   "name": "Le Trou",
+   "poster": "https://images.metahub.space/poster/medium/tt0054407/img",
+   "posterShape": "poster",
+   "releaseInfo": "1960",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Prison Break in themes.\nStory like Prison Break.\nStreaming on Criterion Channel.",
+   "runtime": "132 min"
+  },
+  {
    "id": "tt0101649",
    "type": "movie",
    "name": "Thalapathi",
@@ -1444,6 +1430,35 @@
    "runtime": "157 min"
   },
   {
+   "id": "tt44090278",
+   "type": "movie",
+   "name": "Baththa",
+   "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Person of Interest in themes.\nShared genres: Comedy, Drama.\nStreaming on Netflix.",
+   "runtime": "159 min"
+  },
+  {
+   "id": "tt0253991",
+   "type": "movie",
+   "name": "Zübük",
+   "poster": "https://images.metahub.space/poster/medium/tt0253991/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Story like House of Lies.\nShared genres: Comedy.",
+   "runtime": "88 min"
+  },
+  {
    "id": "tt0253997",
    "type": "movie",
    "name": "The King of the Street Cleaners",
@@ -1458,21 +1473,6 @@
    ],
    "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
    "runtime": "80 min"
-  },
-  {
-   "id": "tt44090278",
-   "type": "movie",
-   "name": "Baththa",
-   "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Person of Interest in themes.\nShared genres: Comedy, Drama.\nStreaming on Netflix.",
-   "runtime": "159 min"
   },
   {
    "id": "tt34365591",

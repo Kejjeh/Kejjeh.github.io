@@ -256,7 +256,7 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Fans of Alien love it too.\nStory like Dawn of the Planet of the Apes.",
+   "description": "Fans of Alien love it too.\nClose to War of the Worlds in themes.",
    "runtime": "112 min"
   },
   {
@@ -289,8 +289,23 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Story like Dune: Part Two.\nClose to Silo in themes.",
+   "description": "Close to Silo in themes.\nFans of Dune love it too.",
    "runtime": "155 min"
+  },
+  {
+   "id": "tt0079944",
+   "type": "movie",
+   "name": "Stalker",
+   "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Close to Pantheon in themes.\nFans of 2001: A Space Odyssey love it too.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "162 min"
   },
   {
    "id": "tt0384116",
@@ -307,21 +322,6 @@
    ],
    "description": "Story like Bugonia.\nClose to Oblivion in themes.",
    "runtime": "127 min"
-  },
-  {
-   "id": "tt0079944",
-   "type": "movie",
-   "name": "Stalker",
-   "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
-   "posterShape": "poster",
-   "releaseInfo": "1979",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Close to Pantheon in themes.\nFans of 2001: A Space Odyssey love it too.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "162 min"
   },
   {
    "id": "tt1798709",
@@ -434,7 +434,7 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Story like Project Hail Mary.\nClose to Dream Scenario in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Dream Scenario in themes.\nStory like Project Hail Mary.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "167 min"
   },
   {
@@ -546,7 +546,7 @@
     "Crime",
     "Science Fiction"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nStory like The Night Agent.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to RoboCop in themes.",
    "runtime": "85 min"
   },
   {
@@ -612,7 +612,7 @@
     "Music",
     "Science Fiction"
    ],
-   "description": "Story like Bugonia.\nClose to Gattaca in themes.",
+   "description": "Close to Gattaca in themes.\nStory like Bugonia.",
    "runtime": "68 min"
   },
   {
@@ -739,7 +739,7 @@
     "Adventure",
     "Science Fiction"
    ],
-   "description": "Fans of The Terminator love it too.\nStory like Rogue One: A Star Wars Story.\nStreaming on fuboTV, Paramount+, MGM+.",
+   "description": "Fans of The Terminator love it too.\nClose to The Expanse in themes.\nStreaming on fuboTV, Paramount+, MGM+.",
    "runtime": "113 min"
   },
   {
@@ -1042,7 +1042,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Fans of 2001: A Space Odyssey love it too.\nClose to The Man Who Fell to Earth in themes.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
+   "description": "Close to The Man Who Fell to Earth in themes.\nFans of 2001: A Space Odyssey love it too.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
    "runtime": "72 min"
   },
   {
@@ -1074,7 +1074,7 @@
     "Fantasy",
     "Science Fiction"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to Donnie Darko in themes.\nStreaming on HBO Max.",
+   "description": "Close to Donnie Darko in themes.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
    "runtime": "98 min"
   },
   {
@@ -1139,7 +1139,7 @@
     "Horror",
     "Science Fiction"
    ],
-   "description": "Story like The Wire.\nClose to Spider-Man: Across the Spider-Verse in themes.\nStreaming on HBO Max.",
+   "description": "Close to Spider-Man: Across the Spider-Verse in themes.\nStory like The Wire.\nStreaming on HBO Max.",
    "runtime": "96 min"
   },
   {
@@ -1317,7 +1317,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Fans of Total Recall love it too.\nStory like Prometheus.",
+   "description": "Fans of Total Recall love it too.\nShares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).",
    "runtime": "103 min"
   },
   {
@@ -1368,7 +1368,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Your people: Mathieu Amalric.\nStory like The Agency.",
+   "description": "Your people: Mathieu Amalric.\nClose to The Creator in themes.",
    "runtime": "89 min"
   },
   {
@@ -1383,7 +1383,7 @@
     "Adventure",
     "Science Fiction"
    ],
-   "description": "Fans of 2001: A Space Odyssey love it too.\nStory like Interstellar.",
+   "description": "Fans of 2001: A Space Odyssey love it too.\nShares Leslie Nielsen (actor) with Airplane! (loved).",
    "runtime": "98 min"
   },
   {

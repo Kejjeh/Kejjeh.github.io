@@ -139,21 +139,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt3501074",
-   "type": "series",
-   "name": "Madam Secretary",
-   "poster": "https://images.metahub.space/poster/medium/tt3501074/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 54 hours.\nClose to Heroes in cast and crew.",
-   "runtime": "6 seasons, 120 episodes"
-  },
-  {
    "id": "tt8694364",
    "type": "series",
    "name": "Years and Years",
@@ -170,20 +155,19 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt4181172",
+   "id": "tt3501074",
    "type": "series",
-   "name": "Shooter",
-   "poster": "https://images.metahub.space/poster/medium/tt4181172/img",
+   "name": "Madam Secretary",
+   "poster": "https://images.metahub.space/poster/medium/tt3501074/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.5",
+   "releaseInfo": "2014",
+   "imdbRating": "7.8",
    "genres": [
-    "Action & Adventure",
     "Drama",
     "War & Politics"
    ],
-   "description": "Close to The Man Who Fell to Earth in cast and crew.\nStays good on IMDb for 16.2 hours.",
-   "runtime": "3 seasons, 31 episodes"
+   "description": "Stays good on IMDb for 54 hours.\nClose to Heroes in cast and crew.",
+   "runtime": "6 seasons, 120 episodes"
   },
   {
    "id": "tt0995832",
@@ -200,6 +184,22 @@
    ],
    "description": "Close to The Wire in cast and crew.\nStays good on IMDb for 6.5 hours.\nStreaming on HBO Max.",
    "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt4181172",
+   "type": "series",
+   "name": "Shooter",
+   "poster": "https://images.metahub.space/poster/medium/tt4181172/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Close to The Man Who Fell to Earth in cast and crew.\nStays good on IMDb for 16.2 hours.",
+   "runtime": "3 seasons, 31 episodes"
   },
   {
    "id": "tt2640044",
@@ -260,7 +260,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 13.5 hours.\nClose to Halt and Catch Fire in cast and crew.\nStreaming on Prime Video, AMC+, Lionsgate+, Howdy.",
+   "description": "Stays good on IMDb for 13.4 hours.\nClose to Halt and Catch Fire in cast and crew.\nStreaming on Prime Video, AMC+, Lionsgate+, Howdy.",
    "runtime": "2 seasons, 23 episodes"
   },
   {
@@ -291,7 +291,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 13.3 hours.\nYour people: Ben Whishaw, Hannah John-Kamen.\nStreaming on AcornTV, Spectrum On Demand, Acorn TV.",
+   "description": "Your people: Ben Whishaw, Hannah John-Kamen.\nStays good on IMDb for 13.3 hours.\nStreaming on AcornTV, Spectrum On Demand, Acorn TV.",
    "runtime": "2 seasons, 12 episodes"
   },
   {
@@ -308,7 +308,7 @@
     "Sci-Fi & Fantasy",
     "War & Politics"
    ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, revolution-last-resort.\nStays good on IMDb for 69.5 hours.",
+   "description": "Narrative match: civilization-is-a-story, empires-decline, revolution-last-resort.\nStays good on IMDb for 69.6 hours.",
    "runtime": "4 seasons, 110 episodes"
   },
   {
@@ -324,7 +324,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 68.3 hours.\nClose to Chernobyl in cast and crew.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 68.1 hours.\nClose to Chernobyl in cast and crew.\nStreaming on Netflix.",
    "runtime": "6 seasons, 89 episodes"
   },
   {
@@ -344,23 +344,6 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
-   "id": "tt10233448",
-   "type": "series",
-   "name": "Vinland Saga",
-   "poster": "https://images.metahub.space/poster/medium/tt10233448/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.8",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Narrative match: moral-injury, nature-reasserts-itself, power-demands-cruelty (+3 more).\nStays good on IMDb for 36.5 hours.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll, HiDive, Hidive.",
-   "runtime": "2 seasons, 48 episodes"
-  },
-  {
    "id": "tt3159736",
    "type": "series",
    "name": "The Game",
@@ -376,6 +359,23 @@
    ],
    "description": "Narrative match: conspiracy-destroys-you, gaslit-reality, tradecraft.\nStays good on IMDb for 4.5 hours.",
    "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt10233448",
+   "type": "series",
+   "name": "Vinland Saga",
+   "poster": "https://images.metahub.space/poster/medium/tt10233448/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Narrative match: moral-injury, nature-reasserts-itself, power-demands-cruelty (+3 more).\nStays good on IMDb for 36.5 hours.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll, HiDive, Hidive.",
+   "runtime": "2 seasons, 48 episodes"
   },
   {
    "id": "tt4565380",
@@ -425,22 +425,6 @@
    "runtime": "7 seasons, 112 episodes"
   },
   {
-   "id": "tt1833285",
-   "type": "series",
-   "name": "Boss",
-   "poster": "https://images.metahub.space/poster/medium/tt1833285/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 12.8 hours.\nClose to Halt and Catch Fire in cast and crew.\nStreaming on Lionsgate+, MovieSphere+.",
-   "runtime": "2 seasons, 18 episodes"
-  },
-  {
    "id": "tt0458290",
    "type": "series",
    "name": "Star Wars: The Clone Wars",
@@ -459,6 +443,22 @@
    "runtime": "7 seasons, 133 episodes"
   },
   {
+   "id": "tt1833285",
+   "type": "series",
+   "name": "Boss",
+   "poster": "https://images.metahub.space/poster/medium/tt1833285/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 12.8 hours.\nClose to Halt and Catch Fire in cast and crew.\nStreaming on Lionsgate+, MovieSphere+.",
+   "runtime": "2 seasons, 18 episodes"
+  },
+  {
    "id": "tt5057130",
    "type": "series",
    "name": "Medici: Masters of Florence",
@@ -471,6 +471,21 @@
     "War & Politics"
    ],
    "description": "Stays good on IMDb for 24 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Prime Video, Shout! Factory, Howdy.",
+   "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt4192998",
+   "type": "series",
+   "name": "Occupied",
+   "poster": "https://images.metahub.space/poster/medium/tt4192998/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Narrative match: revolution-last-resort.\nStays good on IMDb for 8.8 hours.\nStreaming on Prime Video.",
    "runtime": "3 seasons, 24 episodes"
   },
   {
@@ -505,21 +520,6 @@
    "runtime": "Miniseries, 12 episodes"
   },
   {
-   "id": "tt4192998",
-   "type": "series",
-   "name": "Occupied",
-   "poster": "https://images.metahub.space/poster/medium/tt4192998/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Narrative match: revolution-last-resort.\nStays good on IMDb for 8.8 hours.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 24 episodes"
-  },
-  {
    "id": "tt2372220",
    "type": "series",
    "name": "The White Queen",
@@ -547,7 +547,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 4.9 hours.\nClose to Pantheon in cast and crew.\nStreaming on Netflix.",
+   "description": "Close to Pantheon in cast and crew.\nStays good on IMDb for 4.9 hours.\nStreaming on Netflix.",
    "runtime": "1 season, 8 episodes"
   },
   {
@@ -631,6 +631,22 @@
    "runtime": "11 seasons, 251 episodes"
   },
   {
+   "id": "tt0080274",
+   "type": "series",
+   "name": "Shōgun",
+   "poster": "https://images.metahub.space/poster/medium/tt0080274/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 3.7 hours.\nShares James Clavell (creator) with Shōgun (loved).\nStreaming on RetroCrush.",
+   "runtime": "Miniseries, 5 episodes"
+  },
+  {
    "id": "tt5830254",
    "type": "series",
    "name": "Das Boot",
@@ -642,7 +658,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 18.8 hours.\nShares Laura Grace (writer) with The Last Kingdom (loved).\nStreaming on Hulu, MZ Choice, Mhz Choice.",
+   "description": "Stays good on IMDb for 18.8 hours.\nClose to SpongeBob SquarePants in themes.\nStreaming on Hulu, MZ Choice, Mhz Choice.",
    "runtime": "4 seasons, 32 episodes"
   },
   {
@@ -663,20 +679,19 @@
    "runtime": "4 seasons, 105 episodes"
   },
   {
-   "id": "tt0080274",
+   "id": "tt5705956",
    "type": "series",
-   "name": "Shōgun",
-   "poster": "https://images.metahub.space/poster/medium/tt0080274/img",
+   "name": "The White Princess",
+   "poster": "https://images.metahub.space/poster/medium/tt5705956/img",
    "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "8.1",
+   "releaseInfo": "2017",
+   "imdbRating": "7.5",
    "genres": [
-    "Action & Adventure",
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 3.7 hours.\nShares James Clavell (creator) with Shōgun (loved).\nStreaming on RetroCrush.",
-   "runtime": "Miniseries, 5 episodes"
+   "description": "Stays good on IMDb for 5.4 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Philo, Britbox, BritBox, Starz, Spectrum On Demand, Howdy.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt0058812",
@@ -690,7 +705,7 @@
     "Comedy",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 59.7 hours.\nStory like Oppenheimer.\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 59.7 hours.\nClose to Saving Private Ryan in themes.\nStreaming on Prime Video.",
    "runtime": "6 seasons, 168 episodes"
   },
   {
@@ -722,23 +737,8 @@
     "Documentary",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 42.6 hours.\nStory like Schindler's List.",
+   "description": "Stays good on IMDb for 42.6 hours.\nClose to Edge of Tomorrow in themes.",
    "runtime": "1 season, 26 episodes"
-  },
-  {
-   "id": "tt5705956",
-   "type": "series",
-   "name": "The White Princess",
-   "poster": "https://images.metahub.space/poster/medium/tt5705956/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 5.4 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Philo, Britbox, BritBox, Starz, Spectrum On Demand, Howdy.",
-   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt0086659",
@@ -802,22 +802,6 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt6108262",
-   "type": "series",
-   "name": "Shadows over the Balkans",
-   "poster": "https://images.metahub.space/poster/medium/tt6108262/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.8",
-   "genres": [
-    "Crime",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 50.1 hours.\nStory like The Expanse.\nStreaming on fuboTV.",
-   "runtime": "3 seasons, 29 episodes"
-  },
-  {
    "id": "tt0421384",
    "type": "series",
    "name": "Valley of the Wolves",
@@ -835,19 +819,20 @@
    "runtime": "4 seasons, 97 episodes"
   },
   {
-   "id": "tt0086831",
+   "id": "tt6108262",
    "type": "series",
-   "name": "Yes, Prime Minister",
-   "poster": "https://images.metahub.space/poster/medium/tt0086831/img",
+   "name": "Shadows over the Balkans",
+   "poster": "https://images.metahub.space/poster/medium/tt6108262/img",
    "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "8.6",
+   "releaseInfo": "2017",
+   "imdbRating": "8.8",
    "genres": [
-    "Comedy",
+    "Crime",
+    "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 11.1 hours.\nStory like Person of Interest.\nStreaming on Britbox.",
-   "runtime": "2 seasons, 16 episodes"
+   "description": "Stays good on IMDb for 50.1 hours.\nStory like The Expanse.\nStreaming on fuboTV.",
+   "runtime": "3 seasons, 29 episodes"
   },
   {
    "id": "tt5320412",
@@ -864,6 +849,21 @@
    ],
    "description": "Stays good on IMDb for 30.2 hours.\nClose to The Last Kingdom in themes.\nStreaming on Rakuten Viki.",
    "runtime": "1 season, 20 episodes"
+  },
+  {
+   "id": "tt0086831",
+   "type": "series",
+   "name": "Yes, Prime Minister",
+   "poster": "https://images.metahub.space/poster/medium/tt0086831/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 11.1 hours.\nClose to The West Wing in themes.\nStreaming on Britbox.",
+   "runtime": "2 seasons, 16 episodes"
   },
   {
    "id": "tt1494191",
@@ -894,21 +894,6 @@
    ],
    "description": "Stays good on IMDb for 30.7 hours.\nClose to Donnie Darko in themes.\nStreaming on Disney+.",
    "runtime": "1 season, 16 episodes"
-  },
-  {
-   "id": "tt1877514",
-   "type": "series",
-   "name": "The Vietnam War",
-   "poster": "https://images.metahub.space/poster/medium/tt1877514/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "9.1",
-   "genres": [
-    "Documentary",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 12.7 hours.\nStory like The Last Kingdom.\nStreaming on PBS Documentaries, Thirteen, WETA+.",
-   "runtime": "Miniseries, 10 episodes"
   },
   {
    "id": "tt0080306",
@@ -957,6 +942,21 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
+   "id": "tt1877514",
+   "type": "series",
+   "name": "The Vietnam War",
+   "poster": "https://images.metahub.space/poster/medium/tt1877514/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "9.1",
+   "genres": [
+    "Documentary",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 12.7 hours.\nStory like The Last Kingdom.\nStreaming on PBS Documentaries, Thirteen, WETA+.",
+   "runtime": "Miniseries, 10 episodes"
+  },
+  {
    "id": "tt1815138",
    "type": "series",
    "name": "The Mokhtar Narrative",
@@ -984,7 +984,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 4.3 hours.\nClose to Thank You for Smoking in cast and crew.",
+   "description": "Stays good on IMDb for 4.3 hours.\nClose to Chernobyl in themes.",
    "runtime": "Miniseries, 6 episodes"
   },
   {
@@ -1034,21 +1034,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt28681409",
-   "type": "series",
-   "name": "Ranneeti: Balakot & Beyond",
-   "poster": "https://images.metahub.space/poster/medium/tt28681409/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action & Adventure",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 6.3 hours.\nClose to Arcane in themes.",
-   "runtime": "1 season, 9 episodes"
-  },
-  {
    "id": "tt7078180",
    "type": "series",
    "name": "Violet Evergarden",
@@ -1064,6 +1049,21 @@
    ],
    "description": "Stays good on IMDb for 8.7 hours.\nClose to Howl's Moving Castle in themes.\nStreaming on Netflix.",
    "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt28681409",
+   "type": "series",
+   "name": "Ranneeti: Balakot & Beyond",
+   "poster": "https://images.metahub.space/poster/medium/tt28681409/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 6.3 hours.\nClose to Arcane in themes.",
+   "runtime": "1 season, 9 episodes"
   },
   {
    "id": "tt15441160",
@@ -1082,22 +1082,6 @@
    "runtime": "3 seasons, 18 episodes"
   },
   {
-   "id": "tt1883092",
-   "type": "series",
-   "name": "Generation War",
-   "poster": "https://images.metahub.space/poster/medium/tt1883092/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 2.8 hours.\nClose to Inglourious Basterds in themes.\nStreaming on Prime Video.",
-   "runtime": "Miniseries, 3 episodes"
-  },
-  {
    "id": "tt1321865",
    "type": "series",
    "name": "Carlos",
@@ -1110,7 +1094,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 1.6 hours.\nShares Edgar Ramírez (actor) with The Bourne Ultimatum (loved).",
+   "description": "Stays good on IMDb for 1.6 hours.\nClose to Casino Royale in themes.",
    "runtime": "Miniseries, 3 episodes"
   },
   {
@@ -1127,6 +1111,22 @@
    ],
    "description": "Stays good on IMDb for 5.4 hours.\nClose to Casino Royale in themes.\nStreaming on Prime Video.",
    "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt1883092",
+   "type": "series",
+   "name": "Generation War",
+   "poster": "https://images.metahub.space/poster/medium/tt1883092/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 2.8 hours.\nClose to Inglourious Basterds in themes.\nStreaming on Prime Video.",
+   "runtime": "Miniseries, 3 episodes"
   },
   {
    "id": "tt15260794",

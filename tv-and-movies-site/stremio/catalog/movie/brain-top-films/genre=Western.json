@@ -13,8 +13,23 @@
     "Drama",
     "Western"
    ],
-   "description": "Fans of Inglourious Basterds love it too.\nYour people: Matt Damon, Josh Brolin, Domhnall Gleeson (+2 more).\nStreaming on fuboTV, Paramount+.",
+   "description": "Fans of Inglourious Basterds love it too.\nClose to Burn After Reading in cast and crew.\nStreaming on fuboTV, Paramount+.",
    "runtime": "110 min"
+  },
+  {
+   "id": "tt0443680",
+   "type": "movie",
+   "name": "The Assassination of Jesse James by the Coward Robert Ford",
+   "poster": "https://images.metahub.space/poster/medium/tt0443680/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Your people: Brad Pitt, Casey Affleck, Sam Rockwell.\nClose to The Departed in cast and crew.\nStreaming on Howdy.",
+   "runtime": "160 min"
   },
   {
    "id": "tt1663202",
@@ -31,21 +46,6 @@
    ],
    "description": "Fans of The Hateful Eight love it too.\nYour people: Tom Hardy, Leonardo DiCaprio, Domhnall Gleeson.\nStreaming on HBO Max.",
    "runtime": "157 min"
-  },
-  {
-   "id": "tt0443680",
-   "type": "movie",
-   "name": "The Assassination of Jesse James by the Coward Robert Ford",
-   "poster": "https://images.metahub.space/poster/medium/tt0443680/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Your people: Brad Pitt, Casey Affleck, Sam Rockwell.\nClose to The Departed in cast and crew.\nStreaming on Howdy.",
-   "runtime": "160 min"
   },
   {
    "id": "tt1212450",
@@ -167,7 +167,7 @@
    "genres": [
     "Western"
    ],
-   "description": "Fans of Full Metal Jacket love it too.\nStory like O Brother, Where Art Thou?.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
+   "description": "Fans of Full Metal Jacket love it too.\nClose to John Wick: Chapter 2 in themes.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
    "runtime": "161 min"
   },
   {
@@ -187,20 +187,6 @@
    "runtime": "181 min"
   },
   {
-   "id": "tt0059578",
-   "type": "movie",
-   "name": "For a Few Dollars More",
-   "poster": "https://images.metahub.space/poster/medium/tt0059578/img",
-   "posterShape": "poster",
-   "releaseInfo": "1965",
-   "imdbRating": "8.2",
-   "genres": [
-    "Western"
-   ],
-   "description": "Fans of Full Metal Jacket love it too.\nStory like The Hateful Eight.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
-   "runtime": "132 min"
-  },
-  {
    "id": "tt0064116",
    "type": "movie",
    "name": "Once Upon a Time in the West",
@@ -216,6 +202,20 @@
    "runtime": "166 min"
   },
   {
+   "id": "tt0059578",
+   "type": "movie",
+   "name": "For a Few Dollars More",
+   "poster": "https://images.metahub.space/poster/medium/tt0059578/img",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "imdbRating": "8.2",
+   "genres": [
+    "Western"
+   ],
+   "description": "Fans of Full Metal Jacket love it too.\nStory like The Hateful Eight.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
+   "runtime": "132 min"
+  },
+  {
    "id": "tt0064115",
    "type": "movie",
    "name": "Butch Cassidy and the Sundance Kid",
@@ -228,22 +228,8 @@
     "Drama",
     "Western"
    ],
-   "description": "Your people: Sam Elliott.\nClose to The Iron Giant in cast and crew.\nStreaming on A&E Crime Central.",
+   "description": "Your people: Sam Elliott.\nClose to Once Upon a Time... in Hollywood in themes.\nStreaming on A&E Crime Central.",
    "runtime": "111 min"
-  },
-  {
-   "id": "tt0058461",
-   "type": "movie",
-   "name": "A Fistful of Dollars",
-   "poster": "https://images.metahub.space/poster/medium/tt0058461/img",
-   "posterShape": "poster",
-   "releaseInfo": "1964",
-   "imdbRating": "7.9",
-   "genres": [
-    "Western"
-   ],
-   "description": "Fans of Full Metal Jacket love it too.\nStory like Cowboys & Aliens.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
-   "runtime": "99 min"
   },
   {
    "id": "tt0082869",
@@ -262,6 +248,20 @@
    ],
    "description": "Your people: Clarke Peters.\nFans of Escape from New York love it too.",
    "runtime": "110 min"
+  },
+  {
+   "id": "tt0058461",
+   "type": "movie",
+   "name": "A Fistful of Dollars",
+   "poster": "https://images.metahub.space/poster/medium/tt0058461/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "imdbRating": "7.9",
+   "genres": [
+    "Western"
+   ],
+   "description": "Fans of Full Metal Jacket love it too.\nClose to House of Lies in themes.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
+   "runtime": "99 min"
   },
   {
    "id": "tt39850240",
@@ -308,7 +308,7 @@
     "Thriller",
     "Western"
    ],
-   "description": "Close to Escape from New York in cast and crew.\nStory like Blazing Saddles.",
+   "description": "Close to Escape from New York in cast and crew.\nClose to The Man in the High Castle in themes.",
    "runtime": "81 min"
   },
   {
@@ -350,7 +350,7 @@
    "genres": [
     "Western"
    ],
-   "description": "Story like Sinners.\nClose to Tombstone in themes.",
+   "description": "Close to Tombstone in themes.\nStory like Sinners.",
    "runtime": "97 min"
   },
   {
@@ -379,22 +379,8 @@
     "Drama",
     "Western"
    ],
-   "description": "Shares Ed Asner (actor) with Too Big to Fail (loved).\nStory like Cowboys & Aliens.\nStreaming on fuboTV, MGM+, Philo.",
+   "description": "Shares Ed Asner (actor) with Too Big to Fail (loved).\nClose to Preacher in themes.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "126 min"
-  },
-  {
-   "id": "tt0044706",
-   "type": "movie",
-   "name": "High Noon",
-   "poster": "https://images.metahub.space/poster/medium/tt0044706/img",
-   "posterShape": "poster",
-   "releaseInfo": "1952",
-   "imdbRating": "7.9",
-   "genres": [
-    "Western"
-   ],
-   "description": "Shares Lloyd Bridges (actor) with Airplane! (loved).\nClose to The Bourne Supremacy in themes.\nStreaming on MGM+.",
-   "runtime": "85 min"
   },
   {
    "id": "tt1692190",
@@ -415,20 +401,18 @@
    "runtime": "148 min"
   },
   {
-   "id": "tt0054047",
+   "id": "tt0044706",
    "type": "movie",
-   "name": "The Magnificent Seven",
-   "poster": "https://images.metahub.space/poster/medium/tt0054047/img",
+   "name": "High Noon",
+   "poster": "https://images.metahub.space/poster/medium/tt0044706/img",
    "posterShape": "poster",
-   "releaseInfo": "1960",
-   "imdbRating": "7.7",
+   "releaseInfo": "1952",
+   "imdbRating": "7.9",
    "genres": [
-    "Action",
-    "Drama",
     "Western"
    ],
-   "description": "Close to Deadpool in themes.\nFans of Blazing Saddles love it too.\nStreaming on fuboTV, MGM+, Philo, AMC+, YouTube TV, IndieFlix Shorts.",
-   "runtime": "128 min"
+   "description": "Shares Lloyd Bridges (actor) with Airplane! (loved).\nClose to The Bourne Supremacy in themes.\nStreaming on MGM+.",
+   "runtime": "85 min"
   },
   {
    "id": "tt0049261",
@@ -446,6 +430,36 @@
    "runtime": "201 min"
   },
   {
+   "id": "tt0054047",
+   "type": "movie",
+   "name": "The Magnificent Seven",
+   "poster": "https://images.metahub.space/poster/medium/tt0054047/img",
+   "posterShape": "poster",
+   "releaseInfo": "1960",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Drama",
+    "Western"
+   ],
+   "description": "Close to Deadpool in themes.\nFans of Blazing Saddles love it too.\nStreaming on fuboTV, MGM+, Philo, AMC+, YouTube TV, IndieFlix Shorts.",
+   "runtime": "128 min"
+  },
+  {
+   "id": "tt0075029",
+   "type": "movie",
+   "name": "The Outlaw Josey Wales",
+   "poster": "https://images.metahub.space/poster/medium/tt0075029/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "7.8",
+   "genres": [
+    "Western"
+   ],
+   "description": "Close to Django Unchained in themes.\nFans of Blazing Saddles love it too.",
+   "runtime": "135 min"
+  },
+  {
    "id": "tt0067411",
    "type": "movie",
    "name": "McCabe & Mrs. Miller",
@@ -459,50 +473,6 @@
    ],
    "description": "Shares Keith Carradine (actor) with Cowboys & Aliens (loved).\nStory like Casino.",
    "runtime": "120 min"
-  },
-  {
-   "id": "tt0075029",
-   "type": "movie",
-   "name": "The Outlaw Josey Wales",
-   "poster": "https://images.metahub.space/poster/medium/tt0075029/img",
-   "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "7.8",
-   "genres": [
-    "Western"
-   ],
-   "description": "Fans of Blazing Saddles love it too.\nClose to Django Unchained in themes.",
-   "runtime": "135 min"
-  },
-  {
-   "id": "tt0040897",
-   "type": "movie",
-   "name": "The Treasure of the Sierra Madre",
-   "poster": "https://images.metahub.space/poster/medium/tt0040897/img",
-   "posterShape": "poster",
-   "releaseInfo": "1948",
-   "imdbRating": "8.2",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Western"
-   ],
-   "description": "Story like Cowboys & Aliens.\nClose to House of Lies in themes.",
-   "runtime": "126 min"
-  },
-  {
-   "id": "tt0036244",
-   "type": "movie",
-   "name": "The Ox-Bow Incident",
-   "poster": "https://images.metahub.space/poster/medium/tt0036244/img",
-   "posterShape": "poster",
-   "releaseInfo": "1943",
-   "imdbRating": "8.0",
-   "genres": [
-    "Western"
-   ],
-   "description": "Story like The Town.\nClose to Tombstone in themes.\nStreaming on fuboTV.",
-   "runtime": "76 min"
   },
   {
    "id": "tt0051411",
@@ -519,6 +489,22 @@
    ],
    "description": "Shares Carroll Baker (actor) with The Game (loved).\nClose to American Beauty in themes.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
    "runtime": "167 min"
+  },
+  {
+   "id": "tt0040897",
+   "type": "movie",
+   "name": "The Treasure of the Sierra Madre",
+   "poster": "https://images.metahub.space/poster/medium/tt0040897/img",
+   "posterShape": "poster",
+   "releaseInfo": "1948",
+   "imdbRating": "8.2",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Close to House of Lies in themes.\nStory like Cowboys & Aliens.",
+   "runtime": "126 min"
   },
   {
    "id": "tt0065988",
@@ -538,18 +524,47 @@
    "runtime": "139 min"
   },
   {
-   "id": "tt0031971",
+   "id": "tt0042531",
    "type": "movie",
-   "name": "Stagecoach",
-   "poster": "https://images.metahub.space/poster/medium/tt0031971/img",
+   "name": "The Gunfighter",
+   "poster": "https://images.metahub.space/poster/medium/tt0042531/img",
    "posterShape": "poster",
-   "releaseInfo": "1939",
-   "imdbRating": "7.8",
+   "releaseInfo": "1950",
+   "imdbRating": "7.7",
    "genres": [
     "Western"
    ],
-   "description": "Story like Prometheus.\nClose to The Hateful Eight in themes.\nStreaming on Prime Video, fuboTV, HBO Max, Philo, Criterion Channel, Fandor, Starz, Dove.",
-   "runtime": "96 min"
+   "description": "Close to Tombstone in themes.\nStory like John Wick: Chapter 4.\nStreaming on fuboTV.",
+   "runtime": "85 min"
+  },
+  {
+   "id": "tt0036244",
+   "type": "movie",
+   "name": "The Ox-Bow Incident",
+   "poster": "https://images.metahub.space/poster/medium/tt0036244/img",
+   "posterShape": "poster",
+   "releaseInfo": "1943",
+   "imdbRating": "8.0",
+   "genres": [
+    "Western"
+   ],
+   "description": "Close to Tombstone in themes.\nStory like The Town.\nStreaming on fuboTV.",
+   "runtime": "76 min"
+  },
+  {
+   "id": "tt0053221",
+   "type": "movie",
+   "name": "Rio Bravo",
+   "poster": "https://images.metahub.space/poster/medium/tt0053221/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Close to Tombstone in themes.\nStory like Blazing Saddles.",
+   "runtime": "141 min"
   },
   {
    "id": "tt0056217",
@@ -566,19 +581,18 @@
    "runtime": "123 min"
   },
   {
-   "id": "tt0053221",
+   "id": "tt0031971",
    "type": "movie",
-   "name": "Rio Bravo",
-   "poster": "https://images.metahub.space/poster/medium/tt0053221/img",
+   "name": "Stagecoach",
+   "poster": "https://images.metahub.space/poster/medium/tt0031971/img",
    "posterShape": "poster",
-   "releaseInfo": "1959",
-   "imdbRating": "7.9",
+   "releaseInfo": "1939",
+   "imdbRating": "7.8",
    "genres": [
-    "Drama",
     "Western"
    ],
-   "description": "Story like Blazing Saddles.\nClose to Tombstone in themes.",
-   "runtime": "141 min"
+   "description": "Story like Prometheus.\nClose to The Hateful Eight in themes.\nStreaming on Prime Video, fuboTV, HBO Max, Philo, Criterion Channel, Fandor, Starz, Dove.",
+   "runtime": "96 min"
   },
   {
    "id": "tt0043137",
@@ -608,20 +622,6 @@
    ],
    "description": "Story like Cowboys & Aliens.\nClose to House of Lies in themes.\nStreaming on MUBI, Film Movement+.",
    "runtime": "107 min"
-  },
-  {
-   "id": "tt0042531",
-   "type": "movie",
-   "name": "The Gunfighter",
-   "poster": "https://images.metahub.space/poster/medium/tt0042531/img",
-   "posterShape": "poster",
-   "releaseInfo": "1950",
-   "imdbRating": "7.7",
-   "genres": [
-    "Western"
-   ],
-   "description": "Close to Tombstone in themes.\nStory like John Wick: Chapter 4.\nStreaming on fuboTV.",
-   "runtime": "85 min"
   },
   {
    "id": "tt0067140",

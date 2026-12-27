@@ -271,7 +271,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of The Matrix love it too.\nClose to The Curious Case of Benjamin Button in cast and crew.\nStreaming on Netflix, Disney+, YouTube TV.",
+   "description": "Fans of The Matrix love it too.\nClose to The Curious Case of Benjamin Button in cast and crew.\nStreaming on Netflix, YouTube TV.",
    "runtime": "107 min"
   },
   {
@@ -287,7 +287,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Prisoners love it too.\nClose to Halt and Catch Fire in cast and crew.",
+   "description": "Fans of Prisoners love it too.\nShares Juan José Campanella (writer) with Halt and Catch Fire (loved), House (loved).",
    "runtime": "130 min"
   },
   {
@@ -367,7 +367,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Nice Guys.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to The Nice Guys in themes.",
    "runtime": "130 min"
   },
   {
@@ -399,7 +399,7 @@
     "Comedy",
     "Mystery"
    ],
-   "description": "Story like Synecdoche, New York.\nClose to Movie 43 in themes.\nStreaming on JustWatch TV+, FlixFling, TCM, IndieFlix, Kino Film Collection, IndieFlix Shorts, FILMBOX+ Now.",
+   "description": "Story like Synecdoche, New York.\nClose to Movie 43 in themes.\nStreaming on JustWatch TV+, FlixFling, IndieFlix, Kino Film Collection, IndieFlix Shorts, FILMBOX+ Now.",
    "runtime": "45 min"
   },
   {
@@ -451,21 +451,6 @@
    "runtime": "138 min"
   },
   {
-   "id": "tt1821480",
-   "type": "movie",
-   "name": "Kahaani",
-   "poster": "https://images.metahub.space/poster/medium/tt1821480/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.1",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to True Detective in themes.\nStory like Dark.",
-   "runtime": "122 min"
-  },
-  {
    "id": "tt0042876",
    "type": "movie",
    "name": "Rashomon",
@@ -480,6 +465,21 @@
    ],
    "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "88 min"
+  },
+  {
+   "id": "tt1821480",
+   "type": "movie",
+   "name": "Kahaani",
+   "poster": "https://images.metahub.space/poster/medium/tt1821480/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.1",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to True Detective in themes.\nStory like Dark.",
+   "runtime": "122 min"
   },
   {
    "id": "tt4934950",
@@ -577,22 +577,6 @@
    "runtime": "161 min"
   },
   {
-   "id": "tt10515086",
-   "type": "movie",
-   "name": "The Blue Elephant 2",
-   "poster": "https://images.metahub.space/poster/medium/tt10515086/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to Superbad in themes.\nStory like Prison Break.\nStreaming on Shahid VIP.",
-   "runtime": "129 min"
-  },
-  {
    "id": "tt8108268",
    "type": "movie",
    "name": "The Tashkent Files",
@@ -608,6 +592,22 @@
    ],
    "description": "Close to Utopia in themes.\nShares Pankaj Tripathi (actor) with Extraction (liked).",
    "runtime": "144 min"
+  },
+  {
+   "id": "tt10515086",
+   "type": "movie",
+   "name": "The Blue Elephant 2",
+   "poster": "https://images.metahub.space/poster/medium/tt10515086/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Superbad in themes.\nStory like Prison Break.\nStreaming on Shahid VIP.",
+   "runtime": "129 min"
   },
   {
    "id": "tt3461252",
@@ -638,7 +638,7 @@
     "Romance",
     "Thriller"
    ],
-   "description": "Story like Mr. & Mrs. Smith.\nClose to The Great Gatsby in themes.\nStreaming on JustWatch TV+, Brew.",
+   "description": "Close to The Great Gatsby in themes.\nStory like Mr. & Mrs. Smith.\nStreaming on JustWatch TV+, Brew.",
    "runtime": "130 min"
   },
   {
@@ -768,7 +768,7 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Story like Project Hail Mary.\nClose to Dream Scenario in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Dream Scenario in themes.\nStory like Project Hail Mary.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "167 min"
   },
   {
@@ -785,24 +785,8 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Prisoners.\nClose to Dark in themes.",
+   "description": "Close to Dark in themes.\nStory like Prisoners.",
    "runtime": "128 min"
-  },
-  {
-   "id": "tt0061811",
-   "type": "movie",
-   "name": "In the Heat of the Night",
-   "poster": "https://images.metahub.space/poster/medium/tt0061811/img",
-   "posterShape": "poster",
-   "releaseInfo": "1967",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Story like Knives Out.\nClose to The Leftovers in themes.\nStreaming on Prime Video, fuboTV, MGM+, History Vault, IndieFlix Shorts.",
-   "runtime": "109 min"
   },
   {
    "id": "tt0038355",
@@ -821,6 +805,22 @@
    "runtime": "114 min"
   },
   {
+   "id": "tt0061811",
+   "type": "movie",
+   "name": "In the Heat of the Night",
+   "poster": "https://images.metahub.space/poster/medium/tt0061811/img",
+   "posterShape": "poster",
+   "releaseInfo": "1967",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Story like Knives Out.\nClose to The Leftovers in themes.\nStreaming on Prime Video, fuboTV, MGM+, History Vault, IndieFlix Shorts.",
+   "runtime": "109 min"
+  },
+  {
    "id": "tt0025878",
    "type": "movie",
    "name": "The Thin Man",
@@ -833,7 +833,7 @@
     "Crime",
     "Mystery"
    ],
-   "description": "Story like Prisoners.\nClose to The Leftovers in themes.",
+   "description": "Close to The Leftovers in themes.\nStory like Prisoners.",
    "runtime": "91 min"
   },
   {
@@ -879,23 +879,8 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Office Space.\nClose to Get Out in themes.\nStreaming on HBO Max, Criterion Channel, TCM.",
+   "description": "Close to Get Out in themes.\nStory like Office Space.\nStreaming on HBO Max, Criterion Channel, TCM.",
    "runtime": "122 min"
-  },
-  {
-   "id": "tt0376968",
-   "type": "movie",
-   "name": "The Return",
-   "poster": "https://images.metahub.space/poster/medium/tt0376968/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Story like Prisoners.\nClose to Prison Break in themes.",
-   "runtime": "111 min"
   },
   {
    "id": "tt0042593",
@@ -929,6 +914,21 @@
    ],
    "description": "Close to Legion in themes.\nShared genres: Action, Mystery, Thriller.\nStreaming on Sun Nxt.",
    "runtime": "176 min"
+  },
+  {
+   "id": "tt0376968",
+   "type": "movie",
+   "name": "The Return",
+   "poster": "https://images.metahub.space/poster/medium/tt0376968/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Close to Prison Break in themes.\nStory like Prisoners.",
+   "runtime": "111 min"
   },
   {
    "id": "tt37333137",
@@ -1095,22 +1095,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt32284154",
-   "type": "movie",
-   "name": "Rekhachithram",
-   "poster": "https://images.metahub.space/poster/medium/tt32284154/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like John Wick: Chapter 2.\nShared genres: Crime, Mystery, Thriller.\nStreaming on aha.",
-   "runtime": "139 min"
-  },
-  {
    "id": "tt0056923",
    "type": "movie",
    "name": "Charade",
@@ -1125,6 +1109,23 @@
    ],
    "description": "Close to Ocean's Twelve in themes.\nStory like Black Doves.\nStreaming on Prime Video, fuboTV, JustWatch TV+, Brew, Britbox, Pure Flix, Fandor, Great American Pure Flix, Shout! Factory, Bloodstream, Artiflix.",
    "runtime": "113 min"
+  },
+  {
+   "id": "tt0036855",
+   "type": "movie",
+   "name": "Gaslight",
+   "poster": "https://images.metahub.space/poster/medium/tt0036855/img",
+   "posterShape": "poster",
+   "releaseInfo": "1944",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to The Game in themes.\nStory like Neighbors.\nStreaming on IndieFlix, IndieFlix Shorts.",
+   "runtime": "114 min"
   },
   {
    "id": "tt13664684",
@@ -1144,21 +1145,20 @@
    "runtime": "145 min"
   },
   {
-   "id": "tt0036855",
+   "id": "tt32284154",
    "type": "movie",
-   "name": "Gaslight",
-   "poster": "https://images.metahub.space/poster/medium/tt0036855/img",
+   "name": "Rekhachithram",
+   "poster": "https://images.metahub.space/poster/medium/tt32284154/img",
    "posterShape": "poster",
-   "releaseInfo": "1944",
+   "releaseInfo": "2025",
    "imdbRating": "7.8",
    "genres": [
     "Crime",
-    "Drama",
     "Mystery",
     "Thriller"
    ],
-   "description": "Close to The Game in themes.\nStory like Neighbors.\nStreaming on IndieFlix, IndieFlix Shorts.",
-   "runtime": "114 min"
+   "description": "Story like John Wick: Chapter 2.\nShared genres: Crime, Mystery, Thriller.\nStreaming on aha.",
+   "runtime": "139 min"
   },
   {
    "id": "tt0041699",
@@ -1189,7 +1189,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Story like Schindler's List.\nClose to Dune in themes.",
+   "description": "Close to Dune in themes.\nStory like Schindler's List.",
    "runtime": "144 min"
   },
   {
@@ -1302,7 +1302,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Your people: Harrison Ford.\nStory like Gone Girl.\nStreaming on Lionsgate+, Howdy.",
+   "description": "Your people: Harrison Ford.\nClose to Blade Runner in cast and crew.\nStreaming on Lionsgate+, Howdy.",
    "runtime": "115 min"
   },
   {
@@ -1334,7 +1334,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Shutter Island.\nClose to The Leftovers in themes.",
+   "description": "Close to The Leftovers in themes.\nClose to Gone Girl in cast and crew.",
    "runtime": "123 min"
   },
   {
@@ -1400,22 +1400,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0036342",
-   "type": "movie",
-   "name": "Shadow of a Doubt",
-   "poster": "https://images.metahub.space/poster/medium/tt0036342/img",
-   "posterShape": "poster",
-   "releaseInfo": "1943",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to True Detective in themes.\nStory like Under the Silver Lake.\nStreaming on Darkroom.",
-   "runtime": "108 min"
-  },
-  {
    "id": "tt0053619",
    "type": "movie",
    "name": "L'Avventura",
@@ -1430,6 +1414,22 @@
    ],
    "description": "Close to Widow's Bay in themes.\nShared genres: Drama, Mystery, Romance.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "144 min"
+  },
+  {
+   "id": "tt0036342",
+   "type": "movie",
+   "name": "Shadow of a Doubt",
+   "poster": "https://images.metahub.space/poster/medium/tt0036342/img",
+   "posterShape": "poster",
+   "releaseInfo": "1943",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to True Detective in themes.\nStory like Under the Silver Lake.\nStreaming on Darkroom.",
+   "runtime": "108 min"
   },
   {
    "id": "tt0055018",

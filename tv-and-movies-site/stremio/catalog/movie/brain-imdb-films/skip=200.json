@@ -1,63 +1,20 @@
 {
  "metas": [
   {
-   "id": "tt0110057",
+   "id": "tt5074352",
    "type": "movie",
-   "name": "Hoop Dreams",
-   "poster": "https://images.metahub.space/poster/medium/tt0110057/img",
+   "name": "Dangal",
+   "poster": "https://images.metahub.space/poster/medium/tt5074352/img",
    "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.3",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Fans of The Usual Suspects love it too.\nClose to The Other Guys in themes.\nStreaming on fuboTV, HBO Max, Criterion Channel, Shout! Factory.",
-   "runtime": "174 min"
-  },
-  {
-   "id": "tt3668162",
-   "type": "movie",
-   "name": "Bangalore Days",
-   "poster": "https://images.metahub.space/poster/medium/tt3668162/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Family",
-    "Romance"
-   ],
-   "description": "Close to Mr. & Mrs. Smith in themes.\nShared genres: Drama, Family, Romance.",
-   "runtime": "172 min"
-  },
-  {
-   "id": "tt0301634",
-   "type": "movie",
-   "name": "Frozen Stiff",
-   "poster": "https://images.metahub.space/poster/medium/tt0301634/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
+   "releaseInfo": "2016",
    "imdbRating": "8.3",
    "genres": [
     "Comedy",
-    "Drama"
+    "Drama",
+    "Family"
    ],
-   "description": "Story like Avatar: The Way of Water.\nShared genres: Comedy, Drama.",
-   "runtime": "104 min"
-  },
-  {
-   "id": "tt0044741",
-   "type": "movie",
-   "name": "Ikiru",
-   "poster": "https://images.metahub.space/poster/medium/tt0044741/img",
-   "posterShape": "poster",
-   "releaseInfo": "1952",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to Severance in themes.\nStory like Shōgun.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "143 min"
+   "description": "Close to Barbie in themes.\nStory like Avatar: The Way of Water.\nStreaming on Netflix.",
+   "runtime": "161 min"
   },
   {
    "id": "tt0252488",
@@ -74,19 +31,32 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt0037674",
+   "id": "tt0110057",
    "type": "movie",
-   "name": "Children of Paradise",
-   "poster": "https://images.metahub.space/poster/medium/tt0037674/img",
+   "name": "Hoop Dreams",
+   "poster": "https://images.metahub.space/poster/medium/tt0110057/img",
    "posterShape": "poster",
-   "releaseInfo": "1945",
+   "releaseInfo": "1994",
    "imdbRating": "8.3",
    "genres": [
-    "Drama",
-    "Romance"
+    "Documentary"
    ],
-   "description": "Close to Heat in themes.\nStory like Moon Knight.\nStreaming on Criterion Channel, IndieFlix Shorts.",
-   "runtime": "190 min"
+   "description": "Fans of The Usual Suspects love it too.\nClose to The Other Guys in themes.\nStreaming on fuboTV, HBO Max, Criterion Channel, Shout! Factory.",
+   "runtime": "174 min"
+  },
+  {
+   "id": "tt0044741",
+   "type": "movie",
+   "name": "Ikiru",
+   "poster": "https://images.metahub.space/poster/medium/tt0044741/img",
+   "posterShape": "poster",
+   "releaseInfo": "1952",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to Severance in themes.\nStory like Shōgun.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "143 min"
   },
   {
    "id": "tt0036775",
@@ -102,6 +72,35 @@
    ],
    "description": "Close to Under the Silver Lake in themes.\nStory like Black Doves.",
    "runtime": "107 min"
+  },
+  {
+   "id": "tt18568902",
+   "type": "movie",
+   "name": "Kaun Pravin Tambe?",
+   "poster": "https://images.metahub.space/poster/medium/tt18568902/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to Moneyball in themes.\nShared genres: Drama.",
+   "runtime": "133 min"
+  },
+  {
+   "id": "tt0037674",
+   "type": "movie",
+   "name": "Children of Paradise",
+   "poster": "https://images.metahub.space/poster/medium/tt0037674/img",
+   "posterShape": "poster",
+   "releaseInfo": "1945",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Heat in themes.\nStory like Moon Knight.\nStreaming on Criterion Channel, IndieFlix Shorts.",
+   "runtime": "190 min"
   },
   {
    "id": "tt0050634",
@@ -120,20 +119,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt18568902",
-   "type": "movie",
-   "name": "Kaun Pravin Tambe?",
-   "poster": "https://images.metahub.space/poster/medium/tt18568902/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to Moneyball in themes.\nShared genres: Drama.",
-   "runtime": "133 min"
-  },
-  {
    "id": "tt0059246",
    "type": "movie",
    "name": "Guide",
@@ -147,63 +132,6 @@
    ],
    "description": "Close to Ferrari in themes.\nShared genres: Drama, Romance.",
    "runtime": "183 min"
-  },
-  {
-   "id": "tt0986264",
-   "type": "movie",
-   "name": "Like Stars on Earth",
-   "poster": "https://images.metahub.space/poster/medium/tt0986264/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to The Butterfly Effect in themes.\nStory like The Butterfly Effect.",
-   "runtime": "162 min"
-  },
-  {
-   "id": "tt1832382",
-   "type": "movie",
-   "name": "A Separation",
-   "poster": "https://images.metahub.space/poster/medium/tt1832382/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to The Prestige in themes.\nStory like Neighbors.",
-   "runtime": "123 min"
-  },
-  {
-   "id": "tt0047445",
-   "type": "movie",
-   "name": "Sansho the Bailiff",
-   "poster": "https://images.metahub.space/poster/medium/tt0047445/img",
-   "posterShape": "poster",
-   "releaseInfo": "1954",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to Shōgun in themes.\nStory like Shōgun.\nStreaming on Criterion Channel.",
-   "runtime": "124 min"
-  },
-  {
-   "id": "tt10687070",
-   "type": "movie",
-   "name": "Mandela",
-   "poster": "https://images.metahub.space/poster/medium/tt10687070/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Story like The Butterfly Effect.\nClose to The Death of Stalin in themes.\nStreaming on Netflix.",
-   "runtime": "140 min"
   },
   {
    "id": "tt0061847",
@@ -220,6 +148,63 @@
    "runtime": "121 min"
   },
   {
+   "id": "tt0301634",
+   "type": "movie",
+   "name": "Frozen Stiff",
+   "poster": "https://images.metahub.space/poster/medium/tt0301634/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Story like Avatar: The Way of Water.\nShared genres: Comedy, Drama.",
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt0047445",
+   "type": "movie",
+   "name": "Sansho the Bailiff",
+   "poster": "https://images.metahub.space/poster/medium/tt0047445/img",
+   "posterShape": "poster",
+   "releaseInfo": "1954",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to Shōgun in themes.\nStory like Shōgun.\nStreaming on Criterion Channel.",
+   "runtime": "124 min"
+  },
+  {
+   "id": "tt1832382",
+   "type": "movie",
+   "name": "A Separation",
+   "poster": "https://images.metahub.space/poster/medium/tt1832382/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to The Prestige in themes.\nStory like Neighbors.",
+   "runtime": "123 min"
+  },
+  {
+   "id": "tt0986264",
+   "type": "movie",
+   "name": "Like Stars on Earth",
+   "poster": "https://images.metahub.space/poster/medium/tt0986264/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to The Butterfly Effect in themes.\nStory like The Butterfly Effect.",
+   "runtime": "162 min"
+  },
+  {
    "id": "tt21626284",
    "type": "movie",
    "name": "Lost Ladies",
@@ -232,8 +217,23 @@
     "Drama",
     "Romance"
    ],
-   "description": "Story like Magnolia.\nClose to Casino Royale in themes.\nStreaming on Netflix.",
+   "description": "Close to Casino Royale in themes.\nStory like Magnolia.\nStreaming on Netflix.",
    "runtime": "123 min"
+  },
+  {
+   "id": "tt10687070",
+   "type": "movie",
+   "name": "Mandela",
+   "poster": "https://images.metahub.space/poster/medium/tt10687070/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Story like The Butterfly Effect.\nClose to The Death of Stalin in themes.\nStreaming on Netflix.",
+   "runtime": "140 min"
   },
   {
    "id": "tt25433734",
@@ -252,21 +252,6 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt0252591",
-   "type": "movie",
-   "name": "King of the Doormen",
-   "poster": "https://images.metahub.space/poster/medium/tt0252591/img",
-   "posterShape": "poster",
-   "releaseInfo": "1977",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Story like Mr. Robot.\nShared genres: Comedy, Drama.",
-   "runtime": "84 min"
-  },
-  {
    "id": "tt0312859",
    "type": "movie",
    "name": "Kannathil Muthamittal",
@@ -280,6 +265,35 @@
    ],
    "description": "Close to Shōgun in themes.\nShared genres: Drama, War.",
    "runtime": "137 min"
+  },
+  {
+   "id": "tt0058888",
+   "type": "movie",
+   "name": "Red Beard",
+   "poster": "https://images.metahub.space/poster/medium/tt0058888/img",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to Shōgun in themes.\nShared genres: Drama.\nStreaming on Prime Video, HBO Max, Criterion Channel.",
+   "runtime": "185 min"
+  },
+  {
+   "id": "tt0252591",
+   "type": "movie",
+   "name": "King of the Doormen",
+   "poster": "https://images.metahub.space/poster/medium/tt0252591/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Story like Mr. Robot.\nShared genres: Comedy, Drama.",
+   "runtime": "84 min"
   },
   {
    "id": "tt13391710",
@@ -296,20 +310,6 @@
    ],
    "description": "Story like The Trial of the Chicago 7.\nShared genres: Crime, Drama, Thriller.\nStreaming on Netflix.",
    "runtime": "162 min"
-  },
-  {
-   "id": "tt0058888",
-   "type": "movie",
-   "name": "Red Beard",
-   "poster": "https://images.metahub.space/poster/medium/tt0058888/img",
-   "posterShape": "poster",
-   "releaseInfo": "1965",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to Shōgun in themes.\nShared genres: Drama.\nStreaming on Prime Video, HBO Max, Criterion Channel.",
-   "runtime": "185 min"
   },
   {
    "id": "tt10214826",
@@ -427,7 +427,7 @@
     "Action",
     "Crime"
    ],
-   "description": "Fans of The Matrix love it too.\nClose to Inglourious Basterds in cast and crew.\nStreaming on Disney+, YouTube TV, MovieSphere+.",
+   "description": "Fans of The Matrix love it too.\nClose to Inglourious Basterds in cast and crew.\nStreaming on YouTube TV, MovieSphere+.",
    "runtime": "111 min"
   },
   {
@@ -489,7 +489,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of The Matrix love it too.\nClose to The Curious Case of Benjamin Button in cast and crew.\nStreaming on Netflix, Disney+, YouTube TV.",
+   "description": "Fans of The Matrix love it too.\nClose to The Curious Case of Benjamin Button in cast and crew.\nStreaming on Netflix, YouTube TV.",
    "runtime": "107 min"
   },
   {
@@ -520,7 +520,7 @@
     "Action",
     "Adventure"
    ],
-   "description": "Fans of The Terminator love it too.\nClose to Schindler's List in cast and crew.\nStreaming on Prime Video, Disney+, fuboTV, Paramount+, YouTube TV.",
+   "description": "Fans of The Terminator love it too.\nClose to Schindler's List in cast and crew.\nStreaming on Prime Video, fuboTV, Paramount+, Philo, YouTube TV.",
    "runtime": "127 min"
   },
   {
@@ -645,20 +645,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt10272386",
-   "type": "movie",
-   "name": "The Father",
-   "poster": "https://images.metahub.space/poster/medium/tt10272386/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Fans of Parasite love it too.\nClose to The Banshees of Inisherin in cast and crew.",
-   "runtime": "97 min"
-  },
-  {
    "id": "tt36943034",
    "type": "movie",
    "name": "The Voice of Hind Rajab",
@@ -674,6 +660,20 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt10272386",
+   "type": "movie",
+   "name": "The Father",
+   "poster": "https://images.metahub.space/poster/medium/tt10272386/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Fans of Parasite love it too.\nClose to The Banshees of Inisherin in cast and crew.",
+   "runtime": "97 min"
+  },
+  {
    "id": "tt11995650",
    "type": "movie",
    "name": "I Play Rocky",
@@ -685,22 +685,8 @@
     "Drama",
     "History"
    ],
-   "description": "Close to Movie 43 in cast and crew.\nStory like Synecdoche, New York.",
+   "description": "Close to Movie 43 in cast and crew.\nClose to Once Upon a Time... in Hollywood in themes.",
    "runtime": "128 min"
-  },
-  {
-   "id": "tt0059578",
-   "type": "movie",
-   "name": "For a Few Dollars More",
-   "poster": "https://images.metahub.space/poster/medium/tt0059578/img",
-   "posterShape": "poster",
-   "releaseInfo": "1965",
-   "imdbRating": "8.2",
-   "genres": [
-    "Western"
-   ],
-   "description": "Fans of Full Metal Jacket love it too.\nStory like The Hateful Eight.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
-   "runtime": "132 min"
   },
   {
    "id": "tt7905466",
@@ -717,6 +703,20 @@
    ],
    "description": "Fans of 1917 love it too.\nClose to In Bruges in cast and crew.",
    "runtime": "99 min"
+  },
+  {
+   "id": "tt0059578",
+   "type": "movie",
+   "name": "For a Few Dollars More",
+   "poster": "https://images.metahub.space/poster/medium/tt0059578/img",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "imdbRating": "8.2",
+   "genres": [
+    "Western"
+   ],
+   "description": "Fans of Full Metal Jacket love it too.\nStory like The Hateful Eight.\nStreaming on fuboTV, MGM+, Philo, AMC+.",
+   "runtime": "132 min"
   },
   {
    "id": "tt0057115",
@@ -747,7 +747,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Prisoners love it too.\nClose to Halt and Catch Fire in cast and crew.",
+   "description": "Fans of Prisoners love it too.\nShares Juan José Campanella (writer) with Halt and Catch Fire (loved), House (loved).",
    "runtime": "130 min"
   }
  ]

@@ -30,7 +30,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of The Avengers love it too.\nClose to Spider-Man: Across the Spider-Verse in cast and crew.",
+   "description": "Close to Spider-Man: Across the Spider-Verse in cast and crew.\nFans of The Avengers love it too.",
    "runtime": "100 min"
   },
   {
@@ -63,7 +63,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Fans of The Grand Budapest Hotel love it too.\nClose to The Grand Budapest Hotel in cast and crew.\nStreaming on Disney+.",
+   "description": "Close to The Grand Budapest Hotel in cast and crew.\nFans of The Grand Budapest Hotel love it too.\nStreaming on Disney+.",
    "runtime": "87 min"
   },
   {
@@ -176,22 +176,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt1605783",
-   "type": "movie",
-   "name": "Midnight in Paris",
-   "poster": "https://images.metahub.space/poster/medium/tt1605783/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Fans of The Grand Budapest Hotel love it too.\nYour people: Marion Cotillard, Rachel McAdams, Tom Hiddleston (+1 more).\nStreaming on Sony Pictures Core.",
-   "runtime": "94 min"
-  },
-  {
    "id": "tt1542344",
    "type": "movie",
    "name": "127 Hours",
@@ -205,6 +189,22 @@
     "Thriller"
    ],
    "description": "Fans of The Social Network love it too.\nClose to 28 Years Later in cast and crew.",
+   "runtime": "94 min"
+  },
+  {
+   "id": "tt1605783",
+   "type": "movie",
+   "name": "Midnight in Paris",
+   "poster": "https://images.metahub.space/poster/medium/tt1605783/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Fans of The Grand Budapest Hotel love it too.\nYour people: Marion Cotillard, Rachel McAdams, Tom Hiddleston (+1 more).\nStreaming on Sony Pictures Core.",
    "runtime": "94 min"
   },
   {
@@ -253,21 +253,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt1315981",
-   "type": "movie",
-   "name": "A Single Man",
-   "poster": "https://images.metahub.space/poster/medium/tt1315981/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Your people: Julianne Moore, Colin Firth, Jon Hamm (+1 more).\nClose to Nocturnal Animals in cast and crew.\nStreaming on Prime Video, Britbox, Lionsgate+, Howdy.",
-   "runtime": "100 min"
-  },
-  {
    "id": "tt1979376",
    "type": "movie",
    "name": "Toy Story 4",
@@ -285,6 +270,21 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt1315981",
+   "type": "movie",
+   "name": "A Single Man",
+   "poster": "https://images.metahub.space/poster/medium/tt1315981/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Your people: Julianne Moore, Colin Firth, Jon Hamm (+1 more).\nClose to Nocturnal Animals in cast and crew.\nStreaming on Prime Video, Britbox, Lionsgate+, Howdy.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt0441773",
    "type": "movie",
    "name": "Kung Fu Panda",
@@ -298,7 +298,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Fans of Iron Man love it too.\nYour people: Ian McShane, Seth Rogen.\nStreaming on Peacock, Peacock Premium+.",
+   "description": "Fans of Iron Man love it too.\nClose to Superbad in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "90 min"
   },
   {
@@ -382,23 +382,6 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt1049413",
-   "type": "movie",
-   "name": "Up",
-   "poster": "https://images.metahub.space/poster/medium/tt1049413/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.3",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Family"
-   ],
-   "description": "Fans of Inception love it too.\nClose to 2012 in cast and crew.\nStreaming on Disney+.",
-   "runtime": "96 min"
-  },
-  {
    "id": "tt3416742",
    "type": "movie",
    "name": "What We Do in the Shadows",
@@ -414,20 +397,21 @@
    "runtime": "86 min"
   },
   {
-   "id": "tt0113568",
+   "id": "tt1049413",
    "type": "movie",
-   "name": "Ghost in the Shell",
-   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
+   "name": "Up",
+   "poster": "https://images.metahub.space/poster/medium/tt1049413/img",
    "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.9",
+   "releaseInfo": "2009",
+   "imdbRating": "8.3",
    "genres": [
-    "Action",
+    "Adventure",
     "Animation",
-    "Science Fiction"
+    "Comedy",
+    "Family"
    ],
-   "description": "Narrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nFans of Blade Runner love it too.\nStreaming on MovieSphere+, Howdy.",
-   "runtime": "83 min"
+   "description": "Fans of Inception love it too.\nClose to 2012 in cast and crew.\nStreaming on Disney+.",
+   "runtime": "96 min"
   },
   {
    "id": "tt0158983",
@@ -459,6 +443,22 @@
    ],
    "description": "Narrative match: body-as-prison, civilization-is-a-story, forbidden-knowledge (+6 more).\nFans of Escape from New York love it too.",
    "runtime": "89 min"
+  },
+  {
+   "id": "tt0113568",
+   "type": "movie",
+   "name": "Ghost in the Shell",
+   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Narrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nFans of Blade Runner love it too.\nStreaming on MovieSphere+, Howdy.",
+   "runtime": "83 min"
   },
   {
    "id": "tt2096673",
@@ -512,20 +512,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0113677",
-   "type": "movie",
-   "name": "Living in Oblivion",
-   "poster": "https://images.metahub.space/poster/medium/tt0113677/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Your people: Steve Buscemi, Catherine Keener, Kevin Corrigan.\nClose to We're the Millers in cast and crew.\nStreaming on Philo, Fandor, Shout! Factory, Cineverse.",
-   "runtime": "90 min"
-  },
-  {
    "id": "tt0198781",
    "type": "movie",
    "name": "Monsters, Inc.",
@@ -555,6 +541,35 @@
     "Thriller"
    ],
    "description": "Your people: Steve Buscemi, John Turturro, Giancarlo Esposito.\nClose to Knives Out in cast and crew.",
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt0113677",
+   "type": "movie",
+   "name": "Living in Oblivion",
+   "poster": "https://images.metahub.space/poster/medium/tt0113677/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Your people: Steve Buscemi, Catherine Keener, Kevin Corrigan.\nClose to We're the Millers in cast and crew.\nStreaming on Philo, Fandor, Shout! Factory, Cineverse.",
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt0340377",
+   "type": "movie",
+   "name": "The Station Agent",
+   "poster": "https://images.metahub.space/poster/medium/tt0340377/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Your people: Bobby Cannavale, John Slattery.\nFans of Adaptation. love it too.",
    "runtime": "88 min"
   },
   {
@@ -574,21 +589,6 @@
    "runtime": "84 min"
   },
   {
-   "id": "tt0340377",
-   "type": "movie",
-   "name": "The Station Agent",
-   "poster": "https://images.metahub.space/poster/medium/tt0340377/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Your people: Bobby Cannavale, John Slattery.\nFans of Adaptation. love it too.",
-   "runtime": "88 min"
-  },
-  {
    "id": "tt0119081",
    "type": "movie",
    "name": "Event Horizon",
@@ -603,6 +603,20 @@
    ],
    "description": "Fans of Starship Troopers love it too.\nYour people: Laurence Fishburne, Jason Isaacs.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "96 min"
+  },
+  {
+   "id": "tt0936501",
+   "type": "movie",
+   "name": "Taken",
+   "poster": "https://images.metahub.space/poster/medium/tt0936501/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Fans of The Bourne Ultimatum love it too.\nClose to Léon: The Professional in cast and crew.",
+   "runtime": "94 min"
   },
   {
    "id": "tt0126029",
@@ -623,18 +637,34 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt0936501",
+   "id": "tt27165187",
    "type": "movie",
-   "name": "Taken",
-   "poster": "https://images.metahub.space/poster/medium/tt0936501/img",
+   "name": "The End of Oak Street",
+   "poster": "https://images.metahub.space/poster/medium/tt27165187/img",
    "posterShape": "poster",
-   "releaseInfo": "2008",
+   "releaseInfo": "2026",
+   "imdbRating": "6.5",
    "genres": [
-    "Action",
+    "Mystery",
+    "Science Fiction",
     "Thriller"
    ],
-   "description": "Fans of The Bourne Ultimatum love it too.\nClose to Léon: The Professional in cast and crew.",
-   "runtime": "94 min"
+   "description": "Close to Under the Silver Lake in cast and crew.\nYour people: Anne Hathaway.\nStreaming on HBO Max.",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt2014338",
+   "type": "movie",
+   "name": "Side by Side",
+   "poster": "https://images.metahub.space/poster/medium/tt2014338/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.6",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Close to John Wick: Chapter 4 in cast and crew.\nYour people: John Malkovich.\nStreaming on Echoboom, FUEL TV+.",
+   "runtime": "99 min"
   },
   {
    "id": "tt0096256",
@@ -653,20 +683,6 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt2014338",
-   "type": "movie",
-   "name": "Side by Side",
-   "poster": "https://images.metahub.space/poster/medium/tt2014338/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.6",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Close to John Wick: Chapter 4 in cast and crew.\nYour people: John Malkovich.\nStreaming on Echoboom, FUEL TV+.",
-   "runtime": "99 min"
-  },
-  {
    "id": "tt0079470",
    "type": "movie",
    "name": "Life of Brian",
@@ -679,22 +695,6 @@
    ],
    "description": "Fans of A Clockwork Orange love it too.\nClose to Fear and Loathing in Las Vegas in cast and crew.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
    "runtime": "94 min"
-  },
-  {
-   "id": "tt27165187",
-   "type": "movie",
-   "name": "The End of Oak Street",
-   "poster": "https://images.metahub.space/poster/medium/tt27165187/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "6.5",
-   "genres": [
-    "Mystery",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Close to Under the Silver Lake in cast and crew.\nYour people: Anne Hathaway.\nStreaming on HBO Max.",
-   "runtime": "100 min"
   },
   {
    "id": "tt0266425",
@@ -711,21 +711,6 @@
     "War"
    ],
    "description": "Your people: Stanley Tucci, Colin Firth, Kenneth Branagh (+1 more).\nClose to Game of Thrones in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "96 min"
-  },
-  {
-   "id": "tt0091064",
-   "type": "movie",
-   "name": "The Fly",
-   "poster": "https://images.metahub.space/poster/medium/tt0091064/img",
-   "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "7.6",
-   "genres": [
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Fans of RoboCop love it too.\nYour people: Jeff Goldblum.",
    "runtime": "96 min"
   },
   {
@@ -746,20 +731,19 @@
    "runtime": "81 min"
   },
   {
-   "id": "tt1022603",
+   "id": "tt0091064",
    "type": "movie",
-   "name": "(500) Days of Summer",
-   "poster": "https://images.metahub.space/poster/medium/tt1022603/img",
+   "name": "The Fly",
+   "poster": "https://images.metahub.space/poster/medium/tt0091064/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
+   "releaseInfo": "1986",
    "imdbRating": "7.6",
    "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
+    "Horror",
+    "Science Fiction"
    ],
-   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nYour people: Clark Gregg.",
-   "runtime": "95 min"
+   "description": "Fans of RoboCop love it too.\nYour people: Jeff Goldblum.",
+   "runtime": "96 min"
   },
   {
    "id": "tt1229360",
@@ -775,6 +759,22 @@
    ],
    "description": "Close to Training Day in cast and crew.\nShares Davis Guggenheim (writer) with 24 (loved), Training Day (loved).",
    "runtime": "97 min"
+  },
+  {
+   "id": "tt1022603",
+   "type": "movie",
+   "name": "(500) Days of Summer",
+   "poster": "https://images.metahub.space/poster/medium/tt1022603/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nYour people: Clark Gregg.",
+   "runtime": "95 min"
   },
   {
    "id": "tt0095705",
@@ -806,6 +806,22 @@
    "runtime": "90 min"
   },
   {
+   "id": "tt0086979",
+   "type": "movie",
+   "name": "Blood Simple",
+   "poster": "https://images.metahub.space/poster/medium/tt0086979/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Burn After Reading in cast and crew.\nShares Joel Coen (writer) with No Country for Old Men, O Brother, Where Art Thou? (loved), The Big Lebowski…\nStreaming on HBO Max, Criterion Channel, Cinemax.",
+   "runtime": "97 min"
+  },
+  {
    "id": "tt1323594",
    "type": "movie",
    "name": "Despicable Me",
@@ -824,22 +840,6 @@
    "runtime": "95 min"
   },
   {
-   "id": "tt0082694",
-   "type": "movie",
-   "name": "Mad Max 2",
-   "poster": "https://images.metahub.space/poster/medium/tt0082694/img",
-   "posterShape": "poster",
-   "releaseInfo": "1981",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of RoboCop love it too.\nClose to Mad Max: Fury Road in cast and crew.",
-   "runtime": "96 min"
-  },
-  {
    "id": "tt0765443",
    "type": "movie",
    "name": "Eastern Promises",
@@ -856,20 +856,35 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0086979",
+   "id": "tt0082694",
    "type": "movie",
-   "name": "Blood Simple",
-   "poster": "https://images.metahub.space/poster/medium/tt0086979/img",
+   "name": "Mad Max 2",
+   "poster": "https://images.metahub.space/poster/medium/tt0082694/img",
    "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "7.5",
+   "releaseInfo": "1981",
+   "imdbRating": "7.6",
    "genres": [
-    "Crime",
-    "Drama",
+    "Action",
+    "Science Fiction",
     "Thriller"
    ],
-   "description": "Close to Burn After Reading in cast and crew.\nShares Joel Coen (writer) with No Country for Old Men, O Brother, Where Art Thou? (loved), The Big Lebowski…\nStreaming on HBO Max, Criterion Channel, Cinemax.",
-   "runtime": "97 min"
+   "description": "Fans of RoboCop love it too.\nClose to Mad Max: Fury Road in cast and crew.",
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt36042156",
+   "type": "movie",
+   "name": "The Punisher: One Last Kill",
+   "poster": "https://images.metahub.space/poster/medium/tt36042156/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Sicario in cast and crew.\nYour people: Jon Bernthal.\nStreaming on Disney+.",
+   "runtime": "51 min"
   },
   {
    "id": "tt0130827",
@@ -901,37 +916,6 @@
     "Thriller"
    ],
    "description": "Fans of Gattaca love it too.\nClose to 2012 in cast and crew.",
-   "runtime": "100 min"
-  },
-  {
-   "id": "tt36042156",
-   "type": "movie",
-   "name": "The Punisher: One Last Kill",
-   "poster": "https://images.metahub.space/poster/medium/tt36042156/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Sicario in cast and crew.\nYour people: Jon Bernthal.\nStreaming on Disney+.",
-   "runtime": "51 min"
-  },
-  {
-   "id": "tt0120804",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.metahub.space/poster/medium/tt0120804/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Fans of The Matrix Reloaded love it too.\nYour people: Jason Isaacs.\nStreaming on Netflix, Prime Video, Paramount+.",
    "runtime": "100 min"
   },
   {
@@ -981,18 +965,20 @@
    "runtime": "82 min"
   },
   {
-   "id": "tt1683526",
+   "id": "tt0120804",
    "type": "movie",
-   "name": "Detachment",
-   "poster": "https://images.metahub.space/poster/medium/tt1683526/img",
+   "name": "Resident Evil",
+   "poster": "https://images.metahub.space/poster/medium/tt0120804/img",
    "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.7",
+   "releaseInfo": "2002",
+   "imdbRating": "6.6",
    "genres": [
-    "Drama"
+    "Action",
+    "Horror",
+    "Science Fiction"
    ],
-   "description": "Your people: Tim Blake Nelson, Bryan Cranston.\nClose to American History X in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "98 min"
+   "description": "Fans of The Matrix Reloaded love it too.\nYour people: Jason Isaacs.\nStreaming on Netflix, Prime Video, Paramount+.",
+   "runtime": "100 min"
   },
   {
    "id": "tt0088680",
@@ -1009,6 +995,20 @@
    ],
    "description": "Close to Casino in cast and crew.\nShares Martin Scorsese (director) with Uncut Gems, GoodFellas (loved), Casino (loved), The Departed (loved)…\nStreaming on Prime Video, Howdy.",
    "runtime": "97 min"
+  },
+  {
+   "id": "tt1683526",
+   "type": "movie",
+   "name": "Detachment",
+   "poster": "https://images.metahub.space/poster/medium/tt1683526/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Your people: Tim Blake Nelson, Bryan Cranston.\nClose to American History X in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "98 min"
   },
   {
    "id": "tt0327597",
@@ -1028,20 +1028,18 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0120363",
+   "id": "tt2334649",
    "type": "movie",
-   "name": "Toy Story 2",
-   "poster": "https://images.metahub.space/poster/medium/tt0120363/img",
+   "name": "Fruitvale Station",
+   "poster": "https://images.metahub.space/poster/medium/tt2334649/img",
    "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "7.9",
+   "releaseInfo": "2013",
+   "imdbRating": "7.5",
    "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
+    "Drama"
    ],
-   "description": "Fans of The Matrix love it too.\nClose to Arcane in cast and crew.\nStreaming on Disney+, Hulu.",
-   "runtime": "92 min"
+   "description": "Close to Sinners in cast and crew.\nShares Ryan Coogler (writer) with Judas and the Black Messiah (loved), Sinners (loved).\nStreaming on Starz, MovieSphere+.",
+   "runtime": "85 min"
   },
   {
    "id": "tt14636186",
@@ -1061,18 +1059,20 @@
    "runtime": "84 min"
   },
   {
-   "id": "tt2334649",
+   "id": "tt0120363",
    "type": "movie",
-   "name": "Fruitvale Station",
-   "poster": "https://images.metahub.space/poster/medium/tt2334649/img",
+   "name": "Toy Story 2",
+   "poster": "https://images.metahub.space/poster/medium/tt0120363/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.5",
+   "releaseInfo": "1999",
+   "imdbRating": "7.9",
    "genres": [
-    "Drama"
+    "Animation",
+    "Comedy",
+    "Family"
    ],
-   "description": "Close to Sinners in cast and crew.\nShares Ryan Coogler (writer) with Judas and the Black Messiah (loved), Sinners (loved).\nStreaming on Starz, MovieSphere+.",
-   "runtime": "85 min"
+   "description": "Fans of The Matrix love it too.\nClose to Arcane in cast and crew.\nStreaming on Disney+, Hulu.",
+   "runtime": "92 min"
   },
   {
    "id": "tt0489037",
@@ -1089,20 +1089,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt5929776",
-   "type": "movie",
-   "name": "Before the Flood",
-   "poster": "https://images.metahub.space/poster/medium/tt5929776/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.1",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Close to The Wolf of Wall Street in cast and crew.\nYour people: Leonardo DiCaprio.",
-   "runtime": "93 min"
-  },
-  {
    "id": "tt0106364",
    "type": "movie",
    "name": "Batman: Mask of the Phantasm",
@@ -1117,6 +1103,20 @@
    ],
    "description": "Close to The Dark Knight Rises in cast and crew.\nYour people: Stacy Keach.\nStreaming on HBO Max.",
    "runtime": "77 min"
+  },
+  {
+   "id": "tt5929776",
+   "type": "movie",
+   "name": "Before the Flood",
+   "poster": "https://images.metahub.space/poster/medium/tt5929776/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.1",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Close to The Wolf of Wall Street in cast and crew.\nYour people: Leonardo DiCaprio.",
+   "runtime": "93 min"
   },
   {
    "id": "tt0093779",
@@ -1136,6 +1136,21 @@
    "runtime": "99 min"
   },
   {
+   "id": "tt0080120",
+   "type": "movie",
+   "name": "The Warriors",
+   "poster": "https://images.metahub.space/poster/medium/tt0080120/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Close to Alien in cast and crew.\nFans of Escape from New York love it too.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "94 min"
+  },
+  {
    "id": "tt1655442",
    "type": "movie",
    "name": "The Artist",
@@ -1152,21 +1167,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0080120",
-   "type": "movie",
-   "name": "The Warriors",
-   "poster": "https://images.metahub.space/poster/medium/tt0080120/img",
-   "posterShape": "poster",
-   "releaseInfo": "1979",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "description": "Close to Alien in cast and crew.\nFans of Escape from New York love it too.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "94 min"
-  },
-  {
    "id": "tt1560139",
    "type": "movie",
    "name": "Boy",
@@ -1180,22 +1180,6 @@
    ],
    "description": "Close to Jojo Rabbit in cast and crew.\nYour people: Cliff Curtis.",
    "runtime": "88 min"
-  },
-  {
-   "id": "tt4729430",
-   "type": "movie",
-   "name": "Klaus",
-   "poster": "https://images.metahub.space/poster/medium/tt4729430/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ],
-   "description": "Fans of Knives Out love it too.\nClose to The French Dispatch of the Liberty, Kansas Evening Sun in cast and crew.\nStreaming on Netflix.",
-   "runtime": "97 min"
   },
   {
    "id": "tt18259538",
@@ -1214,20 +1198,34 @@
    "runtime": "99 min"
   },
   {
-   "id": "tt2298457",
+   "id": "tt4729430",
    "type": "movie",
-   "name": "Sherlock Holmes: A Game of Shadows: Moriarty's Master Plan Unleashed",
-   "poster": "https://images.metahub.space/poster/medium/tt2298457/img",
+   "name": "Klaus",
+   "poster": "https://images.metahub.space/poster/medium/tt4729430/img",
    "posterShape": "poster",
-   "releaseInfo": "2012",
+   "releaseInfo": "2019",
+   "imdbRating": "8.2",
    "genres": [
-    "Action",
-    "Adventure",
-    "Documentary",
-    "Mystery"
+    "Animation",
+    "Comedy",
+    "Family"
    ],
-   "description": "You rated Jared Harris (actor) loved.\nClose to The Curious Case of Benjamin Button in cast and crew.",
-   "runtime": "8 min"
+   "description": "Fans of Knives Out love it too.\nClose to The French Dispatch of the Liberty, Kansas Evening Sun in cast and crew.\nStreaming on Netflix.",
+   "runtime": "97 min"
+  },
+  {
+   "id": "tt21819228",
+   "type": "movie",
+   "name": "Stutz",
+   "poster": "https://images.metahub.space/poster/medium/tt21819228/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.7",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Close to 21 Jump Street in cast and crew.\nShares Jonah Hill (director) with Sausage Party (loved), This Is the End (loved), Superbad (loved), Moneyball (loved)…\nStreaming on Netflix.",
+   "runtime": "96 min"
   },
   {
    "id": "tt4364194",
@@ -1246,20 +1244,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt21819228",
-   "type": "movie",
-   "name": "Stutz",
-   "poster": "https://images.metahub.space/poster/medium/tt21819228/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.7",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Close to 21 Jump Street in cast and crew.\nShares Jonah Hill (director) with Sausage Party (loved), This Is the End (loved), Superbad (loved), Moneyball (loved)…\nStreaming on Netflix.",
-   "runtime": "96 min"
-  },
-  {
    "id": "tt33305867",
    "type": "movie",
    "name": "Spa Weekend",
@@ -1269,7 +1253,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Close to The Hangover in cast and crew.\nShares Jon Lucas (writer) with The Hangover (loved).",
+   "description": "Close to The Hangover in cast and crew.\nShares Jon Lucas (writer) with The Hangover (loved).\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "97 min"
   },
   {
@@ -1285,23 +1269,6 @@
    ],
    "description": "Close to Mr. Robot in cast and crew.\nYour people: LaKeith Stanfield.\nStreaming on Prime Video, fuboTV, JustWatch TV+, Philo, Fandor, Cineverse.",
    "runtime": "96 min"
-  },
-  {
-   "id": "tt2166834",
-   "type": "movie",
-   "name": "Batman: The Dark Knight Returns, Part 2",
-   "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Animation",
-    "Mystery",
-    "Science Fiction"
-   ],
-   "description": "Close to The Dark Knight Rises in cast and crew.\nStory like The Dark Knight.",
-   "runtime": "78 min"
   },
   {
    "id": "tt0066765",
@@ -1333,6 +1300,22 @@
    "runtime": "88 min"
   },
   {
+   "id": "tt2298457",
+   "type": "movie",
+   "name": "Sherlock Holmes: A Game of Shadows: Moriarty's Master Plan Unleashed",
+   "poster": "https://images.metahub.space/poster/medium/tt2298457/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Documentary",
+    "Mystery"
+   ],
+   "description": "You rated Jared Harris (actor) loved.\nClose to The Curious Case of Benjamin Button in cast and crew.",
+   "runtime": "8 min"
+  },
+  {
    "id": "tt33510831",
    "type": "movie",
    "name": "Band of Brothers: Legacy",
@@ -1345,6 +1328,23 @@
    ],
    "description": "Your people: Tom Hanks, Ron Livingston.\nClose to Charlie Wilson's War in cast and crew.\nStreaming on HBO Max, Cinemax.",
    "runtime": "60 min"
+  },
+  {
+   "id": "tt2166834",
+   "type": "movie",
+   "name": "Batman: The Dark Knight Returns, Part 2",
+   "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Animation",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Close to The Dark Knight Rises in cast and crew.\nStory like The Dark Knight.",
+   "runtime": "78 min"
   },
   {
    "id": "tt0107554",
@@ -1363,18 +1363,19 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt10272386",
+   "id": "tt36943034",
    "type": "movie",
-   "name": "The Father",
-   "poster": "https://images.metahub.space/poster/medium/tt10272386/img",
+   "name": "The Voice of Hind Rajab",
+   "poster": "https://images.metahub.space/poster/medium/tt36943034/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
+   "releaseInfo": "2025",
    "imdbRating": "8.2",
    "genres": [
-    "Drama"
+    "Drama",
+    "History"
    ],
-   "description": "Fans of Parasite love it too.\nClose to The Banshees of Inisherin in cast and crew.",
-   "runtime": "97 min"
+   "description": "Close to The Big Short in cast and crew.\nYour people: Brad Pitt.\nStreaming on Hulu.",
+   "runtime": "89 min"
   },
   {
    "id": "tt0049406",
@@ -1393,34 +1394,18 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt1465522",
+   "id": "tt10272386",
    "type": "movie",
-   "name": "Tucker and Dale vs. Evil",
-   "poster": "https://images.metahub.space/poster/medium/tt1465522/img",
+   "name": "The Father",
+   "poster": "https://images.metahub.space/poster/medium/tt10272386/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Horror"
-   ],
-   "description": "Fans of Zombieland love it too.\nClose to Dredd in cast and crew.\nStreaming on Peacock, Peacock Premium+, Magnolia Selects, Monsters and Nightmares, Warriors and Gangsters.",
-   "runtime": "89 min"
-  },
-  {
-   "id": "tt36943034",
-   "type": "movie",
-   "name": "The Voice of Hind Rajab",
-   "poster": "https://images.metahub.space/poster/medium/tt36943034/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
+   "releaseInfo": "2020",
    "imdbRating": "8.2",
    "genres": [
-    "Drama",
-    "History"
+    "Drama"
    ],
-   "description": "Close to The Big Short in cast and crew.\nYour people: Brad Pitt.\nStreaming on Hulu.",
-   "runtime": "89 min"
+   "description": "Fans of Parasite love it too.\nClose to The Banshees of Inisherin in cast and crew.",
+   "runtime": "97 min"
   },
   {
    "id": "tt7775622",
@@ -1436,6 +1421,21 @@
    ],
    "description": "Fans of Parasite love it too.\nClose to Catch Me If You Can in cast and crew.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV.",
    "runtime": "100 min"
+  },
+  {
+   "id": "tt1465522",
+   "type": "movie",
+   "name": "Tucker and Dale vs. Evil",
+   "poster": "https://images.metahub.space/poster/medium/tt1465522/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "description": "Fans of Zombieland love it too.\nClose to Dredd in cast and crew.\nStreaming on Peacock, Peacock Premium+, Magnolia Selects, Monsters and Nightmares, Warriors and Gangsters.",
+   "runtime": "89 min"
   },
   {
    "id": "tt0398286",
@@ -1467,36 +1467,6 @@
     "War"
    ],
    "description": "Close to We're the Millers in cast and crew.\nFans of The Curious Case of Benjamin Button love it too.",
-   "runtime": "94 min"
-  },
-  {
-   "id": "tt0109445",
-   "type": "movie",
-   "name": "Clerks",
-   "poster": "https://images.metahub.space/poster/medium/tt0109445/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Fans of Office Space love it too.\nClose to Ted Lasso in themes.",
-   "runtime": "92 min"
-  },
-  {
-   "id": "tt7214762",
-   "type": "movie",
-   "name": "Jim & Andy: The Great Beyond - Featuring a Very Special, Contractually Obligated Mention of Tony Clifton",
-   "poster": "https://images.metahub.space/poster/medium/tt7214762/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Documentary",
-    "Drama"
-   ],
-   "description": "Close to Being John Malkovich in cast and crew.\nYour people: Paul Giamatti.\nStreaming on Netflix.",
    "runtime": "94 min"
   },
   {
@@ -1533,6 +1503,36 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt0109445",
+   "type": "movie",
+   "name": "Clerks",
+   "poster": "https://images.metahub.space/poster/medium/tt0109445/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Fans of Office Space love it too.\nClose to Ted Lasso in themes.",
+   "runtime": "92 min"
+  },
+  {
+   "id": "tt7214762",
+   "type": "movie",
+   "name": "Jim & Andy: The Great Beyond - Featuring a Very Special, Contractually Obligated Mention of Tony Clifton",
+   "poster": "https://images.metahub.space/poster/medium/tt7214762/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Documentary",
+    "Drama"
+   ],
+   "description": "Close to Being John Malkovich in cast and crew.\nYour people: Paul Giamatti.\nStreaming on Netflix.",
+   "runtime": "94 min"
+  },
+  {
    "id": "tt0075686",
    "type": "movie",
    "name": "Annie Hall",
@@ -1549,20 +1549,18 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt0092991",
+   "id": "tt0084352",
    "type": "movie",
-   "name": "Evil Dead II",
-   "poster": "https://images.metahub.space/poster/medium/tt0092991/img",
+   "name": "Monty Python Live at the Hollywood Bowl",
+   "poster": "https://images.metahub.space/poster/medium/tt0084352/img",
    "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.6",
+   "releaseInfo": "1982",
+   "imdbRating": "7.8",
    "genres": [
-    "Comedy",
-    "Fantasy",
-    "Horror"
+    "Comedy"
    ],
-   "description": "Fans of Alien love it too.\nShares Sam Raimi (writer) with Doctor Strange in the Multiverse of Madness (loved).\nStreaming on Lionsgate+, IndieFlix Shorts.",
-   "runtime": "84 min"
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Fear and Loathing in Las Vegas in cast and crew.\nStreaming on Prime Video, fuboTV, Shout! Factory.",
+   "runtime": "80 min"
   }
  ]
 }

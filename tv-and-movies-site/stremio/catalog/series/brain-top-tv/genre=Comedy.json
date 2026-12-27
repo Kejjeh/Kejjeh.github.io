@@ -77,20 +77,6 @@
    "runtime": "4 seasons, 36 episodes"
   },
   {
-   "id": "tt8879940",
-   "type": "series",
-   "name": "Mythic Quest",
-   "poster": "https://images.metahub.space/poster/medium/tt8879940/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Close to It's Always Sunny in Philadelphia in cast and crew.\nStays good on IMDb for 19.1 hours.\nStreaming on Apple TV.",
-   "runtime": "4 seasons, 40 episodes"
-  },
-  {
    "id": "tt0348913",
    "type": "series",
    "name": "Dead Like Me",
@@ -107,21 +93,18 @@
    "runtime": "2 seasons, 29 episodes"
   },
   {
-   "id": "tt1722512",
+   "id": "tt8879940",
    "type": "series",
-   "name": "Marvel's Ultimate Spider-Man",
-   "poster": "https://images.metahub.space/poster/medium/tt1722512/img",
+   "name": "Mythic Quest",
+   "poster": "https://images.metahub.space/poster/medium/tt8879940/img",
    "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.2",
+   "releaseInfo": "2020",
+   "imdbRating": "7.6",
    "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
+    "Comedy"
    ],
-   "description": "Your people: Clancy Brown, J.K. Simmons, Clark Gregg.\nStays good on IMDb for 33.5 hours.\nStreaming on Disney+.",
-   "runtime": "4 seasons, 103 episodes"
+   "description": "Close to It's Always Sunny in Philadelphia in cast and crew.\nStays good on IMDb for 19.1 hours.\nStreaming on Apple TV.",
+   "runtime": "4 seasons, 40 episodes"
   },
   {
    "id": "tt16969708",
@@ -141,20 +124,6 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt13366604",
-   "type": "series",
-   "name": "Platonic",
-   "poster": "https://images.metahub.space/poster/medium/tt13366604/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.2",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Close to Neighbors in cast and crew.\nStays good on IMDb for 7.6 hours.\nStreaming on Apple TV.",
-   "runtime": "3 seasons, 20 episodes"
-  },
-  {
    "id": "tt0361256",
    "type": "series",
    "name": "Wonderfalls",
@@ -170,35 +139,6 @@
    ],
    "description": "Narrative match: found-family, only-sane-person.\nStays good on IMDb for 10.6 hours.",
    "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt0367279",
-   "type": "series",
-   "name": "Arrested Development",
-   "poster": "https://images.metahub.space/poster/medium/tt0367279/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 63.5 hours.\nYour people: Jeffrey Tambor, Michael Cera, Chris Diamantopoulos.\nStreaming on Netflix.",
-   "runtime": "5 seasons, 84 episodes"
-  },
-  {
-   "id": "tt10244600",
-   "type": "series",
-   "name": "Winning Time: The Rise of the Lakers Dynasty",
-   "poster": "https://images.metahub.space/poster/medium/tt10244600/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Don't Look Up in cast and crew.\nYour people: John C. Reilly, Jason Clarke.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 17 episodes"
   },
   {
    "id": "tt10160804",
@@ -217,6 +157,52 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
+   "id": "tt1722512",
+   "type": "series",
+   "name": "Marvel's Ultimate Spider-Man",
+   "poster": "https://images.metahub.space/poster/medium/tt1722512/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Your people: Clancy Brown, J.K. Simmons, Clark Gregg.\nStays good on IMDb for 33.3 hours.\nStreaming on Disney+.",
+   "runtime": "4 seasons, 103 episodes"
+  },
+  {
+   "id": "tt10244600",
+   "type": "series",
+   "name": "Winning Time: The Rise of the Lakers Dynasty",
+   "poster": "https://images.metahub.space/poster/medium/tt10244600/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Don't Look Up in cast and crew.\nYour people: John C. Reilly, Jason Clarke.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 17 episodes"
+  },
+  {
+   "id": "tt13366604",
+   "type": "series",
+   "name": "Platonic",
+   "poster": "https://images.metahub.space/poster/medium/tt13366604/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.2",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Close to Neighbors in cast and crew.\nStays good on IMDb for 7.6 hours.\nStreaming on Apple TV.",
+   "runtime": "3 seasons, 20 episodes"
+  },
+  {
    "id": "tt0496424",
    "type": "series",
    "name": "30 Rock",
@@ -227,22 +213,36 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 46.7 hours.\nYour people: Steve Buscemi, Donald Glover, James Marsden (+1 more).\nStreaming on Hulu, Peacock, Peacock Premium+.",
+   "description": "Stays good on IMDb for 46.6 hours.\nYour people: Steve Buscemi, Donald Glover, James Marsden (+1 more).\nStreaming on Hulu, Peacock, Peacock Premium+.",
    "runtime": "7 seasons, 138 episodes"
   },
   {
-   "id": "tt1266020",
+   "id": "tt0367279",
    "type": "series",
-   "name": "Parks and Recreation",
-   "poster": "https://images.metahub.space/poster/medium/tt1266020/img",
+   "name": "Arrested Development",
+   "poster": "https://images.metahub.space/poster/medium/tt0367279/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
+   "releaseInfo": "2003",
    "imdbRating": "8.6",
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 47.9 hours.\nClose to The Good Place in cast and crew.\nStreaming on Disney+, Peacock, Peacock Premium+.",
-   "runtime": "7 seasons, 122 episodes"
+   "description": "Stays good on IMDb for 63.5 hours.\nYour people: Jeffrey Tambor, Michael Cera, Chris Diamantopoulos.\nStreaming on Netflix.",
+   "runtime": "5 seasons, 84 episodes"
+  },
+  {
+   "id": "tt0273028",
+   "type": "series",
+   "name": "Undeclared",
+   "poster": "https://images.metahub.space/poster/medium/tt0273028/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Close to Pineapple Express in cast and crew.\nYour people: Seth Rogen.",
+   "runtime": "1 season, 16 episodes"
   },
   {
    "id": "tt6773088",
@@ -258,33 +258,18 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt37196475",
+   "id": "tt1266020",
    "type": "series",
-   "name": "Frisco King",
-   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
+   "name": "Parks and Recreation",
+   "poster": "https://images.metahub.space/poster/medium/tt1266020/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Mayor of Kingstown in cast and crew.\nYour people: Samuel L. Jackson.\nStreaming on Paramount+.",
-   "runtime": "1 season, 8 episodes"
-  },
-  {
-   "id": "tt0273028",
-   "type": "series",
-   "name": "Undeclared",
-   "poster": "https://images.metahub.space/poster/medium/tt0273028/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.9",
+   "releaseInfo": "2009",
+   "imdbRating": "8.6",
    "genres": [
     "Comedy"
    ],
-   "description": "Close to Pineapple Express in cast and crew.\nYour people: Seth Rogen.",
-   "runtime": "1 season, 16 episodes"
+   "description": "Stays good on IMDb for 47.9 hours.\nClose to The Good Place in cast and crew.\nStreaming on Disney+, Peacock, Peacock Premium+.",
+   "runtime": "7 seasons, 122 episodes"
   },
   {
    "id": "tt1759761",
@@ -302,6 +287,21 @@
    "runtime": "7 seasons, 65 episodes"
   },
   {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Mayor of Kingstown in cast and crew.\nYour people: Samuel L. Jackson.\nStreaming on Paramount+.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
    "id": "tt5640558",
    "type": "series",
    "name": "Claws",
@@ -317,21 +317,6 @@
    "runtime": "4 seasons, 40 episodes"
   },
   {
-   "id": "tt0072562",
-   "type": "series",
-   "name": "Saturday Night Live",
-   "poster": "https://images.metahub.space/poster/medium/tt0072562/img",
-   "posterShape": "poster",
-   "releaseInfo": "1975",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "News"
-   ],
-   "description": "Your people: Tim Robbins, Bill Paxton, Bill Hader (+2 more).\nClose to Palm Springs in cast and crew.\nStreaming on Prime Video, fuboTV, Peacock, YouTube TV, NBC, Peacock Premium+.",
-   "runtime": "52 seasons, 1029 episodes"
-  },
-  {
    "id": "tt0241088",
    "type": "series",
    "name": "Da Ali G Show",
@@ -345,6 +330,36 @@
    ],
    "description": "Close to This Is the End in cast and crew.\nStays good on IMDb for 7.8 hours.",
    "runtime": "3 seasons, 18 episodes"
+  },
+  {
+   "id": "tt0866442",
+   "type": "series",
+   "name": "Eastbound & Down",
+   "poster": "https://images.metahub.space/poster/medium/tt0866442/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to The Other Guys in cast and crew.\nStays good on IMDb for 14.6 hours.\nStreaming on Netflix, HBO Max.",
+   "runtime": "4 seasons, 29 episodes"
+  },
+  {
+   "id": "tt0072562",
+   "type": "series",
+   "name": "Saturday Night Live",
+   "poster": "https://images.metahub.space/poster/medium/tt0072562/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "News"
+   ],
+   "description": "Your people: Tim Robbins, Bill Paxton, Bill Hader (+2 more).\nClose to Palm Springs in cast and crew.\nStreaming on Prime Video, fuboTV, Peacock, YouTube TV, NBC, Peacock Premium+.",
+   "runtime": "52 seasons, 1029 episodes"
   },
   {
    "id": "tt4834232",
@@ -364,19 +379,32 @@
    "runtime": "4 seasons, 424 episodes"
   },
   {
-   "id": "tt0866442",
+   "id": "tt32420734",
    "type": "series",
-   "name": "Eastbound & Down",
-   "poster": "https://images.metahub.space/poster/medium/tt0866442/img",
+   "name": "Rooster",
+   "poster": "https://images.metahub.space/poster/medium/tt32420734/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Close to Bad Monkey in cast and crew.\nYour people: Steve Carell.\nStreaming on HBO Max.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt1439629",
+   "type": "series",
+   "name": "Community",
+   "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
    "posterShape": "poster",
    "releaseInfo": "2009",
-   "imdbRating": "8.2",
+   "imdbRating": "8.5",
    "genres": [
-    "Comedy",
-    "Drama"
+    "Comedy"
    ],
-   "description": "Close to The Other Guys in cast and crew.\nStays good on IMDb for 14.6 hours.\nStreaming on Netflix, HBO Max.",
-   "runtime": "4 seasons, 29 episodes"
+   "description": "Stays good on IMDb for 97 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, Peacock Premium+.",
+   "runtime": "6 seasons, 110 episodes"
   },
   {
    "id": "tt4422836",
@@ -393,34 +421,6 @@
    ],
    "description": "Close to Joker in cast and crew.\nStays good on IMDb for 15.2 hours.\nStreaming on Paramount+.",
    "runtime": "1 season, 22 episodes"
-  },
-  {
-   "id": "tt32420734",
-   "type": "series",
-   "name": "Rooster",
-   "poster": "https://images.metahub.space/poster/medium/tt32420734/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Close to Bad Monkey in cast and crew.\nStays good on IMDb for 4.9 hours.\nStreaming on HBO Max.",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
-   "id": "tt1439629",
-   "type": "series",
-   "name": "Community",
-   "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 97 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, Peacock Premium+.",
-   "runtime": "6 seasons, 110 episodes"
   },
   {
    "id": "tt4677934",
@@ -454,22 +454,6 @@
    "runtime": "3 seasons, 24 episodes"
   },
   {
-   "id": "tt5056196",
-   "type": "series",
-   "name": "Catch-22",
-   "poster": "https://images.metahub.space/poster/medium/tt5056196/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Your people: George Clooney, Kyle Chandler.\nClose to The Agency in cast and crew.\nStreaming on Hulu.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt3766376",
    "type": "series",
    "name": "Vice Principals",
@@ -484,20 +468,20 @@
    "runtime": "2 seasons, 18 episodes"
   },
   {
-   "id": "tt2452242",
+   "id": "tt5056196",
    "type": "series",
-   "name": "HAPPY!",
-   "poster": "https://images.metahub.space/poster/medium/tt2452242/img",
+   "name": "Catch-22",
+   "poster": "https://images.metahub.space/poster/medium/tt5056196/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.1",
+   "releaseInfo": "2019",
+   "imdbRating": "7.7",
    "genres": [
-    "Action & Adventure",
     "Comedy",
-    "Sci-Fi & Fantasy"
+    "Drama",
+    "War & Politics"
    ],
-   "description": "Narrative match: nihilist-comedy, perfect-crime-undone, time-as-prison.\nStays good on IMDb for 11.6 hours.\nStreaming on Yipee Kids TV.",
-   "runtime": "2 seasons, 18 episodes"
+   "description": "Your people: George Clooney, Kyle Chandler.\nClose to The Agency in cast and crew.\nStreaming on Hulu.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt16358384",
@@ -516,20 +500,20 @@
    "runtime": "4 seasons, 39 episodes"
   },
   {
-   "id": "tt0412253",
+   "id": "tt2452242",
    "type": "series",
-   "name": "Veronica Mars",
-   "poster": "https://images.metahub.space/poster/medium/tt0412253/img",
+   "name": "HAPPY!",
+   "poster": "https://images.metahub.space/poster/medium/tt2452242/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.3",
+   "releaseInfo": "2017",
+   "imdbRating": "8.1",
    "genres": [
+    "Action & Adventure",
     "Comedy",
-    "Drama",
-    "Mystery"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 36.5 hours.\nYour people: Kristen Bell, J.K. Simmons, Tessa Thompson.\nStreaming on Netflix, Hulu.",
-   "runtime": "4 seasons, 72 episodes"
+   "description": "Narrative match: nihilist-comedy, perfect-crime-undone, time-as-prison.\nStays good on IMDb for 11.6 hours.\nStreaming on Yipee Kids TV.",
+   "runtime": "2 seasons, 18 episodes"
   },
   {
    "id": "tt0112084",
@@ -544,6 +528,22 @@
    ],
    "description": "Stays good on IMDb for 20.1 hours.\nClose to Eternal Sunshine of the Spotless Mind in cast and crew.\nStreaming on HBO Max.",
    "runtime": "4 seasons, 30 episodes"
+  },
+  {
+   "id": "tt0412253",
+   "type": "series",
+   "name": "Veronica Mars",
+   "poster": "https://images.metahub.space/poster/medium/tt0412253/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 36.5 hours.\nYour people: Kristen Bell, J.K. Simmons, Tessa Thompson.\nStreaming on Netflix, Hulu.",
+   "runtime": "4 seasons, 72 episodes"
   },
   {
    "id": "tt0193676",
@@ -561,21 +561,6 @@
    "runtime": "1 season, 18 episodes"
   },
   {
-   "id": "tt0387199",
-   "type": "series",
-   "name": "Entourage",
-   "poster": "https://images.metahub.space/poster/medium/tt0387199/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 85.5 hours.\nClose to The Other Guys in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "8 seasons, 96 episodes"
-  },
-  {
    "id": "tt1073507",
    "type": "series",
    "name": "Party Down",
@@ -590,18 +575,19 @@
    "runtime": "3 seasons, 26 episodes"
   },
   {
-   "id": "tt3339966",
+   "id": "tt0387199",
    "type": "series",
-   "name": "Unbreakable Kimmy Schmidt",
-   "poster": "https://images.metahub.space/poster/medium/tt3339966/img",
+   "name": "Entourage",
+   "poster": "https://images.metahub.space/poster/medium/tt0387199/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.5",
+   "releaseInfo": "2004",
+   "imdbRating": "8.4",
    "genres": [
-    "Comedy"
+    "Comedy",
+    "Drama"
    ],
-   "description": "Stays good on IMDb for 26.1 hours.\nYour people: Steve Buscemi, Tim Blake Nelson, Jon Hamm.\nStreaming on Netflix.",
-   "runtime": "4 seasons, 51 episodes"
+   "description": "Stays good on IMDb for 85.3 hours.\nClose to The Other Guys in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "8 seasons, 96 episodes"
   },
   {
    "id": "tt2211129",
@@ -648,6 +634,20 @@
    "runtime": "3 seasons, 36 episodes"
   },
   {
+   "id": "tt3339966",
+   "type": "series",
+   "name": "Unbreakable Kimmy Schmidt",
+   "poster": "https://images.metahub.space/poster/medium/tt3339966/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 26.1 hours.\nYour people: Steve Buscemi, Tim Blake Nelson, Jon Hamm.\nStreaming on Netflix.",
+   "runtime": "4 seasons, 51 episodes"
+  },
+  {
    "id": "tt1493239",
    "type": "series",
    "name": "Terriers",
@@ -689,7 +689,7 @@
     "Comedy",
     "Crime"
    ],
-   "description": "Stays good on IMDb for 115.2 hours.\nClose to The Good Place in cast and crew.\nStreaming on Netflix, Peacock, Peacock Premium+.",
+   "description": "Stays good on IMDb for 115.1 hours.\nClose to The Good Place in cast and crew.\nStreaming on Netflix, Peacock, Peacock Premium+.",
    "runtime": "8 seasons, 152 episodes"
   },
   {
@@ -764,22 +764,8 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 50.6 hours.\nClose to Office Space in cast and crew.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
+   "description": "Stays good on IMDb for 50.5 hours.\nClose to Office Space in cast and crew.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
    "runtime": "15 seasons, 275 episodes"
-  },
-  {
-   "id": "tt0103466",
-   "type": "series",
-   "name": "The Larry Sanders Show",
-   "poster": "https://images.metahub.space/poster/medium/tt0103466/img",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 41.2 hours.\nClose to The Studio in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "6 seasons, 90 episodes"
   },
   {
    "id": "tt1442437",
@@ -811,20 +797,18 @@
    "runtime": "11 seasons, 2057 episodes"
   },
   {
-   "id": "tt0115163",
+   "id": "tt0103466",
    "type": "series",
-   "name": "Early Edition",
-   "poster": "https://images.metahub.space/poster/medium/tt0115163/img",
+   "name": "The Larry Sanders Show",
+   "poster": "https://images.metahub.space/poster/medium/tt0103466/img",
    "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "7.6",
+   "releaseInfo": "1992",
+   "imdbRating": "8.5",
    "genres": [
-    "Comedy",
-    "Drama",
-    "Sci-Fi & Fantasy"
+    "Comedy"
    ],
-   "description": "Stays good on IMDb for 43.5 hours.\nClose to Silo in cast and crew.",
-   "runtime": "4 seasons, 90 episodes"
+   "description": "Stays good on IMDb for 41.1 hours.\nClose to The Studio in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "6 seasons, 90 episodes"
   },
   {
    "id": "tt3609352",
@@ -842,6 +826,53 @@
    "runtime": "7 seasons, 94 episodes"
   },
   {
+   "id": "tt0115163",
+   "type": "series",
+   "name": "Early Edition",
+   "poster": "https://images.metahub.space/poster/medium/tt0115163/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 43.5 hours.\nClose to Silo in cast and crew.",
+   "runtime": "4 seasons, 90 episodes"
+  },
+  {
+   "id": "tt6682754",
+   "type": "series",
+   "name": "Jean-Claude Van Johnson",
+   "poster": "https://images.metahub.space/poster/medium/tt6682754/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Spider-Man: Across the Spider-Verse in cast and crew.\nShares David Callaham (creator) with Spider-Man: Across the Spider-Verse (loved).\nStreaming on Prime Video.",
+   "runtime": "1 season, 6 episodes"
+  },
+  {
+   "id": "tt1190689",
+   "type": "series",
+   "name": "Nurse Jackie",
+   "poster": "https://images.metahub.space/poster/medium/tt1190689/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 33.6 hours.\nYour people: Steve Buscemi, Bobby Cannavale.\nStreaming on Lionsgate+.",
+   "runtime": "7 seasons, 80 episodes"
+  },
+  {
    "id": "tt2712612",
    "type": "series",
    "name": "Drunk History",
@@ -855,6 +886,21 @@
    ],
    "description": "Close to The Other Guys in cast and crew.\nStays good on IMDb for 20.2 hours.\nStreaming on Paramount+.",
    "runtime": "6 seasons, 70 episodes"
+  },
+  {
+   "id": "tt0840196",
+   "type": "series",
+   "name": "Skins",
+   "poster": "https://images.metahub.space/poster/medium/tt0840196/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 39.3 hours.\nYour people: Daniel Kaluuya, Dev Patel.\nStreaming on Hulu.",
+   "runtime": "7 seasons, 61 episodes"
   },
   {
    "id": "tt6317068",
@@ -874,21 +920,6 @@
    "runtime": "3 seasons, 36 episodes"
   },
   {
-   "id": "tt0840196",
-   "type": "series",
-   "name": "Skins",
-   "poster": "https://images.metahub.space/poster/medium/tt0840196/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 39.3 hours.\nYour people: Daniel Kaluuya, Dev Patel.\nStreaming on Hulu.",
-   "runtime": "7 seasons, 61 episodes"
-  },
-  {
    "id": "tt0096697",
    "type": "series",
    "name": "The Simpsons",
@@ -900,39 +931,8 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 193.2 hours.\nClose to Pineapple Express in cast and crew.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, FOX One.",
-   "runtime": "46 seasons, 816 episodes"
-  },
-  {
-   "id": "tt1190689",
-   "type": "series",
-   "name": "Nurse Jackie",
-   "poster": "https://images.metahub.space/poster/medium/tt1190689/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 33.6 hours.\nYour people: Steve Buscemi, Bobby Cannavale.\nStreaming on Lionsgate+.",
-   "runtime": "7 seasons, 80 episodes"
-  },
-  {
-   "id": "tt6682754",
-   "type": "series",
-   "name": "Jean-Claude Van Johnson",
-   "poster": "https://images.metahub.space/poster/medium/tt6682754/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Spider-Man: Across the Spider-Verse in cast and crew.\nShares David Callaham (creator) with Spider-Man: Across the Spider-Verse (loved).\nStreaming on Prime Video.",
-   "runtime": "1 season, 6 episodes"
+   "description": "Stays good on IMDb for 193 hours.\nClose to Pineapple Express in cast and crew.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, FOX One.",
+   "runtime": "38 seasons, 816 episodes"
   },
   {
    "id": "tt4326894",
@@ -946,8 +946,22 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Your people: Vince Vaughn, Sam Rockwell, Gary Cole.\nStays good on IMDb for 17.4 hours.\nStreaming on Netflix.",
+   "description": "Your people: Vince Vaughn, Sam Rockwell, Gary Cole.\nStays good on IMDb for 17.5 hours.\nStreaming on Netflix.",
    "runtime": "5 seasons, 44 episodes"
+  },
+  {
+   "id": "tt1826940",
+   "type": "series",
+   "name": "New Girl",
+   "poster": "https://images.metahub.space/poster/medium/tt1826940/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 31.9 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, Peacock Premium+.",
+   "runtime": "7 seasons, 146 episodes"
   },
   {
    "id": "tt11621710",
@@ -965,18 +979,34 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt1826940",
+   "id": "tt4061080",
    "type": "series",
-   "name": "New Girl",
-   "poster": "https://images.metahub.space/poster/medium/tt1826940/img",
+   "name": "Love",
+   "poster": "https://images.metahub.space/poster/medium/tt4061080/img",
    "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.8",
+   "releaseInfo": "2016",
+   "imdbRating": "7.6",
    "genres": [
-    "Comedy"
+    "Comedy",
+    "Drama"
    ],
-   "description": "Stays good on IMDb for 31.9 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, Peacock Premium+.",
-   "runtime": "7 seasons, 146 episodes"
+   "description": "Stays good on IMDb for 15.5 hours.\nClose to Pineapple Express in cast and crew.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 34 episodes"
+  },
+  {
+   "id": "tt3502172",
+   "type": "series",
+   "name": "Mozart in the Jungle",
+   "poster": "https://images.metahub.space/poster/medium/tt3502172/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to The French Dispatch of the Liberty, Kansas Evening Sun in cast and crew.\nStays good on IMDb for 17.9 hours.\nStreaming on Prime Video.",
+   "runtime": "4 seasons, 40 episodes"
   },
   {
    "id": "tt3216586",
@@ -993,21 +1023,6 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt4061080",
-   "type": "series",
-   "name": "Love",
-   "poster": "https://images.metahub.space/poster/medium/tt4061080/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 15.5 hours.\nClose to Pineapple Express in cast and crew.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 34 episodes"
-  },
-  {
    "id": "tt11639414",
    "type": "series",
    "name": "The Midnight Gospel",
@@ -1021,7 +1036,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: emotionally-brutal-comedy, nihilist-comedy.\nStays good on IMDb for 7.5 hours.\nStreaming on Netflix.",
+   "description": "Narrative match: emotionally-brutal-comedy, nihilist-comedy.\nStays good on IMDb for 7.6 hours.\nStreaming on Netflix.",
    "runtime": "1 season, 8 episodes"
   },
   {
@@ -1038,21 +1053,6 @@
    ],
    "description": "Close to The Good Place in cast and crew.\nStays good on IMDb for 6.7 hours.\nStreaming on Netflix.",
    "runtime": "2 seasons, 16 episodes"
-  },
-  {
-   "id": "tt3502172",
-   "type": "series",
-   "name": "Mozart in the Jungle",
-   "poster": "https://images.metahub.space/poster/medium/tt3502172/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to The French Dispatch of the Liberty, Kansas Evening Sun in cast and crew.\nStays good on IMDb for 17.9 hours.\nStreaming on Prime Video.",
-   "runtime": "4 seasons, 40 episodes"
   },
   {
    "id": "tt1615919",
@@ -1116,22 +1116,6 @@
    "runtime": "3 seasons, 25 episodes"
   },
   {
-   "id": "tt5691552",
-   "type": "series",
-   "name": "The Orville",
-   "poster": "https://images.metahub.space/poster/medium/tt5691552/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 26.9 hours.\nClose to 24 in cast and crew.\nStreaming on Hulu.",
-   "runtime": "3 seasons, 36 episodes"
-  },
-  {
    "id": "tt1548850",
    "type": "series",
    "name": "Misfits",
@@ -1148,36 +1132,33 @@
    "runtime": "5 seasons, 37 episodes"
   },
   {
-   "id": "tt1103987",
+   "id": "tt4374208",
    "type": "series",
-   "name": "Leverage",
-   "poster": "https://images.metahub.space/poster/medium/tt1103987/img",
+   "name": "Catastrophe",
+   "poster": "https://images.metahub.space/poster/medium/tt4374208/img",
    "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "7.9",
+   "releaseInfo": "2015",
+   "imdbRating": "8.2",
    "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Crime",
-    "Drama"
+    "Comedy"
    ],
-   "description": "Stays good on IMDb for 72.7 hours.\nClose to Stargate in cast and crew.\nStreaming on Prime Video.",
-   "runtime": "5 seasons, 77 episodes"
+   "description": "Close to The Unbearable Weight of Massive Talent in cast and crew.\nStays good on IMDb for 7 hours.\nStreaming on Prime Video.",
+   "runtime": "4 seasons, 24 episodes"
   },
   {
-   "id": "tt1600199",
+   "id": "tt1535002",
    "type": "series",
-   "name": "Franklin & Bash",
-   "poster": "https://images.metahub.space/poster/medium/tt1600199/img",
+   "name": "Between Two Ferns with Zach Galifianakis",
+   "poster": "https://images.metahub.space/poster/medium/tt1535002/img",
    "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.6",
+   "releaseInfo": "2008",
+   "imdbRating": "8.3",
    "genres": [
     "Comedy",
-    "Drama"
+    "Talk"
    ],
-   "description": "Stays good on IMDb for 13.9 hours.\nClose to The West Wing in cast and crew.\nStreaming on Philo.",
-   "runtime": "4 seasons, 40 episodes"
+   "description": "Close to Tropic Thunder in cast and crew.\nClose to The Eric Andre Show in themes.",
+   "runtime": "1 season, 21 episodes"
   },
   {
    "id": "tt5052460",
@@ -1197,49 +1178,52 @@
    "runtime": "2 seasons, 26 episodes"
   },
   {
-   "id": "tt1535002",
+   "id": "tt1600199",
    "type": "series",
-   "name": "Between Two Ferns with Zach Galifianakis",
-   "poster": "https://images.metahub.space/poster/medium/tt1535002/img",
+   "name": "Franklin & Bash",
+   "poster": "https://images.metahub.space/poster/medium/tt1600199/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 13.9 hours.\nClose to The West Wing in cast and crew.\nStreaming on Philo.",
+   "runtime": "4 seasons, 40 episodes"
+  },
+  {
+   "id": "tt1103987",
+   "type": "series",
+   "name": "Leverage",
+   "poster": "https://images.metahub.space/poster/medium/tt1103987/img",
    "posterShape": "poster",
    "releaseInfo": "2008",
-   "imdbRating": "8.3",
+   "imdbRating": "7.9",
    "genres": [
-    "Comedy",
-    "Talk"
-   ],
-   "description": "Close to Tropic Thunder in cast and crew.\nClose to The Eric Andre Show in themes.",
-   "runtime": "1 season, 21 episodes"
-  },
-  {
-   "id": "tt4374208",
-   "type": "series",
-   "name": "Catastrophe",
-   "poster": "https://images.metahub.space/poster/medium/tt4374208/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Close to The Unbearable Weight of Massive Talent in cast and crew.\nStays good on IMDb for 7 hours.\nStreaming on Prime Video.",
-   "runtime": "4 seasons, 24 episodes"
-  },
-  {
-   "id": "tt5580540",
-   "type": "series",
-   "name": "Santa Clarita Diet",
-   "poster": "https://images.metahub.space/poster/medium/tt5580540/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.8",
-   "genres": [
+    "Action & Adventure",
     "Comedy",
     "Crime",
-    "Mystery"
+    "Drama"
    ],
-   "description": "Stays good on IMDb for 24.7 hours.\nClose to Donnie Darko in cast and crew.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 30 episodes"
+   "description": "Stays good on IMDb for 72.7 hours.\nClose to Stargate in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "5 seasons, 77 episodes"
+  },
+  {
+   "id": "tt5691552",
+   "type": "series",
+   "name": "The Orville",
+   "poster": "https://images.metahub.space/poster/medium/tt5691552/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 26.9 hours.\nClose to 24 in cast and crew.\nStreaming on Hulu.",
+   "runtime": "3 seasons, 36 episodes"
   },
   {
    "id": "tt11000902",
@@ -1256,6 +1240,22 @@
    ],
    "description": "Stays good on IMDb for 17 hours.\nClose to Jojo Rabbit in cast and crew.\nStreaming on HBO Max.",
    "runtime": "2 seasons, 18 episodes"
+  },
+  {
+   "id": "tt5580540",
+   "type": "series",
+   "name": "Santa Clarita Diet",
+   "poster": "https://images.metahub.space/poster/medium/tt5580540/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 24.7 hours.\nClose to Donnie Darko in cast and crew.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 30 episodes"
   },
   {
    "id": "tt0439100",
@@ -1352,22 +1352,6 @@
    "runtime": "2 seasons, 31 episodes"
   },
   {
-   "id": "tt1227926",
-   "type": "series",
-   "name": "Dr. Horrible's Sing-Along Blog",
-   "poster": "https://images.metahub.space/poster/medium/tt1227926/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to The Avengers in cast and crew.\nStory like Doctor Strange.",
-   "runtime": "Miniseries, 3 episodes"
-  },
-  {
    "id": "tt0459159",
    "type": "series",
    "name": "The Thick of It",
@@ -1380,6 +1364,51 @@
    ],
    "description": "Stays good on IMDb for 13.5 hours.\nClose to The Death of Stalin in cast and crew.\nStreaming on Peacock, Britbox, BritBox, Peacock Premium+.",
    "runtime": "4 seasons, 21 episodes"
+  },
+  {
+   "id": "tt1227926",
+   "type": "series",
+   "name": "Dr. Horrible's Sing-Along Blog",
+   "poster": "https://images.metahub.space/poster/medium/tt1227926/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to The Avengers in cast and crew.\nShares Joss Whedon (creator) with Buffy the Vampire Slayer, The Avengers (loved), Firefly (started)…",
+   "runtime": "Miniseries, 3 episodes"
+  },
+  {
+   "id": "tt7520794",
+   "type": "series",
+   "name": "Russian Doll",
+   "poster": "https://images.metahub.space/poster/medium/tt7520794/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Narrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+4 more).\nStays good on IMDb for 5.7 hours.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 15 episodes"
+  },
+  {
+   "id": "tt0912343",
+   "type": "series",
+   "name": "Tim and Eric Awesome Show, Great Job!",
+   "poster": "https://images.metahub.space/poster/medium/tt0912343/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Your people: John C. Reilly, Bob Odenkirk.\nStays good on IMDb for 8.5 hours.\nStreaming on YouTube TV, Adult Swim.",
+   "runtime": "5 seasons, 50 episodes"
   },
   {
    "id": "tt11815682",
@@ -1397,32 +1426,19 @@
    "runtime": "5 seasons, 47 episodes"
   },
   {
-   "id": "tt0912343",
+   "id": "tt1515193",
    "type": "series",
-   "name": "Tim and Eric Awesome Show, Great Job!",
-   "poster": "https://images.metahub.space/poster/medium/tt0912343/img",
+   "name": "The Big C",
+   "poster": "https://images.metahub.space/poster/medium/tt1515193/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.7",
+   "releaseInfo": "2010",
+   "imdbRating": "8.1",
    "genres": [
-    "Comedy"
+    "Comedy",
+    "Drama"
    ],
-   "description": "Your people: John C. Reilly, Bob Odenkirk.\nStays good on IMDb for 8.5 hours.\nStreaming on YouTube TV, Adult Swim.",
-   "runtime": "5 seasons, 50 episodes"
-  },
-  {
-   "id": "tt4189492",
-   "type": "series",
-   "name": "Man Seeking Woman",
-   "poster": "https://images.metahub.space/poster/medium/tt4189492/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Close to Portlandia in cast and crew.\nStays good on IMDb for 9.4 hours.",
-   "runtime": "3 seasons, 30 episodes"
+   "description": "Stays good on IMDb for 15.7 hours.\nClose to House of Lies in cast and crew.\nStreaming on Sony Pictures Core.",
+   "runtime": "4 seasons, 40 episodes"
   },
   {
    "id": "tt1734135",
@@ -1443,48 +1459,18 @@
    "runtime": "3 seasons, 52 episodes"
   },
   {
-   "id": "tt7520794",
+   "id": "tt4189492",
    "type": "series",
-   "name": "Russian Doll",
-   "poster": "https://images.metahub.space/poster/medium/tt7520794/img",
+   "name": "Man Seeking Woman",
+   "poster": "https://images.metahub.space/poster/medium/tt4189492/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Narrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+4 more).\nStays good on IMDb for 5.7 hours.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 15 episodes"
-  },
-  {
-   "id": "tt1515193",
-   "type": "series",
-   "name": "The Big C",
-   "poster": "https://images.metahub.space/poster/medium/tt1515193/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 15.7 hours.\nClose to House of Lies in cast and crew.\nStreaming on Sony Pictures Core.",
-   "runtime": "4 seasons, 40 episodes"
-  },
-  {
-   "id": "tt0460649",
-   "type": "series",
-   "name": "How I Met Your Mother",
-   "poster": "https://images.metahub.space/poster/medium/tt0460649/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.3",
+   "releaseInfo": "2015",
+   "imdbRating": "7.8",
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 156.1 hours.\nClose to Ted Lasso in cast and crew.\nStreaming on Disney+, Hulu, YouTube TV, USA Network.",
-   "runtime": "9 seasons, 208 episodes"
+   "description": "Close to Portlandia in cast and crew.\nStays good on IMDb for 9.4 hours.",
+   "runtime": "3 seasons, 30 episodes"
   },
   {
    "id": "tt5638056",
@@ -1499,6 +1485,23 @@
    ],
    "description": "Stays good on IMDb for 10.2 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu.",
    "runtime": "2 seasons, 37 episodes"
+  },
+  {
+   "id": "tt1551632",
+   "type": "series",
+   "name": "Rizzoli & Isles",
+   "poster": "https://images.metahub.space/poster/medium/tt1551632/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 59.1 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Netflix, Peacock, Peacock Premium+.",
+   "runtime": "7 seasons, 105 episodes"
   },
   {
    "id": "tt0904208",

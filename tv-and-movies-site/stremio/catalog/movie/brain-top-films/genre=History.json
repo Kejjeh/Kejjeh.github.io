@@ -175,22 +175,6 @@
    "runtime": "171 min"
   },
   {
-   "id": "tt5083738",
-   "type": "movie",
-   "name": "The Favourite",
-   "poster": "https://images.metahub.space/poster/medium/tt5083738/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "History"
-   ],
-   "description": "Fans of The Lobster love it too.\nClose to The Lobster in cast and crew.",
-   "runtime": "120 min"
-  },
-  {
    "id": "tt5537002",
    "type": "movie",
    "name": "Killers of the Flower Moon",
@@ -205,6 +189,22 @@
    ],
    "description": "Close to The Wolf of Wall Street in cast and crew.\nYour people: Robert De Niro, Leonardo DiCaprio, John Lithgow (+1 more).\nStreaming on Apple TV.",
    "runtime": "206 min"
+  },
+  {
+   "id": "tt5083738",
+   "type": "movie",
+   "name": "The Favourite",
+   "poster": "https://images.metahub.space/poster/medium/tt5083738/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "History"
+   ],
+   "description": "Fans of The Lobster love it too.\nClose to The Lobster in cast and crew.",
+   "runtime": "120 min"
   },
   {
    "id": "tt0352248",
@@ -253,21 +253,6 @@
    "runtime": "131 min"
   },
   {
-   "id": "tt0081398",
-   "type": "movie",
-   "name": "Raging Bull",
-   "poster": "https://images.metahub.space/poster/medium/tt0081398/img",
-   "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Fans of GoodFellas love it too.\nYour people: Robert De Niro, John Turturro.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "129 min"
-  },
-  {
    "id": "tt1707386",
    "type": "movie",
    "name": "Les Misérables",
@@ -283,19 +268,19 @@
    "runtime": "158 min"
   },
   {
-   "id": "tt0790636",
+   "id": "tt0081398",
    "type": "movie",
-   "name": "Dallas Buyers Club",
-   "poster": "https://images.metahub.space/poster/medium/tt0790636/img",
+   "name": "Raging Bull",
+   "poster": "https://images.metahub.space/poster/medium/tt0081398/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.9",
+   "releaseInfo": "1980",
+   "imdbRating": "8.1",
    "genres": [
     "Drama",
     "History"
    ],
-   "description": "Fans of The Wolf of Wall Street love it too.\nClose to Eternal Sunshine of the Spotless Mind in cast and crew.\nStreaming on Netflix.",
-   "runtime": "117 min"
+   "description": "Fans of GoodFellas love it too.\nClose to GoodFellas in cast and crew.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "129 min"
   },
   {
    "id": "tt0092965",
@@ -314,6 +299,21 @@
    "runtime": "153 min"
   },
   {
+   "id": "tt0790636",
+   "type": "movie",
+   "name": "Dallas Buyers Club",
+   "poster": "https://images.metahub.space/poster/medium/tt0790636/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Fans of The Wolf of Wall Street love it too.\nClose to Eternal Sunshine of the Spotless Mind in cast and crew.\nStreaming on Netflix.",
+   "runtime": "117 min"
+  },
+  {
    "id": "tt1398426",
    "type": "movie",
    "name": "Straight Outta Compton",
@@ -326,7 +326,7 @@
     "History",
     "Music"
    ],
-   "description": "Fans of Sicario love it too.\nClose to The Hangover in cast and crew.\nStreaming on Netflix, Starz.",
+   "description": "Close to The Hangover in cast and crew.\nFans of Sicario love it too.\nStreaming on Netflix, Starz.",
    "runtime": "147 min"
   },
   {
@@ -343,22 +343,6 @@
    ],
    "description": "Your people: Michael Shannon, Russell Crowe, John Slattery (+1 more).\nClose to Zodiac in cast and crew.\nStreaming on Netflix.",
    "runtime": "149 min"
-  },
-  {
-   "id": "tt0094226",
-   "type": "movie",
-   "name": "The Untouchables",
-   "poster": "https://images.metahub.space/poster/medium/tt0094226/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "History",
-    "Thriller"
-   ],
-   "description": "Fans of The Terminator love it too.\nYour people: Robert De Niro, Andy Garcia.\nStreaming on fuboTV, MGM+, Paramount+, Philo.",
-   "runtime": "119 min"
   },
   {
    "id": "tt1504320",
@@ -392,6 +376,22 @@
    "runtime": "108 min"
   },
   {
+   "id": "tt0094226",
+   "type": "movie",
+   "name": "The Untouchables",
+   "poster": "https://images.metahub.space/poster/medium/tt0094226/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "History",
+    "Thriller"
+   ],
+   "description": "Fans of The Terminator love it too.\nYour people: Robert De Niro, Andy Garcia.\nStreaming on fuboTV, MGM+, Paramount+, Philo.",
+   "runtime": "119 min"
+  },
+  {
    "id": "tt4846340",
    "type": "movie",
    "name": "Hidden Figures",
@@ -405,6 +405,21 @@
    ],
    "description": "Fans of The Martian love it too.\nYour people: Kirsten Dunst, Mahershala Ali.\nStreaming on HBO Max, Cinemax.",
    "runtime": "127 min"
+  },
+  {
+   "id": "tt1020072",
+   "type": "movie",
+   "name": "Selma",
+   "poster": "https://images.metahub.space/poster/medium/tt1020072/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Your people: Tom Wilkinson, Brad Pitt, Wendell Pierce (+4 more).\nClose to The Big Short in cast and crew.\nStreaming on Paramount+, Starz.",
+   "runtime": "128 min"
   },
   {
    "id": "tt0102138",
@@ -421,21 +436,6 @@
    ],
    "description": "Your people: Gary Oldman, Tommy Lee Jones, Martin Sheen (+1 more).\nFans of GoodFellas love it too.\nStreaming on Prime Video, Howdy.",
    "runtime": "189 min"
-  },
-  {
-   "id": "tt1020072",
-   "type": "movie",
-   "name": "Selma",
-   "poster": "https://images.metahub.space/poster/medium/tt1020072/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Your people: Tom Wilkinson, Brad Pitt, Wendell Pierce (+4 more).\nClose to The Big Short in cast and crew.\nStreaming on Paramount+, Starz.",
-   "runtime": "128 min"
   },
   {
    "id": "tt0215750",
@@ -484,21 +484,6 @@
    "runtime": "122 min"
   },
   {
-   "id": "tt34379051",
-   "type": "movie",
-   "name": "By Any Means",
-   "poster": "https://images.metahub.space/poster/medium/tt34379051/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Crime",
-    "History",
-    "Thriller"
-   ],
-   "description": "Your people: Giancarlo Esposito, David Strathairn, Yahya Abdul-Mateen II.\nClose to Prisoners in cast and crew.\nStreaming on Paramount+.",
-   "runtime": "107 min"
-  },
-  {
    "id": "tt4916630",
    "type": "movie",
    "name": "Just Mercy",
@@ -513,6 +498,21 @@
    ],
    "description": "Your people: Jamie Foxx, Tim Blake Nelson.\nClose to Judas and the Black Messiah in cast and crew.",
    "runtime": "137 min"
+  },
+  {
+   "id": "tt34379051",
+   "type": "movie",
+   "name": "By Any Means",
+   "poster": "https://images.metahub.space/poster/medium/tt34379051/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Crime",
+    "History",
+    "Thriller"
+   ],
+   "description": "Your people: Giancarlo Esposito, David Strathairn, Yahya Abdul-Mateen II.\nClose to Prisoners in cast and crew.\nStreaming on Paramount+.",
+   "runtime": "107 min"
   },
   {
    "id": "tt0107007",
@@ -627,6 +627,21 @@
    "runtime": "193 min"
   },
   {
+   "id": "tt3829920",
+   "type": "movie",
+   "name": "Only the Brave",
+   "poster": "https://images.metahub.space/poster/medium/tt3829920/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Sicario in cast and crew.\nYour people: Josh Brolin.\nStreaming on Prime Video.",
+   "runtime": "133 min"
+  },
+  {
    "id": "tt0112573",
    "type": "movie",
    "name": "Braveheart",
@@ -642,21 +657,6 @@
    ],
    "description": "Fans of Terminator 2: Judgment Day love it too.\nClose to 28 Days Later in cast and crew.\nStreaming on fuboTV, Paramount+.",
    "runtime": "178 min"
-  },
-  {
-   "id": "tt3829920",
-   "type": "movie",
-   "name": "Only the Brave",
-   "poster": "https://images.metahub.space/poster/medium/tt3829920/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Close to Sicario in cast and crew.\nYour people: Josh Brolin.\nStreaming on Prime Video.",
-   "runtime": "133 min"
   },
   {
    "id": "tt2140373",
@@ -737,6 +737,21 @@
    "runtime": "129 min"
   },
   {
+   "id": "tt0349825",
+   "type": "movie",
+   "name": "Miracle",
+   "poster": "https://images.metahub.space/poster/medium/tt0349825/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to The Accountant in cast and crew.\nFans of The Bourne Identity love it too.\nStreaming on Disney+, tru TV.",
+   "runtime": "135 min"
+  },
+  {
    "id": "tt0080678",
    "type": "movie",
    "name": "The Elephant Man",
@@ -784,21 +799,6 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt0349825",
-   "type": "movie",
-   "name": "Miracle",
-   "poster": "https://images.metahub.space/poster/medium/tt0349825/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Close to The Accountant in cast and crew.\nFans of The Bourne Identity love it too.\nStreaming on Disney+, tru TV.",
-   "runtime": "135 min"
-  },
-  {
    "id": "tt0108002",
    "type": "movie",
    "name": "Rudy",
@@ -831,20 +831,21 @@
    "runtime": "145 min"
   },
   {
-   "id": "tt5116302",
+   "id": "tt5461944",
    "type": "movie",
-   "name": "Togo",
-   "poster": "https://images.metahub.space/poster/medium/tt5116302/img",
+   "name": "Hotel Mumbai",
+   "poster": "https://images.metahub.space/poster/medium/tt5461944/img",
    "posterShape": "poster",
    "releaseInfo": "2019",
-   "imdbRating": "7.9",
+   "imdbRating": "7.6",
    "genres": [
-    "Adventure",
+    "Action",
     "Drama",
-    "History"
+    "History",
+    "Thriller"
    ],
-   "description": "Your people: Willem Dafoe, Julianne Nicholson.\nClose to Dream Scenario in cast and crew.\nStreaming on Wonder Project.",
-   "runtime": "113 min"
+   "description": "Your people: Jason Isaacs, Dev Patel.\nClose to Sicario in cast and crew.\nStreaming on JustWatch TV+.",
+   "runtime": "123 min"
   },
   {
    "id": "tt36983905",
@@ -862,21 +863,20 @@
    "runtime": "128 min"
   },
   {
-   "id": "tt5461944",
+   "id": "tt5116302",
    "type": "movie",
-   "name": "Hotel Mumbai",
-   "poster": "https://images.metahub.space/poster/medium/tt5461944/img",
+   "name": "Togo",
+   "poster": "https://images.metahub.space/poster/medium/tt5116302/img",
    "posterShape": "poster",
    "releaseInfo": "2019",
-   "imdbRating": "7.6",
+   "imdbRating": "7.9",
    "genres": [
-    "Action",
+    "Adventure",
     "Drama",
-    "History",
-    "Thriller"
+    "History"
    ],
-   "description": "Your people: Jason Isaacs, Dev Patel.\nClose to Sicario in cast and crew.\nStreaming on JustWatch TV+.",
-   "runtime": "123 min"
+   "description": "Your people: Willem Dafoe, Julianne Nicholson.\nClose to Dream Scenario in cast and crew.\nStreaming on Wonder Project.",
+   "runtime": "113 min"
   },
   {
    "id": "tt32547691",
@@ -910,21 +910,6 @@
    "runtime": "113 min"
   },
   {
-   "id": "tt8404614",
-   "type": "movie",
-   "name": "The Two Popes",
-   "poster": "https://images.metahub.space/poster/medium/tt8404614/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Fans of The Trial of the Chicago 7 love it too.\nClose to Darkest Hour in cast and crew.\nStreaming on Netflix.",
-   "runtime": "125 min"
-  },
-  {
    "id": "tt0104797",
    "type": "movie",
    "name": "Malcolm X",
@@ -938,6 +923,21 @@
    ],
    "description": "Your people: Denzel Washington, William Fichtner, Giancarlo Esposito (+2 more).\nFans of GoodFellas love it too.\nStreaming on YouTube TV, Starz.",
    "runtime": "202 min"
+  },
+  {
+   "id": "tt8404614",
+   "type": "movie",
+   "name": "The Two Popes",
+   "poster": "https://images.metahub.space/poster/medium/tt8404614/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Fans of The Trial of the Chicago 7 love it too.\nClose to Darkest Hour in cast and crew.\nStreaming on Netflix.",
+   "runtime": "125 min"
   },
   {
    "id": "tt0109707",
@@ -1045,7 +1045,7 @@
     "Drama",
     "History"
    ],
-   "description": "Close to Movie 43 in cast and crew.\nStory like Synecdoche, New York.",
+   "description": "Close to Movie 43 in cast and crew.\nClose to Once Upon a Time... in Hollywood in themes.",
    "runtime": "128 min"
   },
   {
@@ -1128,6 +1128,21 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt0420901",
+   "type": "movie",
+   "name": "Shooting Dogs",
+   "poster": "https://images.metahub.space/poster/medium/tt0420901/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Your people: John Hurt, David Gyasi.\nClose to Children of Men in cast and crew.",
+   "runtime": "115 min"
+  },
+  {
    "id": "tt8178634",
    "type": "movie",
    "name": "RRR",
@@ -1144,21 +1159,6 @@
    "runtime": "187 min"
   },
   {
-   "id": "tt0420901",
-   "type": "movie",
-   "name": "Shooting Dogs",
-   "poster": "https://images.metahub.space/poster/medium/tt0420901/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Your people: John Hurt, David Gyasi.\nClose to Children of Men in cast and crew.",
-   "runtime": "115 min"
-  },
-  {
    "id": "tt0083987",
    "type": "movie",
    "name": "Gandhi",
@@ -1172,68 +1172,6 @@
    ],
    "description": "Close to Jurassic Park in cast and crew.\nYour people: Martin Sheen.\nStreaming on Sony Pictures Core.",
    "runtime": "192 min"
-  },
-  {
-   "id": "tt8503618",
-   "type": "movie",
-   "name": "Hamilton",
-   "poster": "https://images.metahub.space/poster/medium/tt8503618/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Fans of Knives Out love it too.\nClose to Lanterns in cast and crew.\nStreaming on Disney+.",
-   "runtime": "160 min"
-  },
-  {
-   "id": "tt0086879",
-   "type": "movie",
-   "name": "Amadeus",
-   "poster": "https://images.metahub.space/poster/medium/tt0086879/img",
-   "posterShape": "poster",
-   "releaseInfo": "1984",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "History",
-    "Music"
-   ],
-   "description": "Fans of 2001: A Space Odyssey love it too.\nYour people: F. Murray Abraham.",
-   "runtime": "160 min"
-  },
-  {
-   "id": "tt0074084",
-   "type": "movie",
-   "name": "1900",
-   "poster": "https://images.metahub.space/poster/medium/tt0074084/img",
-   "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Your people: Robert De Niro, Donald Sutherland.\nClose to Casino in cast and crew.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "317 min"
-  },
-  {
-   "id": "tt0472043",
-   "type": "movie",
-   "name": "Apocalypto",
-   "poster": "https://images.metahub.space/poster/medium/tt0472043/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Drama",
-    "History"
-   ],
-   "description": "Fans of The Departed love it too.\nStory like The Adjustment Bureau.\nStreaming on Prime Video, Hulu, Peacock, Peacock Premium+.",
-   "runtime": "138 min"
   },
   {
    "id": "tt2013293",
@@ -1253,6 +1191,36 @@
    "runtime": "126 min"
   },
   {
+   "id": "tt8503618",
+   "type": "movie",
+   "name": "Hamilton",
+   "poster": "https://images.metahub.space/poster/medium/tt8503618/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Fans of Knives Out love it too.\nClose to Lanterns in cast and crew.\nStreaming on Disney+.",
+   "runtime": "160 min"
+  },
+  {
+   "id": "tt0074084",
+   "type": "movie",
+   "name": "1900",
+   "poster": "https://images.metahub.space/poster/medium/tt0074084/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Your people: Robert De Niro, Donald Sutherland.\nClose to Casino in cast and crew.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "317 min"
+  },
+  {
    "id": "tt15095848",
    "type": "movie",
    "name": "Being Heumann",
@@ -1267,20 +1235,36 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt1220719",
+   "id": "tt0086879",
    "type": "movie",
-   "name": "Ip Man",
-   "poster": "https://images.metahub.space/poster/medium/tt1220719/img",
+   "name": "Amadeus",
+   "poster": "https://images.metahub.space/poster/medium/tt0086879/img",
    "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.0",
+   "releaseInfo": "1984",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "History",
+    "Music"
+   ],
+   "description": "Fans of 2001: A Space Odyssey love it too.\nYour people: F. Murray Abraham.",
+   "runtime": "160 min"
+  },
+  {
+   "id": "tt0472043",
+   "type": "movie",
+   "name": "Apocalypto",
+   "poster": "https://images.metahub.space/poster/medium/tt0472043/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.9",
    "genres": [
     "Action",
     "Drama",
     "History"
    ],
-   "description": "Fans of John Wick love it too.\nClose to Rogue One: A Star Wars Story in cast and crew.\nStreaming on fuboTV, Peacock, Screambox, FlixFling, Hi-YAH, ViX, Peacock Premium+, Midnight Pulp, Cineverse.",
-   "runtime": "106 min"
+   "description": "Fans of The Departed love it too.\nStory like The Adjustment Bureau.\nStreaming on Prime Video, Hulu, Peacock, Peacock Premium+.",
+   "runtime": "138 min"
   },
   {
    "id": "tt1649419",
@@ -1297,6 +1281,22 @@
    ],
    "description": "Your people: Tom Holland.\nClose to The Odyssey in cast and crew.\nStreaming on Netflix, Angel Studios, Lionsgate+.",
    "runtime": "113 min"
+  },
+  {
+   "id": "tt1220719",
+   "type": "movie",
+   "name": "Ip Man",
+   "poster": "https://images.metahub.space/poster/medium/tt1220719/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Fans of John Wick love it too.\nClose to Rogue One: A Star Wars Story in cast and crew.\nStreaming on fuboTV, Peacock, Screambox, FlixFling, Hi-YAH, ViX, Peacock Premium+, Midnight Pulp, Cineverse.",
+   "runtime": "106 min"
   },
   {
    "id": "tt0058777",
@@ -1362,6 +1362,22 @@
    "runtime": "99 min"
   },
   {
+   "id": "tt0066730",
+   "type": "movie",
+   "name": "10 Rillington Place",
+   "poster": "https://images.metahub.space/poster/medium/tt0066730/img",
+   "posterShape": "poster",
+   "releaseInfo": "1971",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "History",
+    "Thriller"
+   ],
+   "description": "Your people: John Hurt.\nClose to Darkest Hour in themes.\nStreaming on IndieFlix, IndieFlix Shorts.",
+   "runtime": "111 min"
+  },
+  {
    "id": "tt0424205",
    "type": "movie",
    "name": "Joyeux Noel",
@@ -1395,22 +1411,6 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt0066730",
-   "type": "movie",
-   "name": "10 Rillington Place",
-   "poster": "https://images.metahub.space/poster/medium/tt0066730/img",
-   "posterShape": "poster",
-   "releaseInfo": "1971",
-   "imdbRating": "7.5",
-   "genres": [
-    "Crime",
-    "History",
-    "Thriller"
-   ],
-   "description": "Your people: John Hurt.\nClose to Darkest Hour in themes.\nStreaming on IndieFlix, IndieFlix Shorts.",
-   "runtime": "111 min"
-  },
-  {
    "id": "tt1410063",
    "type": "movie",
    "name": "The Flowers of War",
@@ -1425,6 +1425,21 @@
    ],
    "description": "Close to American Psycho in cast and crew.\nYour people: Christian Bale.\nStreaming on Prime Video, Peacock, Lionsgate+, Peacock Premium+, Howdy.",
    "runtime": "146 min"
+  },
+  {
+   "id": "tt0318411",
+   "type": "movie",
+   "name": "The Magdalene Sisters",
+   "poster": "https://images.metahub.space/poster/medium/tt0318411/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Children of Men in cast and crew.\nShares Peter Mullan (writer) with Children of Men (loved).",
+   "runtime": "119 min"
   },
   {
    "id": "tt0087553",
@@ -1443,21 +1458,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt0318411",
-   "type": "movie",
-   "name": "The Magdalene Sisters",
-   "poster": "https://images.metahub.space/poster/medium/tt0318411/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Close to Children of Men in cast and crew.\nShares Peter Mullan (writer) with Children of Men (loved).",
-   "runtime": "119 min"
-  },
-  {
    "id": "tt0054331",
    "type": "movie",
    "name": "Spartacus",
@@ -1470,7 +1470,7 @@
     "Drama",
     "History"
    ],
-   "description": "Close to 2001: A Space Odyssey in cast and crew.\nStory like Gladiator.\nStreaming on fuboTV, MGM+, Philo.",
+   "description": "Close to 2001: A Space Odyssey in cast and crew.\nClose to Gladiator in themes.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "197 min"
   },
   {
@@ -1490,22 +1490,6 @@
    "runtime": "141 min"
   },
   {
-   "id": "tt1386932",
-   "type": "movie",
-   "name": "Ip Man 2",
-   "poster": "https://images.metahub.space/poster/medium/tt1386932/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Drama",
-    "History"
-   ],
-   "description": "Fans of John Wick love it too.\nClose to Rogue One: A Star Wars Story in cast and crew.\nStreaming on Prime Video, fuboTV, Peacock, FlixFling, Hi-YAH, ViX, Peacock Premium+, Midnight Pulp, Cineverse.",
-   "runtime": "108 min"
-  },
-  {
    "id": "tt2381111",
    "type": "movie",
    "name": "Brooklyn",
@@ -1520,6 +1504,22 @@
    ],
    "description": "Your people: Domhnall Gleeson.\nClose to The Trial of the Chicago 7 in cast and crew.",
    "runtime": "111 min"
+  },
+  {
+   "id": "tt1386932",
+   "type": "movie",
+   "name": "Ip Man 2",
+   "poster": "https://images.metahub.space/poster/medium/tt1386932/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Fans of John Wick love it too.\nClose to Rogue One: A Star Wars Story in cast and crew.\nStreaming on Prime Video, fuboTV, Peacock, FlixFling, Hi-YAH, ViX, Peacock Premium+, Midnight Pulp, Cineverse.",
+   "runtime": "108 min"
   },
   {
    "id": "tt0056172",

@@ -186,7 +186,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Fans of Alien love it too.\nClose to 28 Years Later in themes.\nStreaming on fuboTV, Paramount+.",
+   "description": "Fans of Alien love it too.\nClose to Neighbors in themes.\nStreaming on fuboTV, Paramount+.",
    "runtime": "138 min"
   },
   {
@@ -423,7 +423,7 @@
     "History",
     "Horror"
    ],
-   "description": "Story like Howl's Moving Castle.\nClose to Shōgun in themes.",
+   "description": "Close to Shōgun in themes.\nShares Oliver Reed (actor) with Gladiator (loved).",
    "runtime": "112 min"
   },
   {
@@ -752,7 +752,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Fans of Get Out love it too.\nStory like 28 Days Later.\nStreaming on Peacock, Peacock Premium+.",
+   "description": "Fans of Get Out love it too.\nClose to 28 Days Later in themes.\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "118 min"
   },
   {
@@ -787,6 +787,21 @@
    "runtime": "96 min"
   },
   {
+   "id": "tt0024184",
+   "type": "movie",
+   "name": "The Invisible Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
+   "posterShape": "poster",
+   "releaseInfo": "1933",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
+   "runtime": "71 min"
+  },
+  {
    "id": "tt1189073",
    "type": "movie",
    "name": "The Skin I Live In",
@@ -802,21 +817,6 @@
    ],
    "description": "Fans of The Lobster love it too.\nClose to The Great Gatsby in themes.",
    "runtime": "120 min"
-  },
-  {
-   "id": "tt0024184",
-   "type": "movie",
-   "name": "The Invisible Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
-   "posterShape": "poster",
-   "releaseInfo": "1933",
-   "imdbRating": "7.6",
-   "genres": [
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
-   "runtime": "71 min"
   },
   {
    "id": "tt7914416",
@@ -881,22 +881,6 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt0022835",
-   "type": "movie",
-   "name": "Dr. Jekyll and Mr. Hyde",
-   "poster": "https://images.metahub.space/poster/medium/tt0022835/img",
-   "posterShape": "poster",
-   "releaseInfo": "1931",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Story like The Wire.\nClose to Spider-Man: Across the Spider-Verse in themes.\nStreaming on HBO Max.",
-   "runtime": "96 min"
-  },
-  {
    "id": "tt0013257",
    "type": "movie",
    "name": "Häxan",
@@ -911,6 +895,22 @@
    ],
    "description": "Close to WandaVision in themes.\nStory like Se7en.\nStreaming on HBO Max, JustWatch TV+, Brew, Criterion Channel, Night Flight+, Eternal Family, Cultpix, Bloodstream.",
    "runtime": "105 min"
+  },
+  {
+   "id": "tt0022835",
+   "type": "movie",
+   "name": "Dr. Jekyll and Mr. Hyde",
+   "poster": "https://images.metahub.space/poster/medium/tt0022835/img",
+   "posterShape": "poster",
+   "releaseInfo": "1931",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Close to Spider-Man: Across the Spider-Verse in themes.\nStory like The Wire.\nStreaming on HBO Max.",
+   "runtime": "96 min"
   },
   {
    "id": "tt0053459",
@@ -1080,7 +1080,7 @@
     "Drama",
     "Horror"
    ],
-   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Minority Report in cast and crew.\nStreaming on Criterion Channel.",
+   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Enemy in themes.\nStreaming on Criterion Channel.",
    "runtime": "88 min"
   },
   {
@@ -1096,7 +1096,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Close to American Psycho in themes.\nStory like Prisoners.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to American Psycho in themes.\nFans of A Clockwork Orange love it too.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "109 min"
   },
   {
@@ -1160,22 +1160,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0037988",
-   "type": "movie",
-   "name": "The Picture of Dorian Gray",
-   "poster": "https://images.metahub.space/poster/medium/tt0037988/img",
-   "posterShape": "poster",
-   "releaseInfo": "1945",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Story like The Butterfly Effect.\nClose to The Grand Budapest Hotel in themes.",
-   "runtime": "111 min"
-  },
-  {
    "id": "tt0073582",
    "type": "movie",
    "name": "Deep Red",
@@ -1224,6 +1208,22 @@
    "runtime": "158 min"
   },
   {
+   "id": "tt0037988",
+   "type": "movie",
+   "name": "The Picture of Dorian Gray",
+   "poster": "https://images.metahub.space/poster/medium/tt0037988/img",
+   "posterShape": "poster",
+   "releaseInfo": "1945",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Story like The Butterfly Effect.\nClose to The Grand Budapest Hotel in themes.",
+   "runtime": "111 min"
+  },
+  {
    "id": "tt0016220",
    "type": "movie",
    "name": "The Phantom of the Opera",
@@ -1235,7 +1235,7 @@
     "Drama",
     "Horror"
    ],
-   "description": "Story like Joker.\nClose to Sherlock Holmes: A Game of Shadows in themes.\nStreaming on fuboTV, MGM+, AMC+, Shudder, Screambox, FlixFling, IndieFlix, Eternal Family, IndieFlix Shorts, Bloodstream, Artiflix, Cineverse.",
+   "description": "Close to Sherlock Holmes: A Game of Shadows in themes.\nStory like Joker.\nStreaming on fuboTV, MGM+, AMC+, Shudder, Screambox, FlixFling, IndieFlix, Eternal Family, IndieFlix Shorts, Bloodstream, Artiflix, Cineverse.",
    "runtime": "107 min"
   },
   {
@@ -1395,7 +1395,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Fans of Prometheus love it too.\nStory like Peep Show.\nStreaming on MovieSphere+.",
+   "description": "Fans of Prometheus love it too.\nClose to War of the Worlds in themes.\nStreaming on MovieSphere+.",
    "runtime": "108 min"
   },
   {

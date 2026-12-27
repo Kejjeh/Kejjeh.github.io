@@ -57,7 +57,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Fans of GoodFellas love it too.\nYour people: Robert De Niro, Harry Dean Stanton.\nStreaming on fuboTV, Paramount+.",
+   "description": "Fans of GoodFellas love it too.\nYour people: Robert De Niro, Harry Dean Stanton.\nStreaming on fuboTV, Paramount+, Philo.",
    "runtime": "202 min"
   },
   {
@@ -71,7 +71,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like Jury Duty.\nStreaming on Prime Video, fuboTV, MGM+.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Pineapple Express in themes.\nStreaming on Prime Video, fuboTV, MGM+.",
    "runtime": "97 min"
   },
   {
@@ -151,7 +151,7 @@
     "Music",
     "Romance"
    ],
-   "description": "Story like Babylon.\nClose to Sherlock Holmes: A Game of Shadows in themes.",
+   "description": "Close to Sherlock Holmes: A Game of Shadows in themes.\nStory like Babylon.",
    "runtime": "160 min"
   },
   {
@@ -200,21 +200,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt10534500",
-   "type": "movie",
-   "name": "#Home",
-   "poster": "https://images.metahub.space/poster/medium/tt10534500/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.7",
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "description": "Story like Mr. Robot.\nShared genres: Drama, Family.\nStreaming on Prime Video.",
-   "runtime": "162 min"
-  },
-  {
    "id": "tt28089784",
    "type": "movie",
    "name": "Satluj",
@@ -245,6 +230,21 @@
    ],
    "description": "Story like Black Hawk Down.\nClose to Starship Troopers in themes.",
    "runtime": "152 min"
+  },
+  {
+   "id": "tt10534500",
+   "type": "movie",
+   "name": "#Home",
+   "poster": "https://images.metahub.space/poster/medium/tt10534500/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Story like Mr. Robot.\nShared genres: Drama, Family.\nStreaming on Prime Video.",
+   "runtime": "162 min"
   },
   {
    "id": "tt1621830",
@@ -395,7 +395,7 @@
     "Action",
     "Drama"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like Cowboys & Aliens.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "207 min"
   },
   {
@@ -476,21 +476,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt0093603",
-   "type": "movie",
-   "name": "Nayakan",
-   "poster": "https://images.metahub.space/poster/medium/tt0093603/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to John Wick in themes.\nStory like Pineapple Express.",
-   "runtime": "156 min"
-  },
-  {
    "id": "tt0038650",
    "type": "movie",
    "name": "It's a Wonderful Life",
@@ -507,19 +492,19 @@
    "runtime": "131 min"
   },
   {
-   "id": "tt10189514",
+   "id": "tt0093603",
    "type": "movie",
-   "name": "Soorarai Pottru",
-   "poster": "https://images.metahub.space/poster/medium/tt10189514/img",
+   "name": "Nayakan",
+   "poster": "https://images.metahub.space/poster/medium/tt0093603/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
+   "releaseInfo": "1987",
    "imdbRating": "8.6",
    "genres": [
-    "Action",
+    "Crime",
     "Drama"
    ],
-   "description": "Story like Tropic Thunder.\nClose to The Martian in themes.\nStreaming on Prime Video.",
-   "runtime": "149 min"
+   "description": "Close to John Wick in themes.\nStory like Pineapple Express.",
+   "runtime": "156 min"
   },
   {
    "id": "tt7466810",
@@ -536,6 +521,21 @@
    ],
    "description": "Close to John Wick: Chapter 3 - Parabellum in themes.\nShared genres: Adventure, Comedy, Drama.",
    "runtime": "166 min"
+  },
+  {
+   "id": "tt10189514",
+   "type": "movie",
+   "name": "Soorarai Pottru",
+   "poster": "https://images.metahub.space/poster/medium/tt10189514/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Story like Tropic Thunder.\nClose to The Martian in themes.\nStreaming on Prime Video.",
+   "runtime": "149 min"
   },
   {
    "id": "tt0267351",
@@ -734,7 +734,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Close to Léon: The Professional in cast and crew.\nStory like The Leftovers.",
+   "description": "Close to Léon: The Professional in cast and crew.\nFans of Mr. Nobody love it too.",
    "runtime": "95 min"
   },
   {
@@ -781,7 +781,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Butterfly Effect.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Movie 43 in themes.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
    "runtime": "87 min"
   },
   {
@@ -813,22 +813,6 @@
    ],
    "description": "Close to Once Upon a Time... in Hollywood in themes.\nStory like Synecdoche, New York.",
    "runtime": "124 min"
-  },
-  {
-   "id": "tt0054407",
-   "type": "movie",
-   "name": "Le Trou",
-   "poster": "https://images.metahub.space/poster/medium/tt0054407/img",
-   "posterShape": "poster",
-   "releaseInfo": "1960",
-   "imdbRating": "8.5",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Close to Prison Break in themes.\nStory like Prison Break.\nStreaming on Criterion Channel.",
-   "runtime": "132 min"
   },
   {
    "id": "tt0053114",
@@ -863,6 +847,22 @@
    "runtime": "158 min"
   },
   {
+   "id": "tt0054407",
+   "type": "movie",
+   "name": "Le Trou",
+   "poster": "https://images.metahub.space/poster/medium/tt0054407/img",
+   "posterShape": "poster",
+   "releaseInfo": "1960",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Prison Break in themes.\nStory like Prison Break.\nStreaming on Criterion Channel.",
+   "runtime": "132 min"
+  },
+  {
    "id": "tt0101649",
    "type": "movie",
    "name": "Thalapathi",
@@ -879,6 +879,21 @@
    "runtime": "157 min"
   },
   {
+   "id": "tt44090278",
+   "type": "movie",
+   "name": "Baththa",
+   "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Person of Interest in themes.\nShared genres: Comedy, Drama.\nStreaming on Netflix.",
+   "runtime": "159 min"
+  },
+  {
    "id": "tt0253997",
    "type": "movie",
    "name": "The King of the Street Cleaners",
@@ -893,21 +908,6 @@
    ],
    "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
    "runtime": "80 min"
-  },
-  {
-   "id": "tt44090278",
-   "type": "movie",
-   "name": "Baththa",
-   "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Person of Interest in themes.\nShared genres: Comedy, Drama.\nStreaming on Netflix.",
-   "runtime": "159 min"
   },
   {
    "id": "tt34365591",
@@ -1109,20 +1109,6 @@
    "runtime": "113 min"
   },
   {
-   "id": "tt0043014",
-   "type": "movie",
-   "name": "Sunset Boulevard",
-   "poster": "https://images.metahub.space/poster/medium/tt0043014/img",
-   "posterShape": "poster",
-   "releaseInfo": "1950",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Story like Babylon.\nFans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStreaming on Kanopy.",
-   "runtime": "110 min"
-  },
-  {
    "id": "tt1187043",
    "type": "movie",
    "name": "3 Idiots",
@@ -1136,6 +1122,20 @@
    ],
    "description": "Fans of The Prestige love it too.\nClose to Squid Game in themes.",
    "runtime": "171 min"
+  },
+  {
+   "id": "tt0043014",
+   "type": "movie",
+   "name": "Sunset Boulevard",
+   "poster": "https://images.metahub.space/poster/medium/tt0043014/img",
+   "posterShape": "poster",
+   "releaseInfo": "1950",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like Babylon.\nStreaming on Kanopy.",
+   "runtime": "110 min"
   },
   {
    "id": "tt0051201",
@@ -1220,6 +1220,22 @@
    "runtime": "164 min"
   },
   {
+   "id": "tt4991384",
+   "type": "movie",
+   "name": "Visaranai",
+   "poster": "https://images.metahub.space/poster/medium/tt4991384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to X-Men '97 in themes.\nShared genres: Crime, Drama, Thriller.",
+   "runtime": "118 min"
+  },
+  {
    "id": "tt0346336",
    "type": "movie",
    "name": "The Best of Youth",
@@ -1232,7 +1248,7 @@
     "History",
     "Romance"
    ],
-   "description": "Story like Avatar: The Way of Water.\nClose to The Man in the High Castle in themes.",
+   "description": "Close to The Man in the High Castle in themes.\nStory like Avatar: The Way of Water.",
    "runtime": "367 min"
   },
   {
@@ -1249,22 +1265,6 @@
    ],
    "description": "Close to Warfare in themes.\nStory like Godzilla Minus Zero.",
    "runtime": "162 min"
-  },
-  {
-   "id": "tt4991384",
-   "type": "movie",
-   "name": "Visaranai",
-   "poster": "https://images.metahub.space/poster/medium/tt4991384/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Close to X-Men '97 in themes.\nShared genres: Crime, Drama, Thriller.",
-   "runtime": "118 min"
   },
   {
    "id": "tt10811166",
@@ -1295,21 +1295,6 @@
    ],
    "description": "Close to Burn After Reading in themes.\nShared genres: Drama, History.\nStreaming on Prime Video.",
    "runtime": "176 min"
-  },
-  {
-   "id": "tt9477520",
-   "type": "movie",
-   "name": "Asuran",
-   "poster": "https://images.metahub.space/poster/medium/tt9477520/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "description": "Story like Prison Break.\nShared genres: Action, Drama.\nStreaming on Prime Video.",
-   "runtime": "141 min"
   },
   {
    "id": "tt0058625",
@@ -1360,18 +1345,19 @@
    "runtime": "181 min"
   },
   {
-   "id": "tt0052572",
+   "id": "tt9477520",
    "type": "movie",
-   "name": "The World of Apu",
-   "poster": "https://images.metahub.space/poster/medium/tt0052572/img",
+   "name": "Asuran",
+   "poster": "https://images.metahub.space/poster/medium/tt9477520/img",
    "posterShape": "poster",
-   "releaseInfo": "1959",
+   "releaseInfo": "2019",
    "imdbRating": "8.4",
    "genres": [
+    "Action",
     "Drama"
    ],
-   "description": "Close to Nocturnal Animals in themes.\nStory like Enemy.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "107 min"
+   "description": "Story like Prison Break.\nShared genres: Action, Drama.\nStreaming on Prime Video.",
+   "runtime": "141 min"
   },
   {
    "id": "tt0263975",
@@ -1389,6 +1375,20 @@
    "runtime": "86 min"
   },
   {
+   "id": "tt0052572",
+   "type": "movie",
+   "name": "The World of Apu",
+   "poster": "https://images.metahub.space/poster/medium/tt0052572/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to Nocturnal Animals in themes.\nStory like Enemy.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "107 min"
+  },
+  {
    "id": "tt0364647",
    "type": "movie",
    "name": "Virumaandi",
@@ -1402,21 +1402,6 @@
    ],
    "description": "Story like Prison Break.\nShared genres: Action, Drama.",
    "runtime": "175 min"
-  },
-  {
-   "id": "tt0314067",
-   "type": "movie",
-   "name": "Philanthropy",
-   "poster": "https://images.metahub.space/poster/medium/tt0314067/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama.",
-   "runtime": "110 min"
   },
   {
    "id": "tt11580854",
@@ -1433,6 +1418,21 @@
    ],
    "description": "Shared genres: Action, Drama, History.\nStreaming on Prime Video.",
    "runtime": "174 min"
+  },
+  {
+   "id": "tt0314067",
+   "type": "movie",
+   "name": "Philanthropy",
+   "poster": "https://images.metahub.space/poster/medium/tt0314067/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama.",
+   "runtime": "110 min"
   },
   {
    "id": "tt38063392",

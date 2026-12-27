@@ -13,7 +13,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 31.9 hours.\nClose to Jury Duty in cast and crew.\nStreaming on fuboTV, Paramount+.",
+   "description": "Stays good on IMDb for 31.7 hours.\nClose to Jury Duty in cast and crew.\nStreaming on fuboTV, Paramount+.",
    "runtime": "2 seasons, 20 episodes"
   },
   {
@@ -46,7 +46,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 57.1 hours.\nStory like The Dark Knight.\nStreaming on Prime Video, HBO Max.",
+   "description": "Stays good on IMDb for 56.6 hours.\nStory like The Dark Knight.\nStreaming on Prime Video, HBO Max.",
    "runtime": "4 seasons, 85 episodes"
   },
   {
@@ -62,7 +62,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 28.4 hours.\nStory like Lovecraft Country.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 28.4 hours.\nClose to Movie 43 in themes.\nStreaming on Paramount+.",
    "runtime": "5 seasons, 156 episodes"
   },
   {
@@ -210,7 +210,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 62.4 hours.\nClose to John Wick: Chapter 2 in themes.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 62.5 hours.\nClose to John Wick: Chapter 2 in themes.\nStreaming on Netflix.",
    "runtime": "2 seasons, 30 episodes"
   },
   {
@@ -340,7 +340,7 @@
     "Crime",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 45.4 hours.\nClose to True Detective in themes.\nStreaming on Prime Video, Rakuten Viki.",
+   "description": "Stays good on IMDb for 44.6 hours.\nClose to True Detective in themes.\nStreaming on Prime Video, Rakuten Viki.",
    "runtime": "1 season, 20 episodes"
   },
   {
@@ -372,7 +372,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 27 hours.\nClose to Game of Thrones in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 26.9 hours.\nClose to Game of Thrones in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "1 season, 72 episodes"
   },
   {
@@ -488,7 +488,7 @@
     "Crime",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 307.7 hours.\nClose to Knives Out in themes.\nStreaming on Netflix, Crunchyroll.",
+   "description": "Stays good on IMDb for 307.4 hours.\nClose to Knives Out in themes.\nStreaming on Netflix, Crunchyroll.",
    "runtime": "1 season, 1225 episodes"
   },
   {
@@ -539,22 +539,6 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
-   "id": "tt13661118",
-   "type": "series",
-   "name": "Not Me",
-   "poster": "https://images.metahub.space/poster/medium/tt13661118/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 28.1 hours.\nClose to Mayor of Kingstown in themes.",
-   "runtime": "1 season, 14 episodes"
-  },
-  {
    "id": "tt31324295",
    "type": "series",
    "name": "Lovely Runner",
@@ -570,6 +554,22 @@
    ],
    "description": "Stays good on IMDb for 28.7 hours.\nClose to Moneyball in themes.\nStreaming on Rakuten Viki.",
    "runtime": "1 season, 16 episodes"
+  },
+  {
+   "id": "tt13661118",
+   "type": "series",
+   "name": "Not Me",
+   "poster": "https://images.metahub.space/poster/medium/tt13661118/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 28.1 hours.\nClose to Mayor of Kingstown in themes.",
+   "runtime": "1 season, 14 episodes"
   },
   {
    "id": "tt28618556",
@@ -601,7 +601,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 7.5 hours.\nStory like True Detective.\nStreaming on Prime Video, Peacock, Peacock Premium+, Best tv ever.",
+   "description": "Stays good on IMDb for 7.5 hours.\nClose to Movie 43 in themes.\nStreaming on Prime Video, Peacock, Peacock Premium+, Best tv ever.",
    "runtime": "7 seasons, 268 episodes"
   },
   {
@@ -764,7 +764,7 @@
     "Mystery",
     "Soap"
    ],
-   "description": "Stays good on IMDb for 202.7 hours.\nClose to Man on Fire in themes.",
+   "description": "Stays good on IMDb for 204.1 hours.\nClose to Man on Fire in themes.",
    "runtime": "1 season, 179 episodes"
   },
   {
@@ -797,8 +797,24 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 26.5 hours.\nClose to True Detective in themes.\nStreaming on Prime Video, PBS, PBS Masterpiece, Thirteen, WETA+.",
+   "description": "Stays good on IMDb for 26.4 hours.\nClose to True Detective in themes.\nStreaming on Prime Video, PBS, PBS Masterpiece, Thirteen, WETA+.",
    "runtime": "7 seasons, 37 episodes"
+  },
+  {
+   "id": "tt0826760",
+   "type": "series",
+   "name": "The Killing",
+   "poster": "https://images.metahub.space/poster/medium/tt0826760/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 35.2 hours.\nClose to Bad Monkey in themes.\nStreaming on Prime Video, MZ Choice, Mhz Choice.",
+   "runtime": "3 seasons, 40 episodes"
   },
   {
    "id": "tt4284216",
@@ -816,22 +832,6 @@
    ],
    "description": "Stays good on IMDb for 22.2 hours.\nStory like The Newsroom.\nStreaming on Rakuten Viki, OnDemandKorea, Kocowa.",
    "runtime": "1 season, 20 episodes"
-  },
-  {
-   "id": "tt0826760",
-   "type": "series",
-   "name": "The Killing",
-   "poster": "https://images.metahub.space/poster/medium/tt0826760/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 35.2 hours.\nClose to Bad Monkey in themes.\nStreaming on Prime Video, MZ Choice, Mhz Choice.",
-   "runtime": "3 seasons, 40 episodes"
   },
   {
    "id": "tt6461346",
@@ -863,7 +863,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 22.2 hours.\nClose to House of Cards in themes.\nStreaming on Netflix, Prime Video, Tencent Video.",
+   "description": "Stays good on IMDb for 22.4 hours.\nClose to House of Cards in themes.\nStreaming on Netflix, Prime Video, Tencent Video.",
    "runtime": "2 seasons, 24 episodes"
   },
   {
@@ -894,7 +894,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 12.5 hours.\nClose to Superbad in themes.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 12.4 hours.\nClose to Superbad in themes.\nStreaming on Netflix.",
    "runtime": "2 seasons, 12 episodes"
   },
   {
@@ -925,7 +925,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 17.4 hours.\nShared genres: Crime, Drama, Mystery.",
+   "description": "Stays good on IMDb for 17.3 hours.\nShared genres: Crime, Drama, Mystery.",
    "runtime": "3 seasons, 16 episodes"
   },
   {
@@ -1021,7 +1021,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 24.8 hours.\nClose to Schindler's List in cast and crew.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
+   "description": "Stays good on IMDb for 24.7 hours.\nClose to Schindler's List in cast and crew.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
    "runtime": "10 seasons, 67 episodes"
   },
   {
@@ -1039,7 +1039,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 69 hours.\nClose to Counterpart in themes.\nStreaming on Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 69.1 hours.\nClose to Counterpart in themes.\nStreaming on Hulu, Crunchyroll.",
    "runtime": "1 season, 85 episodes"
   },
   {
@@ -1236,6 +1236,22 @@
    "runtime": "2 seasons, 32 episodes"
   },
   {
+   "id": "tt1196946",
+   "type": "series",
+   "name": "The Mentalist",
+   "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 112.5 hours.\nClose to House in cast and crew.\nStreaming on Hulu.",
+   "runtime": "7 seasons, 151 episodes"
+  },
+  {
    "id": "tt1358522",
    "type": "series",
    "name": "White Collar",
@@ -1252,22 +1268,6 @@
    "runtime": "6 seasons, 81 episodes"
   },
   {
-   "id": "tt1196946",
-   "type": "series",
-   "name": "The Mentalist",
-   "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.2",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 112.8 hours.\nClose to House in cast and crew.\nStreaming on Hulu.",
-   "runtime": "7 seasons, 151 episodes"
-  },
-  {
    "id": "tt11639414",
    "type": "series",
    "name": "The Midnight Gospel",
@@ -1281,7 +1281,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: emotionally-brutal-comedy, nihilist-comedy.\nStays good on IMDb for 7.5 hours.\nStreaming on Netflix.",
+   "description": "Narrative match: emotionally-brutal-comedy, nihilist-comedy.\nStays good on IMDb for 7.6 hours.\nStreaming on Netflix.",
    "runtime": "1 season, 8 episodes"
   },
   {
@@ -1412,7 +1412,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 260 hours.\nClose to Mr. Robot in cast and crew.\nStreaming on Hulu, fuboTV, Philo, YouTube TV, Acorn TV, Hallmark+, AcornTV, Spectrum On Demand, Hallmark TV.",
+   "description": "Stays good on IMDb for 262.7 hours.\nClose to Mr. Robot in cast and crew.\nStreaming on Hulu, fuboTV, Philo, YouTube TV, Acorn TV, Hallmark+, AcornTV, Spectrum On Demand, Hallmark TV.",
    "runtime": "20 seasons, 338 episodes"
   },
   {
@@ -1482,6 +1482,22 @@
    "runtime": "14 seasons, 56 episodes"
   },
   {
+   "id": "tt0103352",
+   "type": "series",
+   "name": "Are You Afraid of the Dark?",
+   "poster": "https://images.metahub.space/poster/medium/tt0103352/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Kids",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 26.8 hours.\nClose to Preacher in themes.\nStreaming on Paramount+.",
+   "runtime": "7 seasons, 91 episodes"
+  },
+  {
    "id": "tt0207275",
    "type": "series",
    "name": "The 10th Kingdom",
@@ -1497,22 +1513,6 @@
    ],
    "description": "Stays good on IMDb for 9.2 hours.\nStory like Game of Thrones.\nStreaming on UP Faith & Family.",
    "runtime": "Miniseries, 5 episodes"
-  },
-  {
-   "id": "tt0103352",
-   "type": "series",
-   "name": "Are You Afraid of the Dark?",
-   "poster": "https://images.metahub.space/poster/medium/tt0103352/img",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "Kids",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 26.8 hours.\nClose to Preacher in themes.\nStreaming on Paramount+.",
-   "runtime": "7 seasons, 91 episodes"
   },
   {
    "id": "tt1988386",
@@ -1543,7 +1543,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 13 hours.\nClose to Widow's Bay in themes.\nStreaming on Hulu.",
+   "description": "Stays good on IMDb for 13.1 hours.\nClose to Widow's Bay in themes.\nStreaming on Hulu.",
    "runtime": "1 season, 25 episodes"
   },
   {
@@ -1574,24 +1574,8 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: gaslit-reality, puzzle-box, unknowable-truth.\nStays good on IMDb for 4.9 hours.\nStreaming on Howdy.",
+   "description": "Narrative match: gaslit-reality, puzzle-box, unknowable-truth.\nYour people: Kevin Pollak.\nStreaming on Howdy.",
    "runtime": "Miniseries, 3 episodes"
-  },
-  {
-   "id": "tt0452046",
-   "type": "series",
-   "name": "Criminal Minds",
-   "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 184.1 hours.\nClose to Lanterns in cast and crew.\nStreaming on Prime Video, Disney+, Hulu, Paramount+, Philo, YouTube TV.",
-   "runtime": "19 seasons, 364 episodes"
   },
   {
    "id": "tt5618256",
@@ -1607,6 +1591,22 @@
    ],
    "description": "Your people: Kevin Spacey, Sam Worthington.\nStays good on IMDb for 11.5 hours.\nStreaming on Prime Video, Lionsgate+, MovieSphere+.",
    "runtime": "2 seasons, 18 episodes"
+  },
+  {
+   "id": "tt0452046",
+   "type": "series",
+   "name": "Criminal Minds",
+   "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 184 hours.\nClose to Lanterns in cast and crew.\nStreaming on Prime Video, Disney+, Hulu, Paramount+, Philo, YouTube TV.",
+   "runtime": "19 seasons, 364 episodes"
   },
   {
    "id": "tt2183641",

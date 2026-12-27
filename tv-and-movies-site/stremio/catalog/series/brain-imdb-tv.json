@@ -27,7 +27,7 @@
     "Documentary",
     "Family"
    ],
-   "description": "Stays good on IMDb for 8.9 hours.\nStory like Prometheus.\nStreaming on HBO Max, Philo, Discovery+, YouTube TV, Discovery +, Planet Earth.",
+   "description": "Stays good on IMDb for 8.9 hours.\nClose to SpongeBob SquarePants in themes.\nStreaming on HBO Max, Philo, Discovery+, YouTube TV, Discovery +, Planet Earth.",
    "runtime": "Miniseries, 6 episodes"
   },
   {
@@ -100,7 +100,7 @@
    "genres": [
     "Documentary"
    ],
-   "description": "Stays good on IMDb for 19.7 hours.\nStory like Interstellar.",
+   "description": "Stays good on IMDb for 19.7 hours.\nClose to Alien in themes.",
    "runtime": "2 seasons, 26 episodes"
   },
   {
@@ -115,22 +115,8 @@
     "Documentary",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 42.6 hours.\nStory like Schindler's List.",
+   "description": "Stays good on IMDb for 42.6 hours.\nClose to Edge of Tomorrow in themes.",
    "runtime": "1 season, 26 episodes"
-  },
-  {
-   "id": "tt30263074",
-   "type": "series",
-   "name": "Sapne vs Everyone",
-   "poster": "https://images.metahub.space/poster/medium/tt30263074/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "9.2",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 29.1 hours.\nStory like Peep Show.\nStreaming on Prime Video.",
-   "runtime": "2 seasons, 10 episodes"
   },
   {
    "id": "tt12392504",
@@ -148,6 +134,20 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
+   "id": "tt30263074",
+   "type": "series",
+   "name": "Sapne vs Everyone",
+   "poster": "https://images.metahub.space/poster/medium/tt30263074/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "9.2",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 29.1 hours.\nStory like Peep Show.\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 10 episodes"
+  },
+  {
    "id": "tt7678620",
    "type": "series",
    "name": "Bluey",
@@ -161,7 +161,7 @@
     "Family",
     "Kids"
    ],
-   "description": "Stays good on IMDb for 23.3 hours.\nClose to John Wick in themes.\nStreaming on Disney+, fuboTV, YouTube TV, DisneyNOW.",
+   "description": "Stays good on IMDb for 23.4 hours.\nClose to John Wick in themes.\nStreaming on Disney+, fuboTV, YouTube TV, DisneyNOW.",
    "runtime": "4 seasons, 154 episodes"
   },
   {
@@ -176,7 +176,7 @@
     "Documentary",
     "Family"
    ],
-   "description": "Stays good on IMDb for 16.8 hours.\nStory like Prometheus.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 16.8 hours.\nClose to Don't Look Up in themes.\nStreaming on Netflix.",
    "runtime": "2 seasons, 12 episodes"
   },
   {
@@ -224,7 +224,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 94.4 hours.\nClose to Super 8 in themes.\nStreaming on Prime Video, fuboTV, Pure Flix.",
+   "description": "Stays good on IMDb for 94.3 hours.\nClose to Super 8 in themes.\nStreaming on Prime Video, fuboTV, Pure Flix.",
    "runtime": "7 seasons, 47 episodes"
   },
   {
@@ -238,7 +238,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 229.8 hours.\nClose to The Unbearable Weight of Massive Talent in themes.",
+   "description": "Stays good on IMDb for 229.9 hours.\nClose to The Unbearable Weight of Massive Talent in themes.",
    "runtime": "1 season, 1 episodes"
   },
   {
@@ -312,7 +312,7 @@
    "genres": [
     "Documentary"
    ],
-   "description": "Stays good on IMDb for 12.6 hours.\nStory like Dune.\nStreaming on HBO Max, Philo, Discovery+, Discovery +, Planet Earth.",
+   "description": "Stays good on IMDb for 12.6 hours.\nClose to Alien in themes.\nStreaming on HBO Max, Philo, Discovery+, Discovery +, Planet Earth.",
    "runtime": "Miniseries, 10 episodes"
   },
   {
@@ -374,7 +374,7 @@
     "Sci-Fi & Fantasy",
     "War & Politics"
    ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, revolution-last-resort.\nStays good on IMDb for 69.5 hours.",
+   "description": "Narrative match: civilization-is-a-story, empires-decline, revolution-last-resort.\nStays good on IMDb for 69.6 hours.",
    "runtime": "4 seasons, 110 episodes"
   },
   {
@@ -405,7 +405,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 31.9 hours.\nClose to Jury Duty in cast and crew.\nStreaming on fuboTV, Paramount+.",
+   "description": "Stays good on IMDb for 31.7 hours.\nClose to Jury Duty in cast and crew.\nStreaming on fuboTV, Paramount+.",
    "runtime": "2 seasons, 20 episodes"
   },
   {
@@ -425,23 +425,6 @@
    "runtime": "4 seasons, 12 episodes"
   },
   {
-   "id": "tt0103359",
-   "type": "series",
-   "name": "Batman: The Animated Series",
-   "poster": "https://images.metahub.space/poster/medium/tt0103359/img",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
-   "imdbRating": "9.0",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 57.1 hours.\nStory like The Dark Knight.\nStreaming on Prime Video, HBO Max.",
-   "runtime": "4 seasons, 85 episodes"
-  },
-  {
    "id": "tt1806234",
    "type": "series",
    "name": "Human Planet",
@@ -456,6 +439,23 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
+   "id": "tt0103359",
+   "type": "series",
+   "name": "Batman: The Animated Series",
+   "poster": "https://images.metahub.space/poster/medium/tt0103359/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "9.0",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 56.6 hours.\nStory like The Dark Knight.\nStreaming on Prime Video, HBO Max.",
+   "runtime": "4 seasons, 85 episodes"
+  },
+  {
    "id": "tt0388629",
    "type": "series",
    "name": "One Piece",
@@ -468,7 +468,7 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 528.6 hours.\nStory like Black Sails.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 528.6 hours.\nClose to Black Sails in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "23 seasons, 1180 episodes"
   },
   {
@@ -482,7 +482,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 129.1 hours.\nClose to Squid Game in themes.\nStreaming on Hulu.",
+   "description": "Stays good on IMDb for 129 hours.\nClose to Squid Game in themes.\nStreaming on Hulu.",
    "runtime": "23 seasons, 212 episodes"
   },
   {
@@ -498,23 +498,8 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 28.4 hours.\nStory like Lovecraft Country.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 28.4 hours.\nClose to Movie 43 in themes.\nStreaming on Paramount+.",
    "runtime": "5 seasons, 156 episodes"
-  },
-  {
-   "id": "tt10541088",
-   "type": "series",
-   "name": "Clarkson's Farm",
-   "poster": "https://images.metahub.space/poster/medium/tt10541088/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "9.0",
-   "genres": [
-    "Comedy",
-    "Reality"
-   ],
-   "description": "Stays good on IMDb for 51.7 hours.\nClose to In Bruges in themes.\nStreaming on Prime Video.",
-   "runtime": "5 seasons, 40 episodes"
   },
   {
    "id": "tt2098220",
@@ -533,6 +518,35 @@
    "runtime": "3 seasons, 148 episodes"
   },
   {
+   "id": "tt10541088",
+   "type": "series",
+   "name": "Clarkson's Farm",
+   "poster": "https://images.metahub.space/poster/medium/tt10541088/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "9.0",
+   "genres": [
+    "Comedy",
+    "Reality"
+   ],
+   "description": "Stays good on IMDb for 51.7 hours.\nClose to In Bruges in themes.\nStreaming on Prime Video.",
+   "runtime": "5 seasons, 40 episodes"
+  },
+  {
+   "id": "tt13675832",
+   "type": "series",
+   "name": "As If",
+   "poster": "https://images.metahub.space/poster/medium/tt13675832/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "9.0",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 42.2 hours.\nClose to Peep Show in themes.",
+   "runtime": "6 seasons, 68 episodes"
+  },
+  {
    "id": "tt0081912",
    "type": "series",
    "name": "Only Fools and Horses",
@@ -547,18 +561,18 @@
    "runtime": "7 seasons, 45 episodes"
   },
   {
-   "id": "tt13675832",
+   "id": "tt5182866",
    "type": "series",
-   "name": "As If",
-   "poster": "https://images.metahub.space/poster/medium/tt13675832/img",
+   "name": "Reply 1988",
+   "poster": "https://images.metahub.space/poster/medium/tt5182866/img",
    "posterShape": "poster",
-   "releaseInfo": "2021",
+   "releaseInfo": "2015",
    "imdbRating": "9.0",
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 42.1 hours.\nClose to Peep Show in themes.",
-   "runtime": "6 seasons, 68 episodes"
+   "description": "Stays good on IMDb for 41.4 hours.\nClose to Joker in themes.\nStreaming on Netflix, Tencent Video.",
+   "runtime": "1 season, 20 episodes"
   },
   {
    "id": "tt1831164",
@@ -576,20 +590,6 @@
    ],
    "description": "Stays good on IMDb for 270.8 hours.\nShared genres: Comedy, Drama, Family, Sci-Fi & Fantasy.",
    "runtime": "7 seasons, 144 episodes"
-  },
-  {
-   "id": "tt5182866",
-   "type": "series",
-   "name": "Reply 1988",
-   "poster": "https://images.metahub.space/poster/medium/tt5182866/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "9.0",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 41.4 hours.\nClose to Joker in themes.\nStreaming on Netflix, Tencent Video.",
-   "runtime": "1 season, 20 episodes"
   },
   {
    "id": "tt0268093",
@@ -619,7 +619,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 31.6 hours.\nClose to Portlandia in themes.\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 31.7 hours.\nClose to Portlandia in themes.\nStreaming on Prime Video.",
    "runtime": "5 seasons, 40 episodes"
   },
   {
@@ -633,7 +633,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Stays good on IMDb for 22 hours.\nStory like Napoleon.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 22 hours.\nClose to The Prestige in themes.\nStreaming on Netflix.",
    "runtime": "1 season, 16 episodes"
   },
   {
@@ -649,7 +649,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 24 hours.\nStory like Avatar: The Way of Water.",
+   "description": "Stays good on IMDb for 23.9 hours.\nStory like Avatar: The Way of Water.",
    "runtime": "5 seasons, 27 episodes"
   },
   {
@@ -860,7 +860,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 24.3 hours.\nStory like Dune: Part Two.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 24.3 hours.\nClose to Solo Leveling in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "1 season, 38 episodes"
   },
   {
@@ -875,7 +875,7 @@
     "Comedy",
     "Documentary"
    ],
-   "description": "Stays good on IMDb for 17.6 hours.\nClose to Jury Duty in themes.\nStreaming on HBO Max, Paramount+.",
+   "description": "Stays good on IMDb for 17.7 hours.\nClose to Jury Duty in themes.\nStreaming on HBO Max, Paramount+.",
    "runtime": "4 seasons, 31 episodes"
   },
   {
@@ -1121,7 +1121,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 161.1 hours.\nStory like The Eric Andre Show.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 161.1 hours.\nClose to Barry in cast and crew.\nStreaming on Netflix.",
    "runtime": "9 seasons, 180 episodes"
   },
   {
@@ -1182,7 +1182,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 70.6 hours.\nClose to Solo Leveling in themes.\nStreaming on Crunchyroll.",
+   "description": "Stays good on IMDb for 71.9 hours.\nClose to Solo Leveling in themes.\nStreaming on Crunchyroll.",
    "runtime": "9 seasons, 291 episodes"
   },
   {
@@ -1215,7 +1215,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 12 hours.\nStory like Rogue One: A Star Wars Story.",
+   "description": "Stays good on IMDb for 12 hours.\nClose to Deadpool in themes.",
    "runtime": "1 season, 25 episodes"
   },
   {
@@ -1246,7 +1246,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 28.7 hours.\nClose to Baby Driver in themes.\nStreaming on Rakuten Viki.",
+   "description": "Stays good on IMDb for 28.3 hours.\nClose to Baby Driver in themes.\nStreaming on Rakuten Viki.",
    "runtime": "Miniseries, 16 episodes"
   },
   {
@@ -1264,20 +1264,6 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
-   "id": "tt0062588",
-   "type": "series",
-   "name": "Mister Rogers' Neighborhood",
-   "poster": "https://images.metahub.space/poster/medium/tt0062588/img",
-   "posterShape": "poster",
-   "releaseInfo": "1967",
-   "imdbRating": "8.8",
-   "genres": [
-    "Kids"
-   ],
-   "description": "Stays good on IMDb for 142.9 hours.\nStreaming on YouTube TV, PBS Kids, PBS Documentaries.",
-   "runtime": "31 seasons, 871 episodes"
-  },
-  {
    "id": "tt7927936",
    "type": "series",
    "name": "FLAMES",
@@ -1291,6 +1277,20 @@
    ],
    "description": "Stays good on IMDb for 21.8 hours.\nClose to The Lobster in themes.\nStreaming on Prime Video.",
    "runtime": "4 seasons, 20 episodes"
+  },
+  {
+   "id": "tt0062588",
+   "type": "series",
+   "name": "Mister Rogers' Neighborhood",
+   "poster": "https://images.metahub.space/poster/medium/tt0062588/img",
+   "posterShape": "poster",
+   "releaseInfo": "1967",
+   "imdbRating": "8.8",
+   "genres": [
+    "Kids"
+   ],
+   "description": "Stays good on IMDb for 142.9 hours.\nStreaming on YouTube TV, PBS Kids, PBS Documentaries.",
+   "runtime": "31 seasons, 871 episodes"
   },
   {
    "id": "tt0072500",
@@ -1318,7 +1318,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 4.3 hours.\nClose to Thank You for Smoking in cast and crew.",
+   "description": "Stays good on IMDb for 4.3 hours.\nClose to Chernobyl in themes.",
    "runtime": "Miniseries, 6 episodes"
   },
   {
@@ -1338,21 +1338,6 @@
    "runtime": "7 seasons, 88 episodes"
   },
   {
-   "id": "tt0384766",
-   "type": "series",
-   "name": "Rome",
-   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 22 episodes"
-  },
-  {
    "id": "tt0118421",
    "type": "series",
    "name": "Oz",
@@ -1368,34 +1353,19 @@
    "runtime": "6 seasons, 56 episodes"
   },
   {
-   "id": "tt0106028",
+   "id": "tt0384766",
    "type": "series",
-   "name": "Homicide: Life on the Street",
-   "poster": "https://images.metahub.space/poster/medium/tt0106028/img",
+   "name": "Rome",
+   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
    "posterShape": "poster",
-   "releaseInfo": "1993",
+   "releaseInfo": "2005",
    "imdbRating": "8.7",
    "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 95.1 hours.\nClose to The Wire in cast and crew.",
-   "runtime": "7 seasons, 122 episodes"
-  },
-  {
-   "id": "tt0248654",
-   "type": "series",
-   "name": "Six Feet Under",
-   "poster": "https://images.metahub.space/poster/medium/tt0248654/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.7",
-   "genres": [
+    "Action & Adventure",
     "Drama"
    ],
-   "description": "Narrative match: emotionally-brutal-comedy, failed-fathers, found-family (+1 more).\nStays good on IMDb for 64.3 hours.\nStreaming on HBO Max.",
-   "runtime": "5 seasons, 63 episodes"
+   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 22 episodes"
   },
   {
    "id": "tt13309742",
@@ -1414,6 +1384,36 @@
    "runtime": "2 seasons, 14 episodes"
   },
   {
+   "id": "tt0248654",
+   "type": "series",
+   "name": "Six Feet Under",
+   "poster": "https://images.metahub.space/poster/medium/tt0248654/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Narrative match: emotionally-brutal-comedy, failed-fathers, found-family (+1 more).\nStays good on IMDb for 64.3 hours.\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 63 episodes"
+  },
+  {
+   "id": "tt0106028",
+   "type": "series",
+   "name": "Homicide: Life on the Street",
+   "poster": "https://images.metahub.space/poster/medium/tt0106028/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 95.1 hours.\nClose to The Wire in cast and crew.",
+   "runtime": "7 seasons, 122 episodes"
+  },
+  {
    "id": "tt0758745",
    "type": "series",
    "name": "Friday Night Lights",
@@ -1424,7 +1424,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Stays good on IMDb for 65.2 hours.\nYour people: Kyle Chandler, Jesse Plemons.\nStreaming on Prime Video, Paramount+.",
+   "description": "Stays good on IMDb for 65.1 hours.\nYour people: Kyle Chandler, Jesse Plemons.\nStreaming on Prime Video, Paramount+.",
    "runtime": "5 seasons, 76 episodes"
   },
   {

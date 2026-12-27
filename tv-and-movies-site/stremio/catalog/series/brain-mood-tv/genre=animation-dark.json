@@ -17,23 +17,6 @@
    "runtime": "3 seasons, 26 episodes"
   },
   {
-   "id": "tt1722512",
-   "type": "series",
-   "name": "Marvel's Ultimate Spider-Man",
-   "poster": "https://images.metahub.space/poster/medium/tt1722512/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Your people: Clancy Brown, J.K. Simmons, Clark Gregg.\nStays good on IMDb for 33.5 hours.\nStreaming on Disney+.",
-   "runtime": "4 seasons, 103 episodes"
-  },
-  {
    "id": "tt13309742",
    "type": "series",
    "name": "BLUE EYE SAMURAI",
@@ -65,6 +48,23 @@
    ],
    "description": "Your people: Chris Evans, Michael Cera, Aubrey Plaza (+1 more).\nClose to Scott Pilgrim vs. the World in cast and crew.\nStreaming on Netflix.",
    "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt1722512",
+   "type": "series",
+   "name": "Marvel's Ultimate Spider-Man",
+   "poster": "https://images.metahub.space/poster/medium/tt1722512/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Your people: Clancy Brown, J.K. Simmons, Clark Gregg.\nStays good on IMDb for 33.3 hours.\nStreaming on Disney+.",
+   "runtime": "4 seasons, 103 episodes"
   },
   {
    "id": "tt0976192",
@@ -128,7 +128,7 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 50.6 hours.\nClose to Office Space in cast and crew.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
+   "description": "Stays good on IMDb for 50.5 hours.\nClose to Office Space in cast and crew.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
    "runtime": "15 seasons, 275 episodes"
   },
   {
@@ -176,8 +176,8 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 193.2 hours.\nClose to Pineapple Express in cast and crew.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, FOX One.",
-   "runtime": "46 seasons, 816 episodes"
+   "description": "Stays good on IMDb for 193 hours.\nClose to Pineapple Express in cast and crew.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, FOX One.",
+   "runtime": "38 seasons, 816 episodes"
   },
   {
    "id": "tt4326894",
@@ -191,56 +191,8 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Your people: Vince Vaughn, Sam Rockwell, Gary Cole.\nStays good on IMDb for 17.4 hours.\nStreaming on Netflix.",
+   "description": "Your people: Vince Vaughn, Sam Rockwell, Gary Cole.\nStays good on IMDb for 17.5 hours.\nStreaming on Netflix.",
    "runtime": "5 seasons, 44 episodes"
-  },
-  {
-   "id": "tt0112175",
-   "type": "series",
-   "name": "Spider-Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0112175/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation"
-   ],
-   "description": "Stays good on IMDb for 42.7 hours.\nClose to The Avengers in cast and crew.\nStreaming on Disney+.",
-   "runtime": "5 seasons, 65 episodes"
-  },
-  {
-   "id": "tt0103584",
-   "type": "series",
-   "name": "X-Men",
-   "poster": "https://images.metahub.space/poster/medium/tt0103584/img",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Kids",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 26 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Disney+.",
-   "runtime": "5 seasons, 76 episodes"
-  },
-  {
-   "id": "tt36594331",
-   "type": "series",
-   "name": "Star Wars: Maul - Shadow Lord",
-   "poster": "https://images.metahub.space/poster/medium/tt36594331/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Your people: Wagner Moura, Chris Diamantopoulos, John Carroll Lynch (+1 more).\nStays good on IMDb for 12.2 hours.\nStreaming on Disney+.",
-   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt0772145",
@@ -260,6 +212,23 @@
    "runtime": "1 season, 26 episodes"
   },
   {
+   "id": "tt0103584",
+   "type": "series",
+   "name": "X-Men",
+   "poster": "https://images.metahub.space/poster/medium/tt0103584/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 26.1 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Disney+.",
+   "runtime": "5 seasons, 76 episodes"
+  },
+  {
    "id": "tt11639414",
    "type": "series",
    "name": "The Midnight Gospel",
@@ -273,7 +242,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: emotionally-brutal-comedy, nihilist-comedy.\nStays good on IMDb for 7.5 hours.\nStreaming on Netflix.",
+   "description": "Narrative match: emotionally-brutal-comedy, nihilist-comedy.\nStays good on IMDb for 7.6 hours.\nStreaming on Netflix.",
    "runtime": "1 season, 8 episodes"
   },
   {
@@ -291,6 +260,37 @@
    ],
    "description": "Stays good on IMDb for 17 hours.\nClose to Castlevania in cast and crew.\nStreaming on HBO Max.",
    "runtime": "3 seasons, 39 episodes"
+  },
+  {
+   "id": "tt0112175",
+   "type": "series",
+   "name": "Spider-Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0112175/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Animation"
+   ],
+   "description": "Close to The Avengers in cast and crew.\nStays good on IMDb for 42.7 hours.\nStreaming on Disney+.",
+   "runtime": "5 seasons, 65 episodes"
+  },
+  {
+   "id": "tt36594331",
+   "type": "series",
+   "name": "Star Wars: Maul - Shadow Lord",
+   "poster": "https://images.metahub.space/poster/medium/tt36594331/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Your people: Wagner Moura, Chris Diamantopoulos, John Carroll Lynch (+1 more).\nStays good on IMDb for 12.2 hours.\nStreaming on Disney+.",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt32149571",
@@ -353,7 +353,7 @@
     "Sci-Fi & Fantasy",
     "War & Politics"
    ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, revolution-last-resort.\nStays good on IMDb for 69.5 hours.",
+   "description": "Narrative match: civilization-is-a-story, empires-decline, revolution-last-resort.\nStays good on IMDb for 69.6 hours.",
    "runtime": "4 seasons, 110 episodes"
   },
   {
@@ -375,38 +375,20 @@
    "runtime": "3 seasons, 52 episodes"
   },
   {
-   "id": "tt0852863",
+   "id": "tt33204697",
    "type": "series",
-   "name": "Phineas and Ferb",
-   "poster": "https://images.metahub.space/poster/medium/tt0852863/img",
+   "name": "Secret Level",
+   "poster": "https://images.metahub.space/poster/medium/tt33204697/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.1",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 131 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on Disney+, fuboTV, YouTube TV, DisneyNOW.",
-   "runtime": "6 seasons, 264 episodes"
-  },
-  {
-   "id": "tt10233448",
-   "type": "series",
-   "name": "Vinland Saga",
-   "poster": "https://images.metahub.space/poster/medium/tt10233448/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.8",
+   "releaseInfo": "2024",
+   "imdbRating": "7.3",
    "genres": [
     "Action & Adventure",
     "Animation",
-    "Drama",
-    "War & Politics"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: moral-injury, nature-reasserts-itself, power-demands-cruelty (+3 more).\nStays good on IMDb for 36.5 hours.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll, HiDive, Hidive.",
-   "runtime": "2 seasons, 48 episodes"
+   "description": "Close to Love, Death & Robots in cast and crew.\nClose to Arcane in themes.\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 15 episodes"
   },
   {
    "id": "tt32499579",
@@ -426,20 +408,21 @@
    "runtime": "2 seasons, 18 episodes"
   },
   {
-   "id": "tt33204697",
+   "id": "tt0852863",
    "type": "series",
-   "name": "Secret Level",
-   "poster": "https://images.metahub.space/poster/medium/tt33204697/img",
+   "name": "Phineas and Ferb",
+   "poster": "https://images.metahub.space/poster/medium/tt0852863/img",
    "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.3",
+   "releaseInfo": "2007",
+   "imdbRating": "8.1",
    "genres": [
-    "Action & Adventure",
     "Animation",
+    "Comedy",
+    "Family",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to Love, Death & Robots in cast and crew.\nClose to Arcane in themes.\nStreaming on Prime Video.",
-   "runtime": "2 seasons, 15 episodes"
+   "description": "Stays good on IMDb for 130.7 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on Disney+, fuboTV, YouTube TV, DisneyNOW.",
+   "runtime": "6 seasons, 264 episodes"
   },
   {
    "id": "tt20859904",
@@ -457,6 +440,23 @@
    "runtime": "4 seasons, 93 episodes"
   },
   {
+   "id": "tt10233448",
+   "type": "series",
+   "name": "Vinland Saga",
+   "poster": "https://images.metahub.space/poster/medium/tt10233448/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Narrative match: moral-injury, nature-reasserts-itself, power-demands-cruelty (+3 more).\nStays good on IMDb for 36.5 hours.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll, HiDive, Hidive.",
+   "runtime": "2 seasons, 48 episodes"
+  },
+  {
    "id": "tt6524350",
    "type": "series",
    "name": "Big Mouth",
@@ -468,7 +468,7 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 33.9 hours.\nClose to BoJack Horseman in cast and crew.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 34.1 hours.\nClose to BoJack Horseman in cast and crew.\nStreaming on Netflix.",
    "runtime": "8 seasons, 81 episodes"
   },
   {
@@ -490,6 +490,23 @@
    "runtime": "4 seasons, 52 episodes"
   },
   {
+   "id": "tt10436228",
+   "type": "series",
+   "name": "Jurassic World Camp Cretaceous",
+   "poster": "https://images.metahub.space/poster/medium/tt10436228/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Family",
+    "Kids"
+   ],
+   "description": "Close to Schindler's List in cast and crew.\nStays good on IMDb for 7.4 hours.\nStreaming on Netflix.",
+   "runtime": "5 seasons, 49 episodes"
+  },
+  {
    "id": "tt15716776",
    "type": "series",
    "name": "Devil May Cry",
@@ -504,6 +521,23 @@
    ],
    "description": "Stays good on IMDb for 16 hours.\nClose to Dredd in cast and crew.\nStreaming on Netflix.",
    "runtime": "2 seasons, 16 episodes"
+  },
+  {
+   "id": "tt0346314",
+   "type": "series",
+   "name": "Ghost in the Shell: Stand Alone Complex",
+   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Crime",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
+   "runtime": "2 seasons, 52 episodes"
   },
   {
    "id": "tt12590266",
@@ -524,40 +558,6 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt10436228",
-   "type": "series",
-   "name": "Jurassic World Camp Cretaceous",
-   "poster": "https://images.metahub.space/poster/medium/tt10436228/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Family",
-    "Kids"
-   ],
-   "description": "Close to Schindler's List in cast and crew.\nStays good on IMDb for 7.4 hours.\nStreaming on Netflix.",
-   "runtime": "5 seasons, 49 episodes"
-  },
-  {
-   "id": "tt0346314",
-   "type": "series",
-   "name": "Ghost in the Shell: Stand Alone Complex",
-   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Crime",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
-   "runtime": "2 seasons, 52 episodes"
-  },
-  {
    "id": "tt26737616",
    "type": "series",
    "name": "PLUTO",
@@ -573,37 +573,6 @@
    ],
    "description": "Narrative match: body-as-prison, ego-dissolution, forbidden-knowledge (+3 more).\nStays good on IMDb for 10.6 hours.\nStreaming on Netflix.",
    "runtime": "Miniseries, 8 episodes"
-  },
-  {
-   "id": "tt1659175",
-   "type": "series",
-   "name": "Transformers: Prime",
-   "poster": "https://images.metahub.space/poster/medium/tt1659175/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Kids"
-   ],
-   "description": "Stays good on IMDb for 25.7 hours.\nClose to Cowboys & Aliens in cast and crew.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 65 episodes"
-  },
-  {
-   "id": "tt9811316",
-   "type": "series",
-   "name": "Marvel's Hit-Monkey",
-   "poster": "https://images.metahub.space/poster/medium/tt9811316/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action & Adventure",
-    "Animation"
-   ],
-   "description": "Stays good on IMDb for 14.5 hours.\nClose to Barry in cast and crew.\nStreaming on Hulu.",
-   "runtime": "2 seasons, 20 episodes"
   },
   {
    "id": "tt0434706",
@@ -638,6 +607,37 @@
    ],
    "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+5 more).\nStays good on IMDb for 15 hours.\nStreaming on Prime Video, Crunchyroll.",
    "runtime": "3 seasons, 41 episodes"
+  },
+  {
+   "id": "tt9811316",
+   "type": "series",
+   "name": "Marvel's Hit-Monkey",
+   "poster": "https://images.metahub.space/poster/medium/tt9811316/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation"
+   ],
+   "description": "Stays good on IMDb for 14.5 hours.\nClose to Barry in cast and crew.\nStreaming on Hulu.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt1659175",
+   "type": "series",
+   "name": "Transformers: Prime",
+   "poster": "https://images.metahub.space/poster/medium/tt1659175/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Kids"
+   ],
+   "description": "Stays good on IMDb for 25.7 hours.\nClose to Cowboys & Aliens in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 65 episodes"
   },
   {
    "id": "tt0458290",
@@ -705,24 +705,6 @@
    "runtime": "5 seasons, 50 episodes"
   },
   {
-   "id": "tt1812523",
-   "type": "series",
-   "name": "TRON: Uprising",
-   "poster": "https://images.metahub.space/poster/medium/tt1812523/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 9.7 hours.\nStory like Halt and Catch Fire.\nStreaming on Disney+.",
-   "runtime": "1 season, 18 episodes"
-  },
-  {
    "id": "tt0465316",
    "type": "series",
    "name": "Afro Samurai",
@@ -753,25 +735,26 @@
     "Comedy",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 9.9 hours.\nClose to How to Train Your Dragon in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
+   "description": "Stays good on IMDb for 10 hours.\nClose to How to Train Your Dragon in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "2 seasons, 40 episodes"
   },
   {
-   "id": "tt7658402",
+   "id": "tt1812523",
    "type": "series",
-   "name": "Harley Quinn",
-   "poster": "https://images.metahub.space/poster/medium/tt7658402/img",
+   "name": "TRON: Uprising",
+   "poster": "https://images.metahub.space/poster/medium/tt1812523/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.3",
+   "releaseInfo": "2012",
+   "imdbRating": "8.1",
    "genres": [
     "Action & Adventure",
     "Animation",
-    "Comedy",
+    "Drama",
+    "Family",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 39.9 hours.\nClose to Ted Lasso in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "5 seasons, 57 episodes"
+   "description": "Stays good on IMDb for 9.7 hours.\nStory like Halt and Catch Fire.\nStreaming on Disney+.",
+   "runtime": "1 season, 18 episodes"
   },
   {
    "id": "tt0343314",
@@ -807,20 +790,21 @@
    "runtime": "5 seasons, 16 episodes"
   },
   {
-   "id": "tt0278238",
+   "id": "tt7658402",
    "type": "series",
-   "name": "Samurai Jack",
-   "poster": "https://images.metahub.space/poster/medium/tt0278238/img",
+   "name": "Harley Quinn",
+   "poster": "https://images.metahub.space/poster/medium/tt7658402/img",
    "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.5",
+   "releaseInfo": "2019",
+   "imdbRating": "8.3",
    "genres": [
     "Action & Adventure",
     "Animation",
+    "Comedy",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 35.5 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on YouTube TV.",
-   "runtime": "5 seasons, 58 episodes"
+   "description": "Stays good on IMDb for 39.9 hours.\nClose to Ted Lasso in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 57 episodes"
   },
   {
    "id": "tt0791205",
@@ -839,19 +823,20 @@
    "runtime": "1 season, 23 episodes"
   },
   {
-   "id": "tt10231312",
+   "id": "tt0278238",
    "type": "series",
-   "name": "Inside Job",
-   "poster": "https://images.metahub.space/poster/medium/tt10231312/img",
+   "name": "Samurai Jack",
+   "poster": "https://images.metahub.space/poster/medium/tt0278238/img",
    "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.7",
+   "releaseInfo": "2001",
+   "imdbRating": "8.5",
    "genres": [
+    "Action & Adventure",
     "Animation",
-    "Comedy"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 7.3 hours.\nYour people: Chris Diamantopoulos, Gary Cole.\nStreaming on Netflix.",
-   "runtime": "1 season, 18 episodes"
+   "description": "Stays good on IMDb for 35.5 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on YouTube TV.",
+   "runtime": "5 seasons, 58 episodes"
   },
   {
    "id": "tt0105950",
@@ -869,6 +854,36 @@
    "runtime": "8 seasons, 221 episodes"
   },
   {
+   "id": "tt10231312",
+   "type": "series",
+   "name": "Inside Job",
+   "poster": "https://images.metahub.space/poster/medium/tt10231312/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 7.3 hours.\nYour people: Chris Diamantopoulos, Gary Cole.\nStreaming on Netflix.",
+   "runtime": "1 season, 18 episodes"
+  },
+  {
+   "id": "tt0397306",
+   "type": "series",
+   "name": "American Dad!",
+   "poster": "https://images.metahub.space/poster/medium/tt0397306/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.4",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 64.3 hours.\nClose to Solar Opposites in cast and crew.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, Adult Swim, TBS, FOX One.",
+   "runtime": "22 seasons, 401 episodes"
+  },
+  {
    "id": "tt12708542",
    "type": "series",
    "name": "Star Wars: The Bad Batch",
@@ -883,21 +898,6 @@
    ],
    "description": "Stays good on IMDb for 31.3 hours.\nClose to Moon Knight in cast and crew.\nStreaming on Disney+.",
    "runtime": "3 seasons, 47 episodes"
-  },
-  {
-   "id": "tt0397306",
-   "type": "series",
-   "name": "American Dad!",
-   "poster": "https://images.metahub.space/poster/medium/tt0397306/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.4",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 64.6 hours.\nClose to Solar Opposites in cast and crew.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, Adult Swim, TBS, FOX One.",
-   "runtime": "22 seasons, 401 episodes"
   },
   {
    "id": "tt1355642",
@@ -934,6 +934,22 @@
    "runtime": "2 seasons, 25 episodes"
   },
   {
+   "id": "tt1641384",
+   "type": "series",
+   "name": "Young Justice",
+   "poster": "https://images.metahub.space/poster/medium/tt1641384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 63 hours.\nClose to The Avengers in themes.\nStreaming on HBO Max.",
+   "runtime": "4 seasons, 98 episodes"
+  },
+  {
    "id": "tt14134550",
    "type": "series",
    "name": "ODDTAXI",
@@ -968,38 +984,6 @@
    "runtime": "6 seasons, 78 episodes"
   },
   {
-   "id": "tt1641384",
-   "type": "series",
-   "name": "Young Justice",
-   "poster": "https://images.metahub.space/poster/medium/tt1641384/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 63 hours.\nClose to The Avengers in themes.\nStreaming on HBO Max.",
-   "runtime": "4 seasons, 98 episodes"
-  },
-  {
-   "id": "tt0108783",
-   "type": "series",
-   "name": "Gargoyles",
-   "poster": "https://images.metahub.space/poster/medium/tt0108783/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 14.4 hours.\nYour people: Keith David, Clancy Brown.\nStreaming on Disney+.",
-   "runtime": "3 seasons, 78 episodes"
-  },
-  {
    "id": "tt5531466",
    "type": "series",
    "name": "DuckTales",
@@ -1031,40 +1015,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt1877889",
-   "type": "series",
-   "name": "Teenage Mutant Ninja Turtles",
-   "poster": "https://images.metahub.space/poster/medium/tt1877889/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Kids",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 48.5 hours.\nClose to The Legend of Vox Machina in cast and crew.\nStreaming on Netflix, Paramount+.",
-   "runtime": "6 seasons, 124 episodes"
-  },
-  {
-   "id": "tt1486217",
-   "type": "series",
-   "name": "Archer",
-   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 46.3 hours.\nClose to BoJack Horseman in cast and crew.\nStreaming on Hulu.",
-   "runtime": "14 seasons, 140 episodes"
-  },
-  {
    "id": "tt0433722",
    "type": "series",
    "name": "Paranoia Agent",
@@ -1094,8 +1044,74 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: dread-without-horror, ego-dissolution, forbidden-knowledge (+4 more).\nStays good on IMDb for 4.8 hours.",
+   "description": "Narrative match: dread-without-horror, ego-dissolution, forbidden-knowledge (+4 more).\nStays good on IMDb for 4.9 hours.",
    "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt0108783",
+   "type": "series",
+   "name": "Gargoyles",
+   "poster": "https://images.metahub.space/poster/medium/tt0108783/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 14.4 hours.\nYour people: Keith David, Clancy Brown.\nStreaming on Disney+.",
+   "runtime": "3 seasons, 78 episodes"
+  },
+  {
+   "id": "tt1877889",
+   "type": "series",
+   "name": "Teenage Mutant Ninja Turtles",
+   "poster": "https://images.metahub.space/poster/medium/tt1877889/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 48.6 hours.\nClose to The Legend of Vox Machina in cast and crew.\nStreaming on Netflix, Paramount+.",
+   "runtime": "6 seasons, 124 episodes"
+  },
+  {
+   "id": "tt1486217",
+   "type": "series",
+   "name": "Archer",
+   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 46.3 hours.\nClose to BoJack Horseman in cast and crew.\nStreaming on Hulu.",
+   "runtime": "14 seasons, 140 episodes"
+  },
+  {
+   "id": "tt5249462",
+   "type": "series",
+   "name": "ERASED",
+   "poster": "https://images.metahub.space/poster/medium/tt5249462/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Narrative match: love-as-only-weapon, memory-as-weapon, past-wont-stay-buried (+4 more).\nStays good on IMDb for 7.6 hours.\nStreaming on Hulu, Crunchyroll.",
+   "runtime": "Miniseries, 12 episodes"
   },
   {
    "id": "tt0182576",
@@ -1128,22 +1144,6 @@
    ],
    "description": "Stays good on IMDb for 23.1 hours.\nClose to Castlevania in cast and crew.\nStreaming on HBO Max.",
    "runtime": "2 seasons, 20 episodes"
-  },
-  {
-   "id": "tt5249462",
-   "type": "series",
-   "name": "ERASED",
-   "poster": "https://images.metahub.space/poster/medium/tt5249462/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Narrative match: love-as-only-weapon, memory-as-weapon, past-wont-stay-buried (+4 more).\nStays good on IMDb for 7.6 hours.\nStreaming on Hulu, Crunchyroll.",
-   "runtime": "Miniseries, 12 episodes"
   },
   {
    "id": "tt14681924",
@@ -1191,25 +1191,8 @@
     "Comedy",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 81.1 hours.\nClose to Solar Opposites in themes.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow.",
+   "description": "Stays good on IMDb for 81.2 hours.\nClose to Solar Opposites in themes.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
    "runtime": "11 seasons, 164 episodes"
-  },
-  {
-   "id": "tt0103359",
-   "type": "series",
-   "name": "Batman: The Animated Series",
-   "poster": "https://images.metahub.space/poster/medium/tt0103359/img",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
-   "imdbRating": "9.0",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 57.1 hours.\nStory like The Dark Knight.\nStreaming on Prime Video, HBO Max.",
-   "runtime": "4 seasons, 85 episodes"
   },
   {
    "id": "tt1871731",
@@ -1248,39 +1231,6 @@
    "runtime": "3 seasons, 18 episodes"
   },
   {
-   "id": "tt10332508",
-   "type": "series",
-   "name": "Primal",
-   "poster": "https://images.metahub.space/poster/medium/tt10332508/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation"
-   ],
-   "description": "Narrative match: nature-reasserts-itself.\nStays good on IMDb for 16.7 hours.\nStreaming on HBO Max, YouTube TV, Adult Swim.",
-   "runtime": "4 seasons, 30 episodes"
-  },
-  {
-   "id": "tt0112123",
-   "type": "series",
-   "name": "Pinky and the Brain",
-   "poster": "https://images.metahub.space/poster/medium/tt0112123/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Kids",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 25.5 hours.\nClose to Schindler's List in cast and crew.",
-   "runtime": "4 seasons, 95 episodes"
-  },
-  {
    "id": "tt0423731",
    "type": "series",
    "name": "Samurai Champloo",
@@ -1314,22 +1264,52 @@
    "runtime": "9 seasons, 221 episodes"
   },
   {
-   "id": "tt1660055",
+   "id": "tt0112123",
    "type": "series",
-   "name": "Scooby-Doo! Mystery Incorporated",
-   "poster": "https://images.metahub.space/poster/medium/tt1660055/img",
+   "name": "Pinky and the Brain",
+   "poster": "https://images.metahub.space/poster/medium/tt0112123/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.2",
+   "releaseInfo": "1995",
+   "imdbRating": "7.8",
    "genres": [
     "Animation",
+    "Comedy",
     "Family",
     "Kids",
-    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 20.2 hours.\nYour people: Gary Cole, Clancy Brown.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 52 episodes"
+   "description": "Stays good on IMDb for 25.5 hours.\nClose to Schindler's List in cast and crew.",
+   "runtime": "4 seasons, 95 episodes"
+  },
+  {
+   "id": "tt10332508",
+   "type": "series",
+   "name": "Primal",
+   "poster": "https://images.metahub.space/poster/medium/tt10332508/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation"
+   ],
+   "description": "Narrative match: nature-reasserts-itself.\nStays good on IMDb for 16.7 hours.\nStreaming on HBO Max, YouTube TV, Adult Swim.",
+   "runtime": "4 seasons, 30 episodes"
+  },
+  {
+   "id": "tt0437745",
+   "type": "series",
+   "name": "Robot Chicken",
+   "poster": "https://images.metahub.space/poster/medium/tt0437745/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 6.8 hours.\nClose to Solar Opposites in cast and crew.\nStreaming on HBO Max, Adult Swim.",
+   "runtime": "11 seasons, 218 episodes"
   },
   {
    "id": "tt0318913",
@@ -1364,22 +1344,6 @@
    "runtime": "3 seasons, 36 episodes"
   },
   {
-   "id": "tt14153236",
-   "type": "series",
-   "name": "Terminator Zero",
-   "poster": "https://images.metahub.space/poster/medium/tt14153236/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "6.9",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to World War Z in cast and crew.\nStory like The Creator.\nStreaming on Netflix.",
-   "runtime": "1 season, 8 episodes"
-  },
-  {
    "id": "tt0098929",
    "type": "series",
    "name": "Tiny Toon Adventures",
@@ -1397,19 +1361,54 @@
    "runtime": "3 seasons, 98 episodes"
   },
   {
-   "id": "tt0437745",
+   "id": "tt0103359",
    "type": "series",
-   "name": "Robot Chicken",
-   "poster": "https://images.metahub.space/poster/medium/tt0437745/img",
+   "name": "Batman: The Animated Series",
+   "poster": "https://images.metahub.space/poster/medium/tt0103359/img",
    "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.7",
+   "releaseInfo": "1992",
+   "imdbRating": "9.0",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 56.6 hours.\nStory like The Dark Knight.\nStreaming on Prime Video, HBO Max.",
+   "runtime": "4 seasons, 85 episodes"
+  },
+  {
+   "id": "tt1553644",
+   "type": "series",
+   "name": "The Ricky Gervais Show",
+   "poster": "https://images.metahub.space/poster/medium/tt1553644/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.4",
    "genres": [
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 6.8 hours.\nClose to Solar Opposites in cast and crew.\nStreaming on HBO Max, Adult Swim.",
-   "runtime": "11 seasons, 218 episodes"
+   "description": "Stays good on IMDb for 22.3 hours.\nShares Stephen Merchant (creator) with Jojo Rabbit (loved).\nStreaming on Netflix.",
+   "runtime": "3 seasons, 39 episodes"
+  },
+  {
+   "id": "tt1660055",
+   "type": "series",
+   "name": "Scooby-Doo! Mystery Incorporated",
+   "poster": "https://images.metahub.space/poster/medium/tt1660055/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Family",
+    "Kids",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 20.2 hours.\nYour people: Gary Cole, Clancy Brown.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 52 episodes"
   },
   {
    "id": "tt1636691",
@@ -1429,19 +1428,20 @@
    "runtime": "3 seasons, 59 episodes"
   },
   {
-   "id": "tt1553644",
+   "id": "tt14153236",
    "type": "series",
-   "name": "The Ricky Gervais Show",
-   "poster": "https://images.metahub.space/poster/medium/tt1553644/img",
+   "name": "Terminator Zero",
+   "poster": "https://images.metahub.space/poster/medium/tt14153236/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.4",
+   "releaseInfo": "2024",
+   "imdbRating": "6.9",
    "genres": [
+    "Action & Adventure",
     "Animation",
-    "Comedy"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 22.3 hours.\nShares Stephen Merchant (creator) with Jojo Rabbit (loved).\nStreaming on Netflix.",
-   "runtime": "3 seasons, 39 episodes"
+   "description": "Close to World War Z in cast and crew.\nStays good on IMDb for 2.1 hours.\nStreaming on Netflix.",
+   "runtime": "1 season, 8 episodes"
   },
   {
    "id": "tt7745956",
@@ -1479,37 +1479,6 @@
    "runtime": "3 seasons, 43 episodes"
   },
   {
-   "id": "tt1561755",
-   "type": "series",
-   "name": "Bob's Burgers",
-   "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 163.5 hours.\nClose to War of the Worlds in themes.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, Adult Swim, FOX One.",
-   "runtime": "16 seasons, 313 episodes"
-  },
-  {
-   "id": "tt0275137",
-   "type": "series",
-   "name": "Justice League",
-   "poster": "https://images.metahub.space/poster/medium/tt0275137/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 41.1 hours.\nClose to X-Men '97 in themes.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 50 episodes"
-  },
-  {
    "id": "tt0106115",
    "type": "series",
    "name": "Rocko's Modern Life",
@@ -1524,6 +1493,21 @@
    ],
    "description": "Stays good on IMDb for 9.8 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on Paramount+.",
    "runtime": "4 seasons, 100 episodes"
+  },
+  {
+   "id": "tt1561755",
+   "type": "series",
+   "name": "Bob's Burgers",
+   "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 163.4 hours.\nClose to War of the Worlds in themes.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow, Adult Swim, FOX One.",
+   "runtime": "16 seasons, 313 episodes"
   },
   {
    "id": "tt1334722",
@@ -1544,6 +1528,22 @@
    "runtime": "1 season, 13 episodes"
   },
   {
+   "id": "tt14690136",
+   "type": "series",
+   "name": "Mating Season",
+   "poster": "https://images.metahub.space/poster/medium/tt14690136/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "6.5",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to The Legend of Vox Machina in cast and crew.\nYour people: Clancy Brown.\nStreaming on Netflix.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
    "id": "tt0417299",
    "type": "series",
    "name": "Avatar: The Last Airbender",
@@ -1560,6 +1560,22 @@
    "runtime": "3 seasons, 61 episodes"
   },
   {
+   "id": "tt0275137",
+   "type": "series",
+   "name": "Justice League",
+   "poster": "https://images.metahub.space/poster/medium/tt0275137/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 41.1 hours.\nClose to X-Men '97 in themes.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 50 episodes"
+  },
+  {
    "id": "tt1710308",
    "type": "series",
    "name": "Regular Show",
@@ -1573,24 +1589,8 @@
     "Comedy",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 62 hours.\nClose to Peep Show in themes.\nStreaming on Hulu, YouTube TV.",
+   "description": "Stays good on IMDb for 62.1 hours.\nClose to Peep Show in themes.\nStreaming on Hulu, YouTube TV.",
    "runtime": "8 seasons, 245 episodes"
-  },
-  {
-   "id": "tt14690136",
-   "type": "series",
-   "name": "Mating Season",
-   "poster": "https://images.metahub.space/poster/medium/tt14690136/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "6.5",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to The Legend of Vox Machina in cast and crew.\nYour people: Clancy Brown.\nStreaming on Netflix.",
-   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt0294097",
@@ -1609,22 +1609,21 @@
    "runtime": "4 seasons, 39 episodes"
   },
   {
-   "id": "tt5607616",
+   "id": "tt0115378",
    "type": "series",
-   "name": "Re:ZERO -Starting Life in Another World-",
-   "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
+   "name": "Superman: The Animated Series",
+   "poster": "https://images.metahub.space/poster/medium/tt0115378/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.3",
+   "releaseInfo": "1996",
+   "imdbRating": "8.1",
    "genres": [
     "Action & Adventure",
     "Animation",
-    "Drama",
-    "Mystery",
+    "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 69 hours.\nClose to Counterpart in themes.\nStreaming on Hulu, Crunchyroll.",
-   "runtime": "1 season, 85 episodes"
+   "description": "Stays good on IMDb for 16.9 hours.\nClose to The Dark Knight in themes.\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 54 episodes"
   },
   {
    "id": "tt0118298",
@@ -1638,7 +1637,7 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 50.3 hours.\nClose to The Legend of Vox Machina in cast and crew.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 50.3 hours.\nClose to The Other Guys in themes.\nStreaming on Paramount+.",
    "runtime": "5 seasons, 65 episodes"
   }
  ]

@@ -33,21 +33,6 @@
    "runtime": "206 min"
   },
   {
-   "id": "tt16747572",
-   "type": "movie",
-   "name": "The Silence of Swastika",
-   "poster": "https://images.metahub.space/poster/medium/tt16747572/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.7",
-   "genres": [
-    "Documentary",
-    "History"
-   ],
-   "description": "Story like Schindler's List.\nShared genres: History.",
-   "runtime": "56 min"
-  },
-  {
    "id": "tt0090015",
    "type": "movie",
    "name": "Shoah",
@@ -77,6 +62,21 @@
    ],
    "description": "Close to The Leftovers in themes.\nStory like One Battle After Another.",
    "runtime": "164 min"
+  },
+  {
+   "id": "tt16747572",
+   "type": "movie",
+   "name": "The Silence of Swastika",
+   "poster": "https://images.metahub.space/poster/medium/tt16747572/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.7",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "description": "Story like Schindler's List.\nShared genres: History.",
+   "runtime": "56 min"
   },
   {
    "id": "tt27610832",
@@ -219,7 +219,7 @@
     "History",
     "Romance"
    ],
-   "description": "Story like Avatar: The Way of Water.\nClose to The Man in the High Castle in themes.",
+   "description": "Close to The Man in the High Castle in themes.\nStory like Avatar: The Way of Water.",
    "runtime": "367 min"
   },
   {
@@ -344,7 +344,7 @@
     "Drama",
     "History"
    ],
-   "description": "Close to Nocturnal Animals in cast and crew.\nClose to The Wolf of Wall Street in themes.\nStreaming on Netflix.",
+   "description": "Close to The Wolf of Wall Street in themes.\nClose to Nocturnal Animals in cast and crew.\nStreaming on Netflix.",
    "runtime": "121 min"
   },
   {
@@ -470,7 +470,7 @@
     "Drama",
     "History"
    ],
-   "description": "Close to Movie 43 in cast and crew.\nStory like Synecdoche, New York.",
+   "description": "Close to Movie 43 in cast and crew.\nClose to Once Upon a Time... in Hollywood in themes.",
    "runtime": "128 min"
   },
   {
@@ -687,7 +687,7 @@
     "Drama",
     "History"
    ],
-   "description": "Fans of GoodFellas love it too.\nYour people: Robert De Niro, John Turturro.\nStreaming on fuboTV, MGM+, Philo.",
+   "description": "Fans of GoodFellas love it too.\nClose to GoodFellas in cast and crew.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "129 min"
   },
   {
@@ -767,7 +767,7 @@
     "Drama",
     "History"
    ],
-   "description": "Story like Dune: Part Two.\nFans of The Terminator love it too.",
+   "description": "Story like Dune: Part Two.\nFans of The Terminator love it too.\nStreaming on Philo.",
    "runtime": "212 min"
   },
   {
@@ -787,22 +787,6 @@
    "runtime": "162 min"
   },
   {
-   "id": "tt1634013",
-   "type": "movie",
-   "name": "Montevideo, God Bless You!",
-   "poster": "https://images.metahub.space/poster/medium/tt1634013/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.1",
-   "genres": [
-    "Adventure",
-    "History",
-    "Romance"
-   ],
-   "description": "Story like The Last Kingdom.\nClose to Moneyball in themes.",
-   "runtime": "140 min"
-  },
-  {
    "id": "tt9851854",
    "type": "movie",
    "name": "Major",
@@ -819,19 +803,20 @@
    "runtime": "149 min"
   },
   {
-   "id": "tt0019254",
+   "id": "tt1634013",
    "type": "movie",
-   "name": "The Passion of Joan of Arc",
-   "poster": "https://images.metahub.space/poster/medium/tt0019254/img",
+   "name": "Montevideo, God Bless You!",
+   "poster": "https://images.metahub.space/poster/medium/tt1634013/img",
    "posterShape": "poster",
-   "releaseInfo": "1928",
+   "releaseInfo": "2010",
    "imdbRating": "8.1",
    "genres": [
-    "Drama",
-    "History"
+    "Adventure",
+    "History",
+    "Romance"
    ],
-   "description": "Story like Babylon.\nClose to Conclave in themes.\nStreaming on HBO Max, Criterion Channel, FlixFling, France Channel.",
-   "runtime": "81 min"
+   "description": "Close to Moneyball in themes.\nStory like The Last Kingdom.",
+   "runtime": "140 min"
   },
   {
    "id": "tt14961016",
@@ -849,20 +834,19 @@
    "runtime": "137 min"
   },
   {
-   "id": "tt0058946",
+   "id": "tt0019254",
    "type": "movie",
-   "name": "The Battle of Algiers",
-   "poster": "https://images.metahub.space/poster/medium/tt0058946/img",
+   "name": "The Passion of Joan of Arc",
+   "poster": "https://images.metahub.space/poster/medium/tt0019254/img",
    "posterShape": "poster",
-   "releaseInfo": "1966",
+   "releaseInfo": "1928",
    "imdbRating": "8.1",
    "genres": [
     "Drama",
-    "History",
-    "War"
+    "History"
    ],
-   "description": "Story like American Gangster.\nClose to Inglourious Basterds in themes.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "122 min"
+   "description": "Story like Babylon.\nClose to Conclave in themes.\nStreaming on HBO Max, Criterion Channel, FlixFling, France Channel.",
+   "runtime": "81 min"
   },
   {
    "id": "tt0056241",
@@ -878,6 +862,22 @@
    ],
    "description": "Close to Tombstone in themes.\nStory like Under the Silver Lake.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
    "runtime": "106 min"
+  },
+  {
+   "id": "tt0058946",
+   "type": "movie",
+   "name": "The Battle of Algiers",
+   "poster": "https://images.metahub.space/poster/medium/tt0058946/img",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Story like American Gangster.\nClose to Inglourious Basterds in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "122 min"
   },
   {
    "id": "tt0169102",
@@ -1054,24 +1054,6 @@
    "runtime": "117 min"
   },
   {
-   "id": "tt0386064",
-   "type": "movie",
-   "name": "Tae Guk Gi: The Brotherhood of War",
-   "poster": "https://images.metahub.space/poster/medium/tt0386064/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Story like Saving Private Ryan.\nFans of Downfall love it too.",
-   "runtime": "148 min"
-  },
-  {
    "id": "tt4573394",
    "type": "movie",
    "name": "Endless Corridor",
@@ -1086,6 +1068,24 @@
    ],
    "description": "Shares Jeremy Irons (actor) with Watchmen, Zack Snyder's Justice League (loved).\nClose to Zack Snyder's Justice League in cast and crew.",
    "runtime": "51 min"
+  },
+  {
+   "id": "tt0386064",
+   "type": "movie",
+   "name": "Tae Guk Gi: The Brotherhood of War",
+   "poster": "https://images.metahub.space/poster/medium/tt0386064/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Fans of Downfall love it too.\nStory like Saving Private Ryan.",
+   "runtime": "148 min"
   },
   {
    "id": "tt8633462",
@@ -1216,23 +1216,6 @@
    "runtime": "176 min"
   },
   {
-   "id": "tt2150209",
-   "type": "movie",
-   "name": "My Grandfather's People",
-   "poster": "https://images.metahub.space/poster/medium/tt2150209/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Family",
-    "History"
-   ],
-   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama, Family, History.",
-   "runtime": "123 min"
-  },
-  {
    "id": "tt11555492",
    "type": "movie",
    "name": "Farha",
@@ -1262,6 +1245,23 @@
    ],
    "description": "Close to Under the Silver Lake in themes.\nStory like Howl's Moving Castle.\nStreaming on Criterion Channel.",
    "runtime": "97 min"
+  },
+  {
+   "id": "tt2150209",
+   "type": "movie",
+   "name": "My Grandfather's People",
+   "poster": "https://images.metahub.space/poster/medium/tt2150209/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family",
+    "History"
+   ],
+   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama, Family, History.",
+   "runtime": "123 min"
   },
   {
    "id": "tt0060107",
@@ -1370,7 +1370,7 @@
     "Drama",
     "History"
    ],
-   "description": "Close to 2001: A Space Odyssey in cast and crew.\nStory like Gladiator.\nStreaming on fuboTV, MGM+, Philo.",
+   "description": "Close to 2001: A Space Odyssey in cast and crew.\nClose to Gladiator in themes.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "197 min"
   },
   {
@@ -1386,7 +1386,7 @@
     "Drama",
     "History"
    ],
-   "description": "Close to Downfall in cast and crew.\nFans of Parasite love it too.\nStreaming on Prime Video.",
+   "description": "Close to Downfall in cast and crew.\nClose to Collateral in themes.\nStreaming on Prime Video.",
    "runtime": "138 min"
   },
   {
@@ -1418,7 +1418,7 @@
     "History",
     "War"
    ],
-   "description": "Story like Darkest Hour.\nClose to Saving Private Ryan in themes.\nStreaming on fuboTV.",
+   "description": "Close to Saving Private Ryan in themes.\nStory like Darkest Hour.\nStreaming on fuboTV.",
    "runtime": "172 min"
   },
   {
@@ -1435,7 +1435,7 @@
     "History",
     "War"
    ],
-   "description": "Story like The Last Kingdom.\nClose to Shōgun in themes.",
+   "description": "Close to Shōgun in themes.\nStory like The Last Kingdom.",
    "runtime": "180 min"
   },
   {
@@ -1455,22 +1455,6 @@
    "runtime": "123 min"
   },
   {
-   "id": "tt0015648",
-   "type": "movie",
-   "name": "Battleship Potemkin",
-   "poster": "https://images.metahub.space/poster/medium/tt0015648/img",
-   "posterShape": "poster",
-   "releaseInfo": "1925",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Story like The Trial of the Chicago 7.\nClose to Tinker Tailor Soldier Spy in themes.\nStreaming on HBO Max, JustWatch TV+, Brew, YouTube TV, Criterion Channel, FlixFling, Klassiki, Kino Film Collection.",
-   "runtime": "75 min"
-  },
-  {
    "id": "tt3562110",
    "type": "movie",
    "name": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh",
@@ -1484,6 +1468,22 @@
    ],
    "description": "Close to Oppenheimer in themes.\nShared genres: Drama, History.\nStreaming on Hulu.",
    "runtime": "135 min"
+  },
+  {
+   "id": "tt0015648",
+   "type": "movie",
+   "name": "Battleship Potemkin",
+   "poster": "https://images.metahub.space/poster/medium/tt0015648/img",
+   "posterShape": "poster",
+   "releaseInfo": "1925",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to Tinker Tailor Soldier Spy in themes.\nStory like The Trial of the Chicago 7.\nStreaming on HBO Max, JustWatch TV+, Brew, YouTube TV, Criterion Channel, FlixFling, Klassiki, Kino Film Collection.",
+   "runtime": "75 min"
   },
   {
    "id": "tt0072443",
@@ -1528,7 +1528,7 @@
     "History",
     "Music"
    ],
-   "description": "Fans of Sicario love it too.\nClose to The Hangover in cast and crew.\nStreaming on Netflix, Starz.",
+   "description": "Close to The Hangover in cast and crew.\nFans of Sicario love it too.\nStreaming on Netflix, Starz.",
    "runtime": "147 min"
   },
   {

@@ -64,6 +64,22 @@
    "runtime": "136 min"
   },
   {
+   "id": "tt0437086",
+   "type": "movie",
+   "name": "Alita: Battle Angel",
+   "poster": "https://images.metahub.space/poster/medium/tt0437086/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Close to Avatar in cast and crew.\nYour people: Christoph Waltz, Mahershala Ali, Eiza González (+1 more).\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow.",
+   "runtime": "122 min"
+  },
+  {
    "id": "tt1318514",
    "type": "movie",
    "name": "Rise of the Planet of the Apes",
@@ -79,22 +95,6 @@
    ],
    "description": "Fans of Dawn of the Planet of the Apes love it too.\nClose to Dawn of the Planet of the Apes in cast and crew.\nStreaming on HBO Max, Cinemax.",
    "runtime": "105 min"
-  },
-  {
-   "id": "tt0437086",
-   "type": "movie",
-   "name": "Alita: Battle Angel",
-   "poster": "https://images.metahub.space/poster/medium/tt0437086/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.3",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Close to Avatar in cast and crew.\nYour people: Christoph Waltz, Mahershala Ali, Eiza González (+1 more).\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow.",
-   "runtime": "122 min"
   },
   {
    "id": "tt0118884",
@@ -306,22 +306,6 @@
    "runtime": "144 min"
   },
   {
-   "id": "tt0088763",
-   "type": "movie",
-   "name": "Back to the Future",
-   "poster": "https://images.metahub.space/poster/medium/tt0088763/img",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "8.5",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Science Fiction"
-   ],
-   "description": "Fans of The Terminator love it too.\nClose to Flight in cast and crew.",
-   "runtime": "116 min"
-  },
-  {
    "id": "tt0452694",
    "type": "movie",
    "name": "The Time Traveler's Wife",
@@ -336,6 +320,22 @@
    ],
    "description": "Your people: Brad Pitt, Ron Livingston, Rachel McAdams.\nClose to The Big Short in cast and crew.",
    "runtime": "107 min"
+  },
+  {
+   "id": "tt0088763",
+   "type": "movie",
+   "name": "Back to the Future",
+   "poster": "https://images.metahub.space/poster/medium/tt0088763/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "8.5",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Terminator love it too.\nClose to Flight in cast and crew.",
+   "runtime": "116 min"
   },
   {
    "id": "tt7939766",
@@ -354,20 +354,20 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt0076759",
+   "id": "tt1823672",
    "type": "movie",
-   "name": "Star Wars",
-   "poster": "https://images.metahub.space/poster/medium/tt0076759/img",
+   "name": "Chappie",
+   "poster": "https://images.metahub.space/poster/medium/tt1823672/img",
    "posterShape": "poster",
-   "releaseInfo": "1977",
-   "imdbRating": "8.6",
+   "releaseInfo": "2015",
+   "imdbRating": "6.8",
    "genres": [
     "Action",
-    "Adventure",
+    "Crime",
     "Science Fiction"
    ],
-   "description": "Fans of The Matrix love it too.\nYour people: Harrison Ford.\nStreaming on Disney+.",
-   "runtime": "121 min"
+   "description": "Fans of Oblivion love it too.\nYour people: Hugh Jackman, Dev Patel.\nStreaming on Sony Pictures Core.",
+   "runtime": "120 min"
   },
   {
    "id": "tt0453467",
@@ -386,20 +386,20 @@
    "runtime": "126 min"
   },
   {
-   "id": "tt1823672",
+   "id": "tt0076759",
    "type": "movie",
-   "name": "Chappie",
-   "poster": "https://images.metahub.space/poster/medium/tt1823672/img",
+   "name": "Star Wars",
+   "poster": "https://images.metahub.space/poster/medium/tt0076759/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "6.8",
+   "releaseInfo": "1977",
+   "imdbRating": "8.6",
    "genres": [
     "Action",
-    "Crime",
+    "Adventure",
     "Science Fiction"
    ],
-   "description": "Fans of Oblivion love it too.\nYour people: Hugh Jackman, Dev Patel.\nStreaming on Sony Pictures Core.",
-   "runtime": "120 min"
+   "description": "Fans of The Matrix love it too.\nYour people: Harrison Ford.\nStreaming on Disney+.",
+   "runtime": "121 min"
   },
   {
    "id": "tt0075860",
@@ -496,22 +496,6 @@
    "runtime": "108 min"
   },
   {
-   "id": "tt0113568",
-   "type": "movie",
-   "name": "Ghost in the Shell",
-   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Narrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nFans of Blade Runner love it too.\nStreaming on MovieSphere+, Howdy.",
-   "runtime": "83 min"
-  },
-  {
    "id": "tt0070909",
    "type": "movie",
    "name": "Westworld",
@@ -526,6 +510,22 @@
    ],
    "description": "Narrative match: body-as-prison, civilization-is-a-story, forbidden-knowledge (+6 more).\nFans of Escape from New York love it too.",
    "runtime": "89 min"
+  },
+  {
+   "id": "tt0113568",
+   "type": "movie",
+   "name": "Ghost in the Shell",
+   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Narrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nFans of Blade Runner love it too.\nStreaming on MovieSphere+, Howdy.",
+   "runtime": "83 min"
   },
   {
    "id": "tt27165187",
@@ -671,23 +671,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt0063442",
-   "type": "movie",
-   "name": "Planet of the Apes",
-   "poster": "https://images.metahub.space/poster/medium/tt0063442/img",
-   "posterShape": "poster",
-   "releaseInfo": "1968",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Fans of Alien love it too.\nStory like Dawn of the Planet of the Apes.",
-   "runtime": "112 min"
-  },
-  {
    "id": "tt2209418",
    "type": "movie",
    "name": "Before Midnight",
@@ -701,6 +684,37 @@
    ],
    "description": "Fans of Whiplash love it too.\nYour people: Ethan Hawke.\nStreaming on Howdy.",
    "runtime": "109 min"
+  },
+  {
+   "id": "tt0063442",
+   "type": "movie",
+   "name": "Planet of the Apes",
+   "poster": "https://images.metahub.space/poster/medium/tt0063442/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Fans of Alien love it too.\nClose to War of the Worlds in themes.",
+   "runtime": "112 min"
+  },
+  {
+   "id": "tt0097165",
+   "type": "movie",
+   "name": "Dead Poets Society",
+   "poster": "https://images.metahub.space/poster/medium/tt0097165/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Fans of Schindler's List love it too.\nYour people: Ethan Hawke.\nStreaming on Apple TV.",
+   "runtime": "129 min"
   },
   {
    "id": "tt2884206",
@@ -718,18 +732,18 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt0097165",
+   "id": "tt1187064",
    "type": "movie",
-   "name": "Dead Poets Society",
-   "poster": "https://images.metahub.space/poster/medium/tt0097165/img",
+   "name": "Triangle",
+   "poster": "https://images.metahub.space/poster/medium/tt1187064/img",
    "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "8.1",
+   "releaseInfo": "2009",
+   "imdbRating": "6.9",
    "genres": [
-    "Drama"
+    "Horror"
    ],
-   "description": "Fans of Schindler's List love it too.\nYour people: Ethan Hawke.\nStreaming on Apple TV.",
-   "runtime": "129 min"
+   "description": "Fans of Coherence love it too.\nYour people: Michael Dorman.\nStreaming on Prime Video, fuboTV, Peacock, Philo, Peacock Premium+.",
+   "runtime": "99 min"
   },
   {
    "id": "tt0094625",
@@ -746,38 +760,6 @@
    ],
    "description": "Fans of Blade Runner love it too.\nClose to The Matrix in themes.\nStreaming on Crunchyroll.",
    "runtime": "124 min"
-  },
-  {
-   "id": "tt1187064",
-   "type": "movie",
-   "name": "Triangle",
-   "poster": "https://images.metahub.space/poster/medium/tt1187064/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "6.9",
-   "genres": [
-    "Horror"
-   ],
-   "description": "Fans of Coherence love it too.\nYour people: Michael Dorman.\nStreaming on Prime Video, fuboTV, Peacock, Philo, Peacock Premium+.",
-   "runtime": "99 min"
-  },
-  {
-   "id": "tt0054387",
-   "type": "movie",
-   "name": "The Time Machine",
-   "poster": "https://images.metahub.space/poster/medium/tt0054387/img",
-   "posterShape": "poster",
-   "releaseInfo": "1960",
-   "imdbRating": "7.5",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Romance",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of Total Recall love it too.\nStory like Prometheus.",
-   "runtime": "103 min"
   },
   {
    "id": "tt0468492",
@@ -810,19 +792,22 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt0480669",
+   "id": "tt0054387",
    "type": "movie",
-   "name": "Timecrimes",
-   "poster": "https://images.metahub.space/poster/medium/tt0480669/img",
+   "name": "The Time Machine",
+   "poster": "https://images.metahub.space/poster/medium/tt0054387/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.1",
+   "releaseInfo": "1960",
+   "imdbRating": "7.5",
    "genres": [
+    "Adventure",
+    "Fantasy",
+    "Romance",
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Fans of Primer love it too.\nStory like The Butterfly Effect.\nStreaming on JustWatch TV+, Magnolia Selects, Monsters and Nightmares.",
-   "runtime": "92 min"
+   "description": "Fans of Total Recall love it too.\nShares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).",
+   "runtime": "103 min"
   },
   {
    "id": "tt2669336",
@@ -856,6 +841,21 @@
    "runtime": "118 min"
   },
   {
+   "id": "tt0480669",
+   "type": "movie",
+   "name": "Timecrimes",
+   "poster": "https://images.metahub.space/poster/medium/tt0480669/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.1",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of Primer love it too.\nStory like The Butterfly Effect.\nStreaming on JustWatch TV+, Magnolia Selects, Monsters and Nightmares.",
+   "runtime": "92 min"
+  },
+  {
    "id": "tt0066769",
    "type": "movie",
    "name": "The Andromeda Strain",
@@ -883,7 +883,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Your people: Mathieu Amalric.\nStory like The Agency.",
+   "description": "Your people: Mathieu Amalric.\nClose to The Creator in themes.",
    "runtime": "89 min"
   },
   {
@@ -914,7 +914,7 @@
     "Adventure",
     "Science Fiction"
    ],
-   "description": "Fans of 2001: A Space Odyssey love it too.\nStory like Interstellar.",
+   "description": "Fans of 2001: A Space Odyssey love it too.\nShares Leslie Nielsen (actor) with Airplane! (loved).",
    "runtime": "98 min"
   },
   {
@@ -993,25 +993,8 @@
     "Crime",
     "Science Fiction"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nStory like The Night Agent.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to RoboCop in themes.",
    "runtime": "85 min"
-  },
-  {
-   "id": "tt2458948",
-   "type": "movie",
-   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
-   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Animation",
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Story like Dune: Part Two.\nClose to Silo in themes.",
-   "runtime": "155 min"
   },
   {
    "id": "tt0169858",
@@ -1032,20 +1015,21 @@
    "runtime": "87 min"
   },
   {
-   "id": "tt2967286",
+   "id": "tt2458948",
    "type": "movie",
-   "name": "Steins;Gate: The Movie - Load Region of Déjà Vu",
-   "poster": "https://images.metahub.space/poster/medium/tt2967286/img",
+   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.8",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
    "genres": [
+    "Action",
     "Animation",
     "Drama",
     "Science Fiction"
    ],
-   "description": "Close to Solo Leveling in themes.\nStory like The Butterfly Effect.",
-   "runtime": "90 min"
+   "description": "Close to Silo in themes.\nFans of Dune love it too.",
+   "runtime": "155 min"
   },
   {
    "id": "tt23736044",
@@ -1064,6 +1048,22 @@
    "runtime": "125 min"
   },
   {
+   "id": "tt2967286",
+   "type": "movie",
+   "name": "Steins;Gate: The Movie - Load Region of Déjà Vu",
+   "poster": "https://images.metahub.space/poster/medium/tt2967286/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Close to Solo Leveling in themes.\nStory like The Butterfly Effect.",
+   "runtime": "90 min"
+  },
+  {
    "id": "tt12446086",
    "type": "movie",
    "name": "Legend of the White Dragon",
@@ -1077,6 +1077,21 @@
    ],
    "description": "Close to John Wick: Chapter 3 - Parabellum in cast and crew.\nClose to Prison Break in themes.\nStreaming on Prime Video.",
    "runtime": "97 min"
+  },
+  {
+   "id": "tt0050976",
+   "type": "movie",
+   "name": "The Seventh Seal",
+   "poster": "https://images.metahub.space/poster/medium/tt0050976/img",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nShares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "96 min"
   },
   {
    "id": "tt0052357",
@@ -1095,36 +1110,6 @@
    "runtime": "128 min"
   },
   {
-   "id": "tt0050976",
-   "type": "movie",
-   "name": "The Seventh Seal",
-   "poster": "https://images.metahub.space/poster/medium/tt0050976/img",
-   "posterShape": "poster",
-   "releaseInfo": "1957",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Fantasy"
-   ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nShares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "96 min"
-  },
-  {
-   "id": "tt0024184",
-   "type": "movie",
-   "name": "The Invisible Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
-   "posterShape": "poster",
-   "releaseInfo": "1933",
-   "imdbRating": "7.6",
-   "genres": [
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
-   "runtime": "71 min"
-  },
-  {
    "id": "tt0929629",
    "type": "movie",
    "name": "Stargate: Continuum",
@@ -1140,6 +1125,21 @@
    ],
    "description": "Close to Avengers: Endgame in themes.\nStory like Terminator 2: Judgment Day.\nStreaming on Prime Video.",
    "runtime": "98 min"
+  },
+  {
+   "id": "tt0024184",
+   "type": "movie",
+   "name": "The Invisible Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
+   "posterShape": "poster",
+   "releaseInfo": "1933",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
+   "runtime": "71 min"
   },
   {
    "id": "tt4981966",
@@ -1170,24 +1170,8 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Story like Project Hail Mary.\nClose to Dream Scenario in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Dream Scenario in themes.\nStory like Project Hail Mary.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "167 min"
-  },
-  {
-   "id": "tt0093191",
-   "type": "movie",
-   "name": "Wings of Desire",
-   "poster": "https://images.metahub.space/poster/medium/tt0093191/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Story like Under the Silver Lake.\nClose to Love, Death & Robots in themes.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "128 min"
   },
   {
    "id": "tt0758742",
@@ -1204,6 +1188,22 @@
    ],
    "description": "Close to Westworld in themes.\nFans of The Butterfly Effect love it too.",
    "runtime": "126 min"
+  },
+  {
+   "id": "tt0093191",
+   "type": "movie",
+   "name": "Wings of Desire",
+   "poster": "https://images.metahub.space/poster/medium/tt0093191/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Close to Love, Death & Robots in themes.\nStory like Under the Silver Lake.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "128 min"
   },
   {
    "id": "tt4983780",
@@ -1250,7 +1250,7 @@
     "Fantasy",
     "Science Fiction"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to Donnie Darko in themes.\nStreaming on HBO Max.",
+   "description": "Close to Donnie Darko in themes.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
    "runtime": "98 min"
   },
   {
@@ -1285,20 +1285,20 @@
    "runtime": "75 min"
   },
   {
-   "id": "tt0093578",
+   "id": "tt0042876",
    "type": "movie",
-   "name": "Mr. India",
-   "poster": "https://images.metahub.space/poster/medium/tt0093578/img",
+   "name": "Rashomon",
+   "poster": "https://images.metahub.space/poster/medium/tt0042876/img",
    "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.7",
+   "releaseInfo": "1950",
+   "imdbRating": "8.1",
    "genres": [
-    "Action",
+    "Crime",
     "Drama",
-    "Science Fiction"
+    "Mystery"
    ],
-   "description": "Close to Heroes in themes.\nStory like The Butterfly Effect.",
-   "runtime": "179 min"
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "88 min"
   },
   {
    "id": "tt3461252",
@@ -1317,20 +1317,20 @@
    "runtime": "151 min"
   },
   {
-   "id": "tt0042876",
+   "id": "tt0093578",
    "type": "movie",
-   "name": "Rashomon",
-   "poster": "https://images.metahub.space/poster/medium/tt0042876/img",
+   "name": "Mr. India",
+   "poster": "https://images.metahub.space/poster/medium/tt0093578/img",
    "posterShape": "poster",
-   "releaseInfo": "1950",
-   "imdbRating": "8.1",
+   "releaseInfo": "1987",
+   "imdbRating": "7.7",
    "genres": [
-    "Crime",
+    "Action",
     "Drama",
-    "Mystery"
+    "Science Fiction"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "88 min"
+   "description": "Close to Heroes in themes.\nStory like The Butterfly Effect.",
+   "runtime": "179 min"
   },
   {
    "id": "tt35522483",
@@ -1366,6 +1366,21 @@
    "runtime": "132 min"
   },
   {
+   "id": "tt0068205",
+   "type": "movie",
+   "name": "Love in the Afternoon",
+   "poster": "https://images.metahub.space/poster/medium/tt0068205/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Adaptation. in themes.\nShares Barbet Schroeder (producer) with Mad Men.\nStreaming on HBO Max, Criterion Channel, TCM.",
+   "runtime": "97 min"
+  },
+  {
    "id": "tt2358592",
    "type": "movie",
    "name": "Lucia",
@@ -1382,19 +1397,19 @@
    "runtime": "136 min"
   },
   {
-   "id": "tt0068205",
+   "id": "tt0086022",
    "type": "movie",
-   "name": "Love in the Afternoon",
-   "poster": "https://images.metahub.space/poster/medium/tt0068205/img",
+   "name": "Nostalgia",
+   "poster": "https://images.metahub.space/poster/medium/tt0086022/img",
    "posterShape": "poster",
-   "releaseInfo": "1972",
-   "imdbRating": "7.6",
+   "releaseInfo": "1983",
+   "imdbRating": "7.9",
    "genres": [
     "Drama",
     "Romance"
    ],
-   "description": "Close to Adaptation. in themes.\nShares Barbet Schroeder (producer) with Mad Men.\nStreaming on HBO Max, Criterion Channel, TCM.",
-   "runtime": "97 min"
+   "description": "Close to Inception in themes.\nShared genres: Drama, Romance.\nStreaming on Klassiki, Kino Film Collection.",
+   "runtime": "124 min"
   },
   {
    "id": "tt0249241",
@@ -1409,21 +1424,6 @@
    ],
    "description": "Close to Enemy in themes.\nStory like Gone Girl.\nStreaming on Criterion Channel, Klassiki.",
    "runtime": "139 min"
-  },
-  {
-   "id": "tt0086022",
-   "type": "movie",
-   "name": "Nostalgia",
-   "poster": "https://images.metahub.space/poster/medium/tt0086022/img",
-   "posterShape": "poster",
-   "releaseInfo": "1983",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to Inception in themes.\nShared genres: Drama, Romance.\nStreaming on Klassiki, Kino Film Collection.",
-   "runtime": "124 min"
   },
   {
    "id": "tt0111495",
@@ -1458,21 +1458,6 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt0072443",
-   "type": "movie",
-   "name": "Mirror",
-   "poster": "https://images.metahub.space/poster/medium/tt0072443/img",
-   "posterShape": "poster",
-   "releaseInfo": "1975",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Close to Darkest Hour in themes.\nStory like The Butterfly Effect.\nStreaming on Criterion Channel.",
-   "runtime": "107 min"
-  },
-  {
    "id": "tt0038348",
    "type": "movie",
    "name": "Beauty and the Beast",
@@ -1489,18 +1474,19 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt0056801",
+   "id": "tt0072443",
    "type": "movie",
-   "name": "8½",
-   "poster": "https://images.metahub.space/poster/medium/tt0056801/img",
+   "name": "Mirror",
+   "poster": "https://images.metahub.space/poster/medium/tt0072443/img",
    "posterShape": "poster",
-   "releaseInfo": "1963",
-   "imdbRating": "8.0",
+   "releaseInfo": "1975",
+   "imdbRating": "7.9",
    "genres": [
-    "Drama"
+    "Drama",
+    "History"
    ],
-   "description": "Close to The Unbearable Weight of Massive Talent in themes.\nStory like Being John Malkovich.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "139 min"
+   "description": "Close to Darkest Hour in themes.\nStory like The Butterfly Effect.\nStreaming on Criterion Channel.",
+   "runtime": "107 min"
   },
   {
    "id": "tt1037850",
@@ -1533,6 +1519,20 @@
    "runtime": "103 min"
   },
   {
+   "id": "tt0056801",
+   "type": "movie",
+   "name": "8½",
+   "poster": "https://images.metahub.space/poster/medium/tt0056801/img",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to The Unbearable Weight of Massive Talent in themes.\nStory like Being John Malkovich.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "139 min"
+  },
+  {
    "id": "tt0021884",
    "type": "movie",
    "name": "Frankenstein",
@@ -1549,21 +1549,6 @@
    "runtime": "70 min"
   },
   {
-   "id": "tt0061065",
-   "type": "movie",
-   "name": "The Face of Another",
-   "poster": "https://images.metahub.space/poster/medium/tt0061065/img",
-   "posterShape": "poster",
-   "releaseInfo": "1966",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Close to Primer in themes.\nStory like Enemy.\nStreaming on Criterion Channel.",
-   "runtime": "122 min"
-  },
-  {
    "id": "tt0053619",
    "type": "movie",
    "name": "L'Avventura",
@@ -1578,6 +1563,21 @@
    ],
    "description": "Close to Widow's Bay in themes.\nShared genres: Drama, Mystery, Romance.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "144 min"
+  },
+  {
+   "id": "tt0061065",
+   "type": "movie",
+   "name": "The Face of Another",
+   "poster": "https://images.metahub.space/poster/medium/tt0061065/img",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Close to Primer in themes.\nStory like Enemy.\nStreaming on Criterion Channel.",
+   "runtime": "122 min"
   }
  ]
 }

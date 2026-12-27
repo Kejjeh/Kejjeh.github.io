@@ -78,21 +78,6 @@
    "runtime": "138 min"
   },
   {
-   "id": "tt3682448",
-   "type": "movie",
-   "name": "Bridge of Spies",
-   "poster": "https://images.metahub.space/poster/medium/tt3682448/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Close to Burn After Reading in cast and crew.\nYour people: Tom Hanks, Mark Rylance, Jesse Plemons.\nStreaming on Paramount+.",
-   "runtime": "141 min"
-  },
-  {
    "id": "tt1568346",
    "type": "movie",
    "name": "The Girl with the Dragon Tattoo",
@@ -107,6 +92,21 @@
    ],
    "description": "Fans of Gone Girl love it too.\nClose to American Gangster in cast and crew.",
    "runtime": "158 min"
+  },
+  {
+   "id": "tt3682448",
+   "type": "movie",
+   "name": "Bridge of Spies",
+   "poster": "https://images.metahub.space/poster/medium/tt3682448/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Burn After Reading in cast and crew.\nYour people: Tom Hanks, Mark Rylance, Jesse Plemons.\nStreaming on Paramount+.",
+   "runtime": "141 min"
   },
   {
    "id": "tt1535109",
@@ -153,7 +153,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Fans of Reservoir Dogs love it too.\nClose to Inglourious Basterds in cast and crew.\nStreaming on Disney+, YouTube TV, MovieSphere+.",
+   "description": "Fans of Reservoir Dogs love it too.\nClose to Inglourious Basterds in cast and crew.\nStreaming on YouTube TV, MovieSphere+.",
    "runtime": "136 min"
   },
   {
@@ -202,7 +202,7 @@
     "Adventure",
     "Thriller"
    ],
-   "description": "Your people: Philip Seymour Hoffman, Eddie Marsan, Keri Russell (+2 more).\nFans of The Bourne Supremacy love it too.\nStreaming on Disney+, Paramount+.",
+   "description": "Your people: Philip Seymour Hoffman, Eddie Marsan, Keri Russell (+2 more).\nFans of The Bourne Supremacy love it too.\nStreaming on Paramount+.",
    "runtime": "126 min"
   },
   {
@@ -222,21 +222,6 @@
    "runtime": "122 min"
   },
   {
-   "id": "tt0401792",
-   "type": "movie",
-   "name": "Sin City",
-   "poster": "https://images.metahub.space/poster/medium/tt0401792/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.0",
-   "genres": [
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Fans of Snatch love it too.\nYour people: Bruce Willis, Benicio del Toro, Clive Owen.\nStreaming on MGM+.",
-   "runtime": "124 min"
-  },
-  {
    "id": "tt0119396",
    "type": "movie",
    "name": "Jackie Brown",
@@ -253,20 +238,19 @@
    "runtime": "154 min"
   },
   {
-   "id": "tt0438488",
+   "id": "tt0401792",
    "type": "movie",
-   "name": "Terminator Salvation",
-   "poster": "https://images.metahub.space/poster/medium/tt0438488/img",
+   "name": "Sin City",
+   "poster": "https://images.metahub.space/poster/medium/tt0401792/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "6.5",
+   "releaseInfo": "2005",
+   "imdbRating": "8.0",
    "genres": [
-    "Action",
-    "Science Fiction",
+    "Crime",
     "Thriller"
    ],
-   "description": "Your people: Christian Bale, Michael Ironside, Sam Worthington.\nClose to The Game in cast and crew.",
-   "runtime": "115 min"
+   "description": "Fans of Snatch love it too.\nYour people: Bruce Willis, Benicio del Toro, Clive Owen.\nStreaming on MGM+.",
+   "runtime": "124 min"
   },
   {
    "id": "tt0462322",
@@ -283,6 +267,22 @@
    ],
    "description": "Close to Inglourious Basterds in cast and crew.\nYour people: Kurt Russell, Josh Brolin, Bruce Willis (+3 more).",
    "runtime": "191 min"
+  },
+  {
+   "id": "tt0438488",
+   "type": "movie",
+   "name": "Terminator Salvation",
+   "poster": "https://images.metahub.space/poster/medium/tt0438488/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "6.5",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Your people: Christian Bale, Michael Ironside, Sam Worthington.\nClose to The Game in cast and crew.",
+   "runtime": "115 min"
   },
   {
    "id": "tt1229238",
@@ -349,6 +349,22 @@
    "runtime": "118 min"
   },
   {
+   "id": "tt0399295",
+   "type": "movie",
+   "name": "Lord of War",
+   "poster": "https://images.metahub.space/poster/medium/tt0399295/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Fans of The Departed love it too.\nYour people: Ethan Hawke, Nicolas Cage, Donald Sutherland.\nStreaming on Prime Video, Lionsgate+, Howdy.",
+   "runtime": "122 min"
+  },
+  {
    "id": "tt0379786",
    "type": "movie",
    "name": "Serenity",
@@ -364,22 +380,6 @@
    ],
    "description": "Fans of Iron Man love it too.\nYour people: Adam Baldwin, Chiwetel Ejiofor, Morena Baccarin.",
    "runtime": "119 min"
-  },
-  {
-   "id": "tt0399295",
-   "type": "movie",
-   "name": "Lord of War",
-   "poster": "https://images.metahub.space/poster/medium/tt0399295/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Fans of The Departed love it too.\nYour people: Ethan Hawke, Nicolas Cage, Donald Sutherland.\nStreaming on Prime Video, Lionsgate+, Howdy.",
-   "runtime": "122 min"
   },
   {
    "id": "tt1179933",
@@ -399,22 +399,6 @@
    "runtime": "104 min"
   },
   {
-   "id": "tt0096754",
-   "type": "movie",
-   "name": "The Abyss",
-   "poster": "https://images.metahub.space/poster/medium/tt0096754/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "7.5",
-   "genres": [
-    "Adventure",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of The Terminator love it too.\nClose to Terminator 2: Judgment Day in cast and crew.\nStreaming on Prime Video, Disney+.",
-   "runtime": "140 min"
-  },
-  {
    "id": "tt0327056",
    "type": "movie",
    "name": "Mystic River",
@@ -430,6 +414,22 @@
    ],
    "description": "Fans of The Departed love it too.\nYour people: Tim Robbins, Sean Penn, Laurence Fishburne.",
    "runtime": "138 min"
+  },
+  {
+   "id": "tt0096754",
+   "type": "movie",
+   "name": "The Abyss",
+   "poster": "https://images.metahub.space/poster/medium/tt0096754/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of The Terminator love it too.\nClose to Terminator 2: Judgment Day in cast and crew.\nStreaming on Prime Video, Disney+.",
+   "runtime": "140 min"
   },
   {
    "id": "tt0140352",
@@ -463,6 +463,22 @@
    "runtime": "125 min"
   },
   {
+   "id": "tt0375912",
+   "type": "movie",
+   "name": "Layer Cake",
+   "poster": "https://images.metahub.space/poster/medium/tt0375912/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Your people: Tom Hardy, Daniel Craig, Ben Whishaw.\nFans of Snatch love it too.",
+   "runtime": "105 min"
+  },
+  {
    "id": "tt0181865",
    "type": "movie",
    "name": "Traffic",
@@ -479,20 +495,20 @@
    "runtime": "147 min"
   },
   {
-   "id": "tt0375912",
+   "id": "tt0101410",
    "type": "movie",
-   "name": "Layer Cake",
-   "poster": "https://images.metahub.space/poster/medium/tt0375912/img",
+   "name": "Barton Fink",
+   "poster": "https://images.metahub.space/poster/medium/tt0101410/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.2",
+   "releaseInfo": "1991",
+   "imdbRating": "7.6",
    "genres": [
-    "Crime",
+    "Comedy",
     "Drama",
     "Thriller"
    ],
-   "description": "Your people: Tom Hardy, Daniel Craig, Ben Whishaw.\nFans of Snatch love it too.",
-   "runtime": "105 min"
+   "description": "Your people: Steve Buscemi, John Goodman, John Turturro.\nFans of Adaptation. love it too.",
+   "runtime": "117 min"
   },
   {
    "id": "tt2084970",
@@ -512,20 +528,19 @@
    "runtime": "113 min"
   },
   {
-   "id": "tt0101410",
+   "id": "tt0081505",
    "type": "movie",
-   "name": "Barton Fink",
-   "poster": "https://images.metahub.space/poster/medium/tt0101410/img",
+   "name": "The Shining",
+   "poster": "https://images.metahub.space/poster/medium/tt0081505/img",
    "posterShape": "poster",
-   "releaseInfo": "1991",
-   "imdbRating": "7.6",
+   "releaseInfo": "1980",
+   "imdbRating": "8.4",
    "genres": [
-    "Comedy",
-    "Drama",
+    "Horror",
     "Thriller"
    ],
-   "description": "Your people: Steve Buscemi, John Goodman, John Turturro.\nFans of Adaptation. love it too.",
-   "runtime": "117 min"
+   "description": "Fans of A Clockwork Orange love it too.\nClose to Full Metal Jacket in cast and crew.\nStreaming on Philo, Shudder.",
+   "runtime": "144 min"
   },
   {
    "id": "tt0450259",
@@ -544,19 +559,19 @@
    "runtime": "143 min"
   },
   {
-   "id": "tt0081505",
+   "id": "tt36408401",
    "type": "movie",
-   "name": "The Shining",
-   "poster": "https://images.metahub.space/poster/medium/tt0081505/img",
+   "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
    "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "8.4",
+   "releaseInfo": "2026",
    "genres": [
-    "Horror",
+    "Comedy",
+    "Crime",
     "Thriller"
    ],
-   "description": "Fans of A Clockwork Orange love it too.\nClose to Full Metal Jacket in cast and crew.\nStreaming on Philo, Shudder.",
-   "runtime": "144 min"
+   "description": "Close to Once Upon a Time... in Hollywood in cast and crew.\nYour people: Brad Pitt, Elizabeth Debicki, Yahya Abdul-Mateen II (+1 more).\nStreaming on Netflix.",
+   "runtime": "143 min"
   },
   {
    "id": "tt0443543",
@@ -576,21 +591,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt36408401",
-   "type": "movie",
-   "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Close to Once Upon a Time... in Hollywood in cast and crew.\nYour people: Brad Pitt, Elizabeth Debicki, Yahya Abdul-Mateen II (+1 more).",
-   "runtime": "141 min"
-  },
-  {
    "id": "tt0328107",
    "type": "movie",
    "name": "Man on Fire",
@@ -605,22 +605,6 @@
    ],
    "description": "Fans of Training Day love it too.\nClose to Legend in cast and crew.\nStreaming on YouTube TV, Starz.",
    "runtime": "146 min"
-  },
-  {
-   "id": "tt1637688",
-   "type": "movie",
-   "name": "In Time",
-   "poster": "https://images.metahub.space/poster/medium/tt1637688/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "6.7",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of Oblivion love it too.\nClose to Gattaca in cast and crew.\nStreaming on fuboTV, Paramount+, YouTube TV.",
-   "runtime": "109 min"
   },
   {
    "id": "tt30840798",
@@ -639,20 +623,20 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt0166924",
+   "id": "tt1637688",
    "type": "movie",
-   "name": "Mulholland Drive",
-   "poster": "https://images.metahub.space/poster/medium/tt0166924/img",
+   "name": "In Time",
+   "poster": "https://images.metahub.space/poster/medium/tt1637688/img",
    "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.9",
+   "releaseInfo": "2011",
+   "imdbRating": "6.7",
    "genres": [
-    "Drama",
-    "Mystery",
+    "Action",
+    "Science Fiction",
     "Thriller"
    ],
-   "description": "Fans of A Clockwork Orange love it too.\nYour people: Justin Theroux, Patrick Fischler.",
-   "runtime": "147 min"
+   "description": "Fans of Oblivion love it too.\nClose to Gattaca in cast and crew.\nStreaming on fuboTV, Paramount+, YouTube TV.",
+   "runtime": "109 min"
   },
   {
    "id": "tt9620292",
@@ -669,6 +653,22 @@
    ],
    "description": "Fans of Palm Springs love it too.\nClose to Saltburn in cast and crew.\nStreaming on Peacock, YouTube TV, Peacock Premium+.",
    "runtime": "114 min"
+  },
+  {
+   "id": "tt0166924",
+   "type": "movie",
+   "name": "Mulholland Drive",
+   "poster": "https://images.metahub.space/poster/medium/tt0166924/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Fans of A Clockwork Orange love it too.\nYour people: Justin Theroux, Patrick Fischler.",
+   "runtime": "147 min"
   },
   {
    "id": "tt0120663",
@@ -764,8 +764,24 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of The Matrix love it too.\nClose to The Curious Case of Benjamin Button in cast and crew.\nStreaming on Netflix, Disney+, YouTube TV.",
+   "description": "Fans of The Matrix love it too.\nClose to The Curious Case of Benjamin Button in cast and crew.\nStreaming on Netflix, YouTube TV.",
    "runtime": "107 min"
+  },
+  {
+   "id": "tt0887912",
+   "type": "movie",
+   "name": "The Hurt Locker",
+   "poster": "https://images.metahub.space/poster/medium/tt0887912/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "War"
+   ],
+   "description": "Fans of Inglourious Basterds love it too.\nYour people: David Morse, Ralph Fiennes, Evangeline Lilly.\nStreaming on Prime Video, Lionsgate+.",
+   "runtime": "131 min"
   },
   {
    "id": "tt9603212",
@@ -782,6 +798,41 @@
    ],
    "description": "Close to The Usual Suspects in cast and crew.\nFans of Oppenheimer love it too.\nStreaming on Paramount+.",
    "runtime": "164 min"
+  },
+  {
+   "id": "tt0114558",
+   "type": "movie",
+   "name": "Strange Days",
+   "poster": "https://images.metahub.space/poster/medium/tt0114558/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Close to Terminator 2: Judgment Day in cast and crew.\nFans of Twelve Monkeys love it too.\nStreaming on Prime Video, Disney+, Hulu, Criterion Channel.",
+   "runtime": "145 min"
+  },
+  {
+   "id": "tt0460829",
+   "type": "movie",
+   "name": "Inland Empire",
+   "poster": "https://images.metahub.space/poster/medium/tt0460829/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "6.8",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+4 more).\nYour people: Harry Dean Stanton, Justin Theroux.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "180 min"
   },
   {
    "id": "tt1245526",
@@ -802,55 +853,6 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt0887912",
-   "type": "movie",
-   "name": "The Hurt Locker",
-   "poster": "https://images.metahub.space/poster/medium/tt0887912/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "War"
-   ],
-   "description": "Fans of Inglourious Basterds love it too.\nYour people: David Morse, Ralph Fiennes, Evangeline Lilly.\nStreaming on Prime Video, Lionsgate+.",
-   "runtime": "131 min"
-  },
-  {
-   "id": "tt0114558",
-   "type": "movie",
-   "name": "Strange Days",
-   "poster": "https://images.metahub.space/poster/medium/tt0114558/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.2",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Close to Terminator 2: Judgment Day in cast and crew.\nFans of Twelve Monkeys love it too.\nStreaming on Prime Video, Disney+, Hulu, Criterion Channel.",
-   "runtime": "145 min"
-  },
-  {
-   "id": "tt0405296",
-   "type": "movie",
-   "name": "A Scanner Darkly",
-   "poster": "https://images.metahub.space/poster/medium/tt0405296/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.0",
-   "genres": [
-    "Animation",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Your people: George Clooney, Robert Downey Jr., Woody Harrelson.\nClose to Michael Clayton in cast and crew.",
-   "runtime": "100 min"
-  },
-  {
    "id": "tt0963178",
    "type": "movie",
    "name": "The International",
@@ -868,22 +870,20 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt0460829",
+   "id": "tt0405296",
    "type": "movie",
-   "name": "Inland Empire",
-   "poster": "https://images.metahub.space/poster/medium/tt0460829/img",
+   "name": "A Scanner Darkly",
+   "poster": "https://images.metahub.space/poster/medium/tt0405296/img",
    "posterShape": "poster",
    "releaseInfo": "2006",
-   "imdbRating": "6.8",
+   "imdbRating": "7.0",
    "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror",
-    "Mystery",
+    "Animation",
+    "Science Fiction",
     "Thriller"
    ],
-   "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+4 more).\nYour people: Harry Dean Stanton, Justin Theroux.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "180 min"
+   "description": "Your people: George Clooney, Robert Downey Jr., Woody Harrelson.\nClose to Michael Clayton in cast and crew.",
+   "runtime": "100 min"
   },
   {
    "id": "tt2199571",
@@ -919,21 +919,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0112864",
-   "type": "movie",
-   "name": "Die Hard: With a Vengeance",
-   "poster": "https://images.metahub.space/poster/medium/tt0112864/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "description": "Fans of Terminator 2: Judgment Day love it too.\nYour people: Bruce Willis, Samuel L. Jackson.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
-   "runtime": "128 min"
-  },
-  {
    "id": "tt9071322",
    "type": "movie",
    "name": "Dark Waters",
@@ -947,6 +932,37 @@
    ],
    "description": "Your people: Mark Ruffalo, Tim Robbins, Anne Hathaway.\nClose to World War Z in cast and crew.",
    "runtime": "127 min"
+  },
+  {
+   "id": "tt0117913",
+   "type": "movie",
+   "name": "A Time to Kill",
+   "poster": "https://images.metahub.space/poster/medium/tt0117913/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Your people: Kevin Spacey, Samuel L. Jackson, Matthew McConaughey (+1 more).\nClose to Mr. & Mrs. Smith in cast and crew.",
+   "runtime": "149 min"
+  },
+  {
+   "id": "tt0112864",
+   "type": "movie",
+   "name": "Die Hard: With a Vengeance",
+   "poster": "https://images.metahub.space/poster/medium/tt0112864/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Fans of Terminator 2: Judgment Day love it too.\nYour people: Bruce Willis, Samuel L. Jackson.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
+   "runtime": "128 min"
   },
   {
    "id": "tt1542344",
@@ -965,20 +981,20 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt0117913",
+   "id": "tt0100150",
    "type": "movie",
-   "name": "A Time to Kill",
-   "poster": "https://images.metahub.space/poster/medium/tt0117913/img",
+   "name": "Miller's Crossing",
+   "poster": "https://images.metahub.space/poster/medium/tt0100150/img",
    "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "7.5",
+   "releaseInfo": "1990",
+   "imdbRating": "7.7",
    "genres": [
     "Crime",
     "Drama",
     "Thriller"
    ],
-   "description": "Your people: Kevin Spacey, Samuel L. Jackson, Matthew McConaughey (+1 more).\nClose to Mr. & Mrs. Smith in cast and crew.",
-   "runtime": "149 min"
+   "description": "Close to Burn After Reading in cast and crew.\nYour people: Steve Buscemi, John Turturro.",
+   "runtime": "115 min"
   },
   {
    "id": "tt35866986",
@@ -1012,38 +1028,6 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt0093409",
-   "type": "movie",
-   "name": "Lethal Weapon",
-   "poster": "https://images.metahub.space/poster/medium/tt0093409/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Fans of The Terminator love it too.\nClose to The Nice Guys in cast and crew.",
-   "runtime": "110 min"
-  },
-  {
-   "id": "tt0100150",
-   "type": "movie",
-   "name": "Miller's Crossing",
-   "poster": "https://images.metahub.space/poster/medium/tt0100150/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Close to Burn After Reading in cast and crew.\nYour people: Steve Buscemi, John Turturro.",
-   "runtime": "115 min"
-  },
-  {
    "id": "tt3631112",
    "type": "movie",
    "name": "The Girl on the Train",
@@ -1060,6 +1044,22 @@
    "runtime": "112 min"
   },
   {
+   "id": "tt0093409",
+   "type": "movie",
+   "name": "Lethal Weapon",
+   "poster": "https://images.metahub.space/poster/medium/tt0093409/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Fans of The Terminator love it too.\nClose to The Nice Guys in cast and crew.",
+   "runtime": "110 min"
+  },
+  {
    "id": "tt0106519",
    "type": "movie",
    "name": "Carlito's Way",
@@ -1074,6 +1074,22 @@
    ],
    "description": "Your people: Sean Penn, John Leguizamo, John Ortiz.\nFans of Casino love it too.\nStreaming on Starz.",
    "runtime": "144 min"
+  },
+  {
+   "id": "tt7939766",
+   "type": "movie",
+   "name": "I'm Thinking of Ending Things",
+   "poster": "https://images.metahub.space/poster/medium/tt7939766/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "6.5",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Synecdoche, New York in cast and crew.\nFans of Synecdoche, New York love it too.\nStreaming on Netflix.",
+   "runtime": "135 min"
   },
   {
    "id": "tt21285562",
@@ -1105,54 +1121,6 @@
    ],
    "description": "Fans of Jurassic Park love it too.\nClose to War of the Worlds in cast and crew.\nStreaming on Paramount+.",
    "runtime": "111 min"
-  },
-  {
-   "id": "tt7939766",
-   "type": "movie",
-   "name": "I'm Thinking of Ending Things",
-   "poster": "https://images.metahub.space/poster/medium/tt7939766/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "6.5",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to Synecdoche, New York in cast and crew.\nFans of Synecdoche, New York love it too.\nStreaming on Netflix.",
-   "runtime": "135 min"
-  },
-  {
-   "id": "tt0095016",
-   "type": "movie",
-   "name": "Die Hard",
-   "poster": "https://images.metahub.space/poster/medium/tt0095016/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "description": "Fans of The Terminator love it too.\nClose to Sherlock Holmes: A Game of Shadows in cast and crew.\nStreaming on Prime Video, Hulu, fuboTV, YouTube TV, FXNow.",
-   "runtime": "132 min"
-  },
-  {
-   "id": "tt0093773",
-   "type": "movie",
-   "name": "Predator",
-   "poster": "https://images.metahub.space/poster/medium/tt0093773/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of The Terminator love it too.\nClose to The Nice Guys in cast and crew.\nStreaming on YouTube TV.",
-   "runtime": "107 min"
   },
   {
    "id": "tt0947798",
@@ -1187,6 +1155,21 @@
    "runtime": "147 min"
   },
   {
+   "id": "tt0095016",
+   "type": "movie",
+   "name": "Die Hard",
+   "poster": "https://images.metahub.space/poster/medium/tt0095016/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Fans of The Terminator love it too.\nClose to Sherlock Holmes: A Game of Shadows in cast and crew.\nStreaming on Prime Video, Hulu, fuboTV, YouTube TV, FXNow.",
+   "runtime": "132 min"
+  },
+  {
    "id": "tt15799564",
    "type": "movie",
    "name": "Wild Horse Nine",
@@ -1201,6 +1184,20 @@
    ],
    "description": "Your people: Steve Buscemi, Sam Rockwell, John Malkovich.\nClose to The Banshees of Inisherin in cast and crew.",
    "runtime": "117 min"
+  },
+  {
+   "id": "tt30988739",
+   "type": "movie",
+   "name": "Black Bag",
+   "poster": "https://images.metahub.space/poster/medium/tt30988739/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Your people: Cate Blanchett, Naomie Harris, Michael Fassbender.\nClose to Jurassic Park in cast and crew.\nStreaming on Hulu.",
+   "runtime": "94 min"
   },
   {
    "id": "tt0099810",
@@ -1218,18 +1215,36 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt30988739",
+   "id": "tt0093773",
    "type": "movie",
-   "name": "Black Bag",
-   "poster": "https://images.metahub.space/poster/medium/tt30988739/img",
+   "name": "Predator",
+   "poster": "https://images.metahub.space/poster/medium/tt0093773/img",
    "posterShape": "poster",
-   "releaseInfo": "2025",
+   "releaseInfo": "1987",
+   "imdbRating": "7.8",
    "genres": [
-    "Mystery",
+    "Action",
+    "Adventure",
+    "Science Fiction",
     "Thriller"
    ],
-   "description": "Your people: Cate Blanchett, Naomie Harris, Michael Fassbender.\nClose to Jurassic Park in cast and crew.\nStreaming on Hulu.",
-   "runtime": "94 min"
+   "description": "Fans of The Terminator love it too.\nClose to The Nice Guys in cast and crew.\nStreaming on YouTube TV.",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt7526136",
+   "type": "movie",
+   "name": "Heart of the Beast",
+   "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.1",
+   "genres": [
+    "Adventure",
+    "Thriller"
+   ],
+   "description": "Close to End of Watch in cast and crew.\nYour people: Brad Pitt, J.K. Simmons.\nStreaming on Paramount+.",
+   "runtime": "102 min"
   },
   {
    "id": "tt0453467",
@@ -1261,21 +1276,6 @@
    ],
    "description": "Fans of Minority Report love it too.\nYour people: Bruce Willis, Samuel L. Jackson, Michael Kelly.",
    "runtime": "106 min"
-  },
-  {
-   "id": "tt7526136",
-   "type": "movie",
-   "name": "Heart of the Beast",
-   "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.1",
-   "genres": [
-    "Adventure",
-    "Thriller"
-   ],
-   "description": "Close to End of Watch in cast and crew.\nYour people: Brad Pitt, J.K. Simmons.\nStreaming on Paramount+.",
-   "runtime": "102 min"
   },
   {
    "id": "tt0315733",
@@ -1310,21 +1310,6 @@
    "runtime": "133 min"
   },
   {
-   "id": "tt1615147",
-   "type": "movie",
-   "name": "Margin Call",
-   "poster": "https://images.metahub.space/poster/medium/tt1615147/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.1",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Fans of The Big Short love it too.\nYour people: Kevin Spacey, Stanley Tucci.\nStreaming on Prime Video, Howdy.",
-   "runtime": "107 min"
-  },
-  {
    "id": "tt1457767",
    "type": "movie",
    "name": "The Conjuring",
@@ -1338,22 +1323,6 @@
    ],
    "description": "Fans of Get Out love it too.\nClose to We're the Millers in cast and crew.\nStreaming on HBO Max.",
    "runtime": "112 min"
-  },
-  {
-   "id": "tt6499752",
-   "type": "movie",
-   "name": "Upgrade",
-   "poster": "https://images.metahub.space/poster/medium/tt6499752/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of John Wick love it too.\nClose to The Invisible Man in cast and crew.\nStreaming on Netflix.",
-   "runtime": "100 min"
   },
   {
    "id": "tt0382625",
@@ -1400,6 +1369,22 @@
    "runtime": "113 min"
   },
   {
+   "id": "tt6499752",
+   "type": "movie",
+   "name": "Upgrade",
+   "poster": "https://images.metahub.space/poster/medium/tt6499752/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of John Wick love it too.\nClose to The Invisible Man in cast and crew.\nStreaming on Netflix.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt0090756",
    "type": "movie",
    "name": "Blue Velvet",
@@ -1416,20 +1401,19 @@
    "runtime": "120 min"
   },
   {
-   "id": "tt0094226",
+   "id": "tt1615147",
    "type": "movie",
-   "name": "The Untouchables",
-   "poster": "https://images.metahub.space/poster/medium/tt0094226/img",
+   "name": "Margin Call",
+   "poster": "https://images.metahub.space/poster/medium/tt1615147/img",
    "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.8",
+   "releaseInfo": "2011",
+   "imdbRating": "7.1",
    "genres": [
-    "Crime",
-    "History",
+    "Drama",
     "Thriller"
    ],
-   "description": "Fans of The Terminator love it too.\nYour people: Robert De Niro, Andy Garcia.\nStreaming on fuboTV, MGM+, Paramount+, Philo.",
-   "runtime": "119 min"
+   "description": "Fans of The Big Short love it too.\nYour people: Kevin Spacey, Stanley Tucci.\nStreaming on Prime Video, Howdy.",
+   "runtime": "107 min"
   },
   {
    "id": "tt0106856",
@@ -1462,6 +1446,22 @@
    ],
    "description": "Fans of Gattaca love it too.\nYour people: Christopher Eccleston, Willem Dafoe.\nStreaming on Howdy.",
    "runtime": "97 min"
+  },
+  {
+   "id": "tt0094226",
+   "type": "movie",
+   "name": "The Untouchables",
+   "poster": "https://images.metahub.space/poster/medium/tt0094226/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "History",
+    "Thriller"
+   ],
+   "description": "Fans of The Terminator love it too.\nYour people: Robert De Niro, Andy Garcia.\nStreaming on fuboTV, MGM+, Paramount+, Philo.",
+   "runtime": "119 min"
   },
   {
    "id": "tt1821694",
@@ -1513,6 +1513,22 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt1059786",
+   "type": "movie",
+   "name": "Eagle Eye",
+   "poster": "https://images.metahub.space/poster/medium/tt1059786/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Cowboys & Aliens in cast and crew.\nFans of Now You See Me love it too.",
+   "runtime": "118 min"
+  },
+  {
    "id": "tt0102138",
    "type": "movie",
    "name": "JFK",
@@ -1545,20 +1561,20 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt1059786",
+   "id": "tt12263384",
    "type": "movie",
-   "name": "Eagle Eye",
-   "poster": "https://images.metahub.space/poster/medium/tt1059786/img",
+   "name": "Extraction 2",
+   "poster": "https://images.metahub.space/poster/medium/tt12263384/img",
    "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "6.6",
+   "releaseInfo": "2023",
+   "imdbRating": "7.0",
    "genres": [
     "Action",
-    "Mystery",
+    "Crime",
     "Thriller"
    ],
-   "description": "Close to Cowboys & Aliens in cast and crew.\nFans of Now You See Me love it too.",
-   "runtime": "118 min"
+   "description": "Close to Avengers: Infinity War in cast and crew.\nYour people: Idris Elba.\nStreaming on Netflix.",
+   "runtime": "122 min"
   },
   {
    "id": "tt0122690",
@@ -1575,22 +1591,6 @@
    ],
    "description": "Fans of Heat love it too.\nYour people: Robert De Niro, Stellan Skarsgård.\nStreaming on fuboTV, MGM+, Philo, Criterion Channel.",
    "runtime": "122 min"
-  },
-  {
-   "id": "tt1568338",
-   "type": "movie",
-   "name": "Man on a Ledge",
-   "poster": "https://images.metahub.space/poster/medium/tt1568338/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Your people: Ed Harris, Sam Worthington.\nClose to Interstellar in cast and crew.\nStreaming on Lionsgate+.",
-   "runtime": "102 min"
   }
  ]
 }

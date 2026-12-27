@@ -42,7 +42,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Fans of GoodFellas love it too.\nYour people: Robert De Niro, Harry Dean Stanton.\nStreaming on fuboTV, Paramount+.",
+   "description": "Fans of GoodFellas love it too.\nYour people: Robert De Niro, Harry Dean Stanton.\nStreaming on fuboTV, Paramount+, Philo.",
    "runtime": "202 min"
   },
   {
@@ -317,21 +317,6 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt0400234",
-   "type": "movie",
-   "name": "Black Friday",
-   "poster": "https://images.metahub.space/poster/medium/tt0400234/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Warfare in themes.\nStory like Godzilla Minus Zero.",
-   "runtime": "162 min"
-  },
-  {
    "id": "tt4991384",
    "type": "movie",
    "name": "Visaranai",
@@ -348,6 +333,21 @@
    "runtime": "118 min"
   },
   {
+   "id": "tt0400234",
+   "type": "movie",
+   "name": "Black Friday",
+   "poster": "https://images.metahub.space/poster/medium/tt0400234/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Warfare in themes.\nStory like Godzilla Minus Zero.",
+   "runtime": "162 min"
+  },
+  {
    "id": "tt9900782",
    "type": "movie",
    "name": "Kaithi",
@@ -360,7 +360,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Story like Prisoners.\nClose to Superbad in themes.\nStreaming on Prime Video, Hulu.",
+   "description": "Close to Superbad in themes.\nStory like Prisoners.\nStreaming on Prime Video, Hulu.",
    "runtime": "147 min"
   },
   {
@@ -444,21 +444,6 @@
    "runtime": "162 min"
   },
   {
-   "id": "tt0085743",
-   "type": "movie",
-   "name": "Jaane Bhi Do Yaaro",
-   "poster": "https://images.metahub.space/poster/medium/tt0085743/img",
-   "posterShape": "poster",
-   "releaseInfo": "1983",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Story like Arcane.\nShares Om Puri (actor) with Charlie Wilson's War (loved).",
-   "runtime": "132 min"
-  },
-  {
    "id": "tt7060344",
    "type": "movie",
    "name": "Ratsasan",
@@ -475,6 +460,21 @@
    "runtime": "170 min"
   },
   {
+   "id": "tt0085743",
+   "type": "movie",
+   "name": "Jaane Bhi Do Yaaro",
+   "poster": "https://images.metahub.space/poster/medium/tt0085743/img",
+   "posterShape": "poster",
+   "releaseInfo": "1983",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nStory like Arcane.",
+   "runtime": "132 min"
+  },
+  {
    "id": "tt9179430",
    "type": "movie",
    "name": "Vikram",
@@ -487,7 +487,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Story like The Creator.\nClose to The Bourne Supremacy in themes.",
+   "description": "Close to The Bourne Supremacy in themes.\nStory like The Creator.",
    "runtime": "174 min"
   },
   {
@@ -581,7 +581,7 @@
     "Action",
     "Crime"
    ],
-   "description": "Fans of The Matrix love it too.\nClose to Inglourious Basterds in cast and crew.\nStreaming on Disney+, YouTube TV, MovieSphere+.",
+   "description": "Fans of The Matrix love it too.\nClose to Inglourious Basterds in cast and crew.\nStreaming on YouTube TV, MovieSphere+.",
    "runtime": "111 min"
   },
   {
@@ -612,7 +612,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Story like Sherlock Holmes: A Game of Shadows.\nFans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStreaming on Prime Video, YouTube TV.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Ocean's Twelve in themes.\nStreaming on Prime Video, YouTube TV.",
    "runtime": "129 min"
   },
   {
@@ -632,21 +632,6 @@
    "runtime": "138 min"
   },
   {
-   "id": "tt0242519",
-   "type": "movie",
-   "name": "Hera Pheri",
-   "poster": "https://images.metahub.space/poster/medium/tt0242519/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Story like Animals.\nShares Om Puri (actor) with Charlie Wilson's War (loved).",
-   "runtime": "156 min"
-  },
-  {
    "id": "tt7019942",
    "type": "movie",
    "name": "Super Deluxe",
@@ -664,6 +649,21 @@
    "runtime": "176 min"
   },
   {
+   "id": "tt0242519",
+   "type": "movie",
+   "name": "Hera Pheri",
+   "poster": "https://images.metahub.space/poster/medium/tt0242519/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Story like Animals.\nShares Om Puri (actor) with Charlie Wilson's War (loved).",
+   "runtime": "156 min"
+  },
+  {
    "id": "tt39139925",
    "type": "movie",
    "name": "Dhurandhar: The Revenge",
@@ -676,7 +676,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Story like Avatar: The Way of Water.\nClose to Tinker Tailor Soldier Spy in themes.\nStreaming on Netflix.",
+   "description": "Close to Tinker Tailor Soldier Spy in themes.\nStory like Avatar: The Way of Water.\nStreaming on Netflix.",
    "runtime": "235 min"
   },
   {
@@ -787,7 +787,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Story like Kingsman: The Secret Service.\nClose to The Gentlemen in themes.",
+   "description": "Close to The Gentlemen in themes.\nStory like Kingsman: The Secret Service.",
    "runtime": "170 min"
   },
   {
@@ -1067,7 +1067,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Nice Guys.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to The Nice Guys in themes.",
    "runtime": "130 min"
   },
   {
@@ -1087,22 +1087,6 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt0042041",
-   "type": "movie",
-   "name": "White Heat",
-   "poster": "https://images.metahub.space/poster/medium/tt0042041/img",
-   "posterShape": "poster",
-   "releaseInfo": "1949",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Story like Baby Driver.\nClose to Baby Driver in themes.\nStreaming on TCM, IndieFlix Shorts.",
-   "runtime": "114 min"
-  },
-  {
    "id": "tt6380520",
    "type": "movie",
    "name": "Dhuruvangal Pathinaaru",
@@ -1118,6 +1102,22 @@
    ],
    "description": "Close to Se7en in themes.\nStory like Training Day.",
    "runtime": "106 min"
+  },
+  {
+   "id": "tt0042041",
+   "type": "movie",
+   "name": "White Heat",
+   "poster": "https://images.metahub.space/poster/medium/tt0042041/img",
+   "posterShape": "poster",
+   "releaseInfo": "1949",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Story like Baby Driver.\nClose to Baby Driver in themes.\nStreaming on TCM, IndieFlix Shorts.",
+   "runtime": "114 min"
   },
   {
    "id": "tt7822438",
@@ -1136,22 +1136,6 @@
    "runtime": "138 min"
   },
   {
-   "id": "tt0065234",
-   "type": "movie",
-   "name": "Z",
-   "poster": "https://images.metahub.space/poster/medium/tt0065234/img",
-   "posterShape": "poster",
-   "releaseInfo": "1969",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Story like The Trial of the Chicago 7.\nClose to Jason Bourne in themes.\nStreaming on HBO Max.",
-   "runtime": "122 min"
-  },
-  {
    "id": "tt0042876",
    "type": "movie",
    "name": "Rashomon",
@@ -1166,6 +1150,22 @@
    ],
    "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "88 min"
+  },
+  {
+   "id": "tt0065234",
+   "type": "movie",
+   "name": "Z",
+   "poster": "https://images.metahub.space/poster/medium/tt0065234/img",
+   "posterShape": "poster",
+   "releaseInfo": "1969",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to Jason Bourne in themes.\nStory like The Trial of the Chicago 7.\nStreaming on HBO Max.",
+   "runtime": "122 min"
   },
   {
    "id": "tt14152756",
@@ -1307,7 +1307,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Fans of Reservoir Dogs love it too.\nClose to Inglourious Basterds in cast and crew.\nStreaming on Disney+, YouTube TV, MovieSphere+.",
+   "description": "Fans of Reservoir Dogs love it too.\nClose to Inglourious Basterds in cast and crew.\nStreaming on YouTube TV, MovieSphere+.",
    "runtime": "136 min"
   },
   {
@@ -1417,7 +1417,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Your people: Sam Elliott.\nClose to The Iron Giant in cast and crew.\nStreaming on A&E Crime Central.",
+   "description": "Your people: Sam Elliott.\nClose to Once Upon a Time... in Hollywood in themes.\nStreaming on A&E Crime Central.",
    "runtime": "111 min"
   },
   {
@@ -1484,22 +1484,6 @@
    "runtime": "174 min"
   },
   {
-   "id": "tt0118843",
-   "type": "movie",
-   "name": "Black Cat, White Cat",
-   "poster": "https://images.metahub.space/poster/medium/tt0118843/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Romance"
-   ],
-   "description": "Story like Casino.\nFans of A Clockwork Orange love it too.\nStreaming on Klassiki.",
-   "runtime": "127 min"
-  },
-  {
    "id": "tt2028530",
    "type": "movie",
    "name": "Paradise Lost 3: Purgatory",
@@ -1515,20 +1499,20 @@
    "runtime": "121 min"
   },
   {
-   "id": "tt27540542",
+   "id": "tt0118843",
    "type": "movie",
-   "name": "Lucky Baskhar",
-   "poster": "https://images.metahub.space/poster/medium/tt27540542/img",
+   "name": "Black Cat, White Cat",
+   "poster": "https://images.metahub.space/poster/medium/tt0118843/img",
    "posterShape": "poster",
-   "releaseInfo": "2024",
+   "releaseInfo": "1998",
    "imdbRating": "8.0",
    "genres": [
+    "Comedy",
     "Crime",
-    "Drama",
-    "Thriller"
+    "Romance"
    ],
-   "description": "Story like Collateral.\nClose to Deadpool in themes.\nStreaming on Netflix.",
-   "runtime": "151 min"
+   "description": "Fans of A Clockwork Orange love it too.\nStory like Casino.\nStreaming on Klassiki.",
+   "runtime": "127 min"
   },
   {
    "id": "tt2377938",
@@ -1561,6 +1545,22 @@
    ],
    "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nClose to Judas and the Black Messiah in themes.\nStreaming on Eros Now Select.",
    "runtime": "199 min"
+  },
+  {
+   "id": "tt27540542",
+   "type": "movie",
+   "name": "Lucky Baskhar",
+   "poster": "https://images.metahub.space/poster/medium/tt27540542/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Story like Collateral.\nClose to Deadpool in themes.\nStreaming on Netflix.",
+   "runtime": "151 min"
   },
   {
    "id": "tt0062229",
