@@ -375,7 +375,7 @@
     "Drama",
     "Fantasy"
    ],
-   "description": "Close to Dredd in themes.\nShares Yasuko Kobayashi (writer) with Death Note, Attack on Titan.",
+   "description": "Close to Dredd in themes.\nStory like 24.",
    "runtime": "122 min"
   },
   {
@@ -392,7 +392,7 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Shares Reina Ueda (actor) with Solo Leveling (loved).\nClose to Warrior in themes.\nStreaming on Crunchyroll.",
+   "description": "Close to Warrior in themes.\nShares Reina Ueda (actor) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
    "runtime": "100 min"
   },
   {
@@ -442,7 +442,7 @@
     "Animation",
     "Family"
    ],
-   "description": "Your people: Allison Janney, Willem Dafoe, Stephen Root.\nFans of The Matrix love it too.\nStreaming on Disney+.",
+   "description": "Fans of The Matrix love it too.\nYour people: Allison Janney, Willem Dafoe, Stephen Root.\nStreaming on Disney+.",
    "runtime": "100 min"
   },
   {
@@ -542,7 +542,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Fans of The Martian love it too.\nClose to Barry in cast and crew.\nStreaming on Disney+.",
+   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+.",
    "runtime": "95 min"
   },
   {
@@ -675,7 +675,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Close to Solo Leveling in themes.\nFans of Parasite love it too.",
+   "description": "Fans of Parasite love it too.\nClose to Solo Leveling in themes.",
    "runtime": "108 min"
   },
   {
@@ -779,21 +779,6 @@
    "runtime": "124 min"
   },
   {
-   "id": "tt0156887",
-   "type": "movie",
-   "name": "Perfect Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.0",
-   "genres": [
-    "Animation",
-    "Thriller"
-   ],
-   "description": "Narrative match: body-as-prison, dread-without-horror, ego-dissolution (+3 more).\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
-   "runtime": "82 min"
-  },
-  {
    "id": "tt0808417",
    "type": "movie",
    "name": "Persepolis",
@@ -807,6 +792,21 @@
    ],
    "description": "Close to The Curious Case of Benjamin Button in cast and crew.\nFans of Eternal Sunshine of the Spotless Mind love it too.",
    "runtime": "95 min"
+  },
+  {
+   "id": "tt0156887",
+   "type": "movie",
+   "name": "Perfect Blue",
+   "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Thriller"
+   ],
+   "description": "Narrative match: body-as-prison, dread-without-horror, ego-dissolution (+3 more).\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
+   "runtime": "82 min"
   },
   {
    "id": "tt0092067",
@@ -823,7 +823,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to Howl's Moving Castle in cast and crew.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
    "runtime": "125 min"
   },
   {
@@ -878,6 +878,23 @@
    "runtime": "102 min"
   },
   {
+   "id": "tt2458948",
+   "type": "movie",
+   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Story like Dune: Part Two.\nClose to Silo in themes.",
+   "runtime": "155 min"
+  },
+  {
    "id": "tt1865505",
    "type": "movie",
    "name": "Song of the Sea",
@@ -892,23 +909,6 @@
    ],
    "description": "Close to The Banshees of Inisherin in cast and crew.\nFans of Howl's Moving Castle love it too.",
    "runtime": "94 min"
-  },
-  {
-   "id": "tt2458948",
-   "type": "movie",
-   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
-   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Animation",
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Close to Silo in themes.\nFans of Dune love it too.",
-   "runtime": "155 min"
   },
   {
    "id": "tt0101414",
@@ -928,23 +928,6 @@
    "runtime": "84 min"
   },
   {
-   "id": "tt1185616",
-   "type": "movie",
-   "name": "Waltz with Bashir",
-   "poster": "https://images.metahub.space/poster/medium/tt1185616/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.0",
-   "genres": [
-    "Animation",
-    "Documentary",
-    "Drama",
-    "War"
-   ],
-   "description": "Fans of Children of Men love it too.\nClose to Iron Man in themes.",
-   "runtime": "90 min"
-  },
-  {
    "id": "tt0085218",
    "type": "movie",
    "name": "Barefoot Gen",
@@ -960,6 +943,23 @@
    ],
    "description": "Story like Oppenheimer.\nClose to Godzilla Minus Zero in themes.\nStreaming on JustWatch TV+, RetroCrush.",
    "runtime": "83 min"
+  },
+  {
+   "id": "tt1185616",
+   "type": "movie",
+   "name": "Waltz with Bashir",
+   "poster": "https://images.metahub.space/poster/medium/tt1185616/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Documentary",
+    "Drama",
+    "War"
+   ],
+   "description": "Fans of Children of Men love it too.\nClose to Iron Man in themes.",
+   "runtime": "90 min"
   },
   {
    "id": "tt2576852",
@@ -1006,7 +1006,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Close to The Grand Budapest Hotel in cast and crew.\nFans of The Grand Budapest Hotel love it too.\nStreaming on Disney+.",
+   "description": "Fans of The Grand Budapest Hotel love it too.\nClose to The Grand Budapest Hotel in cast and crew.\nStreaming on Disney+.",
    "runtime": "87 min"
   },
   {
@@ -1062,6 +1062,22 @@
    "runtime": "90 min"
   },
   {
+   "id": "tt0120363",
+   "type": "movie",
+   "name": "Toy Story 2",
+   "poster": "https://images.metahub.space/poster/medium/tt0120363/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "7.9",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "description": "Fans of The Matrix love it too.\nClose to Arcane in cast and crew.\nStreaming on Disney+, Hulu.",
+   "runtime": "92 min"
+  },
+  {
    "id": "tt14636186",
    "type": "movie",
    "name": "The Venture Bros.: Radiant Is the Blood of the Baboon Heart",
@@ -1077,22 +1093,6 @@
    ],
    "description": "Your people: Clancy Brown, J.K. Simmons.\nClose to The Legend of Vox Machina in cast and crew.\nStreaming on HBO Max.",
    "runtime": "84 min"
-  },
-  {
-   "id": "tt0120363",
-   "type": "movie",
-   "name": "Toy Story 2",
-   "poster": "https://images.metahub.space/poster/medium/tt0120363/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "7.9",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ],
-   "description": "Fans of The Matrix love it too.\nClose to Arcane in cast and crew.\nStreaming on Disney+, Hulu.",
-   "runtime": "92 min"
   },
   {
    "id": "tt0107688",
@@ -1292,7 +1292,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Narrative match: found-family, love-as-only-weapon.\nClose to Catch Me If You Can in themes.",
+   "description": "Narrative match: found-family, love-as-only-weapon.\nStory like Dark.",
    "runtime": "92 min"
   },
   {
@@ -1325,7 +1325,7 @@
     "Animation",
     "Drama"
    ],
-   "description": "Close to The Dark Knight Rises in cast and crew.\nClose to Spider-Man: Into the Spider-Verse in themes.\nStreaming on HBO Max.",
+   "description": "Story like The Dark Knight.\nClose to The Dark Knight Rises in cast and crew.\nStreaming on HBO Max.",
    "runtime": "79 min"
   },
   {
@@ -1342,7 +1342,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Close to Spider-Man: Into the Spider-Verse in themes.\nStory like Future Man.\nStreaming on HBO Max.",
+   "description": "Story like Future Man.\nClose to Spider-Man: Into the Spider-Verse in themes.\nStreaming on HBO Max.",
    "runtime": "90 min"
   },
   {
@@ -1359,8 +1359,24 @@
     "Crime",
     "Science Fiction"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to RoboCop in themes.",
+   "description": "Fans of Howl's Moving Castle love it too.\nStory like The Night Agent.",
    "runtime": "85 min"
+  },
+  {
+   "id": "tt0275277",
+   "type": "movie",
+   "name": "Cowboy Bebop: The Movie",
+   "poster": "https://images.metahub.space/poster/medium/tt0275277/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Story like John Wick: Chapter 3 - Parabellum.\nFans of Howl's Moving Castle love it too.",
+   "runtime": "115 min"
   },
   {
    "id": "tt11107074",
@@ -1380,20 +1396,20 @@
    "runtime": "104 min"
   },
   {
-   "id": "tt0275277",
+   "id": "tt2967286",
    "type": "movie",
-   "name": "Cowboy Bebop: The Movie",
-   "poster": "https://images.metahub.space/poster/medium/tt0275277/img",
+   "name": "Steins;Gate: The Movie - Load Region of Déjà Vu",
+   "poster": "https://images.metahub.space/poster/medium/tt2967286/img",
    "posterShape": "poster",
-   "releaseInfo": "2001",
+   "releaseInfo": "2013",
    "imdbRating": "7.8",
    "genres": [
-    "Action",
     "Animation",
+    "Drama",
     "Science Fiction"
    ],
-   "description": "Story like John Wick: Chapter 3 - Parabellum.\nFans of Howl's Moving Castle love it too.",
-   "runtime": "115 min"
+   "description": "Close to Solo Leveling in themes.\nStory like The Butterfly Effect.",
+   "runtime": "90 min"
   },
   {
    "id": "tt0113824",
@@ -1412,20 +1428,21 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt2967286",
+   "id": "tt29474455",
    "type": "movie",
-   "name": "Steins;Gate: The Movie - Load Region of Déjà Vu",
-   "poster": "https://images.metahub.space/poster/medium/tt2967286/img",
+   "name": "South Park: Joining the Panderverse",
+   "poster": "https://images.metahub.space/poster/medium/tt29474455/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
+   "releaseInfo": "2023",
    "imdbRating": "7.8",
    "genres": [
     "Animation",
-    "Drama",
-    "Science Fiction"
+    "Comedy",
+    "Science Fiction",
+    "TV Movie"
    ],
-   "description": "Close to Solo Leveling in themes.\nStory like The Butterfly Effect.",
-   "runtime": "90 min"
+   "description": "Close to Spider-Man: Into the Spider-Verse in themes.\nStory like Future Man.\nStreaming on HBO Max, Paramount+.",
+   "runtime": "49 min"
   },
   {
    "id": "tt14331144",
@@ -1442,23 +1459,6 @@
    ],
    "description": "Close to Howl's Moving Castle in themes.\nFans of Spider-Man: Across the Spider-Verse love it too.\nStreaming on Netflix, Prime Video, Disney+, Hulu, Crunchyroll.",
    "runtime": "105 min"
-  },
-  {
-   "id": "tt29474455",
-   "type": "movie",
-   "name": "South Park: Joining the Panderverse",
-   "poster": "https://images.metahub.space/poster/medium/tt29474455/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Science Fiction",
-    "TV Movie"
-   ],
-   "description": "Close to Spider-Man: Into the Spider-Verse in themes.\nClose to Team America: World Police in cast and crew.\nStreaming on HBO Max, Paramount+.",
-   "runtime": "49 min"
   },
   {
    "id": "tt23770030",
@@ -1494,6 +1494,23 @@
    "runtime": "95 min"
   },
   {
+   "id": "tt0368667",
+   "type": "movie",
+   "name": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
+   "poster": "https://images.metahub.space/poster/medium/tt0368667/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.8",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Music",
+    "Science Fiction"
+   ],
+   "description": "Story like Bugonia.\nClose to Gattaca in themes.",
+   "runtime": "68 min"
+  },
+  {
    "id": "tt0107692",
    "type": "movie",
    "name": "Ninja Scroll",
@@ -1509,22 +1526,6 @@
    ],
    "description": "Fans of Howl's Moving Castle love it too.\nClose to Castlevania in themes.\nStreaming on HiDive, Hidive.",
    "runtime": "94 min"
-  },
-  {
-   "id": "tt2061702",
-   "type": "movie",
-   "name": "Hotarubi no Mori e",
-   "poster": "https://images.metahub.space/poster/medium/tt2061702/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nClose to Solo Leveling in cast and crew.",
-   "runtime": "45 min"
   },
   {
    "id": "tt4769824",
@@ -1544,21 +1545,20 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt0368667",
+   "id": "tt2061702",
    "type": "movie",
-   "name": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
-   "poster": "https://images.metahub.space/poster/medium/tt0368667/img",
+   "name": "Hotarubi no Mori e",
+   "poster": "https://images.metahub.space/poster/medium/tt2061702/img",
    "posterShape": "poster",
-   "releaseInfo": "2003",
+   "releaseInfo": "2011",
    "imdbRating": "7.8",
    "genres": [
-    "Adventure",
     "Animation",
-    "Music",
-    "Science Fiction"
+    "Fantasy",
+    "Romance"
    ],
-   "description": "Close to Gattaca in themes.\nStory like Bugonia.",
-   "runtime": "68 min"
+   "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nClose to Solo Leveling in cast and crew.",
+   "runtime": "45 min"
   },
   {
    "id": "tt0291350",
@@ -1657,7 +1657,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to Spider-Man: Across the Spider-Verse in cast and crew.\nFans of The Avengers love it too.",
+   "description": "Fans of The Avengers love it too.\nClose to Spider-Man: Across the Spider-Verse in cast and crew.",
    "runtime": "100 min"
   }
  ]

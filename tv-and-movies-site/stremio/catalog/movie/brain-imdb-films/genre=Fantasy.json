@@ -161,7 +161,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to Doctor Strange in the Multiverse of Madness in themes.\nStory like The Gentlemen.\nStreaming on Prime Video, Paramount+, Peacock, Peacock Premium+.",
+   "description": "Close to Doctor Strange in the Multiverse of Madness in themes.\nStory like The Gentlemen.\nStreaming on Prime Video, fuboTV, Paramount+, Peacock, Peacock Premium+.",
    "runtime": "131 min"
   },
   {
@@ -275,7 +275,7 @@
     "Drama",
     "Fantasy"
    ],
-   "description": "Close to Dredd in themes.\nShares Yasuko Kobayashi (writer) with Death Note, Attack on Titan.",
+   "description": "Close to Dredd in themes.\nStory like 24.",
    "runtime": "122 min"
   },
   {
@@ -292,7 +292,7 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Shares Reina Ueda (actor) with Solo Leveling (loved).\nClose to Warrior in themes.\nStreaming on Crunchyroll.",
+   "description": "Close to Warrior in themes.\nShares Reina Ueda (actor) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
    "runtime": "100 min"
   },
   {
@@ -438,7 +438,7 @@
     "Adventure",
     "Fantasy"
    ],
-   "description": "Close to Game of Thrones in themes.\nStory like The Last Kingdom.\nStreaming on Netflix, Hulu.",
+   "description": "Story like The Last Kingdom.\nClose to Game of Thrones in themes.\nStreaming on Netflix, Hulu.",
    "runtime": "167 min"
   },
   {
@@ -605,6 +605,22 @@
    "runtime": "117 min"
   },
   {
+   "id": "tt0016847",
+   "type": "movie",
+   "name": "Faust",
+   "poster": "https://images.metahub.space/poster/medium/tt0016847/img",
+   "posterShape": "poster",
+   "releaseInfo": "1926",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Close to 12 Monkeys in themes.\nStory like Schindler's List.\nStreaming on MUBI, Kino Film Collection.",
+   "runtime": "106 min"
+  },
+  {
    "id": "tt0032138",
    "type": "movie",
    "name": "The Wizard of Oz",
@@ -621,20 +637,19 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt0016847",
+   "id": "tt0044008",
    "type": "movie",
-   "name": "Faust",
-   "poster": "https://images.metahub.space/poster/medium/tt0016847/img",
+   "name": "Scrooge",
+   "poster": "https://images.metahub.space/poster/medium/tt0044008/img",
    "posterShape": "poster",
-   "releaseInfo": "1926",
+   "releaseInfo": "1951",
    "imdbRating": "8.1",
    "genres": [
     "Drama",
-    "Fantasy",
-    "Horror"
+    "Fantasy"
    ],
-   "description": "Close to 12 Monkeys in themes.\nStory like Schindler's List.\nStreaming on MUBI, Kino Film Collection.",
-   "runtime": "106 min"
+   "description": "Close to House of Lies in themes.\nStory like The Game.\nStreaming on Dove.",
+   "runtime": "86 min"
   },
   {
    "id": "tt0097223",
@@ -652,21 +667,6 @@
    ],
    "description": "Close to Preacher in themes.\nStory like Howl's Moving Castle.",
    "runtime": "142 min"
-  },
-  {
-   "id": "tt0044008",
-   "type": "movie",
-   "name": "Scrooge",
-   "poster": "https://images.metahub.space/poster/medium/tt0044008/img",
-   "posterShape": "poster",
-   "releaseInfo": "1951",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Fantasy"
-   ],
-   "description": "Close to House of Lies in themes.\nStory like The Game.\nStreaming on Dove.",
-   "runtime": "86 min"
   },
   {
    "id": "tt0046478",
@@ -701,6 +701,22 @@
    "runtime": "165 min"
   },
   {
+   "id": "tt0107048",
+   "type": "movie",
+   "name": "Groundhog Day",
+   "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Fans of The Terminator love it too.\nYour people: Michael Shannon.\nStreaming on Philo, AMC, Sony Pictures Core.",
+   "runtime": "101 min"
+  },
+  {
    "id": "tt2948372",
    "type": "movie",
    "name": "Soul",
@@ -716,22 +732,6 @@
     "Music"
    ],
    "description": "Fans of Knives Out love it too.\nYour people: Jamie Foxx.\nStreaming on Disney+.",
-   "runtime": "101 min"
-  },
-  {
-   "id": "tt0107048",
-   "type": "movie",
-   "name": "Groundhog Day",
-   "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Fans of The Terminator love it too.\nYour people: Michael Shannon.\nStreaming on Philo, AMC, Sony Pictures Core.",
    "runtime": "101 min"
   },
   {
@@ -766,7 +766,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to Howl's Moving Castle in cast and crew.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
    "runtime": "125 min"
   },
   {
@@ -886,22 +886,6 @@
    "runtime": "137 min"
   },
   {
-   "id": "tt0012364",
-   "type": "movie",
-   "name": "The Phantom Carriage",
-   "poster": "https://images.metahub.space/poster/medium/tt0012364/img",
-   "posterShape": "poster",
-   "releaseInfo": "1921",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Close to Nocturnal Animals in themes.\nStory like Westworld.\nStreaming on Criterion Channel, IndieFlix, IndieFlix Shorts.",
-   "runtime": "108 min"
-  },
-  {
    "id": "tt2926068",
    "type": "movie",
    "name": "Manam",
@@ -917,6 +901,22 @@
    ],
    "description": "Story like Magnolia.\nClose to The Good Place in themes.\nStreaming on Sun Nxt.",
    "runtime": "163 min"
+  },
+  {
+   "id": "tt0012364",
+   "type": "movie",
+   "name": "The Phantom Carriage",
+   "poster": "https://images.metahub.space/poster/medium/tt0012364/img",
+   "posterShape": "poster",
+   "releaseInfo": "1921",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Close to Nocturnal Animals in themes.\nStory like Westworld.\nStreaming on Criterion Channel, IndieFlix, IndieFlix Shorts.",
+   "runtime": "108 min"
   },
   {
    "id": "tt0319061",
@@ -1032,7 +1032,7 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Close to Love, Death & Robots in themes.\nStory like Under the Silver Lake.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Story like Under the Silver Lake.\nClose to Love, Death & Robots in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "128 min"
   },
   {
@@ -1064,7 +1064,7 @@
     "Drama",
     "Fantasy"
    ],
-   "description": "Close to Conclave in themes.\nStory like It's Always Sunny in Philadelphia.\nStreaming on Criterion Channel, Cultpix.",
+   "description": "Story like It's Always Sunny in Philadelphia.\nClose to Conclave in themes.\nStreaming on Criterion Channel, Cultpix.",
    "runtime": "93 min"
   },
   {
@@ -1274,7 +1274,7 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Fans of Being John Malkovich love it too.\nClose to Fear and Loathing in Las Vegas in cast and crew.\nStreaming on Netflix, Disney+, Hulu, Peacock, Philo, YouTube TV, AMC, Peacock Premium+.",
+   "description": "Fans of Being John Malkovich love it too.\nStory like Utopia.\nStreaming on Netflix, Disney+, Hulu, Peacock, Philo, YouTube TV, AMC, Peacock Premium+.",
    "runtime": "105 min"
   },
   {
@@ -1325,7 +1325,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Close to Spider-Man: Into the Spider-Verse in themes.\nStory like Future Man.\nStreaming on HBO Max.",
+   "description": "Story like Future Man.\nClose to Spider-Man: Into the Spider-Verse in themes.\nStreaming on HBO Max.",
    "runtime": "90 min"
   },
   {
@@ -1411,6 +1411,21 @@
    "runtime": "94 min"
   },
   {
+   "id": "tt0013442",
+   "type": "movie",
+   "name": "Nosferatu",
+   "poster": "https://images.metahub.space/poster/medium/tt0013442/img",
+   "posterShape": "poster",
+   "releaseInfo": "1922",
+   "imdbRating": "7.8",
+   "genres": [
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Preacher in themes.\nStreaming on Prime Video, JustWatch TV+, AMC+, Night Flight+, Shudder, Screambox, FlixFling, Eternal Family, Cultpix, Kino Film Collection, IndieFlix Shorts, Bloodstream, Cineverse.",
+   "runtime": "94 min"
+  },
+  {
    "id": "tt2061702",
    "type": "movie",
    "name": "Hotarubi no Mori e",
@@ -1425,21 +1440,6 @@
    ],
    "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nClose to Solo Leveling in cast and crew.",
    "runtime": "45 min"
-  },
-  {
-   "id": "tt0013442",
-   "type": "movie",
-   "name": "Nosferatu",
-   "poster": "https://images.metahub.space/poster/medium/tt0013442/img",
-   "posterShape": "poster",
-   "releaseInfo": "1922",
-   "imdbRating": "7.8",
-   "genres": [
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Preacher in themes.\nStreaming on Prime Video, JustWatch TV+, AMC+, Night Flight+, Shudder, Screambox, FlixFling, Eternal Family, Cultpix, Kino Film Collection, IndieFlix Shorts, Bloodstream, Cineverse.",
-   "runtime": "94 min"
   },
   {
    "id": "tt0058331",
@@ -1537,7 +1537,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to Spider-Man: Across the Spider-Verse in cast and crew.\nFans of The Avengers love it too.",
+   "description": "Fans of The Avengers love it too.\nClose to Spider-Man: Across the Spider-Verse in cast and crew.",
    "runtime": "100 min"
   },
   {
@@ -1616,27 +1616,24 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to The Departed in cast and crew.\nClose to Arcane in themes.\nStreaming on Peacock, Peacock Premium+.",
+   "description": "Close to The Departed in cast and crew.\nStory like 28 Years Later.\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "125 min"
   },
   {
-   "id": "tt0452039",
+   "id": "tt0104652",
    "type": "movie",
-   "name": "Mind Game",
-   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
+   "name": "Porco Rosso",
+   "poster": "https://images.metahub.space/poster/medium/tt0104652/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
+   "releaseInfo": "1992",
    "imdbRating": "7.7",
    "genres": [
     "Adventure",
     "Animation",
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Romance"
+    "Fantasy"
    ],
-   "description": "Narrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nClose to Squid Game in themes.\nStreaming on HBO Max.",
-   "runtime": "103 min"
+   "description": "Close to Howl's Moving Castle in cast and crew.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
+   "runtime": "93 min"
   }
  ]
 }

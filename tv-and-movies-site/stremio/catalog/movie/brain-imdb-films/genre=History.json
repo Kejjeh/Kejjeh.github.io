@@ -33,19 +33,19 @@
    "runtime": "206 min"
   },
   {
-   "id": "tt0090015",
+   "id": "tt16747572",
    "type": "movie",
-   "name": "Shoah",
-   "poster": "https://images.metahub.space/poster/medium/tt0090015/img",
+   "name": "The Silence of Swastika",
+   "poster": "https://images.metahub.space/poster/medium/tt16747572/img",
    "posterShape": "poster",
-   "releaseInfo": "1985",
+   "releaseInfo": "2021",
    "imdbRating": "8.7",
    "genres": [
     "Documentary",
     "History"
    ],
-   "description": "Close to Schindler's List in themes.\nStory like Schindler's List.\nStreaming on Philo.",
-   "runtime": "566 min"
+   "description": "Story like Schindler's List.\nShared genres: History.",
+   "runtime": "56 min"
   },
   {
    "id": "tt28089784",
@@ -64,19 +64,19 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt16747572",
+   "id": "tt0090015",
    "type": "movie",
-   "name": "The Silence of Swastika",
-   "poster": "https://images.metahub.space/poster/medium/tt16747572/img",
+   "name": "Shoah",
+   "poster": "https://images.metahub.space/poster/medium/tt0090015/img",
    "posterShape": "poster",
-   "releaseInfo": "2021",
+   "releaseInfo": "1985",
    "imdbRating": "8.7",
    "genres": [
     "Documentary",
     "History"
    ],
-   "description": "Story like Schindler's List.\nShared genres: History.",
-   "runtime": "56 min"
+   "description": "Close to Schindler's List in themes.\nStory like Schindler's List.\nStreaming on Philo.",
+   "runtime": "566 min"
   },
   {
    "id": "tt27610832",
@@ -219,7 +219,7 @@
     "History",
     "Romance"
    ],
-   "description": "Close to The Man in the High Castle in themes.\nStory like Avatar: The Way of Water.",
+   "description": "Story like Avatar: The Way of Water.\nClose to The Man in the High Castle in themes.",
    "runtime": "367 min"
   },
   {
@@ -470,7 +470,7 @@
     "Drama",
     "History"
    ],
-   "description": "Close to Movie 43 in cast and crew.\nClose to Once Upon a Time... in Hollywood in themes.",
+   "description": "Close to Movie 43 in cast and crew.\nStory like Synecdoche, New York.",
    "runtime": "128 min"
   },
   {
@@ -626,7 +626,7 @@
     "Drama",
     "History"
    ],
-   "description": "Fans of 1917 love it too.\nClose to The Agency in cast and crew.\nStreaming on Disney+, fuboTV, YouTube TV, FXNow.",
+   "description": "Fans of 1917 love it too.\nYour people: Matt Damon, Christian Bale, Jon Bernthal.\nStreaming on Disney+, fuboTV, YouTube TV, FXNow.",
    "runtime": "153 min"
   },
   {
@@ -687,7 +687,7 @@
     "Drama",
     "History"
    ],
-   "description": "Fans of GoodFellas love it too.\nClose to GoodFellas in cast and crew.\nStreaming on fuboTV, MGM+, Philo.",
+   "description": "Fans of GoodFellas love it too.\nYour people: Robert De Niro, John Turturro.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "129 min"
   },
   {
@@ -737,23 +737,6 @@
    "runtime": "93 min"
   },
   {
-   "id": "tt0405508",
-   "type": "movie",
-   "name": "Rang De Basanti",
-   "poster": "https://images.metahub.space/poster/medium/tt0405508/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "History",
-    "Romance"
-   ],
-   "description": "Shares Adam Bohling (producer) with Kingsman: The Secret Service (loved).\nShares David Reid (producer) with Kingsman: The Secret Service (loved).",
-   "runtime": "157 min"
-  },
-  {
    "id": "tt0052618",
    "type": "movie",
    "name": "Ben-Hur",
@@ -769,6 +752,23 @@
    ],
    "description": "Story like Dune: Part Two.\nFans of The Terminator love it too.\nStreaming on Philo.",
    "runtime": "212 min"
+  },
+  {
+   "id": "tt0405508",
+   "type": "movie",
+   "name": "Rang De Basanti",
+   "poster": "https://images.metahub.space/poster/medium/tt0405508/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "History",
+    "Romance"
+   ],
+   "description": "Shares Adam Bohling (producer) with Kingsman: The Secret Service (loved).\nShares David Reid (producer) with Kingsman: The Secret Service (loved).",
+   "runtime": "157 min"
   },
   {
    "id": "tt0050212",
@@ -787,6 +787,22 @@
    "runtime": "162 min"
   },
   {
+   "id": "tt1634013",
+   "type": "movie",
+   "name": "Montevideo, God Bless You!",
+   "poster": "https://images.metahub.space/poster/medium/tt1634013/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.1",
+   "genres": [
+    "Adventure",
+    "History",
+    "Romance"
+   ],
+   "description": "Story like The Last Kingdom.\nClose to Moneyball in themes.",
+   "runtime": "140 min"
+  },
+  {
    "id": "tt9851854",
    "type": "movie",
    "name": "Major",
@@ -801,37 +817,6 @@
    ],
    "description": "Close to Eternal Sunshine of the Spotless Mind in themes.\nStory like Warrior.\nStreaming on Netflix.",
    "runtime": "149 min"
-  },
-  {
-   "id": "tt1634013",
-   "type": "movie",
-   "name": "Montevideo, God Bless You!",
-   "poster": "https://images.metahub.space/poster/medium/tt1634013/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.1",
-   "genres": [
-    "Adventure",
-    "History",
-    "Romance"
-   ],
-   "description": "Close to Moneyball in themes.\nStory like The Last Kingdom.",
-   "runtime": "140 min"
-  },
-  {
-   "id": "tt14961016",
-   "type": "movie",
-   "name": "I'm Still Here",
-   "poster": "https://images.metahub.space/poster/medium/tt14961016/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Close to Blade Runner in themes.\nShares Rodrigo Teixeira (producer) with The Lighthouse, Ad Astra.\nStreaming on Hulu.",
-   "runtime": "137 min"
   },
   {
    "id": "tt0019254",
@@ -849,19 +834,19 @@
    "runtime": "81 min"
   },
   {
-   "id": "tt0056241",
+   "id": "tt14961016",
    "type": "movie",
-   "name": "The Miracle Worker",
-   "poster": "https://images.metahub.space/poster/medium/tt0056241/img",
+   "name": "I'm Still Here",
+   "poster": "https://images.metahub.space/poster/medium/tt14961016/img",
    "posterShape": "poster",
-   "releaseInfo": "1962",
+   "releaseInfo": "2024",
    "imdbRating": "8.1",
    "genres": [
     "Drama",
     "History"
    ],
-   "description": "Close to Tombstone in themes.\nStory like Under the Silver Lake.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
-   "runtime": "106 min"
+   "description": "Close to Blade Runner in themes.\nShares Rodrigo Teixeira (producer) with The Lighthouse, Ad Astra.\nStreaming on Hulu.",
+   "runtime": "137 min"
   },
   {
    "id": "tt0058946",
@@ -878,6 +863,21 @@
    ],
    "description": "Story like American Gangster.\nClose to Inglourious Basterds in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "122 min"
+  },
+  {
+   "id": "tt0056241",
+   "type": "movie",
+   "name": "The Miracle Worker",
+   "poster": "https://images.metahub.space/poster/medium/tt0056241/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Tombstone in themes.\nStory like Under the Silver Lake.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
+   "runtime": "106 min"
   },
   {
    "id": "tt0169102",
@@ -1034,7 +1034,7 @@
     "Documentary",
     "History"
    ],
-   "description": "Fans of Thank You for Smoking love it too.\nClose to Gattaca in cast and crew.\nStreaming on Artiflix.",
+   "description": "Fans of Thank You for Smoking love it too.\nStory like The Man in the High Castle.\nStreaming on Artiflix.",
    "runtime": "98 min"
   },
   {
@@ -1054,22 +1054,6 @@
    "runtime": "117 min"
   },
   {
-   "id": "tt4573394",
-   "type": "movie",
-   "name": "Endless Corridor",
-   "poster": "https://images.metahub.space/poster/medium/tt4573394/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.0",
-   "genres": [
-    "Documentary",
-    "Drama",
-    "History"
-   ],
-   "description": "Shares Jeremy Irons (actor) with Watchmen, Zack Snyder's Justice League (loved).\nClose to Zack Snyder's Justice League in cast and crew.",
-   "runtime": "51 min"
-  },
-  {
    "id": "tt0386064",
    "type": "movie",
    "name": "Tae Guk Gi: The Brotherhood of War",
@@ -1084,8 +1068,24 @@
     "History",
     "War"
    ],
-   "description": "Fans of Downfall love it too.\nStory like Saving Private Ryan.",
+   "description": "Story like Saving Private Ryan.\nFans of Downfall love it too.",
    "runtime": "148 min"
+  },
+  {
+   "id": "tt4573394",
+   "type": "movie",
+   "name": "Endless Corridor",
+   "poster": "https://images.metahub.space/poster/medium/tt4573394/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.0",
+   "genres": [
+    "Documentary",
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Jeremy Irons (actor) with Watchmen, Zack Snyder's Justice League (loved).\nClose to Zack Snyder's Justice League in cast and crew.",
+   "runtime": "51 min"
   },
   {
    "id": "tt8633462",
@@ -1119,22 +1119,6 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt0222012",
-   "type": "movie",
-   "name": "Hey Ram",
-   "poster": "https://images.metahub.space/poster/medium/tt0222012/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.0",
-   "genres": [
-    "Crime",
-    "Drama",
-    "History"
-   ],
-   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nClose to Judas and the Black Messiah in themes.\nStreaming on Eros Now Select.",
-   "runtime": "199 min"
-  },
-  {
    "id": "tt8108268",
    "type": "movie",
    "name": "The Tashkent Files",
@@ -1150,6 +1134,22 @@
    ],
    "description": "Close to Utopia in themes.\nShares Pankaj Tripathi (actor) with Extraction (liked).",
    "runtime": "144 min"
+  },
+  {
+   "id": "tt0222012",
+   "type": "movie",
+   "name": "Hey Ram",
+   "poster": "https://images.metahub.space/poster/medium/tt0222012/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ],
+   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nClose to Judas and the Black Messiah in themes.\nStreaming on Eros Now Select.",
+   "runtime": "199 min"
   },
   {
    "id": "tt10554232",
@@ -1199,6 +1199,23 @@
    "runtime": "108 min"
   },
   {
+   "id": "tt2150209",
+   "type": "movie",
+   "name": "My Grandfather's People",
+   "poster": "https://images.metahub.space/poster/medium/tt2150209/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family",
+    "History"
+   ],
+   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama, Family, History.",
+   "runtime": "123 min"
+  },
+  {
    "id": "tt0118751",
    "type": "movie",
    "name": "Border",
@@ -1216,22 +1233,6 @@
    "runtime": "176 min"
   },
   {
-   "id": "tt11555492",
-   "type": "movie",
-   "name": "Farha",
-   "poster": "https://images.metahub.space/poster/medium/tt11555492/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Close to Darkest Hour in themes.\nStory like Schindler's List.\nStreaming on Shahid VIP.",
-   "runtime": "92 min"
-  },
-  {
    "id": "tt0036506",
    "type": "movie",
    "name": "Day of Wrath",
@@ -1247,21 +1248,20 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt2150209",
+   "id": "tt11555492",
    "type": "movie",
-   "name": "My Grandfather's People",
-   "poster": "https://images.metahub.space/poster/medium/tt2150209/img",
+   "name": "Farha",
+   "poster": "https://images.metahub.space/poster/medium/tt11555492/img",
    "posterShape": "poster",
-   "releaseInfo": "2011",
+   "releaseInfo": "2021",
    "imdbRating": "8.0",
    "genres": [
-    "Comedy",
     "Drama",
-    "Family",
-    "History"
+    "History",
+    "War"
    ],
-   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama, Family, History.",
-   "runtime": "123 min"
+   "description": "Close to Darkest Hour in themes.\nStory like Schindler's List.\nStreaming on Shahid VIP.",
+   "runtime": "92 min"
   },
   {
    "id": "tt0060107",
@@ -1370,7 +1370,7 @@
     "Drama",
     "History"
    ],
-   "description": "Close to 2001: A Space Odyssey in cast and crew.\nClose to Gladiator in themes.\nStreaming on fuboTV, MGM+, Philo.",
+   "description": "Close to 2001: A Space Odyssey in cast and crew.\nStory like Gladiator.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "197 min"
   },
   {
@@ -1386,7 +1386,7 @@
     "Drama",
     "History"
    ],
-   "description": "Close to Downfall in cast and crew.\nClose to Collateral in themes.\nStreaming on Prime Video.",
+   "description": "Close to Downfall in cast and crew.\nFans of Parasite love it too.\nStreaming on Prime Video.",
    "runtime": "138 min"
   },
   {
@@ -1418,7 +1418,7 @@
     "History",
     "War"
    ],
-   "description": "Close to Saving Private Ryan in themes.\nStory like Darkest Hour.\nStreaming on fuboTV.",
+   "description": "Story like Darkest Hour.\nClose to Saving Private Ryan in themes.\nStreaming on fuboTV.",
    "runtime": "172 min"
   },
   {
@@ -1435,7 +1435,7 @@
     "History",
     "War"
    ],
-   "description": "Close to Shōgun in themes.\nStory like The Last Kingdom.",
+   "description": "Story like The Last Kingdom.\nClose to Shōgun in themes.",
    "runtime": "180 min"
   },
   {
@@ -1455,6 +1455,22 @@
    "runtime": "123 min"
   },
   {
+   "id": "tt0015648",
+   "type": "movie",
+   "name": "Battleship Potemkin",
+   "poster": "https://images.metahub.space/poster/medium/tt0015648/img",
+   "posterShape": "poster",
+   "releaseInfo": "1925",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Story like The Trial of the Chicago 7.\nClose to Tinker Tailor Soldier Spy in themes.\nStreaming on HBO Max, JustWatch TV+, Brew, YouTube TV, Criterion Channel, FlixFling, Klassiki, Kino Film Collection.",
+   "runtime": "75 min"
+  },
+  {
    "id": "tt3562110",
    "type": "movie",
    "name": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh",
@@ -1468,22 +1484,6 @@
    ],
    "description": "Close to Oppenheimer in themes.\nShared genres: Drama, History.\nStreaming on Hulu.",
    "runtime": "135 min"
-  },
-  {
-   "id": "tt0015648",
-   "type": "movie",
-   "name": "Battleship Potemkin",
-   "poster": "https://images.metahub.space/poster/medium/tt0015648/img",
-   "posterShape": "poster",
-   "releaseInfo": "1925",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Close to Tinker Tailor Soldier Spy in themes.\nStory like The Trial of the Chicago 7.\nStreaming on HBO Max, JustWatch TV+, Brew, YouTube TV, Criterion Channel, FlixFling, Klassiki, Kino Film Collection.",
-   "runtime": "75 min"
   },
   {
    "id": "tt0072443",
@@ -1528,7 +1528,7 @@
     "History",
     "Music"
    ],
-   "description": "Close to The Hangover in cast and crew.\nFans of Sicario love it too.\nStreaming on Netflix, Starz.",
+   "description": "Fans of Sicario love it too.\nClose to The Hangover in cast and crew.\nStreaming on Netflix, Starz.",
    "runtime": "147 min"
   },
   {

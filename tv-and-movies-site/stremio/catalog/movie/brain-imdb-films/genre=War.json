@@ -313,7 +313,7 @@
     "Drama",
     "War"
    ],
-   "description": "Close to Shōgun in cast and crew.\nShares James Clavell (writer) with Shōgun (loved).\nStreaming on fuboTV, MGM+, YouTube TV, History Vault.",
+   "description": "Close to Shōgun in cast and crew.\nShares James Clavell (writer) with Shōgun (loved).\nStreaming on fuboTV, MGM+, YouTube TV.",
    "runtime": "173 min"
   },
   {
@@ -397,6 +397,21 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt0075404",
+   "type": "movie",
+   "name": "The Ascent",
+   "poster": "https://images.metahub.space/poster/medium/tt0075404/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Close to Mr. & Mrs. Smith in themes.\nStory like Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb.\nStreaming on Criterion Channel.",
+   "runtime": "110 min"
+  },
+  {
    "id": "tt0031381",
    "type": "movie",
    "name": "Gone with the Wind",
@@ -411,21 +426,6 @@
    ],
    "description": "Close to Django Unchained in themes.\nShared genres: Drama, Romance, War.\nStreaming on HBO Max, YouTube TV.",
    "runtime": "238 min"
-  },
-  {
-   "id": "tt0075404",
-   "type": "movie",
-   "name": "The Ascent",
-   "poster": "https://images.metahub.space/poster/medium/tt0075404/img",
-   "posterShape": "poster",
-   "releaseInfo": "1977",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Close to Mr. & Mrs. Smith in themes.\nStory like Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb.\nStreaming on Criterion Channel.",
-   "runtime": "110 min"
   },
   {
    "id": "tt6316138",
@@ -553,6 +553,21 @@
    "runtime": "99 min"
   },
   {
+   "id": "tt0020629",
+   "type": "movie",
+   "name": "All Quiet on the Western Front",
+   "poster": "https://images.metahub.space/poster/medium/tt0020629/img",
+   "posterShape": "poster",
+   "releaseInfo": "1930",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Story like 1917.\nClose to 1917 in themes.\nStreaming on fuboTV, JustWatch TV+.",
+   "runtime": "133 min"
+  },
+  {
    "id": "tt35511966",
    "type": "movie",
    "name": "LA BOLA NEGRA",
@@ -568,21 +583,6 @@
    "runtime": "159 min"
   },
   {
-   "id": "tt0020629",
-   "type": "movie",
-   "name": "All Quiet on the Western Front",
-   "poster": "https://images.metahub.space/poster/medium/tt0020629/img",
-   "posterShape": "poster",
-   "releaseInfo": "1930",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Close to 1917 in themes.\nStory like 1917.\nStreaming on fuboTV, JustWatch TV+.",
-   "runtime": "133 min"
-  },
-  {
    "id": "tt0017925",
    "type": "movie",
    "name": "The General",
@@ -595,7 +595,7 @@
     "Romance",
     "War"
    ],
-   "description": "Close to O Brother, Where Art Thou? in themes.\nStory like Source Code.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
+   "description": "Story like Source Code.\nClose to O Brother, Where Art Thou? in themes.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
    "runtime": "79 min"
   },
   {
@@ -611,7 +611,7 @@
     "Romance",
     "War"
    ],
-   "description": "Close to Lovecraft Country in themes.\nStory like The Adjustment Bureau.\nStreaming on Prime Video, YouTube TV.",
+   "description": "Story like The Adjustment Bureau.\nClose to Lovecraft Country in themes.\nStreaming on Prime Video, YouTube TV.",
    "runtime": "171 min"
   },
   {
@@ -710,24 +710,8 @@
     "History",
     "War"
    ],
-   "description": "Fans of Downfall love it too.\nStory like Saving Private Ryan.",
+   "description": "Story like Saving Private Ryan.\nFans of Downfall love it too.",
    "runtime": "148 min"
-  },
-  {
-   "id": "tt8633462",
-   "type": "movie",
-   "name": "Quo Vadis, Aida?",
-   "poster": "https://images.metahub.space/poster/medium/tt8633462/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Fans of Judas and the Black Messiah love it too.\nClose to Avengers: Infinity War in themes.\nStreaming on Klassiki.",
-   "runtime": "104 min"
   },
   {
    "id": "tt0114787",
@@ -746,6 +730,22 @@
    "runtime": "170 min"
   },
   {
+   "id": "tt8633462",
+   "type": "movie",
+   "name": "Quo Vadis, Aida?",
+   "poster": "https://images.metahub.space/poster/medium/tt8633462/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Fans of Judas and the Black Messiah love it too.\nClose to Avengers: Infinity War in themes.\nStreaming on Klassiki.",
+   "runtime": "104 min"
+  },
+  {
    "id": "tt0063611",
    "type": "movie",
    "name": "Shame",
@@ -759,23 +759,6 @@
    ],
    "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Minority Report in cast and crew.\nStreaming on Criterion Channel.",
    "runtime": "104 min"
-  },
-  {
-   "id": "tt1185616",
-   "type": "movie",
-   "name": "Waltz with Bashir",
-   "poster": "https://images.metahub.space/poster/medium/tt1185616/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.0",
-   "genres": [
-    "Animation",
-    "Documentary",
-    "Drama",
-    "War"
-   ],
-   "description": "Fans of Children of Men love it too.\nClose to Iron Man in themes.",
-   "runtime": "90 min"
   },
   {
    "id": "tt0085218",
@@ -793,6 +776,23 @@
    ],
    "description": "Story like Oppenheimer.\nClose to Godzilla Minus Zero in themes.\nStreaming on JustWatch TV+, RetroCrush.",
    "runtime": "83 min"
+  },
+  {
+   "id": "tt1185616",
+   "type": "movie",
+   "name": "Waltz with Bashir",
+   "poster": "https://images.metahub.space/poster/medium/tt1185616/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Documentary",
+    "Drama",
+    "War"
+   ],
+   "description": "Fans of Children of Men love it too.\nClose to Iron Man in themes.",
+   "runtime": "90 min"
   },
   {
    "id": "tt10554232",
@@ -857,6 +857,22 @@
    "runtime": "105 min"
   },
   {
+   "id": "tt1171701",
+   "type": "movie",
+   "name": "The Breath",
+   "poster": "https://images.metahub.space/poster/medium/tt1171701/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "War"
+   ],
+   "description": "Story like 1917.\nClose to Inglourious Basterds in themes.\nStreaming on Prime Video.",
+   "runtime": "128 min"
+  },
+  {
    "id": "tt0036112",
    "type": "movie",
    "name": "The Life and Death of Colonel Blimp",
@@ -871,21 +887,6 @@
    ],
    "description": "Close to 1917 in themes.\nStory like Tinker Tailor Soldier Spy.\nStreaming on HBO Max, Criterion Channel, Artiflix.",
    "runtime": "163 min"
-  },
-  {
-   "id": "tt0038890",
-   "type": "movie",
-   "name": "Rome, Open City",
-   "poster": "https://images.metahub.space/poster/medium/tt0038890/img",
-   "posterShape": "poster",
-   "releaseInfo": "1945",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Close to The Man in the High Castle in themes.\nStory like John Wick: Chapter 2.\nStreaming on HBO Max, Criterion Channel, Darkroom, Artiflix.",
-   "runtime": "104 min"
   },
   {
    "id": "tt0118751",
@@ -905,20 +906,19 @@
    "runtime": "176 min"
   },
   {
-   "id": "tt1171701",
+   "id": "tt0038890",
    "type": "movie",
-   "name": "The Breath",
-   "poster": "https://images.metahub.space/poster/medium/tt1171701/img",
+   "name": "Rome, Open City",
+   "poster": "https://images.metahub.space/poster/medium/tt0038890/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
+   "releaseInfo": "1945",
    "imdbRating": "8.0",
    "genres": [
-    "Action",
     "Drama",
     "War"
    ],
-   "description": "Story like 1917.\nClose to Inglourious Basterds in themes.\nStreaming on Prime Video.",
-   "runtime": "128 min"
+   "description": "Close to The Man in the High Castle in themes.\nStory like John Wick: Chapter 2.\nStreaming on HBO Max, Criterion Channel, Darkroom, Artiflix.",
+   "runtime": "104 min"
   },
   {
    "id": "tt11555492",
@@ -980,8 +980,25 @@
     "History",
     "War"
    ],
-   "description": "Close to Saving Private Ryan in themes.\nStory like Darkest Hour.\nStreaming on fuboTV.",
+   "description": "Story like Darkest Hour.\nClose to Saving Private Ryan in themes.\nStreaming on fuboTV.",
    "runtime": "172 min"
+  },
+  {
+   "id": "tt0080979",
+   "type": "movie",
+   "name": "Kagemusha",
+   "poster": "https://images.metahub.space/poster/medium/tt0080979/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Story like The Last Kingdom.\nClose to Shōgun in themes.",
+   "runtime": "180 min"
   },
   {
    "id": "tt0059113",
@@ -998,23 +1015,6 @@
    ],
    "description": "Close to Magnolia in themes.\nShares Adrienne Corri (actor) with A Clockwork Orange (loved).",
    "runtime": "200 min"
-  },
-  {
-   "id": "tt0080979",
-   "type": "movie",
-   "name": "Kagemusha",
-   "poster": "https://images.metahub.space/poster/medium/tt0080979/img",
-   "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Close to Shōgun in themes.\nStory like The Last Kingdom.",
-   "runtime": "180 min"
   },
   {
    "id": "tt0046359",
@@ -1045,7 +1045,7 @@
     "History",
     "War"
    ],
-   "description": "Close to Tinker Tailor Soldier Spy in themes.\nStory like The Trial of the Chicago 7.\nStreaming on HBO Max, JustWatch TV+, Brew, YouTube TV, Criterion Channel, FlixFling, Klassiki, Kino Film Collection.",
+   "description": "Story like The Trial of the Chicago 7.\nClose to Tinker Tailor Soldier Spy in themes.\nStreaming on HBO Max, JustWatch TV+, Brew, YouTube TV, Criterion Channel, FlixFling, Klassiki, Kino Film Collection.",
    "runtime": "75 min"
   },
   {
@@ -1139,7 +1139,7 @@
     "Drama",
     "War"
    ],
-   "description": "Your people: Donald Sutherland.\nShares Jason Robards (actor) with Magnolia (loved).\nStreaming on Prime Video.",
+   "description": "Your people: Donald Sutherland.\nClose to Magnolia in cast and crew.\nStreaming on Prime Video.",
    "runtime": "112 min"
   },
   {
@@ -1174,23 +1174,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0323013",
-   "type": "movie",
-   "name": "Lakshya",
-   "poster": "https://images.metahub.space/poster/medium/tt0323013/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Drama",
-    "Romance",
-    "War"
-   ],
-   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStreaming on Netflix.",
-   "runtime": "186 min"
-  },
-  {
    "id": "tt0060474",
    "type": "movie",
    "name": "Don't Look Now... We're Being Shot At!",
@@ -1204,6 +1187,23 @@
    ],
    "description": "Story like 1917.\nClose to Napoleon in themes.\nStreaming on France Channel.",
    "runtime": "132 min"
+  },
+  {
+   "id": "tt0323013",
+   "type": "movie",
+   "name": "Lakshya",
+   "poster": "https://images.metahub.space/poster/medium/tt0323013/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Close to Charlie Wilson's War in cast and crew.\nShares Om Puri (actor) with Charlie Wilson's War (loved).\nStreaming on Netflix.",
+   "runtime": "186 min"
   },
   {
    "id": "tt4769824",
@@ -1253,6 +1253,22 @@
    "runtime": "133 min"
   },
   {
+   "id": "tt0080310",
+   "type": "movie",
+   "name": "Breaker Morant",
+   "poster": "https://images.metahub.space/poster/medium/tt0080310/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Story like 1917.\nClose to The Accountant in themes.\nStreaming on Prime Video, HBO Max, Criterion Channel, Shout! Factory.",
+   "runtime": "107 min"
+  },
+  {
    "id": "tt0037382",
    "type": "movie",
    "name": "To Have and Have Not",
@@ -1267,22 +1283,6 @@
    ],
    "description": "Close to The Man in the High Castle in themes.\nStory like Black Sails.",
    "runtime": "100 min"
-  },
-  {
-   "id": "tt0080310",
-   "type": "movie",
-   "name": "Breaker Morant",
-   "poster": "https://images.metahub.space/poster/medium/tt0080310/img",
-   "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Close to The Accountant in themes.\nStory like 1917.\nStreaming on Prime Video, HBO Max, Criterion Channel, Shout! Factory.",
-   "runtime": "107 min"
   },
   {
    "id": "tt0092965",
@@ -1344,7 +1344,7 @@
     "Thriller",
     "War"
    ],
-   "description": "Close to Starship Troopers in cast and crew.\nShares Paul Verhoeven (writer) with RoboCop (loved), Starship Troopers (loved), Total Recall (loved).",
+   "description": "Close to Starship Troopers in cast and crew.\nFans of Downfall love it too.",
    "runtime": "145 min"
   },
   {
@@ -1395,20 +1395,20 @@
    "runtime": "179 min"
   },
   {
-   "id": "tt3901826",
+   "id": "tt0041996",
    "type": "movie",
-   "name": "The Breadwinner",
-   "poster": "https://images.metahub.space/poster/medium/tt3901826/img",
+   "name": "Twelve O'Clock High",
+   "poster": "https://images.metahub.space/poster/medium/tt0041996/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
+   "releaseInfo": "1949",
    "imdbRating": "7.7",
    "genres": [
-    "Animation",
+    "Action",
     "Drama",
     "War"
    ],
-   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nClose to The Leftovers in themes.",
-   "runtime": "94 min"
+   "description": "Story like Oppenheimer.\nClose to Downfall in themes.\nStreaming on MGM+.",
+   "runtime": "132 min"
   },
   {
    "id": "tt0056197",
@@ -1427,20 +1427,20 @@
    "runtime": "178 min"
   },
   {
-   "id": "tt0041996",
+   "id": "tt3901826",
    "type": "movie",
-   "name": "Twelve O'Clock High",
-   "poster": "https://images.metahub.space/poster/medium/tt0041996/img",
+   "name": "The Breadwinner",
+   "poster": "https://images.metahub.space/poster/medium/tt3901826/img",
    "posterShape": "poster",
-   "releaseInfo": "1949",
+   "releaseInfo": "2017",
    "imdbRating": "7.7",
    "genres": [
-    "Action",
+    "Animation",
     "Drama",
     "War"
    ],
-   "description": "Close to Downfall in themes.\nStory like Oppenheimer.\nStreaming on MGM+.",
-   "runtime": "132 min"
+   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nClose to The Leftovers in themes.",
+   "runtime": "94 min"
   },
   {
    "id": "tt0043265",
@@ -1473,6 +1473,22 @@
    ],
    "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Counterpart in themes.\nStreaming on Prime Video, YouTube TV.",
    "runtime": "68 min"
+  },
+  {
+   "id": "tt0090315",
+   "type": "movie",
+   "name": "When the Wind Blows",
+   "poster": "https://images.metahub.space/poster/medium/tt0090315/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Drama",
+    "War"
+   ],
+   "description": "Story like Chernobyl.\nClose to Dredd in themes.\nStreaming on Prime Video, Night Flight+, Eternal Family, Midnight Pulp, Bloodstream, Cineverse.",
+   "runtime": "84 min"
   },
   {
    "id": "tt1124052",
@@ -1521,22 +1537,6 @@
    ],
    "description": "Close to GoodFellas in themes.\nShared genres: Drama, History, War.",
    "runtime": "150 min"
-  },
-  {
-   "id": "tt0090315",
-   "type": "movie",
-   "name": "When the Wind Blows",
-   "poster": "https://images.metahub.space/poster/medium/tt0090315/img",
-   "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "7.7",
-   "genres": [
-    "Animation",
-    "Drama",
-    "War"
-   ],
-   "description": "Close to Dredd in themes.\nStory like Chernobyl.\nStreaming on Prime Video, Night Flight+, Eternal Family, Midnight Pulp, Bloodstream, Cineverse.",
-   "runtime": "84 min"
   },
   {
    "id": "tt0052080",

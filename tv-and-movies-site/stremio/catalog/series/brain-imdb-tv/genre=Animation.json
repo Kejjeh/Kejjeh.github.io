@@ -113,7 +113,7 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 528.6 hours.\nClose to Black Sails in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 528.6 hours.\nStory like Black Sails.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "23 seasons, 1180 episodes"
   },
   {
@@ -164,7 +164,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 24.3 hours.\nClose to Solo Leveling in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 24.3 hours.\nStory like Dune: Part Two.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "1 season, 38 episodes"
   },
   {
@@ -201,6 +201,22 @@
    "runtime": "9 seasons, 291 episodes"
   },
   {
+   "id": "tt0318871",
+   "type": "series",
+   "name": "Berserk",
+   "poster": "https://images.metahub.space/poster/medium/tt0318871/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 12 hours.\nStory like Rogue One: A Star Wars Story.",
+   "runtime": "1 season, 25 episodes"
+  },
+  {
    "id": "tt0481256",
    "type": "series",
    "name": "Fighting Spirit",
@@ -216,22 +232,6 @@
    ],
    "description": "Stays good on IMDb for 38 hours.\nClose to F1 in themes.\nStreaming on Netflix, JustWatch TV+, Crunchyroll, RetroCrush, Cineverse.",
    "runtime": "3 seasons, 126 episodes"
-  },
-  {
-   "id": "tt0318871",
-   "type": "series",
-   "name": "Berserk",
-   "poster": "https://images.metahub.space/poster/medium/tt0318871/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.8",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 12 hours.\nClose to Deadpool in themes.",
-   "runtime": "1 season, 25 episodes"
   },
   {
    "id": "tt13309742",
@@ -299,6 +299,22 @@
    "runtime": "10 seasons, 279 episodes"
   },
   {
+   "id": "tt0988818",
+   "type": "series",
+   "name": "Gintama",
+   "poster": "https://images.metahub.space/poster/medium/tt0988818/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 183.5 hours.\nClose to Prometheus in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "11 seasons, 367 episodes"
+  },
+  {
    "id": "tt3398540",
    "type": "series",
    "name": "Haikyu!!",
@@ -313,22 +329,6 @@
    ],
    "description": "Stays good on IMDb for 51.2 hours.\nClose to 21 Jump Street in themes.\nStreaming on Netflix, Hulu, Crunchyroll, Tencent Video.",
    "runtime": "4 seasons, 85 episodes"
-  },
-  {
-   "id": "tt0988818",
-   "type": "series",
-   "name": "Gintama",
-   "poster": "https://images.metahub.space/poster/medium/tt0988818/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 183.5 hours.\nClose to Tropic Thunder in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
-   "runtime": "11 seasons, 367 episodes"
   },
   {
    "id": "tt0988824",
@@ -495,6 +495,22 @@
    "runtime": "8 seasons, 245 episodes"
   },
   {
+   "id": "tt2359704",
+   "type": "series",
+   "name": "JoJo's Bizarre Adventure",
+   "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 96.2 hours.\nClose to Preacher in themes.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
+   "runtime": "6 seasons, 214 episodes"
+  },
+  {
    "id": "tt11165358",
    "type": "series",
    "name": "Adventure Time: Distant Lands",
@@ -511,22 +527,6 @@
    ],
    "description": "Stays good on IMDb for 5.1 hours.\nClose to Heroes in themes.\nStreaming on Hulu, HBO Max.",
    "runtime": "Miniseries, 4 episodes"
-  },
-  {
-   "id": "tt2359704",
-   "type": "series",
-   "name": "JoJo's Bizarre Adventure",
-   "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 96.2 hours.\nClose to Preacher in themes.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
-   "runtime": "6 seasons, 214 episodes"
   },
   {
    "id": "tt0417373",
@@ -692,7 +692,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 35.5 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on YouTube TV.",
+   "description": "Stays good on IMDb for 35.5 hours.\nStory like The Adjustment Bureau.\nStreaming on YouTube TV.",
    "runtime": "5 seasons, 58 episodes"
   },
   {
@@ -840,38 +840,6 @@
    "runtime": "1 season, 47 episodes"
   },
   {
-   "id": "tt0182629",
-   "type": "series",
-   "name": "Rurouni Kenshin",
-   "poster": "https://images.metahub.space/poster/medium/tt0182629/img",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 26.1 hours.\nClose to Pantheon in themes.",
-   "runtime": "3 seasons, 94 episodes"
-  },
-  {
-   "id": "tt0088509",
-   "type": "series",
-   "name": "Dragon Ball",
-   "poster": "https://images.metahub.space/poster/medium/tt0088509/img",
-   "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 34.9 hours.\nClose to Solo Leveling in themes.\nStreaming on Hulu, Crunchyroll.",
-   "runtime": "1 season, 153 episodes"
-  },
-  {
    "id": "tt23139038",
    "type": "series",
    "name": "TO BE HERO X",
@@ -888,6 +856,22 @@
    "runtime": "2 seasons, 24 episodes"
   },
   {
+   "id": "tt0182629",
+   "type": "series",
+   "name": "Rurouni Kenshin",
+   "poster": "https://images.metahub.space/poster/medium/tt0182629/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 26.1 hours.\nClose to Pantheon in themes.",
+   "runtime": "3 seasons, 94 episodes"
+  },
+  {
    "id": "tt15614372",
    "type": "series",
    "name": "Tear Along the Dotted Line",
@@ -902,6 +886,22 @@
    ],
    "description": "Stays good on IMDb for 5.4 hours.\nClose to Spider-Man: Into the Spider-Verse in themes.\nStreaming on Netflix.",
    "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt0088509",
+   "type": "series",
+   "name": "Dragon Ball",
+   "poster": "https://images.metahub.space/poster/medium/tt0088509/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 34.9 hours.\nClose to Solo Leveling in themes.\nStreaming on Hulu, Crunchyroll.",
+   "runtime": "1 season, 153 episodes"
   },
   {
    "id": "tt0421357",
@@ -1002,6 +1002,21 @@
    "runtime": "2 seasons, 26 episodes"
   },
   {
+   "id": "tt0112175",
+   "type": "series",
+   "name": "Spider-Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0112175/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Animation"
+   ],
+   "description": "Stays good on IMDb for 42.7 hours.\nClose to The Avengers in cast and crew.\nStreaming on Disney+.",
+   "runtime": "5 seasons, 65 episodes"
+  },
+  {
    "id": "tt0103584",
    "type": "series",
    "name": "X-Men",
@@ -1017,21 +1032,6 @@
    ],
    "description": "Stays good on IMDb for 26.1 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Disney+.",
    "runtime": "5 seasons, 76 episodes"
-  },
-  {
-   "id": "tt0112175",
-   "type": "series",
-   "name": "Spider-Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0112175/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Animation"
-   ],
-   "description": "Close to The Avengers in cast and crew.\nStays good on IMDb for 42.7 hours.\nStreaming on Disney+.",
-   "runtime": "5 seasons, 65 episodes"
   },
   {
    "id": "tt1734135",
@@ -1165,6 +1165,22 @@
    "runtime": "6 seasons, 240 episodes"
   },
   {
+   "id": "tt0401747",
+   "type": "series",
+   "name": "Red vs. Blue",
+   "poster": "https://images.metahub.space/poster/medium/tt0401747/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 36.2 hours.\nStory like Mad Max: Fury Road.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
+   "runtime": "19 seasons, 351 episodes"
+  },
+  {
    "id": "tt5514358",
    "type": "series",
    "name": "Steins;Gate 0",
@@ -1179,38 +1195,6 @@
    ],
    "description": "Stays good on IMDb for 13.7 hours.\nClose to Loki in themes.\nStreaming on Crunchyroll.",
    "runtime": "1 season, 23 episodes"
-  },
-  {
-   "id": "tt0401747",
-   "type": "series",
-   "name": "Red vs. Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0401747/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 36.2 hours.\nClose to Castlevania: Nocturne in themes.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
-   "runtime": "19 seasons, 351 episodes"
-  },
-  {
-   "id": "tt7657124",
-   "type": "series",
-   "name": "The Heroes",
-   "poster": "https://images.metahub.space/poster/medium/tt7657124/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Documentary",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 25.6 hours.\nClose to The Hangover in themes.",
-   "runtime": "6 seasons, 70 episodes"
   },
   {
    "id": "tt0235923",
@@ -1228,6 +1212,22 @@
    ],
    "description": "Stays good on IMDb for 5 hours.\nStory like Pantheon.\nStreaming on Paramount+.",
    "runtime": "2 seasons, 46 episodes"
+  },
+  {
+   "id": "tt7657124",
+   "type": "series",
+   "name": "The Heroes",
+   "poster": "https://images.metahub.space/poster/medium/tt7657124/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Documentary",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 25.6 hours.\nClose to The Hangover in themes.",
+   "runtime": "6 seasons, 70 episodes"
   },
   {
    "id": "tt0161952",
@@ -1432,22 +1432,6 @@
    "runtime": "4 seasons, 62 episodes"
   },
   {
-   "id": "tt6354518",
-   "type": "series",
-   "name": "The Disastrous Life of Saiki K.",
-   "poster": "https://images.metahub.space/poster/medium/tt6354518/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.3",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 31.5 hours.\nClose to Portlandia in themes.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 48 episodes"
-  },
-  {
    "id": "tt13718450",
    "type": "series",
    "name": "86 EIGHTY-SIX",
@@ -1463,6 +1447,22 @@
    ],
    "description": "Stays good on IMDb for 15.5 hours.\nStory like Pacific Rim.\nStreaming on Crunchyroll.",
    "runtime": "1 season, 23 episodes"
+  },
+  {
+   "id": "tt6354518",
+   "type": "series",
+   "name": "The Disastrous Life of Saiki K.",
+   "poster": "https://images.metahub.space/poster/medium/tt6354518/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.3",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 31.5 hours.\nClose to Portlandia in themes.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 48 episodes"
   },
   {
    "id": "tt21030032",
@@ -1509,7 +1509,7 @@
     "Comedy",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 22.4 hours.\nClose to Solo Leveling in themes.\nStreaming on Netflix, Hulu, Crunchyroll, YouTube TV, Adult Swim, Rakuten Viki.",
+   "description": "Stays good on IMDb for 22.4 hours.\nStory like Heroes.\nStreaming on Netflix, Hulu, Crunchyroll, YouTube TV, Adult Swim, Rakuten Viki.",
    "runtime": "1 season, 24 episodes"
   },
   {
@@ -1525,7 +1525,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 13.8 hours.\nShares Fuka Ishii (writer) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
+   "description": "Stays good on IMDb for 13.8 hours.\nStory like The Last Kingdom.\nStreaming on Crunchyroll.",
    "runtime": "1 season, 23 episodes"
   },
   {
@@ -1545,6 +1545,22 @@
    "runtime": "1 season, 131 episodes"
   },
   {
+   "id": "tt0948103",
+   "type": "series",
+   "name": "Gurren Lagann",
+   "poster": "https://images.metahub.space/poster/medium/tt0948103/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 11.3 hours.\nStory like The Creator.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "1 season, 27 episodes"
+  },
+  {
    "id": "tt1409055",
    "type": "series",
    "name": "Dragon Ball Z Kai",
@@ -1560,22 +1576,6 @@
    ],
    "description": "Stays good on IMDb for 35.3 hours.\nClose to Solo Leveling in themes.\nStreaming on Hulu, YouTube TV, Adult Swim.",
    "runtime": "6 seasons, 158 episodes"
-  },
-  {
-   "id": "tt0948103",
-   "type": "series",
-   "name": "Gurren Lagann",
-   "poster": "https://images.metahub.space/poster/medium/tt0948103/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 11.3 hours.\nClose to Starship Troopers in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
-   "runtime": "1 season, 27 episodes"
   },
   {
    "id": "tt0220880",

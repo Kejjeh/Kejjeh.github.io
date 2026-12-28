@@ -27,7 +27,7 @@
     "Documentary",
     "Family"
    ],
-   "description": "Stays good on IMDb for 8.9 hours.\nClose to SpongeBob SquarePants in themes.\nStreaming on HBO Max, Philo, Discovery+, YouTube TV, Discovery +, Planet Earth.",
+   "description": "Stays good on IMDb for 8.9 hours.\nStory like Prometheus.\nStreaming on HBO Max, Philo, Discovery+, YouTube TV, Discovery +, Planet Earth.",
    "runtime": "Miniseries, 6 episodes"
   },
   {
@@ -61,6 +61,20 @@
    "runtime": "3 seasons, 61 episodes"
   },
   {
+   "id": "tt0081846",
+   "type": "series",
+   "name": "Cosmos: A Personal Voyage",
+   "poster": "https://images.metahub.space/poster/medium/tt0081846/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "9.3",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Stays good on IMDb for 24.8 hours.\nStory like Total Recall.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
    "id": "tt6769208",
    "type": "series",
    "name": "Blue Planet II",
@@ -76,20 +90,6 @@
    "runtime": "Miniseries, 7 episodes"
   },
   {
-   "id": "tt0081846",
-   "type": "series",
-   "name": "Cosmos: A Personal Voyage",
-   "poster": "https://images.metahub.space/poster/medium/tt0081846/img",
-   "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "9.3",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Stays good on IMDb for 24.8 hours.\nStory like Total Recall.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
    "id": "tt2395695",
    "type": "series",
    "name": "Cosmos",
@@ -100,7 +100,7 @@
    "genres": [
     "Documentary"
    ],
-   "description": "Stays good on IMDb for 19.7 hours.\nClose to Alien in themes.",
+   "description": "Stays good on IMDb for 19.7 hours.\nStory like Interstellar.",
    "runtime": "2 seasons, 26 episodes"
   },
   {
@@ -115,8 +115,22 @@
     "Documentary",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 42.6 hours.\nClose to Edge of Tomorrow in themes.",
+   "description": "Stays good on IMDb for 42.6 hours.\nStory like Schindler's List.",
    "runtime": "1 season, 26 episodes"
+  },
+  {
+   "id": "tt30263074",
+   "type": "series",
+   "name": "Sapne vs Everyone",
+   "poster": "https://images.metahub.space/poster/medium/tt30263074/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "9.2",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 29.1 hours.\nStory like Peep Show.\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 10 episodes"
   },
   {
    "id": "tt12392504",
@@ -132,20 +146,6 @@
    ],
    "description": "Stays good on IMDb for 17.8 hours.\nClose to Deadpool in themes.",
    "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt30263074",
-   "type": "series",
-   "name": "Sapne vs Everyone",
-   "poster": "https://images.metahub.space/poster/medium/tt30263074/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "9.2",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 29.1 hours.\nStory like Peep Show.\nStreaming on Prime Video.",
-   "runtime": "2 seasons, 10 episodes"
   },
   {
    "id": "tt7678620",
@@ -176,7 +176,7 @@
     "Documentary",
     "Family"
    ],
-   "description": "Stays good on IMDb for 16.8 hours.\nClose to Don't Look Up in themes.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 16.8 hours.\nStory like Prometheus.\nStreaming on Netflix.",
    "runtime": "2 seasons, 12 episodes"
   },
   {
@@ -258,21 +258,6 @@
    "runtime": "7 seasons, 60 episodes"
   },
   {
-   "id": "tt1043822",
-   "type": "series",
-   "name": "The Storks Will Return",
-   "poster": "https://images.metahub.space/poster/medium/tt1043822/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "9.1",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 36.6 hours.\nShared genres: Comedy, Drama.",
-   "runtime": "1 season, 25 episodes"
-  },
-  {
    "id": "tt1877514",
    "type": "series",
    "name": "The Vietnam War",
@@ -286,6 +271,21 @@
    ],
    "description": "Stays good on IMDb for 12.7 hours.\nStory like The Last Kingdom.\nStreaming on PBS Documentaries, Thirteen, WETA+.",
    "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt1043822",
+   "type": "series",
+   "name": "The Storks Will Return",
+   "poster": "https://images.metahub.space/poster/medium/tt1043822/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "9.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 36.6 hours.\nShared genres: Comedy, Drama.",
+   "runtime": "1 season, 25 episodes"
   },
   {
    "id": "tt14392248",
@@ -312,7 +312,7 @@
    "genres": [
     "Documentary"
    ],
-   "description": "Stays good on IMDb for 12.6 hours.\nClose to Alien in themes.\nStreaming on HBO Max, Philo, Discovery+, Discovery +, Planet Earth.",
+   "description": "Stays good on IMDb for 12.6 hours.\nStory like Dune.\nStreaming on HBO Max, Philo, Discovery+, Discovery +, Planet Earth.",
    "runtime": "Miniseries, 10 episodes"
   },
   {
@@ -340,7 +340,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Your people: Steve Carell, Bryan Cranston, John Krasinski (+1 more).\nStays good on IMDb for 152.7 hours.\nStreaming on Disney+, Peacock, YouTube TV, TBS, Peacock Premium+.",
+   "description": "Your people: Steve Carell, Bryan Cranston, John Krasinski (+1 more).\nStays good on IMDb for 152.7 hours.\nStreaming on Peacock, YouTube TV, TBS, Peacock Premium+.",
    "runtime": "9 seasons, 186 episodes"
   },
   {
@@ -425,20 +425,6 @@
    "runtime": "4 seasons, 12 episodes"
   },
   {
-   "id": "tt1806234",
-   "type": "series",
-   "name": "Human Planet",
-   "poster": "https://images.metahub.space/poster/medium/tt1806234/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "9.0",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Stays good on IMDb for 12.1 hours.\nYour people: John Hurt.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
    "id": "tt0103359",
    "type": "series",
    "name": "Batman: The Animated Series",
@@ -456,6 +442,20 @@
    "runtime": "4 seasons, 85 episodes"
   },
   {
+   "id": "tt1806234",
+   "type": "series",
+   "name": "Human Planet",
+   "poster": "https://images.metahub.space/poster/medium/tt1806234/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "9.0",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Stays good on IMDb for 12.1 hours.\nYour people: John Hurt.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
    "id": "tt0388629",
    "type": "series",
    "name": "One Piece",
@@ -468,7 +468,7 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 528.6 hours.\nClose to Black Sails in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 528.6 hours.\nStory like Black Sails.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "23 seasons, 1180 episodes"
   },
   {
@@ -498,7 +498,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 28.4 hours.\nClose to Movie 43 in themes.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 28.4 hours.\nStory like Lovecraft Country.\nStreaming on Paramount+.",
    "runtime": "5 seasons, 156 episodes"
   },
   {
@@ -533,20 +533,6 @@
    "runtime": "5 seasons, 40 episodes"
   },
   {
-   "id": "tt13675832",
-   "type": "series",
-   "name": "As If",
-   "poster": "https://images.metahub.space/poster/medium/tt13675832/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "9.0",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 42.2 hours.\nClose to Peep Show in themes.",
-   "runtime": "6 seasons, 68 episodes"
-  },
-  {
    "id": "tt0081912",
    "type": "series",
    "name": "Only Fools and Horses",
@@ -561,18 +547,18 @@
    "runtime": "7 seasons, 45 episodes"
   },
   {
-   "id": "tt5182866",
+   "id": "tt13675832",
    "type": "series",
-   "name": "Reply 1988",
-   "poster": "https://images.metahub.space/poster/medium/tt5182866/img",
+   "name": "As If",
+   "poster": "https://images.metahub.space/poster/medium/tt13675832/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
+   "releaseInfo": "2021",
    "imdbRating": "9.0",
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 41.4 hours.\nClose to Joker in themes.\nStreaming on Netflix, Tencent Video.",
-   "runtime": "1 season, 20 episodes"
+   "description": "Stays good on IMDb for 42.2 hours.\nClose to Peep Show in themes.",
+   "runtime": "6 seasons, 68 episodes"
   },
   {
    "id": "tt1831164",
@@ -590,6 +576,20 @@
    ],
    "description": "Stays good on IMDb for 270.8 hours.\nShared genres: Comedy, Drama, Family, Sci-Fi & Fantasy.",
    "runtime": "7 seasons, 144 episodes"
+  },
+  {
+   "id": "tt5182866",
+   "type": "series",
+   "name": "Reply 1988",
+   "poster": "https://images.metahub.space/poster/medium/tt5182866/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "9.0",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 41.4 hours.\nClose to Joker in themes.\nStreaming on Netflix, Tencent Video.",
+   "runtime": "1 season, 20 episodes"
   },
   {
    "id": "tt0268093",
@@ -633,7 +633,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Stays good on IMDb for 22 hours.\nClose to The Prestige in themes.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 22 hours.\nStory like Napoleon.\nStreaming on Netflix.",
    "runtime": "1 season, 16 episodes"
   },
   {
@@ -713,20 +713,6 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
-   "id": "tt28227737",
-   "type": "series",
-   "name": "Sandeep Bhaiya",
-   "poster": "https://images.metahub.space/poster/medium/tt28227737/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "9.0",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 7 hours.\nStory like Warrior.\nStreaming on Prime Video.",
-   "runtime": "1 season, 5 episodes"
-  },
-  {
    "id": "tt2092588",
    "type": "series",
    "name": "Frozen Planet",
@@ -739,6 +725,20 @@
    ],
    "description": "Stays good on IMDb for 9.8 hours.\nStory like Dune.\nStreaming on HBO Max, Philo, AMC+, Discovery+, BBC America, Discovery +, Planet Earth.",
    "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt28227737",
+   "type": "series",
+   "name": "Sandeep Bhaiya",
+   "poster": "https://images.metahub.space/poster/medium/tt28227737/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "9.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 7 hours.\nStory like Warrior.\nStreaming on Prime Video.",
+   "runtime": "1 season, 5 episodes"
   },
   {
    "id": "tt0296310",
@@ -860,7 +860,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 24.3 hours.\nClose to Solo Leveling in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 24.3 hours.\nStory like Dune: Part Two.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "1 season, 38 episodes"
   },
   {
@@ -981,20 +981,6 @@
    "runtime": "1 season, 5 episodes"
   },
   {
-   "id": "tt9735318",
-   "type": "series",
-   "name": "The Beatles: Get Back",
-   "poster": "https://images.metahub.space/poster/medium/tt9735318/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.9",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Stays good on IMDb for 4.6 hours.\nClose to The Big Short in themes.\nStreaming on Disney+.",
-   "runtime": "Miniseries, 3 episodes"
-  },
-  {
    "id": "tt2571774",
    "type": "series",
    "name": "Africa",
@@ -1009,6 +995,20 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
+   "id": "tt9735318",
+   "type": "series",
+   "name": "The Beatles: Get Back",
+   "poster": "https://images.metahub.space/poster/medium/tt9735318/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.9",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Stays good on IMDb for 4.6 hours.\nClose to The Big Short in themes.\nStreaming on Disney+.",
+   "runtime": "Miniseries, 3 episodes"
+  },
+  {
    "id": "tt7137906",
    "type": "series",
    "name": "When They See Us",
@@ -1019,7 +1019,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Your people: Robert De Niro, John Leguizamo, Jovan Adepo.\nClose to Charlie Wilson's War in cast and crew.\nStreaming on Netflix.",
+   "description": "Your people: Robert De Niro, John Leguizamo, Jovan Adepo.\nStays good on IMDb for 5.9 hours.\nStreaming on Netflix.",
    "runtime": "Miniseries, 4 episodes"
   },
   {
@@ -1121,7 +1121,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 161.1 hours.\nClose to Barry in cast and crew.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 161.1 hours.\nStory like The Eric Andre Show.\nStreaming on Netflix.",
    "runtime": "9 seasons, 180 episodes"
   },
   {
@@ -1186,6 +1186,22 @@
    "runtime": "9 seasons, 291 episodes"
   },
   {
+   "id": "tt0318871",
+   "type": "series",
+   "name": "Berserk",
+   "poster": "https://images.metahub.space/poster/medium/tt0318871/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 12 hours.\nStory like Rogue One: A Star Wars Story.",
+   "runtime": "1 season, 25 episodes"
+  },
+  {
    "id": "tt0481256",
    "type": "series",
    "name": "Fighting Spirit",
@@ -1201,22 +1217,6 @@
    ],
    "description": "Stays good on IMDb for 38 hours.\nClose to F1 in themes.\nStreaming on Netflix, JustWatch TV+, Crunchyroll, RetroCrush, Cineverse.",
    "runtime": "3 seasons, 126 episodes"
-  },
-  {
-   "id": "tt0318871",
-   "type": "series",
-   "name": "Berserk",
-   "poster": "https://images.metahub.space/poster/medium/tt0318871/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.8",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 12 hours.\nClose to Deadpool in themes.",
-   "runtime": "1 season, 25 episodes"
   },
   {
    "id": "tt6108262",
@@ -1250,6 +1250,20 @@
    "runtime": "Miniseries, 16 episodes"
   },
   {
+   "id": "tt0062588",
+   "type": "series",
+   "name": "Mister Rogers' Neighborhood",
+   "poster": "https://images.metahub.space/poster/medium/tt0062588/img",
+   "posterShape": "poster",
+   "releaseInfo": "1967",
+   "imdbRating": "8.8",
+   "genres": [
+    "Kids"
+   ],
+   "description": "Stays good on IMDb for 142.9 hours.\nStreaming on YouTube TV, PBS Kids, PBS Documentaries.",
+   "runtime": "31 seasons, 871 episodes"
+  },
+  {
    "id": "tt13868972",
    "type": "series",
    "name": "Rocket Boys",
@@ -1277,20 +1291,6 @@
    ],
    "description": "Stays good on IMDb for 21.8 hours.\nClose to The Lobster in themes.\nStreaming on Prime Video.",
    "runtime": "4 seasons, 20 episodes"
-  },
-  {
-   "id": "tt0062588",
-   "type": "series",
-   "name": "Mister Rogers' Neighborhood",
-   "poster": "https://images.metahub.space/poster/medium/tt0062588/img",
-   "posterShape": "poster",
-   "releaseInfo": "1967",
-   "imdbRating": "8.8",
-   "genres": [
-    "Kids"
-   ],
-   "description": "Stays good on IMDb for 142.9 hours.\nStreaming on YouTube TV, PBS Kids, PBS Documentaries.",
-   "runtime": "31 seasons, 871 episodes"
   },
   {
    "id": "tt0072500",
@@ -1338,21 +1338,6 @@
    "runtime": "7 seasons, 88 episodes"
   },
   {
-   "id": "tt0118421",
-   "type": "series",
-   "name": "Oz",
-   "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.7",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Your people: Steve Buscemi, Harold Perrineau, J.K. Simmons (+1 more).\nStays good on IMDb for 73.9 hours.\nStreaming on HBO Max.",
-   "runtime": "6 seasons, 56 episodes"
-  },
-  {
    "id": "tt0384766",
    "type": "series",
    "name": "Rome",
@@ -1368,34 +1353,19 @@
    "runtime": "2 seasons, 22 episodes"
   },
   {
-   "id": "tt13309742",
+   "id": "tt0118421",
    "type": "series",
-   "name": "BLUE EYE SAMURAI",
-   "poster": "https://images.metahub.space/poster/medium/tt13309742/img",
+   "name": "Oz",
+   "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
+   "releaseInfo": "1997",
    "imdbRating": "8.7",
    "genres": [
-    "Action & Adventure",
-    "Animation",
+    "Crime",
     "Drama"
    ],
-   "description": "Narrative match: moral-injury, obsession-that-consumes, world-as-character.\nClose to Heroes in cast and crew.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 14 episodes"
-  },
-  {
-   "id": "tt0248654",
-   "type": "series",
-   "name": "Six Feet Under",
-   "poster": "https://images.metahub.space/poster/medium/tt0248654/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.7",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Narrative match: emotionally-brutal-comedy, failed-fathers, found-family (+1 more).\nStays good on IMDb for 64.3 hours.\nStreaming on HBO Max.",
-   "runtime": "5 seasons, 63 episodes"
+   "description": "Your people: Steve Buscemi, Harold Perrineau, J.K. Simmons (+1 more).\nStays good on IMDb for 73.9 hours.\nStreaming on HBO Max.",
+   "runtime": "6 seasons, 56 episodes"
   },
   {
    "id": "tt0106028",
@@ -1412,6 +1382,36 @@
    ],
    "description": "Stays good on IMDb for 95.1 hours.\nClose to The Wire in cast and crew.",
    "runtime": "7 seasons, 122 episodes"
+  },
+  {
+   "id": "tt0248654",
+   "type": "series",
+   "name": "Six Feet Under",
+   "poster": "https://images.metahub.space/poster/medium/tt0248654/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Narrative match: emotionally-brutal-comedy, failed-fathers, found-family (+1 more).\nStays good on IMDb for 64.3 hours.\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 63 episodes"
+  },
+  {
+   "id": "tt13309742",
+   "type": "series",
+   "name": "BLUE EYE SAMURAI",
+   "poster": "https://images.metahub.space/poster/medium/tt13309742/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama"
+   ],
+   "description": "Narrative match: moral-injury, obsession-that-consumes, world-as-character.\nClose to Heroes in cast and crew.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 14 episodes"
   },
   {
    "id": "tt0758745",

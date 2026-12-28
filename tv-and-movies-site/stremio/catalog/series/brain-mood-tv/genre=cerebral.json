@@ -29,7 +29,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: conspiracy-destroys-you, forbidden-knowledge, gaslit-reality (+3 more).\nClose to The Avengers in cast and crew.",
+   "description": "Narrative match: conspiracy-destroys-you, forbidden-knowledge, gaslit-reality (+3 more).\nStays good on IMDb for 21.7 hours.",
    "runtime": "2 seasons, 25 episodes"
   },
   {
@@ -49,21 +49,6 @@
    "runtime": "1 season, 13 episodes"
   },
   {
-   "id": "tt0948538",
-   "type": "series",
-   "name": "Journeyman",
-   "poster": "https://images.metahub.space/poster/medium/tt0948538/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: time-as-redemption.\nClose to The West Wing in cast and crew.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
    "id": "tt4635282",
    "type": "series",
    "name": "The OA",
@@ -78,6 +63,21 @@
    ],
    "description": "Narrative match: ego-dissolution, gaslit-reality, only-sane-person (+3 more).\nYour people: Brad Pitt, Jason Isaacs.\nStreaming on Netflix.",
    "runtime": "2 seasons, 16 episodes"
+  },
+  {
+   "id": "tt0948538",
+   "type": "series",
+   "name": "Journeyman",
+   "poster": "https://images.metahub.space/poster/medium/tt0948538/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: time-as-redemption.\nClose to The West Wing in cast and crew.",
+   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt9327706",
@@ -112,6 +112,21 @@
    "runtime": "2 seasons, 31 episodes"
   },
   {
+   "id": "tt23112594",
+   "type": "series",
+   "name": "VisionQuest",
+   "poster": "https://images.metahub.space/poster/medium/tt23112594/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to 12 Monkeys in cast and crew.\nStays good on IMDb for 6.8 hours.\nStreaming on Disney+.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
    "id": "tt8101850",
    "type": "series",
    "name": "Undone",
@@ -126,21 +141,6 @@
    ],
    "description": "Narrative match: body-as-prison, ego-dissolution, gaslit-reality (+4 more).\nStays good on IMDb for 6.4 hours.\nStreaming on Prime Video.",
    "runtime": "2 seasons, 16 episodes"
-  },
-  {
-   "id": "tt23112594",
-   "type": "series",
-   "name": "VisionQuest",
-   "poster": "https://images.metahub.space/poster/medium/tt23112594/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to 12 Monkeys in cast and crew.\nStays good on IMDb for 6.8 hours.\nStreaming on Disney+.",
-   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt9170108",
@@ -170,39 +170,8 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to The Night Agent in cast and crew.\nStays good on IMDb for 21.4 hours.\nStreaming on Prime Video, Philo.",
+   "description": "Stays good on IMDb for 21.4 hours.\nClose to The Night Agent in cast and crew.\nStreaming on Prime Video, Philo.",
    "runtime": "2 seasons, 26 episodes"
-  },
-  {
-   "id": "tt0460651",
-   "type": "series",
-   "name": "Invasion",
-   "poster": "https://images.metahub.space/poster/medium/tt0460651/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to The West Wing in cast and crew.\nYour people: William Fichtner.\nStreaming on Britbox.",
-   "runtime": "1 season, 22 episodes"
-  },
-  {
-   "id": "tt0830361",
-   "type": "series",
-   "name": "The Lost Room",
-   "poster": "https://images.metahub.space/poster/medium/tt0830361/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "8.1",
-   "genres": [
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: gaslit-reality, puzzle-box, unknowable-truth.\nYour people: Kevin Pollak.\nStreaming on Howdy.",
-   "runtime": "Miniseries, 3 episodes"
   },
   {
    "id": "tt1954347",
@@ -219,6 +188,37 @@
    ],
    "description": "Narrative match: conspiracy-destroys-you, puzzle-box, revolution-last-resort (+2 more).\nStays good on IMDb for 26.7 hours.\nStreaming on Prime Video, Peacock, Peacock Premium+, Shout! Factory, Howdy.",
    "runtime": "4 seasons, 42 episodes"
+  },
+  {
+   "id": "tt0830361",
+   "type": "series",
+   "name": "The Lost Room",
+   "poster": "https://images.metahub.space/poster/medium/tt0830361/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.1",
+   "genres": [
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: gaslit-reality, puzzle-box, unknowable-truth.\nStays good on IMDb for 4.9 hours.\nStreaming on Howdy.",
+   "runtime": "Miniseries, 3 episodes"
+  },
+  {
+   "id": "tt0460651",
+   "type": "series",
+   "name": "Invasion",
+   "poster": "https://images.metahub.space/poster/medium/tt0460651/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to The West Wing in cast and crew.\nStays good on IMDb for 4.6 hours.\nStreaming on Britbox.",
+   "runtime": "1 season, 22 episodes"
   },
   {
    "id": "tt4093826",
@@ -314,22 +314,6 @@
    "runtime": "4 seasons, 44 episodes"
   },
   {
-   "id": "tt0115320",
-   "type": "series",
-   "name": "The Pretender",
-   "poster": "https://images.metahub.space/poster/medium/tt0115320/img",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 58.1 hours.\nClose to 24 in cast and crew.",
-   "runtime": "4 seasons, 86 episodes"
-  },
-  {
    "id": "tt0460681",
    "type": "series",
    "name": "Supernatural",
@@ -344,6 +328,22 @@
    ],
    "description": "Stays good on IMDb for 324.9 hours.\nClose to The Adjustment Bureau in cast and crew.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
    "runtime": "15 seasons, 327 episodes"
+  },
+  {
+   "id": "tt0115320",
+   "type": "series",
+   "name": "The Pretender",
+   "poster": "https://images.metahub.space/poster/medium/tt0115320/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 58.1 hours.\nClose to 24 in cast and crew.",
+   "runtime": "4 seasons, 86 episodes"
   },
   {
    "id": "tt2618986",
@@ -362,21 +362,6 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt7520794",
-   "type": "series",
-   "name": "Russian Doll",
-   "poster": "https://images.metahub.space/poster/medium/tt7520794/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Narrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+4 more).\nStays good on IMDb for 5.7 hours.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 15 episodes"
-  },
-  {
    "id": "tt2632424",
    "type": "series",
    "name": "The Originals",
@@ -393,49 +378,19 @@
    "runtime": "5 seasons, 92 episodes"
   },
   {
-   "id": "tt1554369",
+   "id": "tt4136774",
    "type": "series",
-   "name": "The Booth at the End",
-   "poster": "https://images.metahub.space/poster/medium/tt1554369/img",
+   "name": "The Ministry of Time",
+   "poster": "https://images.metahub.space/poster/medium/tt4136774/img",
    "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.1",
+   "releaseInfo": "2015",
+   "imdbRating": "8.2",
    "genres": [
+    "Action & Adventure",
     "Drama"
    ],
-   "description": "Narrative match: gaslit-reality, puzzle-box, simulation (+1 more).\nClose to Gattaca in cast and crew.",
-   "runtime": "2 seasons, 10 episodes"
-  },
-  {
-   "id": "tt4209256",
-   "type": "series",
-   "name": "Colony",
-   "poster": "https://images.metahub.space/poster/medium/tt4209256/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.3",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 20.9 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 36 episodes"
-  },
-  {
-   "id": "tt1844624",
-   "type": "series",
-   "name": "American Horror Story",
-   "poster": "https://images.metahub.space/poster/medium/tt1844624/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 66.9 hours.\nClose to Mr. Robot in cast and crew.\nStreaming on Prime Video, Disney+, Hulu, fuboTV, FXNow.",
-   "runtime": "13 seasons, 145 episodes"
+   "description": "Narrative match: time-as-redemption.\nStays good on IMDb for 32.3 hours.\nStreaming on ViX.",
+   "runtime": "4 seasons, 42 episodes"
   },
   {
    "id": "tt1830617",
@@ -454,19 +409,64 @@
    "runtime": "6 seasons, 122 episodes"
   },
   {
-   "id": "tt4136774",
+   "id": "tt1844624",
    "type": "series",
-   "name": "The Ministry of Time",
-   "poster": "https://images.metahub.space/poster/medium/tt4136774/img",
+   "name": "American Horror Story",
+   "poster": "https://images.metahub.space/poster/medium/tt1844624/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.2",
+   "releaseInfo": "2011",
+   "imdbRating": "7.9",
    "genres": [
-    "Action & Adventure",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 66.9 hours.\nClose to Mr. Robot in cast and crew.\nStreaming on Prime Video, Hulu, fuboTV, FXNow.",
+   "runtime": "13 seasons, 145 episodes"
+  },
+  {
+   "id": "tt4209256",
+   "type": "series",
+   "name": "Colony",
+   "poster": "https://images.metahub.space/poster/medium/tt4209256/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 20.9 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 36 episodes"
+  },
+  {
+   "id": "tt7520794",
+   "type": "series",
+   "name": "Russian Doll",
+   "poster": "https://images.metahub.space/poster/medium/tt7520794/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
     "Drama"
    ],
-   "description": "Narrative match: time-as-redemption.\nStays good on IMDb for 32.3 hours.\nStreaming on ViX.",
-   "runtime": "4 seasons, 42 episodes"
+   "description": "Narrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+4 more).\nStays good on IMDb for 5.7 hours.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 15 episodes"
+  },
+  {
+   "id": "tt1554369",
+   "type": "series",
+   "name": "The Booth at the End",
+   "poster": "https://images.metahub.space/poster/medium/tt1554369/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Narrative match: gaslit-reality, puzzle-box, simulation (+1 more).\nStays good on IMDb for 3.1 hours.",
+   "runtime": "2 seasons, 10 episodes"
   },
   {
    "id": "tt0478942",
@@ -518,21 +518,20 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
-   "id": "tt0346314",
+   "id": "tt0061287",
    "type": "series",
-   "name": "Ghost in the Shell: Stand Alone Complex",
-   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
+   "name": "The Prisoner",
+   "poster": "https://images.metahub.space/poster/medium/tt0061287/img",
    "posterShape": "poster",
-   "releaseInfo": "2002",
+   "releaseInfo": "1967",
    "imdbRating": "8.5",
    "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Crime",
+    "Drama",
+    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
-   "runtime": "2 seasons, 52 episodes"
+   "description": "Narrative match: puzzle-box, simulation, time-as-prison.\nStays good on IMDb for 15.1 hours.\nStreaming on Prime Video, fuboTV, Night Flight+, Shout! Factory.",
+   "runtime": "1 season, 17 episodes"
   },
   {
    "id": "tt26737616",
@@ -550,6 +549,23 @@
    ],
    "description": "Narrative match: body-as-prison, ego-dissolution, forbidden-knowledge (+3 more).\nStays good on IMDb for 10.6 hours.\nStreaming on Netflix.",
    "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt0346314",
+   "type": "series",
+   "name": "Ghost in the Shell: Stand Alone Complex",
+   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Crime",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
+   "runtime": "2 seasons, 52 episodes"
   },
   {
    "id": "tt0434706",
@@ -583,53 +599,6 @@
    ],
    "description": "Your people: Clancy Brown, Terry O'Quinn.\nStays good on IMDb for 8.1 hours.",
    "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt0061287",
-   "type": "series",
-   "name": "The Prisoner",
-   "poster": "https://images.metahub.space/poster/medium/tt0061287/img",
-   "posterShape": "poster",
-   "releaseInfo": "1967",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: puzzle-box, simulation, time-as-prison.\nStays good on IMDb for 15.1 hours.\nStreaming on Prime Video, fuboTV, Night Flight+, Shout! Factory.",
-   "runtime": "1 season, 17 episodes"
-  },
-  {
-   "id": "tt14379784",
-   "type": "series",
-   "name": "The Devil's Hour",
-   "poster": "https://images.metahub.space/poster/medium/tt14379784/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Narrative match: dread-without-horror, gaslit-reality, past-wont-stay-buried (+5 more).\nStays good on IMDb for 12 hours.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 16 episodes"
-  },
-  {
-   "id": "tt3230780",
-   "type": "series",
-   "name": "The Returned",
-   "poster": "https://images.metahub.space/poster/medium/tt3230780/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.0",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to Counterpart in cast and crew.\nStays good on IMDb for 3.2 hours.",
-   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt8421350",
@@ -677,22 +646,6 @@
    "runtime": "8 seasons, 101 episodes"
   },
   {
-   "id": "tt3007572",
-   "type": "series",
-   "name": "Locke & Key",
-   "poster": "https://images.metahub.space/poster/medium/tt3007572/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.3",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to Heroes in cast and crew.\nStays good on IMDb for 7.8 hours.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 28 episodes"
-  },
-  {
    "id": "tt0092455",
    "type": "series",
    "name": "Star Trek: The Next Generation",
@@ -708,6 +661,53 @@
    ],
    "description": "Stays good on IMDb for 48.8 hours.\nYour people: Patrick Stewart.\nStreaming on Paramount+.",
    "runtime": "7 seasons, 176 episodes"
+  },
+  {
+   "id": "tt14379784",
+   "type": "series",
+   "name": "The Devil's Hour",
+   "poster": "https://images.metahub.space/poster/medium/tt14379784/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Narrative match: dread-without-horror, gaslit-reality, past-wont-stay-buried (+5 more).\nStays good on IMDb for 12 hours.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 16 episodes"
+  },
+  {
+   "id": "tt3007572",
+   "type": "series",
+   "name": "Locke & Key",
+   "poster": "https://images.metahub.space/poster/medium/tt3007572/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 7.8 hours.\nClose to Heroes in cast and crew.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 28 episodes"
+  },
+  {
+   "id": "tt3230780",
+   "type": "series",
+   "name": "The Returned",
+   "poster": "https://images.metahub.space/poster/medium/tt3230780/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.0",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to Counterpart in cast and crew.\nStays good on IMDb for 3.2 hours.",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt8362852",
@@ -726,6 +726,22 @@
    "runtime": "1 season, 10 episodes"
   },
   {
+   "id": "tt31314791",
+   "type": "series",
+   "name": "The Copenhagen Test",
+   "poster": "https://images.metahub.space/poster/medium/tt31314791/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action & Adventure",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to Backrooms in cast and crew.\nStory like Mr. Robot.\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
    "id": "tt0367345",
    "type": "series",
    "name": "Joan of Arcadia",
@@ -740,38 +756,6 @@
    ],
    "description": "Stays good on IMDb for 42.7 hours.\nClose to House in cast and crew.",
    "runtime": "2 seasons, 45 episodes"
-  },
-  {
-   "id": "tt10795658",
-   "type": "series",
-   "name": "Alice in Borderland",
-   "poster": "https://images.metahub.space/poster/medium/tt10795658/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Narrative match: man-against-the-world, puzzle-box, time-as-prison.\nStays good on IMDb for 11.1 hours.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 22 episodes"
-  },
-  {
-   "id": "tt31314791",
-   "type": "series",
-   "name": "The Copenhagen Test",
-   "poster": "https://images.metahub.space/poster/medium/tt31314791/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.1",
-   "genres": [
-    "Action & Adventure",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to Backrooms in cast and crew.\nStays good on IMDb for 2.3 hours.\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "1 season, 8 episodes"
   },
   {
    "id": "tt0787490",
@@ -804,6 +788,22 @@
    ],
    "description": "Stays good on IMDb for 43.6 hours.\nClose to 12 Monkeys in cast and crew.\nStreaming on Prime Video, Peacock, Peacock Premium+, MovieSphere+.",
    "runtime": "5 seasons, 78 episodes"
+  },
+  {
+   "id": "tt10795658",
+   "type": "series",
+   "name": "Alice in Borderland",
+   "poster": "https://images.metahub.space/poster/medium/tt10795658/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Narrative match: man-against-the-world, puzzle-box, time-as-prison.\nStays good on IMDb for 11.1 hours.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 22 episodes"
   },
   {
    "id": "tt0791205",
@@ -849,8 +849,24 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 43.3 hours.\nClose to Prison Break in cast and crew.\nStreaming on Prime Video, Disney+.",
+   "description": "Stays good on IMDb for 43.3 hours.\nClose to Prison Break in cast and crew.\nStreaming on Prime Video.",
    "runtime": "5 seasons, 107 episodes"
+  },
+  {
+   "id": "tt0096684",
+   "type": "series",
+   "name": "Quantum Leap",
+   "poster": "https://images.metahub.space/poster/medium/tt0096684/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 46.1 hours.\nStory like Under the Silver Lake.\nStreaming on Philo.",
+   "runtime": "5 seasons, 96 episodes"
   },
   {
    "id": "tt5249462",
@@ -867,22 +883,6 @@
    ],
    "description": "Narrative match: love-as-only-weapon, memory-as-weapon, past-wont-stay-buried (+4 more).\nStays good on IMDb for 7.6 hours.\nStreaming on Hulu, Crunchyroll.",
    "runtime": "Miniseries, 12 episodes"
-  },
-  {
-   "id": "tt0096684",
-   "type": "series",
-   "name": "Quantum Leap",
-   "poster": "https://images.metahub.space/poster/medium/tt0096684/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 46.1 hours.\nClose to Loki in themes.\nStreaming on Philo.",
-   "runtime": "5 seasons, 96 episodes"
   },
   {
    "id": "tt1149608",
@@ -931,21 +931,6 @@
    "runtime": "3 seasons, 39 episodes"
   },
   {
-   "id": "tt8783930",
-   "type": "series",
-   "name": "The Time Traveler's Wife",
-   "poster": "https://images.metahub.space/poster/medium/tt8783930/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 5.3 hours.\nClose to Game of Thrones in cast and crew.",
-   "runtime": "1 season, 6 episodes"
-  },
-  {
    "id": "tt7569592",
    "type": "series",
    "name": "Chilling Adventures of Sabrina",
@@ -975,6 +960,21 @@
    ],
    "description": "Stays good on IMDb for 33.8 hours.\nClose to 12 Monkeys in cast and crew.",
    "runtime": "5 seasons, 77 episodes"
+  },
+  {
+   "id": "tt8783930",
+   "type": "series",
+   "name": "The Time Traveler's Wife",
+   "poster": "https://images.metahub.space/poster/medium/tt8783930/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 5.3 hours.\nClose to Game of Thrones in cast and crew.",
+   "runtime": "1 season, 6 episodes"
   },
   {
    "id": "tt1349938",
@@ -1027,21 +1027,6 @@
    "runtime": "1 season, 85 episodes"
   },
   {
-   "id": "tt8103070",
-   "type": "series",
-   "name": "Legacies",
-   "poster": "https://images.metahub.space/poster/medium/tt8103070/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.2",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 44.6 hours.\nClose to This Is the End in cast and crew.\nStreaming on Netflix.",
-   "runtime": "4 seasons, 68 episodes"
-  },
-  {
    "id": "tt14190592",
    "type": "series",
    "name": "The Lazarus Project",
@@ -1058,6 +1043,21 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
+   "id": "tt8103070",
+   "type": "series",
+   "name": "Legacies",
+   "poster": "https://images.metahub.space/poster/medium/tt8103070/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.2",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 44.6 hours.\nClose to This Is the End in cast and crew.\nStreaming on Netflix.",
+   "runtime": "4 seasons, 68 episodes"
+  },
+  {
    "id": "tt0052520",
    "type": "series",
    "name": "The Twilight Zone",
@@ -1070,7 +1070,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 28.4 hours.\nClose to Movie 43 in themes.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 28.4 hours.\nStory like Lovecraft Country.\nStreaming on Paramount+.",
    "runtime": "5 seasons, 156 episodes"
   },
   {
@@ -1090,21 +1090,19 @@
    "runtime": "1 season, 23 episodes"
   },
   {
-   "id": "tt18347622",
+   "id": "tt0816398",
    "type": "series",
-   "name": "Bodies",
-   "poster": "https://images.metahub.space/poster/medium/tt18347622/img",
+   "name": "Planetes",
+   "poster": "https://images.metahub.space/poster/medium/tt0816398/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.3",
+   "releaseInfo": "2003",
+   "imdbRating": "8.1",
    "genres": [
-    "Crime",
-    "Drama",
-    "Mystery",
+    "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 3.3 hours.\nClose to Sherlock Holmes in themes.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 8 episodes"
+   "description": "Stays good on IMDb for 10.6 hours.\nClose to The Expanse in themes.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 26 episodes"
   },
   {
    "id": "tt20859920",
@@ -1124,19 +1122,21 @@
    "runtime": "2 seasons, 30 episodes"
   },
   {
-   "id": "tt0816398",
+   "id": "tt18347622",
    "type": "series",
-   "name": "Planetes",
-   "poster": "https://images.metahub.space/poster/medium/tt0816398/img",
+   "name": "Bodies",
+   "poster": "https://images.metahub.space/poster/medium/tt18347622/img",
    "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.1",
+   "releaseInfo": "2023",
+   "imdbRating": "7.3",
    "genres": [
-    "Animation",
+    "Crime",
+    "Drama",
+    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 10.6 hours.\nClose to The Expanse in themes.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 26 episodes"
+   "description": "Stays good on IMDb for 3.3 hours.\nClose to Sherlock Holmes in themes.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt39980704",
@@ -1150,8 +1150,23 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 1.9 hours.\nClose to The Matrix Revolutions in cast and crew.\nStreaming on Philo, AMC+.",
+   "description": "Stays good on IMDb for 1.9 hours.\nStory like Enemy.\nStreaming on Philo, AMC+.",
    "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt27446493",
+   "type": "series",
+   "name": "Twinkling Watermelon",
+   "poster": "https://images.metahub.space/poster/medium/tt27446493/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.8",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 28.3 hours.\nClose to Baby Driver in themes.\nStreaming on Rakuten Viki.",
+   "runtime": "Miniseries, 16 episodes"
   },
   {
    "id": "tt11540908",
@@ -1168,21 +1183,6 @@
    ],
    "description": "Stays good on IMDb for 5.9 hours.\nClose to Widow's Bay in themes.\nStreaming on Prime Video.",
    "runtime": "2 seasons, 8 episodes"
-  },
-  {
-   "id": "tt27446493",
-   "type": "series",
-   "name": "Twinkling Watermelon",
-   "poster": "https://images.metahub.space/poster/medium/tt27446493/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "8.8",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 28.3 hours.\nClose to Baby Driver in themes.\nStreaming on Rakuten Viki.",
-   "runtime": "Miniseries, 16 episodes"
   },
   {
    "id": "tt31324295",
@@ -1202,21 +1202,6 @@
    "runtime": "1 season, 16 episodes"
   },
   {
-   "id": "tt11228748",
-   "type": "series",
-   "name": "The King: Eternal Monarch",
-   "poster": "https://images.metahub.space/poster/medium/tt11228748/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 18.2 hours.\nClose to Counterpart in themes.\nStreaming on Netflix.",
-   "runtime": "1 season, 16 episodes"
-  },
-  {
    "id": "tt6256484",
    "type": "series",
    "name": "While You Were Sleeping",
@@ -1232,6 +1217,21 @@
    "runtime": "1 season, 32 episodes"
   },
   {
+   "id": "tt11228748",
+   "type": "series",
+   "name": "The King: Eternal Monarch",
+   "poster": "https://images.metahub.space/poster/medium/tt11228748/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 18.2 hours.\nClose to Counterpart in themes.\nStreaming on Netflix.",
+   "runtime": "1 season, 16 episodes"
+  },
+  {
    "id": "tt21057450",
    "type": "series",
    "name": "School Spirits",
@@ -1245,37 +1245,6 @@
    ],
    "description": "Stays good on IMDb for 15.8 hours.\nClose to Mr. Nobody in themes.\nStreaming on fuboTV, Paramount+, Spectrum On Demand.",
    "runtime": "4 seasons, 24 episodes"
-  },
-  {
-   "id": "tt36064406",
-   "type": "series",
-   "name": "Coven Academy",
-   "poster": "https://images.metahub.space/poster/medium/tt36064406/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 5.4 hours.\nClose to Now You See Me in themes.\nStreaming on Disney+, Hulu, fuboTV.",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
-   "id": "tt26628595",
-   "type": "series",
-   "name": "Marry My Husband",
-   "poster": "https://images.metahub.space/poster/medium/tt26628595/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 16 hours.\nClose to Edge of Tomorrow in themes.\nStreaming on Prime Video.",
-   "runtime": "1 season, 16 episodes"
   },
   {
    "id": "tt13400006",
@@ -1294,6 +1263,37 @@
    "runtime": "1 season, 20 episodes"
   },
   {
+   "id": "tt26628595",
+   "type": "series",
+   "name": "Marry My Husband",
+   "poster": "https://images.metahub.space/poster/medium/tt26628595/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 16 hours.\nClose to Edge of Tomorrow in themes.\nStreaming on Prime Video.",
+   "runtime": "1 season, 16 episodes"
+  },
+  {
+   "id": "tt36064406",
+   "type": "series",
+   "name": "Coven Academy",
+   "poster": "https://images.metahub.space/poster/medium/tt36064406/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 5.4 hours.\nClose to Now You See Me in themes.\nStreaming on Disney+, Hulu, fuboTV.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
    "id": "tt0409630",
    "type": "series",
    "name": "Texhnolyze",
@@ -1308,22 +1308,6 @@
    ],
    "description": "Stays good on IMDb for 5.9 hours.\nClose to Blade Runner in themes.",
    "runtime": "1 season, 20 episodes"
-  },
-  {
-   "id": "tt0088634",
-   "type": "series",
-   "name": "The Twilight Zone",
-   "poster": "https://images.metahub.space/poster/medium/tt0088634/img",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to Heroes in cast and crew.\nClose to Love, Death & Robots in themes.",
-   "runtime": "3 seasons, 65 episodes"
   },
   {
    "id": "tt37600136",
@@ -1357,20 +1341,20 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
-   "id": "tt12411074",
+   "id": "tt0088634",
    "type": "series",
-   "name": "Paranormal",
-   "poster": "https://images.metahub.space/poster/medium/tt12411074/img",
+   "name": "The Twilight Zone",
+   "poster": "https://images.metahub.space/poster/medium/tt0088634/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.9",
+   "releaseInfo": "1985",
+   "imdbRating": "7.7",
    "genres": [
     "Drama",
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 8.3 hours.\nClose to The Legend of Vox Machina in themes.\nStreaming on Netflix.",
-   "runtime": "1 season, 6 episodes"
+   "description": "Close to Heroes in cast and crew.\nClose to Love, Death & Robots in themes.",
+   "runtime": "3 seasons, 65 episodes"
   },
   {
    "id": "tt9251798",
@@ -1387,6 +1371,22 @@
    ],
    "description": "Stays good on IMDb for 5.9 hours.\nClose to This Is the End in themes.\nStreaming on Netflix.",
    "runtime": "3 seasons, 18 episodes"
+  },
+  {
+   "id": "tt12411074",
+   "type": "series",
+   "name": "Paranormal",
+   "poster": "https://images.metahub.space/poster/medium/tt12411074/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 8.3 hours.\nClose to The Legend of Vox Machina in themes.\nStreaming on Netflix.",
+   "runtime": "1 season, 6 episodes"
   },
   {
    "id": "tt50252733",

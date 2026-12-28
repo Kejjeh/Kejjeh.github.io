@@ -12,7 +12,7 @@
     "Documentary",
     "Family"
    ],
-   "description": "Stays good on IMDb for 8.9 hours.\nClose to SpongeBob SquarePants in themes.\nStreaming on HBO Max, Philo, Discovery+, YouTube TV, Discovery +, Planet Earth.",
+   "description": "Stays good on IMDb for 8.9 hours.\nStory like Prometheus.\nStreaming on HBO Max, Philo, Discovery+, YouTube TV, Discovery +, Planet Earth.",
    "runtime": "Miniseries, 6 episodes"
   },
   {
@@ -59,7 +59,7 @@
     "Documentary",
     "Family"
    ],
-   "description": "Stays good on IMDb for 16.8 hours.\nClose to Don't Look Up in themes.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 16.8 hours.\nStory like Prometheus.\nStreaming on Netflix.",
    "runtime": "2 seasons, 12 episodes"
   },
   {
@@ -349,7 +349,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Stays good on IMDb for 165.8 hours.\nClose to Game Night in themes.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 165.8 hours.\nStory like Léon: The Professional.\nStreaming on Paramount+.",
    "runtime": "6 seasons, 180 episodes"
   },
   {
@@ -744,6 +744,40 @@
    "runtime": "3 seasons, 220 episodes"
   },
   {
+   "id": "tt8688814",
+   "type": "series",
+   "name": "The Dragon Prince",
+   "poster": "https://images.metahub.space/poster/medium/tt8688814/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 26.4 hours.\nStory like Prometheus.\nStreaming on Netflix, Tencent Video.",
+   "runtime": "7 seasons, 63 episodes"
+  },
+  {
+   "id": "tt0207275",
+   "type": "series",
+   "name": "The 10th Kingdom",
+   "poster": "https://images.metahub.space/poster/medium/tt0207275/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 9.2 hours.\nStory like Game of Thrones.\nStreaming on UP Faith & Family.",
+   "runtime": "Miniseries, 5 episodes"
+  },
+  {
    "id": "tt0103352",
    "type": "series",
    "name": "Are You Afraid of the Dark?",
@@ -776,40 +810,6 @@
    ],
    "description": "Stays good on IMDb for 2831.3 hours.\nShared genres: Comedy, Drama, Family.",
    "runtime": "1 season, 4856 episodes"
-  },
-  {
-   "id": "tt0207275",
-   "type": "series",
-   "name": "The 10th Kingdom",
-   "poster": "https://images.metahub.space/poster/medium/tt0207275/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Family",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 9.2 hours.\nStory like Game of Thrones.\nStreaming on UP Faith & Family.",
-   "runtime": "Miniseries, 5 episodes"
-  },
-  {
-   "id": "tt8688814",
-   "type": "series",
-   "name": "The Dragon Prince",
-   "poster": "https://images.metahub.space/poster/medium/tt8688814/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 26.4 hours.\nStory like Prometheus.\nStreaming on Netflix, Tencent Video.",
-   "runtime": "7 seasons, 63 episodes"
   },
   {
    "id": "tt5014882",
@@ -1220,7 +1220,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Stays good on IMDb for 26 hours.\nClose to Suicide Squad in cast and crew.\nStreaming on Hulu.",
+   "description": "Stays good on IMDb for 26 hours.\nStory like The Gentlemen.\nStreaming on Hulu.",
    "runtime": "6 seasons, 148 episodes"
   },
   {
@@ -1255,7 +1255,7 @@
     "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 16.2 hours.\nClose to X-Men '97 in themes.\nStreaming on YouTube TV.",
+   "description": "Stays good on IMDb for 16.2 hours.\nStory like Heat.\nStreaming on YouTube TV.",
    "runtime": "2 seasons, 52 episodes"
   },
   {

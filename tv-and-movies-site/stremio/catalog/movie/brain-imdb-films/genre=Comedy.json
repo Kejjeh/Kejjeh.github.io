@@ -183,6 +183,21 @@
    "runtime": "102 min"
   },
   {
+   "id": "tt0765833",
+   "type": "movie",
+   "name": "Neşeli Günler",
+   "poster": "https://images.metahub.space/poster/medium/tt0765833/img",
+   "posterShape": "poster",
+   "releaseInfo": "1978",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Story like Sinners.\nShared genres: Comedy, Family.",
+   "runtime": "95 min"
+  },
+  {
    "id": "tt7466810",
    "type": "movie",
    "name": "777 Charlie",
@@ -197,21 +212,6 @@
    ],
    "description": "Close to John Wick: Chapter 3 - Parabellum in themes.\nShared genres: Adventure, Comedy, Drama.",
    "runtime": "166 min"
-  },
-  {
-   "id": "tt0765833",
-   "type": "movie",
-   "name": "Neşeli Günler",
-   "poster": "https://images.metahub.space/poster/medium/tt0765833/img",
-   "posterShape": "poster",
-   "releaseInfo": "1978",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "description": "Story like Sinners.\nShared genres: Comedy, Family.",
-   "runtime": "95 min"
   },
   {
    "id": "tt0367495",
@@ -305,22 +305,6 @@
    "runtime": "113 min"
   },
   {
-   "id": "tt0027977",
-   "type": "movie",
-   "name": "Modern Times",
-   "poster": "https://images.metahub.space/poster/medium/tt0027977/img",
-   "posterShape": "poster",
-   "releaseInfo": "1936",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Movie 43 in themes.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
-   "runtime": "87 min"
-  },
-  {
    "id": "tt0079221",
    "type": "movie",
    "name": "Gol Maal",
@@ -335,19 +319,20 @@
    "runtime": "144 min"
   },
   {
-   "id": "tt44090278",
+   "id": "tt0027977",
    "type": "movie",
-   "name": "Baththa",
-   "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
+   "name": "Modern Times",
+   "poster": "https://images.metahub.space/poster/medium/tt0027977/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "1936",
    "imdbRating": "8.5",
    "genres": [
     "Comedy",
-    "Drama"
+    "Drama",
+    "Romance"
    ],
-   "description": "Close to Person of Interest in themes.\nShared genres: Comedy, Drama.\nStreaming on Netflix.",
-   "runtime": "159 min"
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Butterfly Effect.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
+   "runtime": "87 min"
   },
   {
    "id": "tt0253991",
@@ -378,6 +363,21 @@
    ],
    "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
    "runtime": "80 min"
+  },
+  {
+   "id": "tt44090278",
+   "type": "movie",
+   "name": "Baththa",
+   "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Person of Interest in themes.\nShared genres: Comedy, Drama.\nStreaming on Netflix.",
+   "runtime": "159 min"
   },
   {
    "id": "tt0021749",
@@ -452,7 +452,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Close to Ferrari in themes.\nFans of The Grand Budapest Hotel love it too.",
+   "description": "Close to Ferrari in themes.\nStory like Avatar: The Way of Water.",
    "runtime": "95 min"
   },
   {
@@ -483,23 +483,8 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Close to The Good Place in themes.\nStory like Casino Royale.",
+   "description": "Story like Casino Royale.\nClose to The Good Place in themes.",
    "runtime": "99 min"
-  },
-  {
-   "id": "tt0416960",
-   "type": "movie",
-   "name": "The Lizard",
-   "poster": "https://images.metahub.space/poster/medium/tt0416960/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Comedy"
-   ],
-   "description": "Shared genres: Action, Comedy.\nStreaming on Brew.",
-   "runtime": "111 min"
   },
   {
    "id": "tt0314067",
@@ -515,6 +500,21 @@
    ],
    "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama.",
    "runtime": "110 min"
+  },
+  {
+   "id": "tt0416960",
+   "type": "movie",
+   "name": "The Lizard",
+   "poster": "https://images.metahub.space/poster/medium/tt0416960/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "description": "Shared genres: Action, Comedy.\nStreaming on Brew.",
+   "runtime": "111 min"
   },
   {
    "id": "tt38063392",
@@ -583,21 +583,6 @@
    "runtime": "81 min"
   },
   {
-   "id": "tt0045152",
-   "type": "movie",
-   "name": "Singin' in the Rain",
-   "poster": "https://images.metahub.space/poster/medium/tt0045152/img",
-   "posterShape": "poster",
-   "releaseInfo": "1952",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Close to Babylon in themes.\nStory like Babylon.\nStreaming on HBO Max.",
-   "runtime": "103 min"
-  },
-  {
    "id": "tt0085743",
    "type": "movie",
    "name": "Jaane Bhi Do Yaaro",
@@ -609,8 +594,23 @@
     "Comedy",
     "Crime"
    ],
-   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nStory like Arcane.",
+   "description": "Story like Arcane.\nShares Om Puri (actor) with Charlie Wilson's War (loved).",
    "runtime": "132 min"
+  },
+  {
+   "id": "tt0045152",
+   "type": "movie",
+   "name": "Singin' in the Rain",
+   "poster": "https://images.metahub.space/poster/medium/tt0045152/img",
+   "posterShape": "poster",
+   "releaseInfo": "1952",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "description": "Story like Babylon.\nClose to Babylon in themes.\nStreaming on HBO Max.",
+   "runtime": "103 min"
   },
   {
    "id": "tt0068519",
@@ -656,7 +656,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Shares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nClose to The Great Gatsby in cast and crew.",
+   "description": "Shares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStory like Mr. & Mrs. Smith.",
    "runtime": "145 min"
   },
   {
@@ -691,19 +691,20 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt4679210",
+   "id": "tt5074352",
    "type": "movie",
-   "name": "Premam",
-   "poster": "https://images.metahub.space/poster/medium/tt4679210/img",
+   "name": "Dangal",
+   "poster": "https://images.metahub.space/poster/medium/tt5074352/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
+   "releaseInfo": "2016",
    "imdbRating": "8.3",
    "genres": [
     "Comedy",
-    "Romance"
+    "Drama",
+    "Family"
    ],
-   "description": "Close to Barbie in themes.\nStory like Dark.",
-   "runtime": "157 min"
+   "description": "Close to Barbie in themes.\nStory like Avatar: The Way of Water.\nStreaming on Netflix.",
+   "runtime": "161 min"
   },
   {
    "id": "tt9052870",
@@ -722,34 +723,19 @@
    "runtime": "146 min"
   },
   {
-   "id": "tt5074352",
+   "id": "tt4679210",
    "type": "movie",
-   "name": "Dangal",
-   "poster": "https://images.metahub.space/poster/medium/tt5074352/img",
+   "name": "Premam",
+   "poster": "https://images.metahub.space/poster/medium/tt4679210/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
+   "releaseInfo": "2015",
    "imdbRating": "8.3",
    "genres": [
     "Comedy",
-    "Drama",
-    "Family"
+    "Romance"
    ],
-   "description": "Close to Barbie in themes.\nStory like Avatar: The Way of Water.\nStreaming on Netflix.",
-   "runtime": "161 min"
-  },
-  {
-   "id": "tt0252488",
-   "type": "movie",
-   "name": "The Chaos Class Failed the Class",
-   "poster": "https://images.metahub.space/poster/medium/tt0252488/img",
-   "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Close to The Man Who Fell to Earth in themes.\nShared genres: Comedy.",
-   "runtime": "91 min"
+   "description": "Close to Barbie in themes.\nStory like Dark.",
+   "runtime": "157 min"
   },
   {
    "id": "tt0301634",
@@ -767,20 +753,18 @@
    "runtime": "104 min"
   },
   {
-   "id": "tt21626284",
+   "id": "tt0252488",
    "type": "movie",
-   "name": "Lost Ladies",
-   "poster": "https://images.metahub.space/poster/medium/tt21626284/img",
+   "name": "The Chaos Class Failed the Class",
+   "poster": "https://images.metahub.space/poster/medium/tt0252488/img",
    "posterShape": "poster",
-   "releaseInfo": "2024",
+   "releaseInfo": "1976",
    "imdbRating": "8.3",
    "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
+    "Comedy"
    ],
-   "description": "Close to Casino Royale in themes.\nStory like Magnolia.\nStreaming on Netflix.",
-   "runtime": "123 min"
+   "description": "Close to The Man Who Fell to Earth in themes.\nShared genres: Comedy.",
+   "runtime": "91 min"
   },
   {
    "id": "tt10687070",
@@ -796,6 +780,22 @@
    ],
    "description": "Story like The Butterfly Effect.\nClose to The Death of Stalin in themes.\nStreaming on Netflix.",
    "runtime": "140 min"
+  },
+  {
+   "id": "tt21626284",
+   "type": "movie",
+   "name": "Lost Ladies",
+   "poster": "https://images.metahub.space/poster/medium/tt21626284/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Story like Magnolia.\nClose to Casino Royale in themes.\nStreaming on Netflix.",
+   "runtime": "123 min"
   },
   {
    "id": "tt0252591",
@@ -921,7 +921,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Ocean's Twelve in themes.\nStreaming on Prime Video, YouTube TV.",
+   "description": "Story like Sherlock Holmes: A Game of Shadows.\nFans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStreaming on Prime Video, YouTube TV.",
    "runtime": "129 min"
   },
   {
@@ -972,6 +972,21 @@
    "runtime": "138 min"
   },
   {
+   "id": "tt0070233",
+   "type": "movie",
+   "name": "Ivan Vasilyevich Changes His Profession",
+   "poster": "https://images.metahub.space/poster/medium/tt0070233/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Grand Budapest Hotel love it too.\nClose to Ocean's Twelve in themes.",
+   "runtime": "88 min"
+  },
+  {
    "id": "tt7019942",
    "type": "movie",
    "name": "Super Deluxe",
@@ -987,21 +1002,6 @@
    ],
    "description": "Close to The Gentlemen in themes.\nStory like Mr. & Mrs. Smith.",
    "runtime": "176 min"
-  },
-  {
-   "id": "tt0070233",
-   "type": "movie",
-   "name": "Ivan Vasilyevich Changes His Profession",
-   "poster": "https://images.metahub.space/poster/medium/tt0070233/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Science Fiction"
-   ],
-   "description": "Fans of The Grand Budapest Hotel love it too.\nClose to Ocean's Twelve in themes.",
-   "runtime": "88 min"
   },
   {
    "id": "tt0242519",
@@ -1064,7 +1064,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Close to The Gentlemen in themes.\nStory like Kingsman: The Secret Service.",
+   "description": "Story like Kingsman: The Secret Service.\nClose to The Gentlemen in themes.",
    "runtime": "170 min"
   },
   {
@@ -1082,23 +1082,6 @@
    ],
    "description": "Story like The Hangover.\nClose to The French Dispatch of the Liberty, Kansas Evening Sun in themes.\nStreaming on Netflix.",
    "runtime": "154 min"
-  },
-  {
-   "id": "tt0422320",
-   "type": "movie",
-   "name": "Ghilli",
-   "poster": "https://images.metahub.space/poster/medium/tt0422320/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Family",
-    "Romance"
-   ],
-   "description": "Close to The Agency in themes.\nShared genres: Action, Comedy, Family, Romance.\nStreaming on Sun Nxt.",
-   "runtime": "168 min"
   },
   {
    "id": "tt0053291",
@@ -1130,6 +1113,23 @@
    ],
    "description": "Close to Mr. & Mrs. Smith in themes.\nStory like Prisoners.\nStreaming on Sun Nxt.",
    "runtime": "124 min"
+  },
+  {
+   "id": "tt0422320",
+   "type": "movie",
+   "name": "Ghilli",
+   "poster": "https://images.metahub.space/poster/medium/tt0422320/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Family",
+    "Romance"
+   ],
+   "description": "Close to The Agency in themes.\nShared genres: Action, Comedy, Family, Romance.\nStreaming on Sun Nxt.",
+   "runtime": "168 min"
   },
   {
    "id": "tt2218988",
@@ -1205,20 +1205,6 @@
    "runtime": "82 min"
   },
   {
-   "id": "tt0466460",
-   "type": "movie",
-   "name": "Khosla Ka Ghosla!",
-   "poster": "https://images.metahub.space/poster/medium/tt0466460/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Shared genres: Comedy.",
-   "runtime": "135 min"
-  },
-  {
    "id": "tt0056512",
    "type": "movie",
    "name": "Il Sorpasso",
@@ -1233,6 +1219,20 @@
    ],
    "description": "Close to Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb in themes.\nShared genres: Adventure, Comedy, Drama.\nStreaming on Criterion Channel.",
    "runtime": "105 min"
+  },
+  {
+   "id": "tt0466460",
+   "type": "movie",
+   "name": "Khosla Ka Ghosla!",
+   "poster": "https://images.metahub.space/poster/medium/tt0466460/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Shared genres: Comedy.",
+   "runtime": "135 min"
   },
   {
    "id": "tt0120735",
@@ -1296,7 +1296,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Fans of The Martian love it too.\nClose to Barry in cast and crew.\nStreaming on Disney+.",
+   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+.",
    "runtime": "95 min"
   },
   {
@@ -1399,22 +1399,6 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt0035446",
-   "type": "movie",
-   "name": "To Be or Not to Be",
-   "poster": "https://images.metahub.space/poster/medium/tt0035446/img",
-   "posterShape": "poster",
-   "releaseInfo": "1942",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Romance",
-    "War"
-   ],
-   "description": "Close to Downfall in themes.\nShares Robert Stack (actor) with Airplane! (loved).\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "99 min"
-  },
-  {
    "id": "tt0000417",
    "type": "movie",
    "name": "A Trip to the Moon",
@@ -1447,6 +1431,22 @@
    "runtime": "45 min"
   },
   {
+   "id": "tt0035446",
+   "type": "movie",
+   "name": "To Be or Not to Be",
+   "poster": "https://images.metahub.space/poster/medium/tt0035446/img",
+   "posterShape": "poster",
+   "releaseInfo": "1942",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "War"
+   ],
+   "description": "Close to Downfall in themes.\nShares Robert Stack (actor) with Airplane! (loved).\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "99 min"
+  },
+  {
    "id": "tt0050783",
    "type": "movie",
    "name": "Nights of Cabiria",
@@ -1474,23 +1474,24 @@
     "Romance",
     "War"
    ],
-   "description": "Close to O Brother, Where Art Thou? in themes.\nStory like Source Code.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
+   "description": "Story like Source Code.\nClose to O Brother, Where Art Thou? in themes.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
    "runtime": "79 min"
   },
   {
-   "id": "tt2283748",
+   "id": "tt0014429",
    "type": "movie",
-   "name": "OMG: Oh My God!",
-   "poster": "https://images.metahub.space/poster/medium/tt2283748/img",
+   "name": "Safety Last!",
+   "poster": "https://images.metahub.space/poster/medium/tt0014429/img",
    "posterShape": "poster",
-   "releaseInfo": "2012",
+   "releaseInfo": "1923",
    "imdbRating": "8.1",
    "genres": [
     "Comedy",
-    "Drama"
+    "Romance",
+    "Thriller"
    ],
-   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nClose to Michael Clayton in themes.",
-   "runtime": "125 min"
+   "description": "Story like Baby Driver.\nClose to Superbad in themes.\nStreaming on HBO Max, Philo, Criterion Channel, Fandor.",
+   "runtime": "73 min"
   },
   {
    "id": "tt2082197",
@@ -1520,24 +1521,23 @@
     "Comedy",
     "Romance"
    ],
-   "description": "Close to Warrior in themes.\nStory like The Town.\nStreaming on Howdy.",
+   "description": "Story like The Town.\nClose to Warrior in themes.\nStreaming on Howdy.",
    "runtime": "105 min"
   },
   {
-   "id": "tt0014429",
+   "id": "tt2283748",
    "type": "movie",
-   "name": "Safety Last!",
-   "poster": "https://images.metahub.space/poster/medium/tt0014429/img",
+   "name": "OMG: Oh My God!",
+   "poster": "https://images.metahub.space/poster/medium/tt2283748/img",
    "posterShape": "poster",
-   "releaseInfo": "1923",
+   "releaseInfo": "2012",
    "imdbRating": "8.1",
    "genres": [
     "Comedy",
-    "Romance",
-    "Thriller"
+    "Drama"
    ],
-   "description": "Story like Baby Driver.\nClose to Superbad in themes.\nStreaming on HBO Max, Philo, Criterion Channel, Fandor.",
-   "runtime": "73 min"
+   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nClose to Michael Clayton in themes.",
+   "runtime": "125 min"
   },
   {
    "id": "tt2659414",
@@ -1551,7 +1551,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Close to Prison Break in themes.\nFans of The Man from Earth love it too.",
+   "description": "Close to Prison Break in themes.\nStory like Prisoners.",
    "runtime": "128 min"
   }
  ]

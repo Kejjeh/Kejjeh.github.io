@@ -237,7 +237,7 @@
     "Action",
     "Drama"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like Cowboys & Aliens.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "207 min"
   },
   {
@@ -365,7 +365,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Close to Superbad in themes.\nStory like Prisoners.\nStreaming on Prime Video, Hulu.",
+   "description": "Story like Prisoners.\nClose to Superbad in themes.\nStreaming on Prime Video, Hulu.",
    "runtime": "147 min"
   },
   {
@@ -382,6 +382,21 @@
    ],
    "description": "Story like Minority Report.\nShared genres: Action, Thriller.\nStreaming on Sun Nxt.",
    "runtime": "159 min"
+  },
+  {
+   "id": "tt9477520",
+   "type": "movie",
+   "name": "Asuran",
+   "poster": "https://images.metahub.space/poster/medium/tt9477520/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Story like Prison Break.\nShared genres: Action, Drama.\nStreaming on Prime Video.",
+   "runtime": "141 min"
   },
   {
    "id": "tt0376127",
@@ -401,19 +416,19 @@
    "runtime": "181 min"
   },
   {
-   "id": "tt9477520",
+   "id": "tt0364647",
    "type": "movie",
-   "name": "Asuran",
-   "poster": "https://images.metahub.space/poster/medium/tt9477520/img",
+   "name": "Virumaandi",
+   "poster": "https://images.metahub.space/poster/medium/tt0364647/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
+   "releaseInfo": "2004",
    "imdbRating": "8.4",
    "genres": [
     "Action",
     "Drama"
    ],
-   "description": "Story like Prison Break.\nShared genres: Action, Drama.\nStreaming on Prime Video.",
-   "runtime": "141 min"
+   "description": "Story like Prison Break.\nShared genres: Action, Drama.",
+   "runtime": "175 min"
   },
   {
    "id": "tt16492678",
@@ -430,21 +445,6 @@
    ],
    "description": "Shares Hiro Shimono (actor) with Attack on Titan.\nClose to Solo Leveling in themes.",
    "runtime": "87 min"
-  },
-  {
-   "id": "tt0364647",
-   "type": "movie",
-   "name": "Virumaandi",
-   "poster": "https://images.metahub.space/poster/medium/tt0364647/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "description": "Story like Prison Break.\nShared genres: Action, Drama.",
-   "runtime": "175 min"
   },
   {
    "id": "tt11580854",
@@ -556,7 +556,7 @@
     "Drama",
     "Fantasy"
    ],
-   "description": "Close to Dredd in themes.\nShares Yasuko Kobayashi (writer) with Death Note, Attack on Titan.",
+   "description": "Close to Dredd in themes.\nStory like 24.",
    "runtime": "122 min"
   },
   {
@@ -573,23 +573,8 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Shares Reina Ueda (actor) with Solo Leveling (loved).\nClose to Warrior in themes.\nStreaming on Crunchyroll.",
+   "description": "Close to Warrior in themes.\nShares Reina Ueda (actor) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
    "runtime": "100 min"
-  },
-  {
-   "id": "tt0213969",
-   "type": "movie",
-   "name": "Padayappa",
-   "poster": "https://images.metahub.space/poster/medium/tt0213969/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "description": "Close to Iron Man 2 in themes.\nShared genres: Action, Drama.",
-   "runtime": "172 min"
   },
   {
    "id": "tt26548265",
@@ -620,8 +605,23 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Close to The Bourne Supremacy in themes.\nStory like The Creator.",
+   "description": "Story like The Creator.\nClose to The Bourne Supremacy in themes.",
    "runtime": "174 min"
+  },
+  {
+   "id": "tt0213969",
+   "type": "movie",
+   "name": "Padayappa",
+   "poster": "https://images.metahub.space/poster/medium/tt0213969/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Close to Iron Man 2 in themes.\nShared genres: Action, Drama.",
+   "runtime": "172 min"
   },
   {
    "id": "tt9006564",
@@ -651,7 +651,7 @@
     "Action",
     "Drama"
    ],
-   "description": "Close to F1 in cast and crew.\nFans of Dune love it too.\nStreaming on Netflix, Paramount+, YouTube TV.",
+   "description": "Fans of Dune love it too.\nClose to F1 in cast and crew.\nStreaming on Netflix, Paramount+, YouTube TV.",
    "runtime": "131 min"
   },
   {
@@ -761,7 +761,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Close to Tinker Tailor Soldier Spy in themes.\nStory like Avatar: The Way of Water.\nStreaming on Netflix.",
+   "description": "Story like Avatar: The Way of Water.\nClose to Tinker Tailor Soldier Spy in themes.\nStreaming on Netflix.",
    "runtime": "235 min"
   },
   {
@@ -780,6 +780,21 @@
    "runtime": "168 min"
   },
   {
+   "id": "tt7060460",
+   "type": "movie",
+   "name": "Theeran Adhigaaram Ondru",
+   "poster": "https://images.metahub.space/poster/medium/tt7060460/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Story like Pineapple Express.\nClose to MINDHUNTER in themes.",
+   "runtime": "157 min"
+  },
+  {
    "id": "tt0471571",
    "type": "movie",
    "name": "Athadu",
@@ -794,21 +809,6 @@
    ],
    "description": "Close to John Wick in themes.\nStory like Prison Break.",
    "runtime": "175 min"
-  },
-  {
-   "id": "tt7060460",
-   "type": "movie",
-   "name": "Theeran Adhigaaram Ondru",
-   "poster": "https://images.metahub.space/poster/medium/tt7060460/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "description": "Close to MINDHUNTER in themes.\nStory like Pineapple Express.",
-   "runtime": "157 min"
   },
   {
    "id": "tt33014583",
@@ -827,21 +827,6 @@
    "runtime": "214 min"
   },
   {
-   "id": "tt0139876",
-   "type": "movie",
-   "name": "Baasha",
-   "poster": "https://images.metahub.space/poster/medium/tt0139876/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action",
-    "Crime"
-   ],
-   "description": "Close to Legend in themes.\nStory like Nobody.\nStreaming on Sun Nxt.",
-   "runtime": "145 min"
-  },
-  {
    "id": "tt8291224",
    "type": "movie",
    "name": "Uri: The Surgical Strike",
@@ -856,6 +841,21 @@
    ],
    "description": "Close to Tenet in themes.\nStory like 1917.",
    "runtime": "138 min"
+  },
+  {
+   "id": "tt0139876",
+   "type": "movie",
+   "name": "Baasha",
+   "poster": "https://images.metahub.space/poster/medium/tt0139876/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Crime"
+   ],
+   "description": "Close to Legend in themes.\nStory like Nobody.\nStreaming on Sun Nxt.",
+   "runtime": "145 min"
   },
   {
    "id": "tt0422320",
@@ -903,7 +903,7 @@
     "Adventure",
     "Fantasy"
    ],
-   "description": "Close to Game of Thrones in themes.\nStory like The Last Kingdom.\nStreaming on Netflix, Hulu.",
+   "description": "Story like The Last Kingdom.\nClose to Game of Thrones in themes.\nStreaming on Netflix, Hulu.",
    "runtime": "167 min"
   },
   {
@@ -936,7 +936,7 @@
     "Drama",
     "History"
    ],
-   "description": "Fans of 1917 love it too.\nClose to The Agency in cast and crew.\nStreaming on Disney+, fuboTV, YouTube TV, FXNow.",
+   "description": "Fans of 1917 love it too.\nYour people: Matt Damon, Christian Bale, Jon Bernthal.\nStreaming on Disney+, fuboTV, YouTube TV, FXNow.",
    "runtime": "153 min"
   },
   {
@@ -1037,6 +1037,37 @@
    "runtime": "212 min"
   },
   {
+   "id": "tt0015324",
+   "type": "movie",
+   "name": "Sherlock Jr.",
+   "poster": "https://images.metahub.space/poster/medium/tt0015324/img",
+   "posterShape": "poster",
+   "releaseInfo": "1924",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Mystery"
+   ],
+   "description": "Story like Synecdoche, New York.\nClose to Movie 43 in themes.\nStreaming on JustWatch TV+, FlixFling, IndieFlix, Kino Film Collection, IndieFlix Shorts, FILMBOX+ Now.",
+   "runtime": "45 min"
+  },
+  {
+   "id": "tt7838252",
+   "type": "movie",
+   "name": "K.G.F: Chapter 1",
+   "poster": "https://images.metahub.space/poster/medium/tt7838252/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Story like The Last Kingdom.\nClose to The Legend of Vox Machina in themes.\nStreaming on Prime Video.",
+   "runtime": "156 min"
+  },
+  {
    "id": "tt0073707",
    "type": "movie",
    "name": "Sholay",
@@ -1047,7 +1078,7 @@
    "genres": [
     "Action"
    ],
-   "description": "Shares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nClose to Peep Show in themes.",
+   "description": "Close to Peep Show in themes.\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).",
    "runtime": "208 min"
   },
   {
@@ -1067,22 +1098,6 @@
    "runtime": "147 min"
   },
   {
-   "id": "tt0015324",
-   "type": "movie",
-   "name": "Sherlock Jr.",
-   "poster": "https://images.metahub.space/poster/medium/tt0015324/img",
-   "posterShape": "poster",
-   "releaseInfo": "1924",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Mystery"
-   ],
-   "description": "Story like Synecdoche, New York.\nClose to Movie 43 in themes.\nStreaming on JustWatch TV+, FlixFling, IndieFlix, Kino Film Collection, IndieFlix Shorts, FILMBOX+ Now.",
-   "runtime": "45 min"
-  },
-  {
    "id": "tt6380520",
    "type": "movie",
    "name": "Dhuruvangal Pathinaaru",
@@ -1098,21 +1113,6 @@
    ],
    "description": "Close to Se7en in themes.\nStory like Training Day.",
    "runtime": "106 min"
-  },
-  {
-   "id": "tt7838252",
-   "type": "movie",
-   "name": "K.G.F: Chapter 1",
-   "poster": "https://images.metahub.space/poster/medium/tt7838252/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "description": "Story like The Last Kingdom.\nClose to The Legend of Vox Machina in themes.\nStreaming on Prime Video.",
-   "runtime": "156 min"
   },
   {
    "id": "tt27118357",
@@ -1132,6 +1132,21 @@
    "runtime": "169 min"
   },
   {
+   "id": "tt2187153",
+   "type": "movie",
+   "name": "Thuppakki",
+   "poster": "https://images.metahub.space/poster/medium/tt2187153/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "Story like Charlie Wilson's War.\nClose to Tenet in themes.\nStreaming on Hulu, Sun Nxt.",
+   "runtime": "170 min"
+  },
+  {
    "id": "tt9851854",
    "type": "movie",
    "name": "Major",
@@ -1146,21 +1161,6 @@
    ],
    "description": "Close to Eternal Sunshine of the Spotless Mind in themes.\nStory like Warrior.\nStreaming on Netflix.",
    "runtime": "149 min"
-  },
-  {
-   "id": "tt2187153",
-   "type": "movie",
-   "name": "Thuppakki",
-   "poster": "https://images.metahub.space/poster/medium/tt2187153/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "description": "Story like Charlie Wilson's War.\nClose to Tenet in themes.\nStreaming on Hulu, Sun Nxt.",
-   "runtime": "170 min"
   },
   {
    "id": "tt0105271",
@@ -1226,6 +1226,21 @@
    "runtime": "195 min"
   },
   {
+   "id": "tt0200087",
+   "type": "movie",
+   "name": "Sarfarosh",
+   "poster": "https://images.metahub.space/poster/medium/tt0200087/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Story like Prison Break.\nShared genres: Action, Drama.",
+   "runtime": "174 min"
+  },
+  {
    "id": "tt3801314",
    "type": "movie",
    "name": "Kaththi",
@@ -1256,21 +1271,6 @@
    ],
    "description": "Close to Iron Man in themes.\nShared genres: Action, Adventure, Drama, History.",
    "runtime": "178 min"
-  },
-  {
-   "id": "tt0200087",
-   "type": "movie",
-   "name": "Sarfarosh",
-   "poster": "https://images.metahub.space/poster/medium/tt0200087/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "description": "Story like Prison Break.\nShared genres: Action, Drama.",
-   "runtime": "174 min"
   },
   {
    "id": "tt15327088",
@@ -1399,7 +1399,7 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Fans of Alien love it too.\nClose to War of the Worlds in themes.",
+   "description": "Fans of Alien love it too.\nStory like Dawn of the Planet of the Apes.",
    "runtime": "112 min"
   },
   {
@@ -1481,7 +1481,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to Howl's Moving Castle in cast and crew.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
    "runtime": "125 min"
   },
   {
@@ -1498,7 +1498,7 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Close to Silo in themes.\nFans of Dune love it too.",
+   "description": "Story like Dune: Part Two.\nClose to Silo in themes.",
    "runtime": "155 min"
   },
   {
@@ -1516,7 +1516,7 @@
     "History",
     "War"
    ],
-   "description": "Fans of Downfall love it too.\nStory like Saving Private Ryan.",
+   "description": "Story like Saving Private Ryan.\nFans of Downfall love it too.",
    "runtime": "148 min"
   },
   {
@@ -1568,6 +1568,22 @@
    "runtime": "163 min"
   },
   {
+   "id": "tt1171701",
+   "type": "movie",
+   "name": "The Breath",
+   "poster": "https://images.metahub.space/poster/medium/tt1171701/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "War"
+   ],
+   "description": "Story like 1917.\nClose to Inglourious Basterds in themes.\nStreaming on Prime Video.",
+   "runtime": "128 min"
+  },
+  {
    "id": "tt0118751",
    "type": "movie",
    "name": "Border",
@@ -1583,22 +1599,6 @@
    ],
    "description": "Close to GoodFellas in themes.\nStory like 1917.",
    "runtime": "176 min"
-  },
-  {
-   "id": "tt1171701",
-   "type": "movie",
-   "name": "The Breath",
-   "poster": "https://images.metahub.space/poster/medium/tt1171701/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Drama",
-    "War"
-   ],
-   "description": "Story like 1917.\nClose to Inglourious Basterds in themes.\nStreaming on Prime Video.",
-   "runtime": "128 min"
   }
  ]
 }

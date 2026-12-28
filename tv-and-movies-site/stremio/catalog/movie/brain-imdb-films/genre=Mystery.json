@@ -255,7 +255,7 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Fans of Alien love it too.\nClose to Escape from New York in cast and crew.",
+   "description": "Fans of Alien love it too.\nYour people: Kurt Russell, Keith David.",
    "runtime": "109 min"
   },
   {
@@ -367,7 +367,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to The Nice Guys in themes.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Nice Guys.",
    "runtime": "130 min"
   },
   {
@@ -451,6 +451,21 @@
    "runtime": "138 min"
   },
   {
+   "id": "tt1821480",
+   "type": "movie",
+   "name": "Kahaani",
+   "poster": "https://images.metahub.space/poster/medium/tt1821480/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.1",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to True Detective in themes.\nStory like Dark.",
+   "runtime": "122 min"
+  },
+  {
    "id": "tt0042876",
    "type": "movie",
    "name": "Rashomon",
@@ -465,21 +480,6 @@
    ],
    "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "88 min"
-  },
-  {
-   "id": "tt1821480",
-   "type": "movie",
-   "name": "Kahaani",
-   "poster": "https://images.metahub.space/poster/medium/tt1821480/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.1",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to True Detective in themes.\nStory like Dark.",
-   "runtime": "122 min"
   },
   {
    "id": "tt4934950",
@@ -577,6 +577,22 @@
    "runtime": "161 min"
   },
   {
+   "id": "tt10515086",
+   "type": "movie",
+   "name": "The Blue Elephant 2",
+   "poster": "https://images.metahub.space/poster/medium/tt10515086/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Superbad in themes.\nStory like Prison Break.\nStreaming on Shahid VIP.",
+   "runtime": "129 min"
+  },
+  {
    "id": "tt8108268",
    "type": "movie",
    "name": "The Tashkent Files",
@@ -592,22 +608,6 @@
    ],
    "description": "Close to Utopia in themes.\nShares Pankaj Tripathi (actor) with Extraction (liked).",
    "runtime": "144 min"
-  },
-  {
-   "id": "tt10515086",
-   "type": "movie",
-   "name": "The Blue Elephant 2",
-   "poster": "https://images.metahub.space/poster/medium/tt10515086/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to Superbad in themes.\nStory like Prison Break.\nStreaming on Shahid VIP.",
-   "runtime": "129 min"
   },
   {
    "id": "tt3461252",
@@ -638,7 +638,7 @@
     "Romance",
     "Thriller"
    ],
-   "description": "Close to The Great Gatsby in themes.\nStory like Mr. & Mrs. Smith.\nStreaming on JustWatch TV+, Brew.",
+   "description": "Story like Mr. & Mrs. Smith.\nClose to The Great Gatsby in themes.\nStreaming on JustWatch TV+, Brew.",
    "runtime": "130 min"
   },
   {
@@ -768,7 +768,7 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Close to Dream Scenario in themes.\nStory like Project Hail Mary.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Story like Project Hail Mary.\nClose to Dream Scenario in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "167 min"
   },
   {
@@ -785,24 +785,8 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Close to Dark in themes.\nStory like Prisoners.",
+   "description": "Story like Prisoners.\nClose to Dark in themes.",
    "runtime": "128 min"
-  },
-  {
-   "id": "tt0038355",
-   "type": "movie",
-   "name": "The Big Sleep",
-   "poster": "https://images.metahub.space/poster/medium/tt0038355/img",
-   "posterShape": "poster",
-   "releaseInfo": "1946",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to The Nice Guys in themes.\nStory like Prisoners.",
-   "runtime": "114 min"
   },
   {
    "id": "tt0061811",
@@ -821,6 +805,22 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt0038355",
+   "type": "movie",
+   "name": "The Big Sleep",
+   "poster": "https://images.metahub.space/poster/medium/tt0038355/img",
+   "posterShape": "poster",
+   "releaseInfo": "1946",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to The Nice Guys in themes.\nStory like Prisoners.",
+   "runtime": "114 min"
+  },
+  {
    "id": "tt0025878",
    "type": "movie",
    "name": "The Thin Man",
@@ -833,7 +833,7 @@
     "Crime",
     "Mystery"
    ],
-   "description": "Close to The Leftovers in themes.\nStory like Prisoners.",
+   "description": "Story like Prisoners.\nClose to The Leftovers in themes.",
    "runtime": "91 min"
   },
   {
@@ -848,7 +848,7 @@
     "Crime",
     "Mystery"
    ],
-   "description": "Close to Primer in themes.\nShares Fenia Cossovitsa (producer) with Tehran.",
+   "description": "Close to Primer in themes.\nStory like Catch Me If You Can.",
    "runtime": "101 min"
   },
   {
@@ -867,6 +867,21 @@
    "runtime": "88 min"
   },
   {
+   "id": "tt0376968",
+   "type": "movie",
+   "name": "The Return",
+   "poster": "https://images.metahub.space/poster/medium/tt0376968/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Story like Prisoners.\nClose to Prison Break in themes.",
+   "runtime": "111 min"
+  },
+  {
    "id": "tt0023563",
    "type": "movie",
    "name": "The Testament of Dr. Mabuse",
@@ -879,7 +894,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Close to Get Out in themes.\nStory like Office Space.\nStreaming on HBO Max, Criterion Channel, TCM.",
+   "description": "Story like Office Space.\nClose to Get Out in themes.\nStreaming on HBO Max, Criterion Channel, TCM.",
    "runtime": "122 min"
   },
   {
@@ -914,21 +929,6 @@
    ],
    "description": "Close to Legion in themes.\nShared genres: Action, Mystery, Thriller.\nStreaming on Sun Nxt.",
    "runtime": "176 min"
-  },
-  {
-   "id": "tt0376968",
-   "type": "movie",
-   "name": "The Return",
-   "poster": "https://images.metahub.space/poster/medium/tt0376968/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Close to Prison Break in themes.\nStory like Prisoners.",
-   "runtime": "111 min"
   },
   {
    "id": "tt37333137",
@@ -1095,6 +1095,22 @@
    "runtime": "92 min"
   },
   {
+   "id": "tt32284154",
+   "type": "movie",
+   "name": "Rekhachithram",
+   "poster": "https://images.metahub.space/poster/medium/tt32284154/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like John Wick: Chapter 2.\nShared genres: Crime, Mystery, Thriller.\nStreaming on aha.",
+   "runtime": "139 min"
+  },
+  {
    "id": "tt0056923",
    "type": "movie",
    "name": "Charade",
@@ -1145,22 +1161,6 @@
    "runtime": "145 min"
   },
   {
-   "id": "tt32284154",
-   "type": "movie",
-   "name": "Rekhachithram",
-   "poster": "https://images.metahub.space/poster/medium/tt32284154/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like John Wick: Chapter 2.\nShared genres: Crime, Mystery, Thriller.\nStreaming on aha.",
-   "runtime": "139 min"
-  },
-  {
    "id": "tt0041699",
    "type": "movie",
    "name": "Stray Dog",
@@ -1189,7 +1189,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Close to Dune in themes.\nStory like Schindler's List.",
+   "description": "Story like Schindler's List.\nClose to Dune in themes.",
    "runtime": "144 min"
   },
   {
@@ -1302,7 +1302,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Your people: Harrison Ford.\nClose to Blade Runner in cast and crew.\nStreaming on Lionsgate+, Howdy.",
+   "description": "Your people: Harrison Ford.\nStory like Gone Girl.\nStreaming on Lionsgate+, Howdy.",
    "runtime": "115 min"
   },
   {
@@ -1334,7 +1334,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Close to The Leftovers in themes.\nClose to Gone Girl in cast and crew.",
+   "description": "Story like Shutter Island.\nClose to The Leftovers in themes.",
    "runtime": "123 min"
   },
   {
@@ -1400,22 +1400,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0053619",
-   "type": "movie",
-   "name": "L'Avventura",
-   "poster": "https://images.metahub.space/poster/medium/tt0053619/img",
-   "posterShape": "poster",
-   "releaseInfo": "1960",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Romance"
-   ],
-   "description": "Close to Widow's Bay in themes.\nShared genres: Drama, Mystery, Romance.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "144 min"
-  },
-  {
    "id": "tt0036342",
    "type": "movie",
    "name": "Shadow of a Doubt",
@@ -1430,6 +1414,22 @@
    ],
    "description": "Close to True Detective in themes.\nStory like Under the Silver Lake.\nStreaming on Darkroom.",
    "runtime": "108 min"
+  },
+  {
+   "id": "tt0053619",
+   "type": "movie",
+   "name": "L'Avventura",
+   "poster": "https://images.metahub.space/poster/medium/tt0053619/img",
+   "posterShape": "poster",
+   "releaseInfo": "1960",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Romance"
+   ],
+   "description": "Close to Widow's Bay in themes.\nShared genres: Drama, Mystery, Romance.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "144 min"
   },
   {
    "id": "tt0055018",
@@ -1557,22 +1557,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0765443",
-   "type": "movie",
-   "name": "Eastern Promises",
-   "poster": "https://images.metahub.space/poster/medium/tt0765443/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Fans of Children of Men love it too.\nClose to In Bruges in cast and crew.",
-   "runtime": "100 min"
-  },
-  {
    "id": "tt7668870",
    "type": "movie",
    "name": "Searching",
@@ -1587,6 +1571,22 @@
    ],
    "description": "Fans of Game Night love it too.\nYour people: John Cho.",
    "runtime": "102 min"
+  },
+  {
+   "id": "tt0765443",
+   "type": "movie",
+   "name": "Eastern Promises",
+   "poster": "https://images.metahub.space/poster/medium/tt0765443/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Fans of Children of Men love it too.\nClose to In Bruges in cast and crew.",
+   "runtime": "100 min"
   },
   {
    "id": "tt0120802",

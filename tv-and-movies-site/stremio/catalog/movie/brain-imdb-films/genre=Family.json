@@ -60,7 +60,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to Doctor Strange in the Multiverse of Madness in themes.\nStory like The Gentlemen.\nStreaming on Prime Video, Paramount+, Peacock, Peacock Premium+.",
+   "description": "Close to Doctor Strange in the Multiverse of Madness in themes.\nStory like The Gentlemen.\nStreaming on Prime Video, fuboTV, Paramount+, Peacock, Peacock Premium+.",
    "runtime": "131 min"
   },
   {
@@ -122,7 +122,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Close to Léon: The Professional in cast and crew.\nFans of Mr. Nobody love it too.",
+   "description": "Close to Léon: The Professional in cast and crew.\nStory like The Leftovers.",
    "runtime": "95 min"
   },
   {
@@ -272,22 +272,6 @@
    "runtime": "6 min"
   },
   {
-   "id": "tt3668162",
-   "type": "movie",
-   "name": "Bangalore Days",
-   "poster": "https://images.metahub.space/poster/medium/tt3668162/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Family",
-    "Romance"
-   ],
-   "description": "Close to Mr. & Mrs. Smith in themes.\nShared genres: Drama, Family, Romance.",
-   "runtime": "172 min"
-  },
-  {
    "id": "tt5074352",
    "type": "movie",
    "name": "Dangal",
@@ -302,6 +286,22 @@
    ],
    "description": "Close to Barbie in themes.\nStory like Avatar: The Way of Water.\nStreaming on Netflix.",
    "runtime": "161 min"
+  },
+  {
+   "id": "tt3668162",
+   "type": "movie",
+   "name": "Bangalore Days",
+   "poster": "https://images.metahub.space/poster/medium/tt3668162/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Family",
+    "Romance"
+   ],
+   "description": "Close to Mr. & Mrs. Smith in themes.\nShared genres: Drama, Family, Romance.",
+   "runtime": "172 min"
   },
   {
    "id": "tt25433734",
@@ -332,7 +332,7 @@
     "Animation",
     "Family"
    ],
-   "description": "Your people: Allison Janney, Willem Dafoe, Stephen Root.\nFans of The Matrix love it too.\nStreaming on Disney+.",
+   "description": "Fans of The Matrix love it too.\nYour people: Allison Janney, Willem Dafoe, Stephen Root.\nStreaming on Disney+.",
    "runtime": "100 min"
   },
   {
@@ -431,7 +431,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Fans of The Martian love it too.\nClose to Barry in cast and crew.\nStreaming on Disney+.",
+   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+.",
    "runtime": "95 min"
   },
   {
@@ -681,7 +681,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to Howl's Moving Castle in cast and crew.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
    "runtime": "125 min"
   },
   {
@@ -816,7 +816,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Close to The Grand Budapest Hotel in cast and crew.\nFans of The Grand Budapest Hotel love it too.\nStreaming on Disney+.",
+   "description": "Fans of The Grand Budapest Hotel love it too.\nClose to The Grand Budapest Hotel in cast and crew.\nStreaming on Disney+.",
    "runtime": "87 min"
   },
   {
@@ -1029,7 +1029,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Close to We're the Millers in cast and crew.\nFans of Spider-Man: Into the Spider-Verse love it too.\nStreaming on HBO Max.",
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nClose to We're the Millers in cast and crew.\nStreaming on HBO Max.",
    "runtime": "104 min"
   },
   {
@@ -1066,6 +1066,21 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Home Alone",
+   "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Fans of Jurassic Park love it too.\nClose to Casino in cast and crew.\nStreaming on Disney+, fuboTV.",
+   "runtime": "103 min"
+  },
+  {
    "id": "tt0097814",
    "type": "movie",
    "name": "Kiki's Delivery Service",
@@ -1079,21 +1094,6 @@
     "Fantasy"
    ],
    "description": "Close to Howl's Moving Castle in cast and crew.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt0099785",
-   "type": "movie",
-   "name": "Home Alone",
-   "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "description": "Fans of Jurassic Park love it too.\nClose to Casino in cast and crew.\nStreaming on Disney+, fuboTV.",
    "runtime": "103 min"
   },
   {
@@ -1115,22 +1115,6 @@
    "runtime": "86 min"
   },
   {
-   "id": "tt0113824",
-   "type": "movie",
-   "name": "Whisper of the Heart",
-   "poster": "https://images.metahub.space/poster/medium/tt0113824/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Family"
-   ],
-   "description": "Close to Howl's Moving Castle in cast and crew.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
-   "runtime": "111 min"
-  },
-  {
    "id": "tt0067992",
    "type": "movie",
    "name": "Willy Wonka & the Chocolate Factory",
@@ -1145,6 +1129,22 @@
    ],
    "description": "Fans of The Terminator love it too.\nShares Gene Wilder (actor) with Blazing Saddles (loved).\nStreaming on HBO Max, Cinemax, TNT, TBS, tru TV.",
    "runtime": "100 min"
+  },
+  {
+   "id": "tt0113824",
+   "type": "movie",
+   "name": "Whisper of the Heart",
+   "poster": "https://images.metahub.space/poster/medium/tt0113824/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Family"
+   ],
+   "description": "Close to Howl's Moving Castle in cast and crew.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "runtime": "111 min"
   },
   {
    "id": "tt0108037",
@@ -1174,7 +1174,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Close to O Brother, Where Art Thou? in themes.\nStory like Doctor Strange."
+   "description": "Story like Doctor Strange.\nClose to O Brother, Where Art Thou? in themes."
   },
   {
    "id": "tt1816518",
@@ -1274,7 +1274,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to Spider-Man: Across the Spider-Verse in cast and crew.\nFans of The Avengers love it too.",
+   "description": "Fans of The Avengers love it too.\nClose to Spider-Man: Across the Spider-Verse in cast and crew.",
    "runtime": "100 min"
   },
   {
@@ -1356,7 +1356,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to The Departed in cast and crew.\nClose to Arcane in themes.\nStreaming on Peacock, Peacock Premium+.",
+   "description": "Close to The Departed in cast and crew.\nStory like 28 Years Later.\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "125 min"
   },
   {
@@ -1486,7 +1486,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Close to John Wick in themes.\nStory like Castlevania.\nStreaming on Prime Video, Night Flight+, Shout! Factory.",
+   "description": "Story like Castlevania.\nClose to John Wick in themes.\nStreaming on Prime Video, Night Flight+, Shout! Factory.",
    "runtime": "97 min"
   },
   {
@@ -1518,7 +1518,7 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Fans of Iron Man love it too.\nClose to Kingsman: The Secret Service in cast and crew.\nStreaming on fuboTV, Paramount+.",
+   "description": "Fans of Iron Man love it too.\nYour people: Robert De Niro, Mark Strong.\nStreaming on fuboTV, Paramount+.",
    "runtime": "127 min"
   },
   {
@@ -1552,7 +1552,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Fans of Iron Man love it too.\nClose to Superbad in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
+   "description": "Fans of Iron Man love it too.\nYour people: Ian McShane, Seth Rogen.\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "90 min"
   },
   {
