@@ -287,7 +287,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Prisoners love it too.\nShares Juan José Campanella (writer) with Halt and Catch Fire (loved), House (loved).",
+   "description": "Shares Juan José Campanella (writer) with Halt and Catch Fire (loved), House (loved).\nFans of Prisoners love it too.",
    "runtime": "130 min"
   },
   {
@@ -322,6 +322,23 @@
    "runtime": "128 min"
   },
   {
+   "id": "tt8108198",
+   "type": "movie",
+   "name": "Andhadhun",
+   "poster": "https://images.metahub.space/poster/medium/tt8108198/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like Gone Girl.\nClose to Pineapple Express in themes.",
+   "runtime": "139 min"
+  },
+  {
    "id": "tt15501640",
    "type": "movie",
    "name": "Drishyam 2",
@@ -336,23 +353,6 @@
    ],
    "description": "Close to 12 Monkeys in themes.\nShared genres: Drama, Mystery, Thriller.\nStreaming on Prime Video.",
    "runtime": "140 min"
-  },
-  {
-   "id": "tt8108198",
-   "type": "movie",
-   "name": "Andhadhun",
-   "poster": "https://images.metahub.space/poster/medium/tt8108198/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to Pineapple Express in themes.\nStory like Gone Girl.",
-   "runtime": "139 min"
   },
   {
    "id": "tt0071315",
@@ -435,6 +435,21 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt1821480",
+   "type": "movie",
+   "name": "Kahaani",
+   "poster": "https://images.metahub.space/poster/medium/tt1821480/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.1",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like Dark.\nClose to True Detective in themes.",
+   "runtime": "122 min"
+  },
+  {
    "id": "tt7822438",
    "type": "movie",
    "name": "Thadam",
@@ -449,21 +464,6 @@
    ],
    "description": "Close to Knives Out in themes.\nStory like Pineapple Express.\nStreaming on Sun Nxt.",
    "runtime": "138 min"
-  },
-  {
-   "id": "tt1821480",
-   "type": "movie",
-   "name": "Kahaani",
-   "poster": "https://images.metahub.space/poster/medium/tt1821480/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.1",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to True Detective in themes.\nStory like Dark.",
-   "runtime": "122 min"
   },
   {
    "id": "tt0042876",
@@ -805,22 +805,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0038355",
-   "type": "movie",
-   "name": "The Big Sleep",
-   "poster": "https://images.metahub.space/poster/medium/tt0038355/img",
-   "posterShape": "poster",
-   "releaseInfo": "1946",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to The Nice Guys in themes.\nStory like Prisoners.",
-   "runtime": "114 min"
-  },
-  {
    "id": "tt0025878",
    "type": "movie",
    "name": "The Thin Man",
@@ -837,6 +821,22 @@
    "runtime": "91 min"
   },
   {
+   "id": "tt0038355",
+   "type": "movie",
+   "name": "The Big Sleep",
+   "poster": "https://images.metahub.space/poster/medium/tt0038355/img",
+   "posterShape": "poster",
+   "releaseInfo": "1946",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to The Nice Guys in themes.\nStory like Prisoners.",
+   "runtime": "114 min"
+  },
+  {
    "id": "tt5221894",
    "type": "movie",
    "name": "The Other Me",
@@ -848,23 +848,8 @@
     "Crime",
     "Mystery"
    ],
-   "description": "Close to Primer in themes.\nStory like Catch Me If You Can.",
+   "description": "Close to Primer in themes.\nShares Fenia Cossovitsa (producer) with Tehran.",
    "runtime": "101 min"
-  },
-  {
-   "id": "tt0037008",
-   "type": "movie",
-   "name": "Laura",
-   "poster": "https://images.metahub.space/poster/medium/tt0037008/img",
-   "posterShape": "poster",
-   "releaseInfo": "1944",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Close to True Detective in themes.\nStory like Black Doves.\nStreaming on Prime Video, YouTube TV, Criterion Channel.",
-   "runtime": "88 min"
   },
   {
    "id": "tt0376968",
@@ -880,6 +865,21 @@
    ],
    "description": "Story like Prisoners.\nClose to Prison Break in themes.",
    "runtime": "111 min"
+  },
+  {
+   "id": "tt0037008",
+   "type": "movie",
+   "name": "Laura",
+   "poster": "https://images.metahub.space/poster/medium/tt0037008/img",
+   "posterShape": "poster",
+   "releaseInfo": "1944",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Close to True Detective in themes.\nStory like Black Doves.\nStreaming on Prime Video, YouTube TV, Criterion Channel.",
+   "runtime": "88 min"
   },
   {
    "id": "tt0023563",
@@ -975,7 +975,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Gone Girl love it too.\nClose to American Gangster in cast and crew.",
+   "description": "Fans of Gone Girl love it too.\nYour people: Stellan Skarsgård, Daniel Craig, Joel Kinnaman.",
    "runtime": "158 min"
   },
   {
@@ -1041,7 +1041,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Close to Godzilla Minus One in cast and crew.\nClose to Saltburn in themes.\nStreaming on Prime Video, MUBI.",
+   "description": "Close to Godzilla Minus One in cast and crew.\nShares Minami Ichikawa (producer) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).\nStreaming on Prime Video, MUBI.",
    "runtime": "125 min"
   },
   {
@@ -1079,22 +1079,6 @@
    "runtime": "113 min"
   },
   {
-   "id": "tt0035753",
-   "type": "movie",
-   "name": "Le Corbeau",
-   "poster": "https://images.metahub.space/poster/medium/tt0035753/img",
-   "posterShape": "poster",
-   "releaseInfo": "1943",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to The French Dispatch of the Liberty, Kansas Evening Sun in themes.\nStory like Howl's Moving Castle.\nStreaming on Criterion Channel.",
-   "runtime": "92 min"
-  },
-  {
    "id": "tt32284154",
    "type": "movie",
    "name": "Rekhachithram",
@@ -1111,20 +1095,20 @@
    "runtime": "139 min"
   },
   {
-   "id": "tt0056923",
+   "id": "tt0035753",
    "type": "movie",
-   "name": "Charade",
-   "poster": "https://images.metahub.space/poster/medium/tt0056923/img",
+   "name": "Le Corbeau",
+   "poster": "https://images.metahub.space/poster/medium/tt0035753/img",
    "posterShape": "poster",
-   "releaseInfo": "1963",
+   "releaseInfo": "1943",
    "imdbRating": "7.8",
    "genres": [
-    "Comedy",
+    "Drama",
     "Mystery",
-    "Romance"
+    "Thriller"
    ],
-   "description": "Close to Ocean's Twelve in themes.\nStory like Black Doves.\nStreaming on Prime Video, fuboTV, JustWatch TV+, Brew, Britbox, Pure Flix, Fandor, Great American Pure Flix, Shout! Factory, Bloodstream, Artiflix.",
-   "runtime": "113 min"
+   "description": "Close to The French Dispatch of the Liberty, Kansas Evening Sun in themes.\nStory like Howl's Moving Castle.\nStreaming on Criterion Channel.",
+   "runtime": "92 min"
   },
   {
    "id": "tt0036855",
@@ -1161,21 +1145,20 @@
    "runtime": "145 min"
   },
   {
-   "id": "tt0041699",
+   "id": "tt0056923",
    "type": "movie",
-   "name": "Stray Dog",
-   "poster": "https://images.metahub.space/poster/medium/tt0041699/img",
+   "name": "Charade",
+   "poster": "https://images.metahub.space/poster/medium/tt0056923/img",
    "posterShape": "poster",
-   "releaseInfo": "1949",
+   "releaseInfo": "1963",
    "imdbRating": "7.8",
    "genres": [
-    "Crime",
-    "Drama",
+    "Comedy",
     "Mystery",
-    "Thriller"
+    "Romance"
    ],
-   "description": "Close to Godzilla Minus Zero in themes.\nShared genres: Crime, Drama, Mystery, Thriller.\nStreaming on fuboTV, Criterion Channel.",
-   "runtime": "122 min"
+   "description": "Close to Ocean's Twelve in themes.\nStory like Black Doves.\nStreaming on Prime Video, fuboTV, JustWatch TV+, Brew, Britbox, Pure Flix, Fandor, Great American Pure Flix, Shout! Factory, Bloodstream, Artiflix.",
+   "runtime": "113 min"
   },
   {
    "id": "tt1149362",
@@ -1191,6 +1174,23 @@
    ],
    "description": "Story like Schindler's List.\nClose to Dune in themes.",
    "runtime": "144 min"
+  },
+  {
+   "id": "tt0041699",
+   "type": "movie",
+   "name": "Stray Dog",
+   "poster": "https://images.metahub.space/poster/medium/tt0041699/img",
+   "posterShape": "poster",
+   "releaseInfo": "1949",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Godzilla Minus Zero in themes.\nShared genres: Crime, Drama, Mystery, Thriller.\nStreaming on fuboTV, Criterion Channel.",
+   "runtime": "122 min"
   },
   {
    "id": "tt5362988",

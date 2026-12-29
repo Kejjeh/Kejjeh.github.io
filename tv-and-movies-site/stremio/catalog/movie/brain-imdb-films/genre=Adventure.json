@@ -193,7 +193,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Shares Shunsuke Nakashige (director) with Solo Leveling (loved).\nClose to Solo Leveling in cast and crew.",
+   "description": "Shares Shunsuke Nakashige (director) with Solo Leveling (loved).\nShares Hiroki Touchi (actor) with Solo Leveling (loved).",
    "runtime": "116 min"
   },
   {
@@ -304,7 +304,7 @@
     "Family",
     "Music"
    ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nClose to Spectre in themes.\nStreaming on Disney+, fuboTV.",
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Benjamin Bratt (actor) with Doctor Strange (loved).\nStreaming on Disney+, fuboTV.",
    "runtime": "105 min"
   },
   {
@@ -321,7 +321,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Close to Ferrari in themes.\nStory like Ferrari.",
+   "description": "Story like Ferrari.\nClose to Ferrari in themes.",
    "runtime": "88 min"
   },
   {
@@ -435,7 +435,7 @@
     "Animation",
     "Family"
    ],
-   "description": "Fans of The Matrix love it too.\nYour people: Allison Janney, Willem Dafoe, Stephen Root.\nStreaming on Disney+.",
+   "description": "Your people: Allison Janney, Willem Dafoe, Stephen Root.\nFans of The Matrix love it too.\nStreaming on Disney+.",
    "runtime": "100 min"
   },
   {
@@ -594,7 +594,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Close to Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb in themes.\nShared genres: Adventure, Comedy, Drama.\nStreaming on Criterion Channel.",
+   "description": "Shared genres: Adventure, Comedy, Drama.\nStreaming on Criterion Channel.",
    "runtime": "105 min"
   },
   {
@@ -663,22 +663,6 @@
    "runtime": "95 min"
   },
   {
-   "id": "tt0073195",
-   "type": "movie",
-   "name": "Jaws",
-   "poster": "https://images.metahub.space/poster/medium/tt0073195/img",
-   "posterShape": "poster",
-   "releaseInfo": "1975",
-   "imdbRating": "8.1",
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Thriller"
-   ],
-   "description": "Fans of Alien love it too.\nClose to Schindler's List in cast and crew.\nStreaming on Netflix, YouTube TV.",
-   "runtime": "124 min"
-  },
-  {
    "id": "tt29623480",
    "type": "movie",
    "name": "The Wild Robot",
@@ -694,6 +678,22 @@
    ],
    "description": "Your people: Bill Nighy, Pedro Pascal.\nClose to How to Train Your Dragon in cast and crew.\nStreaming on Prime Video.",
    "runtime": "102 min"
+  },
+  {
+   "id": "tt0073195",
+   "type": "movie",
+   "name": "Jaws",
+   "poster": "https://images.metahub.space/poster/medium/tt0073195/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "8.1",
+   "genres": [
+    "Adventure",
+    "Horror",
+    "Thriller"
+   ],
+   "description": "Fans of Alien love it too.\nClose to Schindler's List in cast and crew.\nStreaming on Netflix, YouTube TV.",
+   "runtime": "124 min"
   },
   {
    "id": "tt7775622",
@@ -1061,7 +1061,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Fans of Jurassic Park love it too.\nClose to Warrior in themes.\nStreaming on fuboTV, MGM+, Philo, YouTube TV.",
+   "description": "Fans of Jurassic Park love it too.\nShares Mary McDonnell (actor) with Battlestar Galactica, Donnie Darko (loved).\nStreaming on fuboTV, MGM+, Philo, YouTube TV.",
    "runtime": "181 min"
   },
   {
@@ -1112,7 +1112,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
    "runtime": "95 min"
   },
   {
@@ -1252,22 +1252,6 @@
    "runtime": "87 min"
   },
   {
-   "id": "tt0083866",
-   "type": "movie",
-   "name": "E.T. the Extra-Terrestrial",
-   "poster": "https://images.metahub.space/poster/medium/tt0083866/img",
-   "posterShape": "poster",
-   "releaseInfo": "1982",
-   "imdbRating": "7.9",
-   "genres": [
-    "Adventure",
-    "Family",
-    "Science Fiction"
-   ],
-   "description": "Close to Schindler's List in cast and crew.\nFans of The Terminator love it too.\nStreaming on Peacock, Starz, Peacock Premium+.",
-   "runtime": "115 min"
-  },
-  {
    "id": "tt0319061",
    "type": "movie",
    "name": "Big Fish",
@@ -1282,6 +1266,22 @@
    ],
    "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nYour people: Marion Cotillard, Steve Buscemi.\nStreaming on Netflix.",
    "runtime": "125 min"
+  },
+  {
+   "id": "tt0083866",
+   "type": "movie",
+   "name": "E.T. the Extra-Terrestrial",
+   "poster": "https://images.metahub.space/poster/medium/tt0083866/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "7.9",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Science Fiction"
+   ],
+   "description": "Close to Schindler's List in cast and crew.\nFans of The Terminator love it too.\nStreaming on Peacock, Starz, Peacock Premium+.",
+   "runtime": "115 min"
   },
   {
    "id": "tt0304141",
@@ -1444,7 +1444,7 @@
     "Adventure",
     "Drama"
    ],
-   "description": "Story like The Game.\nClose to Django Unchained in themes.\nStreaming on Prime Video, fuboTV, Philo, Fandor, Night Flight+, Shout! Factory, Cineverse.",
+   "description": "Story like The Game.\nShares Werner Herzog (writer) with Jack Reacher (liked).\nStreaming on Prime Video, fuboTV, Philo, Fandor, Night Flight+, Shout! Factory, Cineverse.",
    "runtime": "157 min"
   },
   {
@@ -1515,22 +1515,6 @@
    "runtime": "161 min"
   },
   {
-   "id": "tt0034240",
-   "type": "movie",
-   "name": "Sullivan's Travels",
-   "poster": "https://images.metahub.space/poster/medium/tt0034240/img",
-   "posterShape": "poster",
-   "releaseInfo": "1941",
-   "imdbRating": "7.9",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Story like Being John Malkovich.\nClose to The Good Place in themes.\nStreaming on YouTube TV.",
-   "runtime": "91 min"
-  },
-  {
    "id": "tt0028691",
    "type": "movie",
    "name": "Captains Courageous",
@@ -1547,20 +1531,20 @@
    "runtime": "115 min"
   },
   {
-   "id": "tt0029843",
+   "id": "tt0034240",
    "type": "movie",
-   "name": "The Adventures of Robin Hood",
-   "poster": "https://images.metahub.space/poster/medium/tt0029843/img",
+   "name": "Sullivan's Travels",
+   "poster": "https://images.metahub.space/poster/medium/tt0034240/img",
    "posterShape": "poster",
-   "releaseInfo": "1938",
+   "releaseInfo": "1941",
    "imdbRating": "7.9",
    "genres": [
-    "Action",
     "Adventure",
+    "Comedy",
     "Romance"
    ],
-   "description": "Close to Black Sails in themes.\nStory like Deadpool 2.",
-   "runtime": "102 min"
+   "description": "Story like Being John Malkovich.\nClose to The Good Place in themes.\nStreaming on YouTube TV.",
+   "runtime": "91 min"
   },
   {
    "id": "tt34956443",
@@ -1580,6 +1564,22 @@
    "runtime": "144 min"
   },
   {
+   "id": "tt0029843",
+   "type": "movie",
+   "name": "The Adventures of Robin Hood",
+   "poster": "https://images.metahub.space/poster/medium/tt0029843/img",
+   "posterShape": "poster",
+   "releaseInfo": "1938",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Romance"
+   ],
+   "description": "Close to Black Sails in themes.\nStory like Deadpool 2.",
+   "runtime": "102 min"
+  },
+  {
    "id": "tt5104604",
    "type": "movie",
    "name": "Isle of Dogs",
@@ -1592,7 +1592,7 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Close to Asteroid City in cast and crew.\nFans of The Grand Budapest Hotel love it too.\nStreaming on HBO Max, Cinemax.",
+   "description": "Close to Asteroid City in cast and crew.\nYour people: Edward Norton, Jeff Goldblum, Bryan Cranston (+4 more).\nStreaming on HBO Max, Cinemax.",
    "runtime": "101 min"
   },
   {

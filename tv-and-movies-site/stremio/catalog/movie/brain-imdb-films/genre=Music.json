@@ -92,7 +92,7 @@
     "Family",
     "Music"
    ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nClose to Spectre in themes.\nStreaming on Disney+, fuboTV.",
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Benjamin Bratt (actor) with Doctor Strange (loved).\nStreaming on Disney+, fuboTV.",
    "runtime": "105 min"
   },
   {
@@ -153,7 +153,7 @@
     "Documentary",
     "Music"
    ],
-   "description": "Close to Casino in cast and crew.\nClose to Super 8 in themes.\nStreaming on Prime Video, Criterion Channel.",
+   "description": "Close to Casino in cast and crew.\nShares Martin Scorsese (director) with Uncut Gems, GoodFellas (loved), Casino (loved), The Departed (loved)…\nStreaming on Prime Video, Criterion Channel.",
    "runtime": "117 min"
   },
   {
@@ -554,7 +554,7 @@
     "History",
     "Music"
    ],
-   "description": "Fans of Sicario love it too.\nClose to The Hangover in cast and crew.\nStreaming on Netflix, Starz.",
+   "description": "Fans of Sicario love it too.\nYour people: Paul Giamatti, LaKeith Stanfield.\nStreaming on Netflix, Starz.",
    "runtime": "147 min"
   },
   {
@@ -570,7 +570,7 @@
     "Music",
     "Romance"
    ],
-   "description": "Fans of Catch Me If You Can love it too.\nClose to Napoleon in cast and crew.\nStreaming on HBO Max, Cinemax.",
+   "description": "Fans of Catch Me If You Can love it too.\nYour people: Robert Patrick.\nStreaming on HBO Max, Cinemax.",
    "runtime": "136 min"
   },
   {
@@ -698,7 +698,7 @@
     "Comedy",
     "Music"
    ],
-   "description": "Close to Get Out in themes.\nStory like Dredd.",
+   "description": "Story like Dredd.\nClose to Get Out in themes.",
    "runtime": "101 min"
   },
   {
@@ -713,7 +713,7 @@
     "Comedy",
     "Music"
    ],
-   "description": "Close to 22 Jump Street in themes.\nStory like Casino.\nStreaming on YouTube TV.",
+   "description": "Story like Casino.\nClose to 22 Jump Street in themes.\nStreaming on YouTube TV.",
    "runtime": "91 min"
   },
   {
@@ -1076,7 +1076,7 @@
     "Documentary",
     "Music"
    ],
-   "description": "Fans of Fear and Loathing in Las Vegas love it too.\nShares Johnny Depp (actor) with Murder on the Orient Express (liked), Fear and Loathing in Las Vegas (loved).",
+   "description": "Shares Johnny Depp (actor) with Murder on the Orient Express (liked), Fear and Loathing in Las Vegas (loved).\nFans of Fear and Loathing in Las Vegas love it too.",
    "runtime": "86 min"
   },
   {
@@ -1107,7 +1107,7 @@
     "Documentary",
     "Music"
    ],
-   "description": "Close to Sinners in themes.\nFans of Get Out love it too.\nStreaming on Netflix.",
+   "description": "Close to Sinners in themes.\nShares Liz Garbus (director) with The Handmaid's Tale.\nStreaming on Netflix.",
    "runtime": "101 min"
   },
   {
@@ -1261,7 +1261,7 @@
     "Music",
     "Romance"
    ],
-   "description": "Close to The Iron Giant in themes.\nFans of Parasite love it too.\nStreaming on Prime Video.",
+   "description": "Close to The Iron Giant in themes.\nShares Daniel Battsek (producer) with The Banshees of Inisherin (loved).\nStreaming on Prime Video.",
    "runtime": "88 min"
   },
   {
@@ -1326,22 +1326,6 @@
    "runtime": "132 min"
   },
   {
-   "id": "tt0047522",
-   "type": "movie",
-   "name": "A Star Is Born",
-   "poster": "https://images.metahub.space/poster/medium/tt0047522/img",
-   "posterShape": "poster",
-   "releaseInfo": "1954",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Music",
-    "Romance"
-   ],
-   "description": "Close to Babylon in themes.\nStory like The Studio.\nStreaming on HBO Max.",
-   "runtime": "176 min"
-  },
-  {
    "id": "tt0382330",
    "type": "movie",
    "name": "As It Is in Heaven",
@@ -1359,6 +1343,22 @@
    "runtime": "132 min"
   },
   {
+   "id": "tt0047522",
+   "type": "movie",
+   "name": "A Star Is Born",
+   "poster": "https://images.metahub.space/poster/medium/tt0047522/img",
+   "posterShape": "poster",
+   "releaseInfo": "1954",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "description": "Close to Babylon in themes.\nStory like The Studio.\nStreaming on HBO Max.",
+   "runtime": "176 min"
+  },
+  {
    "id": "tt0028772",
    "type": "movie",
    "name": "A Day at the Races",
@@ -1374,21 +1374,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0058182",
-   "type": "movie",
-   "name": "A Hard Day's Night",
-   "poster": "https://images.metahub.space/poster/medium/tt0058182/img",
-   "posterShape": "poster",
-   "releaseInfo": "1964",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Music"
-   ],
-   "description": "Close to Jury Duty in themes.\nStory like Dream Scenario.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
-   "runtime": "88 min"
-  },
-  {
    "id": "tt0385277",
    "type": "movie",
    "name": "The Music Man",
@@ -1402,6 +1387,21 @@
    ],
    "description": "Story like Léon: The Professional.\nClose to Extraction in cast and crew.",
    "runtime": "107 min"
+  },
+  {
+   "id": "tt0058182",
+   "type": "movie",
+   "name": "A Hard Day's Night",
+   "poster": "https://images.metahub.space/poster/medium/tt0058182/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Music"
+   ],
+   "description": "Close to Jury Duty in themes.\nStory like Dream Scenario.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
+   "runtime": "88 min"
   },
   {
    "id": "tt0172684",

@@ -138,24 +138,8 @@
     "Drama",
     "Romance"
    ],
-   "description": "Close to Once Upon a Time... in Hollywood in themes.\nStory like Synecdoche, New York.",
+   "description": "Story like Synecdoche, New York.\nClose to Once Upon a Time... in Hollywood in themes.",
    "runtime": "124 min"
-  },
-  {
-   "id": "tt20850406",
-   "type": "movie",
-   "name": "Sita Ramam",
-   "poster": "https://images.metahub.space/poster/medium/tt20850406/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama",
-    "History",
-    "Romance"
-   ],
-   "description": "Close to Skyfall in themes.\nShared genres: Drama, History, Romance.\nStreaming on Prime Video.",
-   "runtime": "158 min"
   },
   {
    "id": "tt0253997",
@@ -172,6 +156,22 @@
    ],
    "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
    "runtime": "80 min"
+  },
+  {
+   "id": "tt20850406",
+   "type": "movie",
+   "name": "Sita Ramam",
+   "poster": "https://images.metahub.space/poster/medium/tt20850406/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "History",
+    "Romance"
+   ],
+   "description": "Close to Skyfall in themes.\nShared genres: Drama, History, Romance.\nStreaming on Prime Video.",
+   "runtime": "158 min"
   },
   {
    "id": "tt0021749",
@@ -280,7 +280,7 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Close to Warrior in themes.\nShares Reina Ueda (actor) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
+   "description": "Shares Reina Ueda (actor) with Solo Leveling (loved).\nClose to Warrior in themes.\nStreaming on Crunchyroll.",
    "runtime": "100 min"
   },
   {
@@ -297,23 +297,6 @@
    ],
    "description": "Story like Babylon.\nClose to Babylon in themes.\nStreaming on HBO Max.",
    "runtime": "103 min"
-  },
-  {
-   "id": "tt0063794",
-   "type": "movie",
-   "name": "War and Peace",
-   "poster": "https://images.metahub.space/poster/medium/tt0063794/img",
-   "posterShape": "poster",
-   "releaseInfo": "1968",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "History",
-    "Romance",
-    "War"
-   ],
-   "description": "Close to Napoleon in themes.\nStory like Napoleon.",
-   "runtime": "422 min"
   },
   {
    "id": "tt9881586",
@@ -333,36 +316,21 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt2358592",
+   "id": "tt0063794",
    "type": "movie",
-   "name": "Lucia",
-   "poster": "https://images.metahub.space/poster/medium/tt2358592/img",
+   "name": "War and Peace",
+   "poster": "https://images.metahub.space/poster/medium/tt0063794/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.3",
-   "genres": [
-    "Fantasy",
-    "Romance",
-    "Thriller"
-   ],
-   "description": "Close to Legion in themes.\nStory like Westworld.\nStreaming on Sun Nxt.",
-   "runtime": "136 min"
-  },
-  {
-   "id": "tt0110081",
-   "type": "movie",
-   "name": "To Live",
-   "poster": "https://images.metahub.space/poster/medium/tt0110081/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
+   "releaseInfo": "1968",
    "imdbRating": "8.3",
    "genres": [
     "Drama",
+    "History",
     "Romance",
     "War"
    ],
-   "description": "Close to Babylon in themes.\nStory like Everything Everywhere All at Once.",
-   "runtime": "133 min"
+   "description": "Close to Napoleon in themes.\nStory like Napoleon.",
+   "runtime": "422 min"
   },
   {
    "id": "tt8652818",
@@ -382,19 +350,52 @@
    "runtime": "140 min"
   },
   {
-   "id": "tt8110330",
+   "id": "tt0110081",
    "type": "movie",
-   "name": "Dil Bechara",
-   "poster": "https://images.metahub.space/poster/medium/tt8110330/img",
+   "name": "To Live",
+   "poster": "https://images.metahub.space/poster/medium/tt0110081/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
+   "releaseInfo": "1994",
    "imdbRating": "8.3",
    "genres": [
     "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Close to Babylon in themes.\nStory like Everything Everywhere All at Once.",
+   "runtime": "133 min"
+  },
+  {
+   "id": "tt2358592",
+   "type": "movie",
+   "name": "Lucia",
+   "poster": "https://images.metahub.space/poster/medium/tt2358592/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.3",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Thriller"
+   ],
+   "description": "Close to Legion in themes.\nStory like Westworld.\nStreaming on Sun Nxt.",
+   "runtime": "136 min"
+  },
+  {
+   "id": "tt0072783",
+   "type": "movie",
+   "name": "Chupke Chupke",
+   "poster": "https://images.metahub.space/poster/medium/tt0072783/img",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama",
     "Romance"
    ],
-   "description": "Close to Future Man in themes.\nStory like Mr. & Mrs. Smith.\nStreaming on Hulu.",
-   "runtime": "101 min"
+   "description": "Shares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStory like Mr. & Mrs. Smith.",
+   "runtime": "145 min"
   },
   {
    "id": "tt6725014",
@@ -412,20 +413,19 @@
    "runtime": "169 min"
   },
   {
-   "id": "tt0072783",
+   "id": "tt8110330",
    "type": "movie",
-   "name": "Chupke Chupke",
-   "poster": "https://images.metahub.space/poster/medium/tt0072783/img",
+   "name": "Dil Bechara",
+   "poster": "https://images.metahub.space/poster/medium/tt8110330/img",
    "posterShape": "poster",
-   "releaseInfo": "1975",
+   "releaseInfo": "2020",
    "imdbRating": "8.3",
    "genres": [
-    "Comedy",
     "Drama",
     "Romance"
    ],
-   "description": "Shares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStory like Mr. & Mrs. Smith.",
-   "runtime": "145 min"
+   "description": "Close to Future Man in themes.\nStory like Mr. & Mrs. Smith.\nStreaming on Hulu.",
+   "runtime": "101 min"
   },
   {
    "id": "tt0053604",
@@ -475,21 +475,6 @@
    "runtime": "146 min"
   },
   {
-   "id": "tt5312232",
-   "type": "movie",
-   "name": "Sairat",
-   "poster": "https://images.metahub.space/poster/medium/tt5312232/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to Edge of Tomorrow in themes.\nShared genres: Drama, Romance.",
-   "runtime": "170 min"
-  },
-  {
    "id": "tt4679210",
    "type": "movie",
    "name": "Premam",
@@ -503,6 +488,21 @@
    ],
    "description": "Close to Barbie in themes.\nStory like Dark.",
    "runtime": "157 min"
+  },
+  {
+   "id": "tt5312232",
+   "type": "movie",
+   "name": "Sairat",
+   "poster": "https://images.metahub.space/poster/medium/tt5312232/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Edge of Tomorrow in themes.\nShared genres: Drama, Romance.",
+   "runtime": "170 min"
   },
   {
    "id": "tt3668162",
@@ -909,7 +909,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nYour people: Ethan Hawke.",
+   "description": "Your people: Ethan Hawke.\nFans of Eternal Sunshine of the Spotless Mind love it too.",
    "runtime": "101 min"
   },
   {
@@ -958,7 +958,7 @@
     "Romance",
     "War"
    ],
-   "description": "Close to Downfall in themes.\nShares Robert Stack (actor) with Airplane! (loved).\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Shares Robert Stack (actor) with Airplane! (loved).\nClose to Downfall in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "99 min"
   },
   {
@@ -1070,7 +1070,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Close to The Accountant in themes.\nStory like Cowboys & Aliens.",
+   "description": "Story like Cowboys & Aliens.\nClose to The Accountant in themes.",
    "runtime": "151 min"
   },
   {
@@ -1116,7 +1116,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Close to GoodFellas in themes.\nStory like House of Lies.\nStreaming on Sony Pictures Core.",
+   "description": "Story like House of Lies.\nClose to GoodFellas in themes.\nStreaming on Sony Pictures Core.",
    "runtime": "108 min"
   },
   {
@@ -1163,7 +1163,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Close to The Lobster in themes.\nStory like Jojo Rabbit.\nStreaming on Sun Nxt.",
+   "description": "Story like Jojo Rabbit.\nClose to The Lobster in themes.\nStreaming on Sun Nxt.",
    "runtime": "137 min"
   },
   {
@@ -1229,21 +1229,6 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt0040725",
-   "type": "movie",
-   "name": "The Red Shoes",
-   "poster": "https://images.metahub.space/poster/medium/tt0040725/img",
-   "posterShape": "poster",
-   "releaseInfo": "1948",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to Baby Driver in themes.\nShared genres: Drama, Romance.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "133 min"
-  },
-  {
    "id": "tt9124428",
    "type": "movie",
    "name": "Champion",
@@ -1259,19 +1244,19 @@
    "runtime": "129 min"
   },
   {
-   "id": "tt0428870",
+   "id": "tt0040725",
    "type": "movie",
-   "name": "A Moment to Remember",
-   "poster": "https://images.metahub.space/poster/medium/tt0428870/img",
+   "name": "The Red Shoes",
+   "poster": "https://images.metahub.space/poster/medium/tt0040725/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
+   "releaseInfo": "1948",
    "imdbRating": "8.1",
    "genres": [
     "Drama",
     "Romance"
    ],
-   "description": "Close to American Fiction in themes.\nStory like The Drama.",
-   "runtime": "117 min"
+   "description": "Close to Baby Driver in themes.\nShared genres: Drama, Romance.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "133 min"
   },
   {
    "id": "tt0018773",
@@ -1288,6 +1273,21 @@
    ],
    "description": "Story like Drive.\nClose to Zombieland in themes.\nStreaming on Prime Video, HBO Max, JustWatch TV+, Criterion Channel, FlixFling, The Surf Network.",
    "runtime": "72 min"
+  },
+  {
+   "id": "tt0428870",
+   "type": "movie",
+   "name": "A Moment to Remember",
+   "poster": "https://images.metahub.space/poster/medium/tt0428870/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to American Fiction in themes.\nStory like The Drama.",
+   "runtime": "117 min"
   },
   {
    "id": "tt0063404",
@@ -1459,7 +1459,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Close to Shōgun in cast and crew.\nYour people: Hiroyuki Sanada.",
+   "description": "Your people: Hiroyuki Sanada.\nClose to Shōgun in cast and crew.",
    "runtime": "129 min"
   },
   {
@@ -1540,8 +1540,23 @@
     "Drama",
     "Romance"
    ],
-   "description": "Close to Godzilla Minus Zero in cast and crew.\nClose to Pantheon in themes.",
+   "description": "Close to Godzilla Minus Zero in cast and crew.\nShares Sakura Ando (actor) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).",
    "runtime": "237 min"
+  },
+  {
+   "id": "tt0292490",
+   "type": "movie",
+   "name": "Dil Chahta Hai",
+   "poster": "https://images.metahub.space/poster/medium/tt0292490/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Story like The Banshees of Inisherin.\nShares Dimple Kapadia (actor) with Tenet (loved).\nStreaming on Netflix.",
+   "runtime": "183 min"
   },
   {
    "id": "tt0118843",
@@ -1558,21 +1573,6 @@
    ],
    "description": "Story like Casino.\nFans of A Clockwork Orange love it too.\nStreaming on Klassiki.",
    "runtime": "127 min"
-  },
-  {
-   "id": "tt0292490",
-   "type": "movie",
-   "name": "Dil Chahta Hai",
-   "poster": "https://images.metahub.space/poster/medium/tt0292490/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Story like The Banshees of Inisherin.\nShares Dimple Kapadia (actor) with Tenet (loved).\nStreaming on Netflix.",
-   "runtime": "183 min"
   }
  ]
 }

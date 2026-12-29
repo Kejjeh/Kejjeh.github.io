@@ -346,7 +346,7 @@
     "History",
     "War"
    ],
-   "description": "Close to Inglourious Basterds in themes.\nShares Oliver Reed (actor) with Gladiator (loved).",
+   "description": "Shares Oliver Reed (actor) with Gladiator (loved).\nClose to Inglourious Basterds in themes.",
    "runtime": "173 min"
   },
   {
@@ -456,7 +456,7 @@
     "History",
     "War"
    ],
-   "description": "Fans of The Martian love it too.\nYour people: Hugo Weaving, Vince Vaughn, Sam Worthington.\nStreaming on Angel Studios, Lionsgate+.",
+   "description": "Your people: Hugo Weaving, Vince Vaughn, Sam Worthington.\nFans of The Martian love it too.\nStreaming on Angel Studios, Lionsgate+.",
    "runtime": "139 min"
   },
   {
@@ -549,7 +549,7 @@
     "Romance",
     "War"
    ],
-   "description": "Close to Downfall in themes.\nShares Robert Stack (actor) with Airplane! (loved).\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Shares Robert Stack (actor) with Airplane! (loved).\nClose to Downfall in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "99 min"
   },
   {
@@ -730,6 +730,21 @@
    "runtime": "170 min"
   },
   {
+   "id": "tt0063611",
+   "type": "movie",
+   "name": "Shame",
+   "poster": "https://images.metahub.space/poster/medium/tt0063611/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Minority Report in cast and crew.\nStreaming on Criterion Channel.",
+   "runtime": "104 min"
+  },
+  {
    "id": "tt8633462",
    "type": "movie",
    "name": "Quo Vadis, Aida?",
@@ -743,21 +758,6 @@
     "War"
    ],
    "description": "Fans of Judas and the Black Messiah love it too.\nClose to Avengers: Infinity War in themes.\nStreaming on Klassiki.",
-   "runtime": "104 min"
-  },
-  {
-   "id": "tt0063611",
-   "type": "movie",
-   "name": "Shame",
-   "poster": "https://images.metahub.space/poster/medium/tt0063611/img",
-   "posterShape": "poster",
-   "releaseInfo": "1968",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Minority Report in cast and crew.\nStreaming on Criterion Channel.",
    "runtime": "104 min"
   },
   {
@@ -795,22 +795,6 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt10554232",
-   "type": "movie",
-   "name": "Dara of Jasenovac",
-   "poster": "https://images.metahub.space/poster/medium/tt10554232/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Close to The Man in the High Castle in themes.\nShared genres: Drama, History, War.",
-   "runtime": "130 min"
-  },
-  {
    "id": "tt0028950",
    "type": "movie",
    "name": "Grand Illusion",
@@ -825,6 +809,22 @@
    ],
    "description": "Close to Prison Break in themes.\nStory like Inglourious Basterds.\nStreaming on Darkroom.",
    "runtime": "114 min"
+  },
+  {
+   "id": "tt10554232",
+   "type": "movie",
+   "name": "Dara of Jasenovac",
+   "poster": "https://images.metahub.space/poster/medium/tt10554232/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to The Man in the High Castle in themes.\nShared genres: Drama, History, War.",
+   "runtime": "130 min"
   },
   {
    "id": "tt0056111",
@@ -873,6 +873,23 @@
    "runtime": "128 min"
   },
   {
+   "id": "tt0118751",
+   "type": "movie",
+   "name": "Border",
+   "poster": "https://images.metahub.space/poster/medium/tt0118751/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Story like 1917.\nClose to GoodFellas in themes.",
+   "runtime": "176 min"
+  },
+  {
    "id": "tt0036112",
    "type": "movie",
    "name": "The Life and Death of Colonel Blimp",
@@ -887,23 +904,6 @@
    ],
    "description": "Close to 1917 in themes.\nStory like Tinker Tailor Soldier Spy.\nStreaming on HBO Max, Criterion Channel, Artiflix.",
    "runtime": "163 min"
-  },
-  {
-   "id": "tt0118751",
-   "type": "movie",
-   "name": "Border",
-   "poster": "https://images.metahub.space/poster/medium/tt0118751/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Close to GoodFellas in themes.\nStory like 1917.",
-   "runtime": "176 min"
   },
   {
    "id": "tt0038890",
@@ -980,7 +980,7 @@
     "History",
     "War"
    ],
-   "description": "Story like Darkest Hour.\nClose to Saving Private Ryan in themes.\nStreaming on fuboTV.",
+   "description": "Story like Darkest Hour.\nShares George C. Scott (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nStreaming on fuboTV.",
    "runtime": "172 min"
   },
   {
@@ -1013,7 +1013,7 @@
     "Romance",
     "War"
    ],
-   "description": "Close to Magnolia in themes.\nShares Adrienne Corri (actor) with A Clockwork Orange (loved).",
+   "description": "Shares Adrienne Corri (actor) with A Clockwork Orange (loved).\nClose to Magnolia in themes.",
    "runtime": "200 min"
   },
   {
@@ -1139,7 +1139,7 @@
     "Drama",
     "War"
    ],
-   "description": "Your people: Donald Sutherland.\nClose to Magnolia in cast and crew.\nStreaming on Prime Video.",
+   "description": "Your people: Donald Sutherland.\nShares Jason Robards (actor) with Magnolia (loved).\nStreaming on Prime Video.",
    "runtime": "112 min"
   },
   {
@@ -1170,23 +1170,8 @@
     "History",
     "War"
    ],
-   "description": "Close to The Man in the High Castle in themes.\nShares Louis Hofmann (actor) with Dark (loved).",
+   "description": "Shares Louis Hofmann (actor) with Dark (loved).\nClose to The Man in the High Castle in themes.",
    "runtime": "100 min"
-  },
-  {
-   "id": "tt0060474",
-   "type": "movie",
-   "name": "Don't Look Now... We're Being Shot At!",
-   "poster": "https://images.metahub.space/poster/medium/tt0060474/img",
-   "posterShape": "poster",
-   "releaseInfo": "1966",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "War"
-   ],
-   "description": "Story like 1917.\nClose to Napoleon in themes.\nStreaming on France Channel.",
-   "runtime": "132 min"
   },
   {
    "id": "tt0323013",
@@ -1202,8 +1187,23 @@
     "Romance",
     "War"
    ],
-   "description": "Close to Charlie Wilson's War in cast and crew.\nShares Om Puri (actor) with Charlie Wilson's War (loved).\nStreaming on Netflix.",
+   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStreaming on Netflix.",
    "runtime": "186 min"
+  },
+  {
+   "id": "tt0060474",
+   "type": "movie",
+   "name": "Don't Look Now... We're Being Shot At!",
+   "poster": "https://images.metahub.space/poster/medium/tt0060474/img",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "War"
+   ],
+   "description": "Story like 1917.\nClose to Napoleon in themes.\nStreaming on France Channel.",
+   "runtime": "132 min"
   },
   {
    "id": "tt4769824",
@@ -1344,7 +1344,7 @@
     "Thriller",
     "War"
    ],
-   "description": "Close to Starship Troopers in cast and crew.\nFans of Downfall love it too.",
+   "description": "Close to Starship Troopers in cast and crew.\nShares Paul Verhoeven (writer) with RoboCop (loved), Starship Troopers (loved), Total Recall (loved).",
    "runtime": "145 min"
   },
   {
@@ -1423,7 +1423,7 @@
     "History",
     "War"
    ],
-   "description": "Close to Saving Private Ryan in themes.\nStory like Downfall.",
+   "description": "Story like Downfall.\nClose to Saving Private Ryan in themes.",
    "runtime": "178 min"
   },
   {
@@ -1439,7 +1439,7 @@
     "Drama",
     "War"
    ],
-   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nClose to The Leftovers in themes.",
+   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nShares Angelina Jolie (producer) with Mr. & Mrs. Smith (loved), Eternals (liked).",
    "runtime": "94 min"
   },
   {
@@ -1503,7 +1503,7 @@
     "History",
     "War"
    ],
-   "description": "Close to GoodFellas in themes.\nStory like Shōgun.",
+   "description": "Story like Shōgun.\nClose to GoodFellas in themes.",
    "runtime": "132 min"
   },
   {

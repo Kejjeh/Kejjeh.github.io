@@ -77,24 +77,8 @@
     "History",
     "War"
    ],
-   "description": "Fans of The Martian love it too.\nYour people: Hugo Weaving, Vince Vaughn, Sam Worthington.\nStreaming on Angel Studios, Lionsgate+.",
+   "description": "Your people: Hugo Weaving, Vince Vaughn, Sam Worthington.\nFans of The Martian love it too.\nStreaming on Angel Studios, Lionsgate+.",
    "runtime": "139 min"
-  },
-  {
-   "id": "tt0887912",
-   "type": "movie",
-   "name": "The Hurt Locker",
-   "poster": "https://images.metahub.space/poster/medium/tt0887912/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "War"
-   ],
-   "description": "Fans of Inglourious Basterds love it too.\nYour people: David Morse, Ralph Fiennes, Evangeline Lilly.\nStreaming on Prime Video, Lionsgate+.",
-   "runtime": "131 min"
   },
   {
    "id": "tt0120863",
@@ -111,6 +95,22 @@
    ],
    "description": "Your people: Sean Penn, John C. Reilly, Woody Harrelson (+2 more).\nFans of Full Metal Jacket love it too.\nStreaming on Prime Video.",
    "runtime": "171 min"
+  },
+  {
+   "id": "tt0887912",
+   "type": "movie",
+   "name": "The Hurt Locker",
+   "poster": "https://images.metahub.space/poster/medium/tt0887912/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "War"
+   ],
+   "description": "Fans of Inglourious Basterds love it too.\nYour people: David Morse, Ralph Fiennes, Evangeline Lilly.\nStreaming on Prime Video, Lionsgate+.",
+   "runtime": "131 min"
   },
   {
    "id": "tt0325710",
@@ -288,23 +288,6 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt0112573",
-   "type": "movie",
-   "name": "Braveheart",
-   "poster": "https://images.metahub.space/poster/medium/tt0112573/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Fans of Terminator 2: Judgment Day love it too.\nClose to 28 Days Later in cast and crew.\nStreaming on fuboTV, Paramount+.",
-   "runtime": "178 min"
-  },
-  {
    "id": "tt0077416",
    "type": "movie",
    "name": "The Deer Hunter",
@@ -336,19 +319,21 @@
    "runtime": "121 min"
   },
   {
-   "id": "tt0253474",
+   "id": "tt0112573",
    "type": "movie",
-   "name": "The Pianist",
-   "poster": "https://images.metahub.space/poster/medium/tt0253474/img",
+   "name": "Braveheart",
+   "poster": "https://images.metahub.space/poster/medium/tt0112573/img",
    "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.5",
+   "releaseInfo": "1995",
+   "imdbRating": "8.3",
    "genres": [
+    "Action",
     "Drama",
+    "History",
     "War"
    ],
-   "description": "Fans of Schindler's List love it too.\nClose to The Grand Budapest Hotel in cast and crew.\nStreaming on Peacock, Lionsgate+, Peacock Premium+, Howdy.",
-   "runtime": "150 min"
+   "description": "Fans of Terminator 2: Judgment Day love it too.\nClose to 28 Days Later in cast and crew.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "178 min"
   },
   {
    "id": "tt0266425",
@@ -383,6 +368,21 @@
    ],
    "description": "Fans of Tombstone love it too.\nClose to The Curious Case of Benjamin Button in cast and crew.\nStreaming on Prime Video.",
    "runtime": "133 min"
+  },
+  {
+   "id": "tt0253474",
+   "type": "movie",
+   "name": "The Pianist",
+   "poster": "https://images.metahub.space/poster/medium/tt0253474/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Fans of Schindler's List love it too.\nClose to The Grand Budapest Hotel in cast and crew.\nStreaming on Peacock, Lionsgate+, Peacock Premium+, Howdy.",
+   "runtime": "150 min"
   },
   {
    "id": "tt0311113",
@@ -464,6 +464,20 @@
    "runtime": "147 min"
   },
   {
+   "id": "tt33510831",
+   "type": "movie",
+   "name": "Band of Brothers: Legacy",
+   "poster": "https://images.metahub.space/poster/medium/tt33510831/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary",
+    "War"
+   ],
+   "description": "Your people: Tom Hanks, Ron Livingston.\nClose to Charlie Wilson's War in cast and crew.\nStreaming on HBO Max, Cinemax.",
+   "runtime": "60 min"
+  },
+  {
    "id": "tt0050825",
    "type": "movie",
    "name": "Paths of Glory",
@@ -477,20 +491,6 @@
    ],
    "description": "Close to 2001: A Space Odyssey in cast and crew.\nShares Stanley Kubrick (writer) with 2001: A Space Odyssey (loved)…\nStreaming on Prime Video, YouTube TV.",
    "runtime": "88 min"
-  },
-  {
-   "id": "tt33510831",
-   "type": "movie",
-   "name": "Band of Brothers: Legacy",
-   "poster": "https://images.metahub.space/poster/medium/tt33510831/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Documentary",
-    "War"
-   ],
-   "description": "Your people: Tom Hanks, Ron Livingston.\nClose to Charlie Wilson's War in cast and crew.\nStreaming on HBO Max, Cinemax.",
-   "runtime": "60 min"
   },
   {
    "id": "tt1255953",
@@ -509,6 +509,22 @@
    "runtime": "131 min"
   },
   {
+   "id": "tt0065938",
+   "type": "movie",
+   "name": "Kelly's Heroes",
+   "poster": "https://images.metahub.space/poster/medium/tt0065938/img",
+   "posterShape": "poster",
+   "releaseInfo": "1970",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "War"
+   ],
+   "description": "Your people: Donald Sutherland, Harry Dean Stanton.\nShares Troy Kennedy Martin (writer) with Ferrari (loved).",
+   "runtime": "144 min"
+  },
+  {
    "id": "tt0914798",
    "type": "movie",
    "name": "The Boy in the Striped Pyjamas",
@@ -525,22 +541,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt0065938",
-   "type": "movie",
-   "name": "Kelly's Heroes",
-   "poster": "https://images.metahub.space/poster/medium/tt0065938/img",
-   "posterShape": "poster",
-   "releaseInfo": "1970",
-   "imdbRating": "7.6",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "War"
-   ],
-   "description": "Your people: Donald Sutherland, Harry Dean Stanton.\nClose to Ferrari in cast and crew.",
-   "runtime": "144 min"
-  },
-  {
    "id": "tt36413910",
    "type": "movie",
    "name": "The Mosquito Bowl",
@@ -553,21 +553,6 @@
    ],
    "description": "Close to Collateral in cast and crew.\nShares Peter Berg (writer) with The Leftovers (loved), Collateral (loved).\nStreaming on Netflix.",
    "runtime": "129 min"
-  },
-  {
-   "id": "tt3455224",
-   "type": "movie",
-   "name": "Virunga",
-   "poster": "https://images.metahub.space/poster/medium/tt3455224/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.1",
-   "genres": [
-    "Documentary",
-    "War"
-   ],
-   "description": "Close to The Wolf of Wall Street in cast and crew.\nYour people: Leonardo DiCaprio.\nStreaming on Netflix.",
-   "runtime": "101 min"
   },
   {
    "id": "tt0460989",
@@ -585,6 +570,21 @@
    "runtime": "127 min"
   },
   {
+   "id": "tt3455224",
+   "type": "movie",
+   "name": "Virunga",
+   "poster": "https://images.metahub.space/poster/medium/tt3455224/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.1",
+   "genres": [
+    "Documentary",
+    "War"
+   ],
+   "description": "Close to The Wolf of Wall Street in cast and crew.\nYour people: Leonardo DiCaprio.\nStreaming on Netflix.",
+   "runtime": "101 min"
+  },
+  {
    "id": "tt0102059",
    "type": "movie",
    "name": "Hot Shots!",
@@ -597,7 +597,7 @@
     "Comedy",
     "War"
    ],
-   "description": "Fans of Airplane! love it too.\nClose to Airplane! in cast and crew.\nStreaming on YouTube TV.",
+   "description": "Fans of Airplane! love it too.\nShares Jim Abrahams (writer) with Airplane! (loved).\nStreaming on YouTube TV.",
    "runtime": "85 min"
   },
   {
@@ -613,7 +613,7 @@
     "Thriller",
     "War"
    ],
-   "description": "Close to Starship Troopers in cast and crew.\nFans of Downfall love it too.",
+   "description": "Close to Starship Troopers in cast and crew.\nShares Paul Verhoeven (writer) with RoboCop (loved), Starship Troopers (loved), Total Recall (loved).",
    "runtime": "145 min"
   },
   {
@@ -633,22 +633,6 @@
    "runtime": "138 min"
   },
   {
-   "id": "tt0082096",
-   "type": "movie",
-   "name": "Das Boot",
-   "poster": "https://images.metahub.space/poster/medium/tt0082096/img",
-   "posterShape": "poster",
-   "releaseInfo": "1981",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Thank You for Smoking in cast and crew.\nStreaming on fuboTV, Howdy.",
-   "runtime": "150 min"
-  },
-  {
    "id": "tt0076734",
    "type": "movie",
    "name": "Soldier of Orange",
@@ -663,6 +647,22 @@
    ],
    "description": "Close to Starship Troopers in cast and crew.\nShares Paul Verhoeven (writer) with RoboCop (loved), Starship Troopers (loved), Total Recall (loved).\nStreaming on Darkroom.",
    "runtime": "148 min"
+  },
+  {
+   "id": "tt0082096",
+   "type": "movie",
+   "name": "Das Boot",
+   "poster": "https://images.metahub.space/poster/medium/tt0082096/img",
+   "posterShape": "poster",
+   "releaseInfo": "1981",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Thank You for Smoking in cast and crew.\nStreaming on fuboTV, Howdy.",
+   "runtime": "150 min"
   },
   {
    "id": "tt7905466",
@@ -698,22 +698,6 @@
    "runtime": "116 min"
   },
   {
-   "id": "tt1410063",
-   "type": "movie",
-   "name": "The Flowers of War",
-   "poster": "https://images.metahub.space/poster/medium/tt1410063/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Close to American Psycho in cast and crew.\nYour people: Christian Bale.\nStreaming on Prime Video, Peacock, Lionsgate+, Peacock Premium+, Howdy.",
-   "runtime": "146 min"
-  },
-  {
    "id": "tt0057115",
    "type": "movie",
    "name": "The Great Escape",
@@ -728,6 +712,22 @@
    ],
    "description": "Close to Shōgun in cast and crew.\nShares James Clavell (writer) with Shōgun (loved).\nStreaming on fuboTV, MGM+, YouTube TV.",
    "runtime": "173 min"
+  },
+  {
+   "id": "tt1410063",
+   "type": "movie",
+   "name": "The Flowers of War",
+   "poster": "https://images.metahub.space/poster/medium/tt1410063/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Your people: Christian Bale.\nClose to American Psycho in cast and crew.\nStreaming on Prime Video, Peacock, Lionsgate+, Peacock Premium+, Howdy.",
+   "runtime": "146 min"
   },
   {
    "id": "tt0087553",
@@ -789,7 +789,7 @@
     "Drama",
     "War"
    ],
-   "description": "Your people: Donald Sutherland.\nClose to Magnolia in cast and crew.\nStreaming on Prime Video.",
+   "description": "Your people: Donald Sutherland.\nShares Jason Robards (actor) with Magnolia (loved).\nStreaming on Prime Video.",
    "runtime": "112 min"
   },
   {
@@ -888,21 +888,6 @@
    "runtime": "134 min"
   },
   {
-   "id": "tt0813547",
-   "type": "movie",
-   "name": "The Counterfeiters",
-   "poster": "https://images.metahub.space/poster/medium/tt0813547/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Fans of Downfall love it too.\nClose to Schindler's List in themes.",
-   "runtime": "98 min"
-  },
-  {
    "id": "tt0283509",
    "type": "movie",
    "name": "No Man's Land",
@@ -919,6 +904,21 @@
    "runtime": "98 min"
   },
   {
+   "id": "tt0813547",
+   "type": "movie",
+   "name": "The Counterfeiters",
+   "poster": "https://images.metahub.space/poster/medium/tt0813547/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Fans of Downfall love it too.\nClose to Schindler's List in themes.",
+   "runtime": "98 min"
+  },
+  {
    "id": "tt3841424",
    "type": "movie",
    "name": "Land of Mine",
@@ -931,7 +931,7 @@
     "History",
     "War"
    ],
-   "description": "Close to The Man in the High Castle in themes.\nShares Louis Hofmann (actor) with Dark (loved).",
+   "description": "Shares Louis Hofmann (actor) with Dark (loved).\nClose to The Man in the High Castle in themes.",
    "runtime": "100 min"
   },
   {
@@ -963,24 +963,23 @@
     "History",
     "War"
    ],
-   "description": "Story like Darkest Hour.\nClose to Saving Private Ryan in themes.\nStreaming on fuboTV.",
+   "description": "Story like Darkest Hour.\nShares George C. Scott (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nStreaming on fuboTV.",
    "runtime": "172 min"
   },
   {
-   "id": "tt0095327",
+   "id": "tt0060934",
    "type": "movie",
-   "name": "Grave of the Fireflies",
-   "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
+   "name": "The Sand Pebbles",
+   "poster": "https://images.metahub.space/poster/medium/tt0060934/img",
    "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.5",
+   "releaseInfo": "1966",
+   "imdbRating": "7.5",
    "genres": [
-    "Animation",
     "Drama",
     "War"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to The Grand Budapest Hotel in themes.\nStreaming on Netflix.",
-   "runtime": "89 min"
+   "description": "Shares Joe Turkel (actor) with Blade Runner (loved).\nShares Richard Attenborough (actor) with Jurassic Park (loved).",
+   "runtime": "196 min"
   },
   {
    "id": "tt10098420",
@@ -998,19 +997,20 @@
    "runtime": "129 min"
   },
   {
-   "id": "tt0060934",
+   "id": "tt0095327",
    "type": "movie",
-   "name": "The Sand Pebbles",
-   "poster": "https://images.metahub.space/poster/medium/tt0060934/img",
+   "name": "Grave of the Fireflies",
+   "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
    "posterShape": "poster",
-   "releaseInfo": "1966",
-   "imdbRating": "7.5",
+   "releaseInfo": "1988",
+   "imdbRating": "8.5",
    "genres": [
+    "Animation",
     "Drama",
     "War"
    ],
-   "description": "Close to Jurassic Park in cast and crew.\nStory like Everything Everywhere All at Once.",
-   "runtime": "196 min"
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to The Grand Budapest Hotel in themes.\nStreaming on Netflix.",
+   "runtime": "89 min"
   },
   {
    "id": "tt0066473",
@@ -1060,8 +1060,38 @@
     "History",
     "War"
    ],
-   "description": "Close to Bugonia in cast and crew.\nShares Miky Lee (producer) with Snowpiercer, Parasite (loved), Bugonia (loved).\nStreaming on Prime Video, AsianCrush, Hi-YAH, Midnight Pulp.",
+   "description": "Shares Miky Lee (producer) with Snowpiercer, Parasite (loved), Bugonia (loved).\nClose to Bugonia in cast and crew.\nStreaming on Prime Video, AsianCrush, Hi-YAH, Midnight Pulp.",
    "runtime": "137 min"
+  },
+  {
+   "id": "tt0065207",
+   "type": "movie",
+   "name": "Where Eagles Dare",
+   "poster": "https://images.metahub.space/poster/medium/tt0065207/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "War"
+   ],
+   "description": "Shares Robert Beatty (actor) with 2001: A Space Odyssey (loved).\nClose to Edge of Tomorrow in themes.",
+   "runtime": "155 min"
+  },
+  {
+   "id": "tt0046816",
+   "type": "movie",
+   "name": "The Caine Mutiny",
+   "poster": "https://images.metahub.space/poster/medium/tt0046816/img",
+   "posterShape": "poster",
+   "releaseInfo": "1954",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Story like Warfare.\nShares José Ferrer (actor) with Dune (loved).\nStreaming on Howdy.",
+   "runtime": "124 min"
   },
   {
    "id": "tt0050212",
@@ -1080,34 +1110,21 @@
    "runtime": "162 min"
   },
   {
-   "id": "tt5813916",
+   "id": "tt6299040",
    "type": "movie",
-   "name": "The Mountain II",
-   "poster": "https://images.metahub.space/poster/medium/tt5813916/img",
+   "name": "The Ghazi Attack",
+   "poster": "https://images.metahub.space/poster/medium/tt6299040/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.1",
+   "releaseInfo": "2017",
+   "imdbRating": "7.5",
    "genres": [
-    "Drama",
+    "Action",
+    "History",
+    "Thriller",
     "War"
    ],
-   "description": "Close to Zack Snyder's Justice League in themes.\nStory like Saving Private Ryan.\nStreaming on Prime Video.",
-   "runtime": "135 min"
-  },
-  {
-   "id": "tt0065207",
-   "type": "movie",
-   "name": "Where Eagles Dare",
-   "poster": "https://images.metahub.space/poster/medium/tt0065207/img",
-   "posterShape": "poster",
-   "releaseInfo": "1968",
-   "imdbRating": "7.6",
-   "genres": [
-    "Adventure",
-    "War"
-   ],
-   "description": "Close to Edge of Tomorrow in themes.\nShares Robert Beatty (actor) with 2001: A Space Odyssey (loved).",
-   "runtime": "155 min"
+   "description": "Close to Charlie Wilson's War in cast and crew.\nClose to Super 8 in themes.\nStreaming on Netflix, Prime Video.",
+   "runtime": "126 min"
   },
   {
    "id": "tt19869662",
@@ -1126,6 +1143,22 @@
    "runtime": "121 min"
   },
   {
+   "id": "tt0170705",
+   "type": "movie",
+   "name": "Train of Life",
+   "poster": "https://images.metahub.space/poster/medium/tt0170705/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Ludi Boeken (producer) with World War Z (loved).\nClose to Schindler's List in themes.",
+   "runtime": "103 min"
+  },
+  {
    "id": "tt1326972",
    "type": "movie",
    "name": "Red Cliff II",
@@ -1142,20 +1175,35 @@
    "runtime": "141 min"
   },
   {
-   "id": "tt0170705",
+   "id": "tt5813916",
    "type": "movie",
-   "name": "Train of Life",
-   "poster": "https://images.metahub.space/poster/medium/tt0170705/img",
+   "name": "The Mountain II",
+   "poster": "https://images.metahub.space/poster/medium/tt5813916/img",
    "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "7.6",
+   "releaseInfo": "2016",
+   "imdbRating": "8.1",
    "genres": [
-    "Comedy",
     "Drama",
     "War"
    ],
-   "description": "Close to Schindler's List in themes.\nShares Ludi Boeken (producer) with World War Z (loved).",
-   "runtime": "103 min"
+   "description": "Close to Zack Snyder's Justice League in themes.\nStory like Saving Private Ryan.\nStreaming on Prime Video.",
+   "runtime": "135 min"
+  },
+  {
+   "id": "tt0035446",
+   "type": "movie",
+   "name": "To Be or Not to Be",
+   "poster": "https://images.metahub.space/poster/medium/tt0035446/img",
+   "posterShape": "poster",
+   "releaseInfo": "1942",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "War"
+   ],
+   "description": "Shares Robert Stack (actor) with Airplane! (loved).\nClose to Downfall in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "99 min"
   },
   {
    "id": "tt0032553",
@@ -1170,38 +1218,6 @@
     "War"
    ],
    "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Downfall in themes.\nStreaming on Prime Video, fuboTV, HBO Max, Criterion Channel, IndieFlix Shorts.",
-   "runtime": "124 min"
-  },
-  {
-   "id": "tt6299040",
-   "type": "movie",
-   "name": "The Ghazi Attack",
-   "poster": "https://images.metahub.space/poster/medium/tt6299040/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "History",
-    "Thriller",
-    "War"
-   ],
-   "description": "Close to Super 8 in themes.\nClose to Charlie Wilson's War in cast and crew.\nStreaming on Netflix, Prime Video.",
-   "runtime": "126 min"
-  },
-  {
-   "id": "tt0046816",
-   "type": "movie",
-   "name": "The Caine Mutiny",
-   "poster": "https://images.metahub.space/poster/medium/tt0046816/img",
-   "posterShape": "poster",
-   "releaseInfo": "1954",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Story like Warfare.\nShares José Ferrer (actor) with Dune (loved).\nStreaming on Howdy.",
    "runtime": "124 min"
   },
   {
@@ -1221,20 +1237,21 @@
    "runtime": "170 min"
   },
   {
-   "id": "tt0035446",
+   "id": "tt0323013",
    "type": "movie",
-   "name": "To Be or Not to Be",
-   "poster": "https://images.metahub.space/poster/medium/tt0035446/img",
+   "name": "Lakshya",
+   "poster": "https://images.metahub.space/poster/medium/tt0323013/img",
    "posterShape": "poster",
-   "releaseInfo": "1942",
-   "imdbRating": "8.1",
+   "releaseInfo": "2004",
+   "imdbRating": "7.8",
    "genres": [
-    "Comedy",
+    "Action",
+    "Drama",
     "Romance",
     "War"
    ],
-   "description": "Close to Downfall in themes.\nShares Robert Stack (actor) with Airplane! (loved).\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "99 min"
+   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStreaming on Netflix.",
+   "runtime": "186 min"
   },
   {
    "id": "tt0060474",
@@ -1250,38 +1267,6 @@
    ],
    "description": "Story like 1917.\nClose to Napoleon in themes.\nStreaming on France Channel.",
    "runtime": "132 min"
-  },
-  {
-   "id": "tt4065552",
-   "type": "movie",
-   "name": "Unknown Soldier",
-   "poster": "https://images.metahub.space/poster/medium/tt4065552/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Close to The Man Who Fell to Earth in themes.\nFans of Downfall love it too.\nStreaming on Kino Film Collection.",
-   "runtime": "179 min"
-  },
-  {
-   "id": "tt0323013",
-   "type": "movie",
-   "name": "Lakshya",
-   "poster": "https://images.metahub.space/poster/medium/tt0323013/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Drama",
-    "Romance",
-    "War"
-   ],
-   "description": "Close to Charlie Wilson's War in cast and crew.\nShares Om Puri (actor) with Charlie Wilson's War (loved).\nStreaming on Netflix.",
-   "runtime": "186 min"
   },
   {
    "id": "tt0045793",
@@ -1330,53 +1315,19 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt10295212",
+   "id": "tt4065552",
    "type": "movie",
-   "name": "Shershaah",
-   "poster": "https://images.metahub.space/poster/medium/tt10295212/img",
+   "name": "Unknown Soldier",
+   "poster": "https://images.metahub.space/poster/medium/tt4065552/img",
    "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action",
-    "Drama",
-    "Thriller",
-    "War"
-   ],
-   "description": "Close to Legend in themes.\nStory like Tropic Thunder.\nStreaming on Prime Video.",
-   "runtime": "135 min"
-  },
-  {
-   "id": "tt0041996",
-   "type": "movie",
-   "name": "Twelve O'Clock High",
-   "poster": "https://images.metahub.space/poster/medium/tt0041996/img",
-   "posterShape": "poster",
-   "releaseInfo": "1949",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Drama",
-    "War"
-   ],
-   "description": "Story like Oppenheimer.\nClose to Downfall in themes.\nStreaming on MGM+.",
-   "runtime": "132 min"
-  },
-  {
-   "id": "tt0056197",
-   "type": "movie",
-   "name": "The Longest Day",
-   "poster": "https://images.metahub.space/poster/medium/tt0056197/img",
-   "posterShape": "poster",
-   "releaseInfo": "1962",
+   "releaseInfo": "2017",
    "imdbRating": "7.7",
    "genres": [
     "Drama",
-    "History",
     "War"
    ],
-   "description": "Close to Saving Private Ryan in themes.\nStory like Downfall.",
-   "runtime": "178 min"
+   "description": "Close to The Man Who Fell to Earth in themes.\nFans of Downfall love it too.\nStreaming on Kino Film Collection.",
+   "runtime": "179 min"
   },
   {
    "id": "tt4769824",
@@ -1396,20 +1347,20 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt8633462",
+   "id": "tt0041996",
    "type": "movie",
-   "name": "Quo Vadis, Aida?",
-   "poster": "https://images.metahub.space/poster/medium/tt8633462/img",
+   "name": "Twelve O'Clock High",
+   "poster": "https://images.metahub.space/poster/medium/tt0041996/img",
    "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
+   "releaseInfo": "1949",
+   "imdbRating": "7.7",
    "genres": [
+    "Action",
     "Drama",
-    "History",
     "War"
    ],
-   "description": "Fans of Judas and the Black Messiah love it too.\nClose to Avengers: Infinity War in themes.\nStreaming on Klassiki.",
-   "runtime": "104 min"
+   "description": "Story like Oppenheimer.\nClose to Downfall in themes.\nStreaming on MGM+.",
+   "runtime": "132 min"
   },
   {
    "id": "tt0063611",
@@ -1427,6 +1378,55 @@
    "runtime": "104 min"
   },
   {
+   "id": "tt8633462",
+   "type": "movie",
+   "name": "Quo Vadis, Aida?",
+   "poster": "https://images.metahub.space/poster/medium/tt8633462/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Fans of Judas and the Black Messiah love it too.\nClose to Avengers: Infinity War in themes.\nStreaming on Klassiki.",
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt0056197",
+   "type": "movie",
+   "name": "The Longest Day",
+   "poster": "https://images.metahub.space/poster/medium/tt0056197/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Story like Downfall.\nClose to Saving Private Ryan in themes.",
+   "runtime": "178 min"
+  },
+  {
+   "id": "tt10295212",
+   "type": "movie",
+   "name": "Shershaah",
+   "poster": "https://images.metahub.space/poster/medium/tt10295212/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller",
+    "War"
+   ],
+   "description": "Close to Legend in themes.\nStory like Tropic Thunder.\nStreaming on Prime Video.",
+   "runtime": "135 min"
+  },
+  {
    "id": "tt3901826",
    "type": "movie",
    "name": "The Breadwinner",
@@ -1439,7 +1439,7 @@
     "Drama",
     "War"
    ],
-   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nClose to The Leftovers in themes.",
+   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nShares Angelina Jolie (producer) with Mr. & Mrs. Smith (loved), Eternals (liked).",
    "runtime": "94 min"
   },
   {
@@ -1477,6 +1477,22 @@
    "runtime": "180 min"
   },
   {
+   "id": "tt0059113",
+   "type": "movie",
+   "name": "Doctor Zhivago",
+   "poster": "https://images.metahub.space/poster/medium/tt0059113/img",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Shares Adrienne Corri (actor) with A Clockwork Orange (loved).\nClose to Magnolia in themes.",
+   "runtime": "200 min"
+  },
+  {
    "id": "tt23782584",
    "type": "movie",
    "name": "Number 24",
@@ -1508,20 +1524,37 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt0059113",
+   "id": "tt0043265",
    "type": "movie",
-   "name": "Doctor Zhivago",
-   "poster": "https://images.metahub.space/poster/medium/tt0059113/img",
+   "name": "The African Queen",
+   "poster": "https://images.metahub.space/poster/medium/tt0043265/img",
    "posterShape": "poster",
-   "releaseInfo": "1965",
-   "imdbRating": "7.9",
+   "releaseInfo": "1952",
+   "imdbRating": "7.7",
    "genres": [
+    "Adventure",
     "Drama",
     "Romance",
     "War"
    ],
-   "description": "Close to Magnolia in themes.\nShares Adrienne Corri (actor) with A Clockwork Orange (loved).",
-   "runtime": "200 min"
+   "description": "Shares Peter Bull (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nClose to The Great Gatsby in themes.",
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt2471640",
+   "type": "movie",
+   "name": "The Mountain",
+   "poster": "https://images.metahub.space/poster/medium/tt2471640/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Thriller",
+    "War"
+   ],
+   "description": "Story like Mad Max: Fury Road.\nShared genres: Action, Thriller, War.",
+   "runtime": "90 min"
   },
   {
    "id": "tt1185616",
@@ -1541,51 +1574,20 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt0043265",
+   "id": "tt0081059",
    "type": "movie",
-   "name": "The African Queen",
-   "poster": "https://images.metahub.space/poster/medium/tt0043265/img",
+   "name": "Lion of the Desert",
+   "poster": "https://images.metahub.space/poster/medium/tt0081059/img",
    "posterShape": "poster",
-   "releaseInfo": "1952",
-   "imdbRating": "7.7",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Romance",
-    "War"
-   ],
-   "description": "Shares Peter Bull (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nClose to The Great Gatsby in themes.",
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt0020629",
-   "type": "movie",
-   "name": "All Quiet on the Western Front",
-   "poster": "https://images.metahub.space/poster/medium/tt0020629/img",
-   "posterShape": "poster",
-   "releaseInfo": "1930",
-   "imdbRating": "8.1",
+   "releaseInfo": "1981",
+   "imdbRating": "8.2",
    "genres": [
     "Drama",
+    "History",
     "War"
    ],
-   "description": "Story like 1917.\nClose to 1917 in themes.\nStreaming on fuboTV, JustWatch TV+.",
-   "runtime": "133 min"
-  },
-  {
-   "id": "tt0023969",
-   "type": "movie",
-   "name": "Duck Soup",
-   "poster": "https://images.metahub.space/poster/medium/tt0023969/img",
-   "posterShape": "poster",
-   "releaseInfo": "1933",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy",
-    "War"
-   ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Counterpart in themes.\nStreaming on Prime Video, YouTube TV.",
-   "runtime": "68 min"
+   "description": "Shares Oliver Reed (actor) with Gladiator (loved).\nClose to Inglourious Basterds in themes.",
+   "runtime": "173 min"
   }
  ]
 }

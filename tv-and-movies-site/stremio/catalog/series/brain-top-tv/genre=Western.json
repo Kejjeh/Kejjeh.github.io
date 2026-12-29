@@ -32,36 +32,6 @@
    "runtime": "2 seasons, 15 episodes"
   },
   {
-   "id": "tt13991232",
-   "type": "series",
-   "name": "1883",
-   "poster": "https://images.metahub.space/poster/medium/tt13991232/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 11.2 hours.\nStreaming on Paramount+.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
-   "id": "tt5516154",
-   "type": "series",
-   "name": "Godless",
-   "poster": "https://images.metahub.space/poster/medium/tt5516154/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Close to Minority Report in cast and crew.\nStays good on IMDb for 5.9 hours.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 7 episodes"
-  },
-  {
    "id": "tt0805663",
    "type": "series",
    "name": "Jericho",
@@ -77,6 +47,36 @@
    ],
    "description": "Narrative match: regular-people-stepping-up.\nStays good on IMDb for 23 hours.\nStreaming on Paramount+.",
    "runtime": "2 seasons, 29 episodes"
+  },
+  {
+   "id": "tt5516154",
+   "type": "series",
+   "name": "Godless",
+   "poster": "https://images.metahub.space/poster/medium/tt5516154/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Close to Minority Report in cast and crew.\nYour people: Scoot McNairy.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt13991232",
+   "type": "series",
+   "name": "1883",
+   "poster": "https://images.metahub.space/poster/medium/tt13991232/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 11.2 hours.\nStreaming on Paramount+.",
+   "runtime": "Miniseries, 10 episodes"
   },
   {
    "id": "tt0096639",
@@ -121,7 +121,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Stays good on IMDb for 42.8 hours.\nClose to Mayor of Kingstown in cast and crew.\nStreaming on fuboTV, Peacock, Philo, YouTube TV, Peacock Premium+.",
+   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 42.8 hours.\nStreaming on fuboTV, Peacock, Philo, YouTube TV, Peacock Premium+.",
    "runtime": "5 seasons, 53 episodes"
   },
   {
@@ -172,21 +172,6 @@
    "runtime": "4 seasons, 80 episodes"
   },
   {
-   "id": "tt14271652",
-   "type": "series",
-   "name": "Joe Pickett",
-   "poster": "https://images.metahub.space/poster/medium/tt14271652/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Stays good on IMDb for 17.6 hours.\nYour people: Michael Dorman.\nStreaming on Paramount+.",
-   "runtime": "2 seasons, 20 episodes"
-  },
-  {
    "id": "tt24069848",
    "type": "series",
    "name": "American Primeval",
@@ -203,6 +188,21 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
+   "id": "tt14271652",
+   "type": "series",
+   "name": "Joe Pickett",
+   "poster": "https://images.metahub.space/poster/medium/tt14271652/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Stays good on IMDb for 17.6 hours.\nYour people: Michael Dorman.\nStreaming on Paramount+.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
    "id": "tt39957390",
    "type": "series",
    "name": "Bass X Machina",
@@ -214,22 +214,7 @@
     "Sci-Fi & Fantasy",
     "Western"
    ],
-   "description": "Stays good on IMDb for 4.7 hours.\nClose to Bullet Train in cast and crew.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt11771270",
-   "type": "series",
-   "name": "The English",
-   "poster": "https://images.metahub.space/poster/medium/tt11771270/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Your people: Emily Blunt.\nStays good on IMDb for 4 hours.\nStreaming on Prime Video.",
+   "description": "Your people: Brian Tyree Henry.\nClose to Bullet Train in cast and crew.\nStreaming on Netflix.",
    "runtime": "Miniseries, 6 episodes"
   },
   {
@@ -246,6 +231,21 @@
    ],
    "description": "Your people: Bill Paxton.\nClose to Training Day in cast and crew.",
    "runtime": "Miniseries, 3 episodes"
+  },
+  {
+   "id": "tt11771270",
+   "type": "series",
+   "name": "The English",
+   "poster": "https://images.metahub.space/poster/medium/tt11771270/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Your people: Emily Blunt.\nClose to Charlie Wilson's War in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt2874692",

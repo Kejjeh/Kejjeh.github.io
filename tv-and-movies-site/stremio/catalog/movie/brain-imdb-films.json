@@ -463,21 +463,6 @@
    "runtime": "175 min"
   },
   {
-   "id": "tt16747572",
-   "type": "movie",
-   "name": "The Silence of Swastika",
-   "poster": "https://images.metahub.space/poster/medium/tt16747572/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.7",
-   "genres": [
-    "Documentary",
-    "History"
-   ],
-   "description": "Story like Schindler's List.\nShared genres: History.",
-   "runtime": "56 min"
-  },
-  {
    "id": "tt10534500",
    "type": "movie",
    "name": "#Home",
@@ -491,6 +476,21 @@
    ],
    "description": "Story like Mr. Robot.\nShared genres: Drama, Family.\nStreaming on Prime Video.",
    "runtime": "162 min"
+  },
+  {
+   "id": "tt16747572",
+   "type": "movie",
+   "name": "The Silence of Swastika",
+   "poster": "https://images.metahub.space/poster/medium/tt16747572/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.7",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "description": "Story like Schindler's List.\nShared genres: History.",
+   "runtime": "56 min"
   },
   {
    "id": "tt28089784",
@@ -737,7 +737,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Shares Shunsuke Nakashige (director) with Solo Leveling (loved).\nClose to Solo Leveling in cast and crew.",
+   "description": "Shares Shunsuke Nakashige (director) with Solo Leveling (loved).\nShares Hiroki Touchi (actor) with Solo Leveling (loved).",
    "runtime": "116 min"
   },
   {
@@ -876,6 +876,21 @@
    "runtime": "102 min"
   },
   {
+   "id": "tt0093603",
+   "type": "movie",
+   "name": "Nayakan",
+   "poster": "https://images.metahub.space/poster/medium/tt0093603/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to John Wick in themes.\nStory like Pineapple Express.",
+   "runtime": "156 min"
+  },
+  {
    "id": "tt0056058",
    "type": "movie",
    "name": "Harakiri",
@@ -890,21 +905,6 @@
    ],
    "description": "Close to Shōgun in themes.\nShared genres: Action, Drama, History.\nStreaming on Criterion Channel.",
    "runtime": "135 min"
-  },
-  {
-   "id": "tt0093603",
-   "type": "movie",
-   "name": "Nayakan",
-   "poster": "https://images.metahub.space/poster/medium/tt0093603/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to John Wick in themes.\nStory like Pineapple Express.",
-   "runtime": "156 min"
   },
   {
    "id": "tt0038650",
@@ -953,6 +953,20 @@
    "runtime": "149 min"
   },
   {
+   "id": "tt0267351",
+   "type": "movie",
+   "name": "My Dear Brother",
+   "poster": "https://images.metahub.space/poster/medium/tt0267351/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Story like Sinners.\nShared genres: Drama.",
+   "runtime": "92 min"
+  },
+  {
    "id": "tt7466810",
    "type": "movie",
    "name": "777 Charlie",
@@ -967,20 +981,6 @@
    ],
    "description": "Close to John Wick: Chapter 3 - Parabellum in themes.\nShared genres: Adventure, Comedy, Drama.",
    "runtime": "166 min"
-  },
-  {
-   "id": "tt0267351",
-   "type": "movie",
-   "name": "My Dear Brother",
-   "poster": "https://images.metahub.space/poster/medium/tt0267351/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Story like Sinners.\nShared genres: Drama.",
-   "runtime": "92 min"
   },
   {
    "id": "tt15097216",
@@ -1336,6 +1336,21 @@
    "runtime": "94 min"
   },
   {
+   "id": "tt0095765",
+   "type": "movie",
+   "name": "Cinema Paradiso",
+   "poster": "https://images.metahub.space/poster/medium/tt0095765/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Story like Synecdoche, New York.\nClose to Once Upon a Time... in Hollywood in themes.",
+   "runtime": "124 min"
+  },
+  {
    "id": "tt26758372",
    "type": "movie",
    "name": "Meiyazhagan",
@@ -1349,21 +1364,6 @@
    ],
    "description": "Close to WandaVision in themes.\nShared genres: Drama, Family.\nStreaming on Netflix.",
    "runtime": "177 min"
-  },
-  {
-   "id": "tt0095765",
-   "type": "movie",
-   "name": "Cinema Paradiso",
-   "poster": "https://images.metahub.space/poster/medium/tt0095765/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to Once Upon a Time... in Hollywood in themes.\nStory like Synecdoche, New York.",
-   "runtime": "124 min"
   },
   {
    "id": "tt0054407",
@@ -1396,20 +1396,20 @@
    "runtime": "88 min"
   },
   {
-   "id": "tt0053114",
+   "id": "tt0253997",
    "type": "movie",
-   "name": "The Human Condition I: No Greater Love",
-   "poster": "https://images.metahub.space/poster/medium/tt0053114/img",
+   "name": "The King of the Street Cleaners",
+   "poster": "https://images.metahub.space/poster/medium/tt0253997/img",
    "posterShape": "poster",
-   "releaseInfo": "1959",
+   "releaseInfo": "1977",
    "imdbRating": "8.5",
    "genres": [
+    "Comedy",
     "Drama",
-    "History",
-    "War"
+    "Romance"
    ],
-   "description": "Close to Castlevania: Nocturne in themes.\nShared genres: Drama, History, War.\nStreaming on Criterion Channel.",
-   "runtime": "204 min"
+   "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
+   "runtime": "80 min"
   },
   {
    "id": "tt0101649",
@@ -1428,6 +1428,22 @@
    "runtime": "157 min"
   },
   {
+   "id": "tt0053114",
+   "type": "movie",
+   "name": "The Human Condition I: No Greater Love",
+   "poster": "https://images.metahub.space/poster/medium/tt0053114/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to Castlevania: Nocturne in themes.\nShared genres: Drama, History, War.\nStreaming on Criterion Channel.",
+   "runtime": "204 min"
+  },
+  {
    "id": "tt20850406",
    "type": "movie",
    "name": "Sita Ramam",
@@ -1442,22 +1458,6 @@
    ],
    "description": "Close to Skyfall in themes.\nShared genres: Drama, History, Romance.\nStreaming on Prime Video.",
    "runtime": "158 min"
-  },
-  {
-   "id": "tt0253997",
-   "type": "movie",
-   "name": "The King of the Street Cleaners",
-   "poster": "https://images.metahub.space/poster/medium/tt0253997/img",
-   "posterShape": "poster",
-   "releaseInfo": "1977",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
-   "runtime": "80 min"
   },
   {
    "id": "tt44090278",

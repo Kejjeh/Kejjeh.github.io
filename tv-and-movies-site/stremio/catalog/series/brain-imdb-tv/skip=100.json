@@ -15,6 +15,23 @@
    "runtime": "4 seasons, 21 episodes"
   },
   {
+   "id": "tt0434706",
+   "type": "series",
+   "name": "Monster",
+   "poster": "https://images.metahub.space/poster/medium/tt0434706/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Narrative match: obsession-that-consumes, past-wont-stay-buried, puzzle-box (+1 more).\nStays good on IMDb for 40 hours.\nStreaming on Netflix.",
+   "runtime": "1 season, 74 episodes"
+  },
+  {
    "id": "tt1606375",
    "type": "series",
    "name": "Downton Abbey",
@@ -43,21 +60,19 @@
    "runtime": "6 seasons, 105 episodes"
   },
   {
-   "id": "tt0434706",
+   "id": "tt7472896",
    "type": "series",
-   "name": "Monster",
-   "poster": "https://images.metahub.space/poster/medium/tt0434706/img",
+   "name": "Mr Inbetween",
+   "poster": "https://images.metahub.space/poster/medium/tt7472896/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
+   "releaseInfo": "2018",
    "imdbRating": "8.7",
    "genres": [
-    "Animation",
     "Crime",
-    "Drama",
-    "Mystery"
+    "Drama"
    ],
-   "description": "Narrative match: obsession-that-consumes, past-wont-stay-buried, puzzle-box (+1 more).\nStays good on IMDb for 40 hours.\nStreaming on Netflix.",
-   "runtime": "1 season, 74 episodes"
+   "description": "Narrative match: emotionally-brutal-comedy, man-against-the-world, masculinity-in-crisis (+5 more).\nStays good on IMDb for 12.8 hours.\nStreaming on Hulu.",
+   "runtime": "3 seasons, 26 episodes"
   },
   {
    "id": "tt0092455",
@@ -77,35 +92,20 @@
    "runtime": "7 seasons, 176 episodes"
   },
   {
-   "id": "tt7472896",
+   "id": "tt1305826",
    "type": "series",
-   "name": "Mr Inbetween",
-   "poster": "https://images.metahub.space/poster/medium/tt7472896/img",
+   "name": "Adventure Time",
+   "poster": "https://images.metahub.space/poster/medium/tt1305826/img",
    "posterShape": "poster",
-   "releaseInfo": "2018",
+   "releaseInfo": "2010",
    "imdbRating": "8.7",
    "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Narrative match: emotionally-brutal-comedy, man-against-the-world, masculinity-in-crisis (+5 more).\nStays good on IMDb for 12.8 hours.\nStreaming on Hulu.",
-   "runtime": "3 seasons, 26 episodes"
-  },
-  {
-   "id": "tt5712554",
-   "type": "series",
-   "name": "The Grand Tour",
-   "poster": "https://images.metahub.space/poster/medium/tt5712554/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.7",
-   "genres": [
+    "Animation",
     "Comedy",
-    "Reality",
-    "Talk"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 46 hours.\nClose to The Social Network in cast and crew.\nStreaming on Prime Video.",
-   "runtime": "6 seasons, 45 episodes"
+   "description": "Stays good on IMDb for 194.8 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on Hulu, HBO Max.",
+   "runtime": "10 seasons, 279 episodes"
   },
   {
    "id": "tt10801534",
@@ -123,20 +123,20 @@
    "runtime": "3 seasons, 18 episodes"
   },
   {
-   "id": "tt1305826",
+   "id": "tt5712554",
    "type": "series",
-   "name": "Adventure Time",
-   "poster": "https://images.metahub.space/poster/medium/tt1305826/img",
+   "name": "The Grand Tour",
+   "poster": "https://images.metahub.space/poster/medium/tt5712554/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
+   "releaseInfo": "2016",
    "imdbRating": "8.7",
    "genres": [
-    "Animation",
     "Comedy",
-    "Sci-Fi & Fantasy"
+    "Reality",
+    "Talk"
    ],
-   "description": "Stays good on IMDb for 47.6 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on Hulu, HBO Max.",
-   "runtime": "10 seasons, 279 episodes"
+   "description": "Stays good on IMDb for 46 hours.\nClose to The Social Network in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "6 seasons, 45 episodes"
   },
   {
    "id": "tt0229889",
@@ -260,7 +260,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 64.6 hours.\nClose to Heroes in themes.\nStreaming on Disney+, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 64.6 hours.\nClose to Heroes in themes.\nStreaming on Hulu, Crunchyroll.",
    "runtime": "20 seasons, 500 episodes"
   },
   {
@@ -354,7 +354,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 11.9 hours.\nClose to Sherlock Holmes: A Game of Shadows in themes.\nStreaming on Prime Video, Britbox, BritBox, Best tv ever, Shout! Factory.",
+   "description": "Stays good on IMDb for 11.9 hours.\nStory like Sherlock Holmes.\nStreaming on Prime Video, Britbox, BritBox, Best tv ever, Shout! Factory.",
    "runtime": "7 seasons, 41 episodes"
   },
   {
@@ -388,17 +388,6 @@
    "runtime": "1 season, 16 episodes"
   },
   {
-   "id": "tt11992526",
-   "type": "series",
-   "name": "Harga",
-   "poster": "https://images.metahub.space/poster/medium/tt11992526/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.7",
-   "description": "Stays good on IMDb for 39.6 hours.\nStory like Interstellar.",
-   "runtime": "2 seasons, 40 episodes"
-  },
-  {
    "id": "tt3718778",
    "type": "series",
    "name": "Over the Garden Wall",
@@ -415,6 +404,17 @@
    ],
    "description": "Stays good on IMDb for 2.8 hours.\nClose to Widow's Bay in themes.\nStreaming on Prime Video, Hulu.",
    "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt11992526",
+   "type": "series",
+   "name": "Harga",
+   "poster": "https://images.metahub.space/poster/medium/tt11992526/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.7",
+   "description": "Stays good on IMDb for 39.6 hours.\nStory like Interstellar.",
+   "runtime": "2 seasons, 40 episodes"
   },
   {
    "id": "tt35495073",
@@ -447,21 +447,6 @@
    "runtime": "3 seasons, 36 episodes"
   },
   {
-   "id": "tt15435876",
-   "type": "series",
-   "name": "The Penguin",
-   "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Your people: Clancy Brown, Michael Kelly, Colin Farrell (+1 more).\nClose to Cloverfield in cast and crew.\nStreaming on HBO Max, Spectrum On Demand.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
    "id": "tt1489428",
    "type": "series",
    "name": "Justified",
@@ -475,6 +460,21 @@
    ],
    "description": "Narrative match: empires-decline, failed-fathers, man-against-the-world (+6 more).\nStays good on IMDb for 80 hours.\nStreaming on Hulu.",
    "runtime": "6 seasons, 78 episodes"
+  },
+  {
+   "id": "tt15435876",
+   "type": "series",
+   "name": "The Penguin",
+   "poster": "https://images.metahub.space/poster/medium/tt15435876/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Your people: Clancy Brown, Michael Kelly, Colin Farrell (+1 more).\nClose to Cloverfield in cast and crew.\nStreaming on HBO Max, Spectrum On Demand.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt3322312",
@@ -503,7 +503,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 63.5 hours.\nYour people: Jeffrey Tambor, Michael Cera, Chris Diamantopoulos.\nStreaming on Netflix.",
+   "description": "Your people: Jeffrey Tambor, Michael Cera, Chris Diamantopoulos.\nStays good on IMDb for 63.5 hours.\nStreaming on Netflix.",
    "runtime": "5 seasons, 84 episodes"
   },
   {
@@ -583,20 +583,6 @@
    "runtime": "8 seasons, 96 episodes"
   },
   {
-   "id": "tt4786824",
-   "type": "series",
-   "name": "The Crown",
-   "poster": "https://images.metahub.space/poster/medium/tt4786824/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 56.7 hours.\nYour people: Ben Miles, John Lithgow, Gillian Anderson (+2 more).\nStreaming on Netflix.",
-   "runtime": "6 seasons, 60 episodes"
-  },
-  {
    "id": "tt4236770",
    "type": "series",
    "name": "Yellowstone",
@@ -608,8 +594,22 @@
     "Drama",
     "Western"
    ],
-   "description": "Stays good on IMDb for 42.8 hours.\nClose to Mayor of Kingstown in cast and crew.\nStreaming on fuboTV, Peacock, Philo, YouTube TV, Peacock Premium+.",
+   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 42.8 hours.\nStreaming on fuboTV, Peacock, Philo, YouTube TV, Peacock Premium+.",
    "runtime": "5 seasons, 53 episodes"
+  },
+  {
+   "id": "tt4786824",
+   "type": "series",
+   "name": "The Crown",
+   "poster": "https://images.metahub.space/poster/medium/tt4786824/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Your people: Ben Miles, John Lithgow, Gillian Anderson (+2 more).\nStays good on IMDb for 56.7 hours.\nStreaming on Netflix.",
+   "runtime": "6 seasons, 60 episodes"
   },
   {
    "id": "tt0096697",
@@ -641,20 +641,6 @@
    "runtime": "4 seasons, 24 episodes"
   },
   {
-   "id": "tt1513168",
-   "type": "series",
-   "name": "Through the Wormhole",
-   "poster": "https://images.metahub.space/poster/medium/tt1513168/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.6",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Stays good on IMDb for 23 hours.\nClose to Se7en in cast and crew.\nStreaming on Philo, Science Channel.",
-   "runtime": "8 seasons, 62 episodes"
-  },
-  {
    "id": "tt0129690",
    "type": "series",
    "name": "I'm Alan Partridge",
@@ -669,19 +655,33 @@
    "runtime": "2 seasons, 12 episodes"
   },
   {
-   "id": "tt5788792",
+   "id": "tt1513168",
    "type": "series",
-   "name": "The Marvelous Mrs. Maisel",
-   "poster": "https://images.metahub.space/poster/medium/tt5788792/img",
+   "name": "Through the Wormhole",
+   "poster": "https://images.metahub.space/poster/medium/tt1513168/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
+   "releaseInfo": "2010",
    "imdbRating": "8.6",
    "genres": [
-    "Comedy",
+    "Documentary"
+   ],
+   "description": "Stays good on IMDb for 23 hours.\nClose to Se7en in cast and crew.\nStreaming on Philo, Science Channel.",
+   "runtime": "8 seasons, 62 episodes"
+  },
+  {
+   "id": "tt2049116",
+   "type": "series",
+   "name": "Gomorrah",
+   "poster": "https://images.metahub.space/poster/medium/tt2049116/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 44.4 hours.\nYour people: Kevin Pollak.\nStreaming on Prime Video.",
-   "runtime": "5 seasons, 43 episodes"
+   "description": "Narrative match: empires-decline, moral-injury, power-demands-cruelty (+2 more).\nStays good on IMDb for 51.7 hours.\nStreaming on HBO Max.",
+   "runtime": "5 seasons, 58 episodes"
   },
   {
    "id": "tt9174558",
@@ -699,19 +699,34 @@
    "runtime": "Miniseries, 8 episodes"
   },
   {
-   "id": "tt2049116",
+   "id": "tt5788792",
    "type": "series",
-   "name": "Gomorrah",
-   "poster": "https://images.metahub.space/poster/medium/tt2049116/img",
+   "name": "The Marvelous Mrs. Maisel",
+   "poster": "https://images.metahub.space/poster/medium/tt5788792/img",
    "posterShape": "poster",
-   "releaseInfo": "2014",
+   "releaseInfo": "2017",
    "imdbRating": "8.6",
    "genres": [
-    "Crime",
+    "Comedy",
     "Drama"
    ],
-   "description": "Narrative match: empires-decline, moral-injury, power-demands-cruelty (+2 more).\nStays good on IMDb for 51.7 hours.\nStreaming on HBO Max.",
-   "runtime": "5 seasons, 58 episodes"
+   "description": "Stays good on IMDb for 44.4 hours.\nYour people: Kevin Pollak.\nStreaming on Prime Video.",
+   "runtime": "5 seasons, 43 episodes"
+  },
+  {
+   "id": "tt5421602",
+   "type": "series",
+   "name": "Anne with an E",
+   "poster": "https://images.metahub.space/poster/medium/tt5421602/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Stays good on IMDb for 36 hours.\nClose to The Man Who Fell to Earth in cast and crew.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 27 episodes"
   },
   {
    "id": "tt2701582",
@@ -730,19 +745,19 @@
    "runtime": "9 seasons, 35 episodes"
   },
   {
-   "id": "tt5421602",
+   "id": "tt10332508",
    "type": "series",
-   "name": "Anne with an E",
-   "poster": "https://images.metahub.space/poster/medium/tt5421602/img",
+   "name": "Primal",
+   "poster": "https://images.metahub.space/poster/medium/tt10332508/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
+   "releaseInfo": "2019",
    "imdbRating": "8.6",
    "genres": [
-    "Drama",
-    "Family"
+    "Action & Adventure",
+    "Animation"
    ],
-   "description": "Stays good on IMDb for 36 hours.\nClose to The Man Who Fell to Earth in cast and crew.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 27 episodes"
+   "description": "Narrative match: nature-reasserts-itself.\nStays good on IMDb for 16.7 hours.\nStreaming on HBO Max, YouTube TV, Adult Swim.",
+   "runtime": "4 seasons, 30 episodes"
   },
   {
    "id": "tt1641384",
@@ -759,22 +774,6 @@
    ],
    "description": "Stays good on IMDb for 63 hours.\nClose to The Avengers in themes.\nStreaming on HBO Max.",
    "runtime": "4 seasons, 98 episodes"
-  },
-  {
-   "id": "tt1486217",
-   "type": "series",
-   "name": "Archer",
-   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 46.3 hours.\nClose to BoJack Horseman in cast and crew.\nStreaming on Hulu.",
-   "runtime": "14 seasons, 140 episodes"
   },
   {
    "id": "tt15248880",
@@ -794,22 +793,6 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt0094525",
-   "type": "series",
-   "name": "Agatha Christie's Poirot",
-   "poster": "https://images.metahub.space/poster/medium/tt0094525/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 38.1 hours.\nClose to Knives Out in themes.\nStreaming on Hulu, Britbox, PBS, Acorn TV, BritBox, PBS Masterpiece, AcornTV, Spectrum On Demand, Thirteen, WETA+.",
-   "runtime": "13 seasons, 70 episodes"
-  },
-  {
    "id": "tt13111040",
    "type": "series",
    "name": "The Offer",
@@ -824,19 +807,68 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
-   "id": "tt10332508",
+   "id": "tt1486217",
    "type": "series",
-   "name": "Primal",
-   "poster": "https://images.metahub.space/poster/medium/tt10332508/img",
+   "name": "Archer",
+   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
+   "releaseInfo": "2009",
    "imdbRating": "8.6",
    "genres": [
     "Action & Adventure",
-    "Animation"
+    "Animation",
+    "Comedy"
    ],
-   "description": "Narrative match: nature-reasserts-itself.\nStays good on IMDb for 16.7 hours.\nStreaming on HBO Max, YouTube TV, Adult Swim.",
-   "runtime": "4 seasons, 30 episodes"
+   "description": "Stays good on IMDb for 46.3 hours.\nClose to BoJack Horseman in cast and crew.\nStreaming on Hulu.",
+   "runtime": "14 seasons, 140 episodes"
+  },
+  {
+   "id": "tt0094525",
+   "type": "series",
+   "name": "Agatha Christie's Poirot",
+   "poster": "https://images.metahub.space/poster/medium/tt0094525/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 38.1 hours.\nStory like Sherlock Holmes.\nStreaming on Hulu, Britbox, PBS, Acorn TV, BritBox, PBS Masterpiece, AcornTV, Spectrum On Demand, Thirteen, WETA+.",
+   "runtime": "13 seasons, 70 episodes"
+  },
+  {
+   "id": "tt7562112",
+   "type": "series",
+   "name": "POSE",
+   "poster": "https://images.metahub.space/poster/medium/tt7562112/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 32.2 hours.\nStory like Babylon.\nStreaming on Hulu.",
+   "runtime": "3 seasons, 26 episodes"
+  },
+  {
+   "id": "tt8050756",
+   "type": "series",
+   "name": "The Owl House",
+   "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 50.6 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Disney+.",
+   "runtime": "3 seasons, 43 episodes"
   },
   {
    "id": "tt0310455",
@@ -870,6 +902,39 @@
    "runtime": "15 seasons, 117 episodes"
   },
   {
+   "id": "tt11165358",
+   "type": "series",
+   "name": "Adventure Time: Distant Lands",
+   "poster": "https://images.metahub.space/poster/medium/tt11165358/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 5.1 hours.\nClose to Heroes in themes.\nStreaming on Hulu, HBO Max.",
+   "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt0380136",
+   "type": "series",
+   "name": "QI",
+   "poster": "https://images.metahub.space/poster/medium/tt0380136/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Talk"
+   ],
+   "description": "Stays good on IMDb for 61.7 hours.\nStory like The Eric Andre Show.\nStreaming on BritBox.",
+   "runtime": "24 seasons, 372 episodes"
+  },
+  {
    "id": "tt0094517",
    "type": "series",
    "name": "Mystery Science Theater 3000",
@@ -883,38 +948,6 @@
    ],
    "description": "Stays good on IMDb for 175.3 hours.\nStory like Source Code.\nStreaming on fuboTV, Peacock, Peacock Premium+.",
    "runtime": "10 seasons, 176 episodes"
-  },
-  {
-   "id": "tt8050756",
-   "type": "series",
-   "name": "The Owl House",
-   "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 50.6 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Disney+.",
-   "runtime": "3 seasons, 43 episodes"
-  },
-  {
-   "id": "tt7562112",
-   "type": "series",
-   "name": "POSE",
-   "poster": "https://images.metahub.space/poster/medium/tt7562112/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 32.2 hours.\nStory like Babylon.\nStreaming on Hulu.",
-   "runtime": "3 seasons, 26 episodes"
   },
   {
    "id": "tt1710308",
@@ -932,21 +965,6 @@
    ],
    "description": "Stays good on IMDb for 62.1 hours.\nClose to Peep Show in themes.\nStreaming on Hulu, YouTube TV.",
    "runtime": "8 seasons, 245 episodes"
-  },
-  {
-   "id": "tt0380136",
-   "type": "series",
-   "name": "QI",
-   "poster": "https://images.metahub.space/poster/medium/tt0380136/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "Talk"
-   ],
-   "description": "Stays good on IMDb for 61.7 hours.\nStory like The Eric Andre Show.\nStreaming on BritBox.",
-   "runtime": "24 seasons, 372 episodes"
   },
   {
    "id": "tt2433738",
@@ -978,24 +996,6 @@
    ],
    "description": "Stays good on IMDb for 96.2 hours.\nClose to Preacher in themes.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
    "runtime": "6 seasons, 214 episodes"
-  },
-  {
-   "id": "tt11165358",
-   "type": "series",
-   "name": "Adventure Time: Distant Lands",
-   "poster": "https://images.metahub.space/poster/medium/tt11165358/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 5.1 hours.\nClose to Heroes in themes.\nStreaming on Hulu, HBO Max.",
-   "runtime": "Miniseries, 4 episodes"
   },
   {
    "id": "tt7278862",
@@ -1075,34 +1075,19 @@
    "runtime": "2 seasons, 71 episodes"
   },
   {
-   "id": "tt1733785",
+   "id": "tt0403778",
    "type": "series",
-   "name": "The Bridge",
-   "poster": "https://images.metahub.space/poster/medium/tt1733785/img",
+   "name": "Long Way Round",
+   "poster": "https://images.metahub.space/poster/medium/tt0403778/img",
    "posterShape": "poster",
-   "releaseInfo": "2011",
+   "releaseInfo": "2004",
    "imdbRating": "8.6",
    "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
+    "Documentary",
+    "Reality"
    ],
-   "description": "Stays good on IMDb for 41 hours.\nClose to True Detective in themes.\nStreaming on MZ Choice, Mhz Choice, Howdy.",
-   "runtime": "4 seasons, 38 episodes"
-  },
-  {
-   "id": "tt2311418",
-   "type": "series",
-   "name": "İşler Güçler",
-   "poster": "https://images.metahub.space/poster/medium/tt2311418/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 73.5 hours.\nStory like Andor.",
-   "runtime": "1 season, 41 episodes"
+   "description": "Stays good on IMDb for 6.5 hours.\nShares Ewan McGregor (creator) with Black Hawk Down (loved).\nStreaming on Apple TV.",
+   "runtime": "Miniseries, 7 episodes"
   },
   {
    "id": "tt0111958",
@@ -1148,33 +1133,49 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt1877368",
+   "id": "tt1733785",
    "type": "series",
-   "name": "The Great British Bake Off",
-   "poster": "https://images.metahub.space/poster/medium/tt1877368/img",
+   "name": "The Bridge",
+   "poster": "https://images.metahub.space/poster/medium/tt1733785/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
+   "releaseInfo": "2011",
    "imdbRating": "8.6",
    "genres": [
-    "Reality"
+    "Crime",
+    "Drama",
+    "Mystery"
    ],
-   "description": "Stays good on IMDb for 121.8 hours.\nClose to Sausage Party: Foodtopia in themes.\nStreaming on Netflix.",
-   "runtime": "7 seasons, 89 episodes"
+   "description": "Stays good on IMDb for 41 hours.\nClose to True Detective in themes.\nStreaming on MZ Choice, Mhz Choice, Howdy.",
+   "runtime": "4 seasons, 38 episodes"
   },
   {
-   "id": "tt0403778",
+   "id": "tt9140342",
    "type": "series",
-   "name": "Long Way Round",
-   "poster": "https://images.metahub.space/poster/medium/tt0403778/img",
+   "name": "It's a Sin",
+   "poster": "https://images.metahub.space/poster/medium/tt9140342/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
+   "releaseInfo": "2021",
    "imdbRating": "8.6",
    "genres": [
-    "Documentary",
-    "Reality"
+    "Comedy",
+    "Drama"
    ],
-   "description": "Stays good on IMDb for 6.5 hours.\nShares Ewan McGregor (creator) with Black Hawk Down (loved).\nStreaming on Apple TV.",
-   "runtime": "Miniseries, 7 episodes"
+   "description": "Stays good on IMDb for 7.1 hours.\nShares Peter Hoar (director) with Altered Carbon, The Last of Us, The Last Kingdom (loved).\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 5 episodes"
+  },
+  {
+   "id": "tt2311418",
+   "type": "series",
+   "name": "İşler Güçler",
+   "poster": "https://images.metahub.space/poster/medium/tt2311418/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 73.5 hours.\nStory like Andor.",
+   "runtime": "1 season, 41 episodes"
   },
   {
    "id": "tt9544034",
@@ -1192,19 +1193,47 @@
    "runtime": "3 seasons, 26 episodes"
   },
   {
-   "id": "tt9140342",
+   "id": "tt10383046",
    "type": "series",
-   "name": "It's a Sin",
-   "poster": "https://images.metahub.space/poster/medium/tt9140342/img",
+   "name": "Veneno",
+   "poster": "https://images.metahub.space/poster/medium/tt10383046/img",
    "posterShape": "poster",
-   "releaseInfo": "2021",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 12.3 hours.\nClose to Legend in themes.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
+   "id": "tt1877368",
+   "type": "series",
+   "name": "The Great British Bake Off",
+   "poster": "https://images.metahub.space/poster/medium/tt1877368/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Reality"
+   ],
+   "description": "Stays good on IMDb for 121.8 hours.\nClose to Sausage Party: Foodtopia in themes.\nStreaming on Netflix.",
+   "runtime": "7 seasons, 89 episodes"
+  },
+  {
+   "id": "tt0086831",
+   "type": "series",
+   "name": "Yes, Prime Minister",
+   "poster": "https://images.metahub.space/poster/medium/tt0086831/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
    "imdbRating": "8.6",
    "genres": [
     "Comedy",
-    "Drama"
+    "War & Politics"
    ],
-   "description": "Stays good on IMDb for 7.1 hours.\nShares Peter Hoar (director) with Altered Carbon, The Last of Us, The Last Kingdom (loved).\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 5 episodes"
+   "description": "Stays good on IMDb for 11.1 hours.\nStory like Person of Interest.\nStreaming on Britbox.",
+   "runtime": "2 seasons, 16 episodes"
   },
   {
    "id": "tt26743760",
@@ -1254,20 +1283,6 @@
    "runtime": "2 seasons, 35 episodes"
   },
   {
-   "id": "tt10383046",
-   "type": "series",
-   "name": "Veneno",
-   "poster": "https://images.metahub.space/poster/medium/tt10383046/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 12.3 hours.\nClose to Legend in themes.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
    "id": "tt0426719",
    "type": "series",
    "name": "Hunter x Hunter",
@@ -1284,37 +1299,6 @@
    ],
    "description": "Stays good on IMDb for 23.2 hours.\nClose to Pantheon in themes.",
    "runtime": "1 season, 62 episodes"
-  },
-  {
-   "id": "tt0086831",
-   "type": "series",
-   "name": "Yes, Prime Minister",
-   "poster": "https://images.metahub.space/poster/medium/tt0086831/img",
-   "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 11.1 hours.\nStory like Person of Interest.\nStreaming on Britbox.",
-   "runtime": "2 seasons, 16 episodes"
-  },
-  {
-   "id": "tt5320412",
-   "type": "series",
-   "name": "Scarlet Heart: Ryeo",
-   "poster": "https://images.metahub.space/poster/medium/tt5320412/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 30.2 hours.\nClose to The Last Kingdom in themes.\nStreaming on Rakuten Viki.",
-   "runtime": "1 season, 20 episodes"
   },
   {
    "id": "tt4580372",
@@ -1347,19 +1331,20 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt18249282",
+   "id": "tt5320412",
    "type": "series",
-   "name": "Shoresy",
-   "poster": "https://images.metahub.space/poster/medium/tt18249282/img",
+   "name": "Scarlet Heart: Ryeo",
+   "poster": "https://images.metahub.space/poster/medium/tt5320412/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
+   "releaseInfo": "2016",
    "imdbRating": "8.6",
    "genres": [
-    "Comedy",
-    "Drama"
+    "Drama",
+    "Sci-Fi & Fantasy",
+    "War & Politics"
    ],
-   "description": "Stays good on IMDb for 38.3 hours.\nStory like Warrior.\nStreaming on Hulu.",
-   "runtime": "5 seasons, 30 episodes"
+   "description": "Stays good on IMDb for 30.2 hours.\nClose to The Last Kingdom in themes.\nStreaming on Rakuten Viki.",
+   "runtime": "1 season, 20 episodes"
   },
   {
    "id": "tt3895150",
@@ -1378,6 +1363,21 @@
    "runtime": "1 season, 22 episodes"
   },
   {
+   "id": "tt18249282",
+   "type": "series",
+   "name": "Shoresy",
+   "poster": "https://images.metahub.space/poster/medium/tt18249282/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 38.3 hours.\nStory like Warrior.\nStreaming on Hulu.",
+   "runtime": "5 seasons, 30 episodes"
+  },
+  {
    "id": "tt0080306",
    "type": "series",
    "name": "Yes Minister",
@@ -1391,20 +1391,6 @@
    ],
    "description": "Stays good on IMDb for 14.7 hours.\nClose to Portlandia in themes.\nStreaming on Britbox, BritBox.",
    "runtime": "3 seasons, 21 episodes"
-  },
-  {
-   "id": "tt4156586",
-   "type": "series",
-   "name": "Permanent Roommates",
-   "poster": "https://images.metahub.space/poster/medium/tt4156586/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 11.4 hours.\nStory like The Lobster.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 17 episodes"
   },
   {
    "id": "tt0090509",
@@ -1421,6 +1407,34 @@
    ],
    "description": "Stays good on IMDb for 7.7 hours.\nClose to Sherlock Holmes in themes.\nStreaming on Prime Video.",
    "runtime": "1 season, 13 episodes"
+  },
+  {
+   "id": "tt4156586",
+   "type": "series",
+   "name": "Permanent Roommates",
+   "poster": "https://images.metahub.space/poster/medium/tt4156586/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 11.4 hours.\nStory like The Lobster.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 17 episodes"
+  },
+  {
+   "id": "tt0096657",
+   "type": "series",
+   "name": "Mr. Bean",
+   "poster": "https://images.metahub.space/poster/medium/tt0096657/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 9.9 hours.\nClose to Movie 43 in themes.\nStreaming on Prime Video, Britbox, BritBox, Wonder Project.",
+   "runtime": "1 season, 14 episodes"
   },
   {
    "id": "tt6385540",
@@ -1452,20 +1466,6 @@
    ],
    "description": "Stays good on IMDb for 14 hours.\nClose to Peep Show in themes.",
    "runtime": "4 seasons, 42 episodes"
-  },
-  {
-   "id": "tt0096657",
-   "type": "series",
-   "name": "Mr. Bean",
-   "poster": "https://images.metahub.space/poster/medium/tt0096657/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 9.9 hours.\nClose to Movie 43 in themes.\nStreaming on Prime Video, Britbox, BritBox, Wonder Project.",
-   "runtime": "1 season, 14 episodes"
   },
   {
    "id": "tt15295490",

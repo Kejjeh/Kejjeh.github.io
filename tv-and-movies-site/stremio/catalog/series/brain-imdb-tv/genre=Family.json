@@ -75,7 +75,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 94.3 hours.\nClose to Super 8 in themes.\nStreaming on Prime Video, fuboTV, Pure Flix.",
+   "description": "Stays good on IMDb for 94.3 hours.\nStory like Dune: Part Two.\nStreaming on Prime Video, fuboTV, Pure Flix.",
    "runtime": "7 seasons, 47 episodes"
   },
   {
@@ -531,21 +531,6 @@
    "runtime": "Miniseries, 4 episodes"
   },
   {
-   "id": "tt0074028",
-   "type": "series",
-   "name": "The Muppet Show",
-   "poster": "https://images.metahub.space/poster/medium/tt0074028/img",
-   "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "description": "Stays good on IMDb for 31 hours.\nStory like The Eric Andre Show.\nStreaming on Disney+.",
-   "runtime": "5 seasons, 120 episodes"
-  },
-  {
    "id": "tt0105933",
    "type": "series",
    "name": "The Adventures of Pete & Pete",
@@ -560,6 +545,21 @@
    ],
    "description": "Stays good on IMDb for 20.7 hours.\nStory like The Great Gatsby.",
    "runtime": "3 seasons, 39 episodes"
+  },
+  {
+   "id": "tt0074028",
+   "type": "series",
+   "name": "The Muppet Show",
+   "poster": "https://images.metahub.space/poster/medium/tt0074028/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Stays good on IMDb for 31 hours.\nStory like The Eric Andre Show.\nStreaming on Disney+.",
+   "runtime": "5 seasons, 120 episodes"
   },
   {
    "id": "tt10183988",
@@ -695,21 +695,6 @@
    "runtime": "6 seasons, 78 episodes"
   },
   {
-   "id": "tt0106004",
-   "type": "series",
-   "name": "Frasier",
-   "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "description": "Stays good on IMDb for 96 hours.\nClose to The Studio in cast and crew.\nStreaming on Prime Video, Hulu, Paramount+.",
-   "runtime": "11 seasons, 264 episodes"
-  },
-  {
    "id": "tt1660055",
    "type": "series",
    "name": "Scooby-Doo! Mystery Incorporated",
@@ -726,6 +711,38 @@
    ],
    "description": "Stays good on IMDb for 20.2 hours.\nYour people: Gary Cole, Clancy Brown.\nStreaming on Netflix.",
    "runtime": "2 seasons, 52 episodes"
+  },
+  {
+   "id": "tt0106004",
+   "type": "series",
+   "name": "Frasier",
+   "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Stays good on IMDb for 96 hours.\nClose to The Studio in cast and crew.\nStreaming on Prime Video, Hulu, Paramount+.",
+   "runtime": "11 seasons, 264 episodes"
+  },
+  {
+   "id": "tt0207275",
+   "type": "series",
+   "name": "The 10th Kingdom",
+   "poster": "https://images.metahub.space/poster/medium/tt0207275/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 9.2 hours.\nStory like Game of Thrones.\nStreaming on UP Faith & Family.",
+   "runtime": "Miniseries, 5 episodes"
   },
   {
    "id": "tt6922826",
@@ -759,23 +776,6 @@
    ],
    "description": "Stays good on IMDb for 26.4 hours.\nStory like Prometheus.\nStreaming on Netflix, Tencent Video.",
    "runtime": "7 seasons, 63 episodes"
-  },
-  {
-   "id": "tt0207275",
-   "type": "series",
-   "name": "The 10th Kingdom",
-   "poster": "https://images.metahub.space/poster/medium/tt0207275/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Family",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 9.2 hours.\nStory like Game of Thrones.\nStreaming on UP Faith & Family.",
-   "runtime": "Miniseries, 5 episodes"
   },
   {
    "id": "tt0103352",
@@ -945,6 +945,24 @@
    "runtime": "3 seasons, 54 episodes"
   },
   {
+   "id": "tt3061046",
+   "type": "series",
+   "name": "Steven Universe",
+   "poster": "https://images.metahub.space/poster/medium/tt3061046/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 124.3 hours.\nClose to Heroes in themes.\nStreaming on Hulu, Philo, YouTube TV.",
+   "runtime": "5 seasons, 154 episodes"
+  },
+  {
    "id": "tt2544148",
    "type": "series",
    "name": "20 Minutes",
@@ -974,24 +992,6 @@
    ],
    "description": "Stays good on IMDb for 2064.1 hours.\nStory like Portlandia.\nStreaming on Netflix, HBO Max, Netflix Kids, PBS Kids.",
    "runtime": "56 seasons, 3673 episodes"
-  },
-  {
-   "id": "tt3061046",
-   "type": "series",
-   "name": "Steven Universe",
-   "poster": "https://images.metahub.space/poster/medium/tt3061046/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 30.4 hours.\nClose to Heroes in themes.\nStreaming on Hulu, Philo, YouTube TV.",
-   "runtime": "5 seasons, 154 episodes"
   },
   {
    "id": "tt35854736",
@@ -1173,7 +1173,7 @@
     "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 146.6 hours.\nClose to Avengers: Endgame in themes.\nStreaming on Netflix, Peacock, Peacock Premium+.",
+   "description": "Stays good on IMDb for 146.6 hours.\nShares Chris Wyatt (writer) with The Legend of Vox Machina (loved).\nStreaming on Netflix, Peacock, Peacock Premium+.",
    "runtime": "16 seasons, 210 episodes"
   },
   {
@@ -1272,7 +1272,7 @@
     "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 22.9 hours.\nClose to Stargate in themes.\nStreaming on Hulu.",
+   "description": "Stays good on IMDb for 22.9 hours.\nStory like Rogue One: A Star Wars Story.\nStreaming on Hulu.",
    "runtime": "4 seasons, 130 episodes"
   },
   {
@@ -1289,7 +1289,7 @@
     "Comedy",
     "Kids"
    ],
-   "description": "Stays good on IMDb for 9.9 hours.\nClose to X-Men '97 in themes.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 9.9 hours.\nStory like SpongeBob SquarePants.\nStreaming on Paramount+.",
    "runtime": "10 seasons, 193 episodes"
   },
   {
@@ -1397,23 +1397,6 @@
    "runtime": "5 seasons, 275 episodes"
   },
   {
-   "id": "tt1751105",
-   "type": "series",
-   "name": "My Little Pony: Friendship Is Magic",
-   "poster": "https://images.metahub.space/poster/medium/tt1751105/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Kids",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 56.2 hours.\nClose to The Legend of Vox Machina in cast and crew.\nStreaming on Netflix, Prime Video, Philo, Netflix Kids.",
-   "runtime": "9 seasons, 221 episodes"
-  },
-  {
    "id": "tt0112123",
    "type": "series",
    "name": "Pinky and the Brain",
@@ -1430,6 +1413,23 @@
    ],
    "description": "Stays good on IMDb for 25.5 hours.\nClose to Schindler's List in cast and crew.",
    "runtime": "4 seasons, 95 episodes"
+  },
+  {
+   "id": "tt1751105",
+   "type": "series",
+   "name": "My Little Pony: Friendship Is Magic",
+   "poster": "https://images.metahub.space/poster/medium/tt1751105/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 56.2 hours.\nClose to The Legend of Vox Machina in cast and crew.\nStreaming on Netflix, Prime Video, Philo, Netflix Kids.",
+   "runtime": "9 seasons, 221 episodes"
   },
   {
    "id": "tt0115231",
@@ -1483,22 +1483,6 @@
    "runtime": "3 seasons, 36 episodes"
   },
   {
-   "id": "tt0126170",
-   "type": "series",
-   "name": "Recess",
-   "poster": "https://images.metahub.space/poster/medium/tt0126170/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Kids"
-   ],
-   "description": "Stays good on IMDb for 40.5 hours.\nClose to Tropic Thunder in cast and crew.\nStreaming on Disney+.",
-   "runtime": "6 seasons, 127 episodes"
-  },
-  {
    "id": "tt1178180",
    "type": "series",
    "name": "The Marvelous Misadventures of Flapjack",
@@ -1514,6 +1498,22 @@
    ],
    "description": "Stays good on IMDb for 9.6 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on Hulu.",
    "runtime": "3 seasons, 90 episodes"
+  },
+  {
+   "id": "tt0126170",
+   "type": "series",
+   "name": "Recess",
+   "poster": "https://images.metahub.space/poster/medium/tt0126170/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Kids"
+   ],
+   "description": "Stays good on IMDb for 40.5 hours.\nClose to Tropic Thunder in cast and crew.\nStreaming on Disney+.",
+   "runtime": "6 seasons, 127 episodes"
   },
   {
    "id": "tt0057773",

@@ -144,7 +144,7 @@
     "Mystery"
    ],
    "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStays good on IMDb for 49.5 hours.\nStreaming on Prime Video, fuboTV, Peacock, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, Peacock Premium+, Howdy.",
-   "runtime": "7 seasons, 42 episodes"
+   "runtime": "7 seasons, 36 episodes"
   },
   {
    "id": "tt0434706",
@@ -226,7 +226,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 11.9 hours.\nClose to Sherlock Holmes: A Game of Shadows in themes.\nStreaming on Prime Video, Britbox, BritBox, Best tv ever, Shout! Factory.",
+   "description": "Stays good on IMDb for 11.9 hours.\nStory like Sherlock Holmes.\nStreaming on Prime Video, Britbox, BritBox, Best tv ever, Shout! Factory.",
    "runtime": "7 seasons, 41 episodes"
   },
   {
@@ -308,7 +308,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 38.1 hours.\nClose to Knives Out in themes.\nStreaming on Hulu, Britbox, PBS, Acorn TV, BritBox, PBS Masterpiece, AcornTV, Spectrum On Demand, Thirteen, WETA+.",
+   "description": "Stays good on IMDb for 38.1 hours.\nStory like Sherlock Holmes.\nStreaming on Hulu, Britbox, PBS, Acorn TV, BritBox, PBS Masterpiece, AcornTV, Spectrum On Demand, Thirteen, WETA+.",
    "runtime": "13 seasons, 70 episodes"
   },
   {
@@ -471,7 +471,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 24.6 hours.\nClose to Knives Out in themes.\nStreaming on fuboTV, Philo, Britbox, BritBox, Spectrum On Demand.",
+   "description": "Stays good on IMDb for 24.6 hours.\nShares Matthew Read (producer) with The Gentlemen (loved).\nStreaming on fuboTV, Philo, Britbox, BritBox, Spectrum On Demand.",
    "runtime": "3 seasons, 18 episodes"
   },
   {
@@ -520,7 +520,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 31.2 hours.\nClose to Se7en in themes.",
+   "description": "Stays good on IMDb for 31.2 hours.\nStory like Gone Girl.",
    "runtime": "1 season, 16 episodes"
   },
   {
@@ -649,24 +649,8 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 18.9 hours.\nClose to Black Sails in cast and crew.\nStreaming on Hulu, HBO Max, Philo, AMC+, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, WETA+.",
+   "description": "Stays good on IMDb for 18.9 hours.\nYour people: Idris Elba.\nStreaming on Hulu, HBO Max, Philo, AMC+, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, WETA+.",
    "runtime": "5 seasons, 20 episodes"
-  },
-  {
-   "id": "tt0460681",
-   "type": "series",
-   "name": "Supernatural",
-   "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 324.9 hours.\nClose to The Adjustment Bureau in cast and crew.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
-   "runtime": "15 seasons, 327 episodes"
   },
   {
    "id": "tt0478942",
@@ -686,6 +670,22 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
+   "id": "tt0460681",
+   "type": "series",
+   "name": "Supernatural",
+   "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 324.9 hours.\nClose to The Adjustment Bureau in cast and crew.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
+   "runtime": "15 seasons, 327 episodes"
+  },
+  {
    "id": "tt14134550",
    "type": "series",
    "name": "ODDTAXI",
@@ -701,22 +701,6 @@
    ],
    "description": "Narrative match: emotionally-brutal-comedy, nihilist-comedy.\nStays good on IMDb for 6.1 hours.\nStreaming on Crunchyroll.",
    "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt0080297",
-   "type": "series",
-   "name": "Tinker Tailor Soldier Spy",
-   "poster": "https://images.metahub.space/poster/medium/tt0080297/img",
-   "posterShape": "poster",
-   "releaseInfo": "1979",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 6.8 hours.\nShares John le Carré (creator) with The Night Manager, Tinker Tailor Soldier Spy (loved).",
-   "runtime": "Miniseries, 7 episodes"
   },
   {
    "id": "tt5249462",
@@ -735,6 +719,22 @@
    "runtime": "Miniseries, 12 episodes"
   },
   {
+   "id": "tt0080297",
+   "type": "series",
+   "name": "Tinker Tailor Soldier Spy",
+   "poster": "https://images.metahub.space/poster/medium/tt0080297/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 6.8 hours.\nShares John le Carré (creator) with The Night Manager, Tinker Tailor Soldier Spy (loved).",
+   "runtime": "Miniseries, 7 episodes"
+  },
+  {
    "id": "tt4378376",
    "type": "series",
    "name": "Babylon Berlin",
@@ -749,23 +749,6 @@
    ],
    "description": "Stays good on IMDb for 34.9 hours.\nClose to The Last Kingdom in themes.\nStreaming on Kanopy, MZ Choice, Mhz Choice.",
    "runtime": "5 seasons, 48 episodes"
-  },
-  {
-   "id": "tt2303077",
-   "type": "series",
-   "name": "Brazil Avenue",
-   "poster": "https://images.metahub.space/poster/medium/tt2303077/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Soap"
-   ],
-   "description": "Stays good on IMDb for 204.1 hours.\nClose to Man on Fire in themes.",
-   "runtime": "1 season, 179 episodes"
   },
   {
    "id": "tt0118266",
@@ -783,6 +766,23 @@
    ],
    "description": "Stays good on IMDb for 12 hours.\nClose to The Dark Knight in themes.",
    "runtime": "2 seasons, 24 episodes"
+  },
+  {
+   "id": "tt2303077",
+   "type": "series",
+   "name": "Brazil Avenue",
+   "poster": "https://images.metahub.space/poster/medium/tt2303077/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Soap"
+   ],
+   "description": "Stays good on IMDb for 204.1 hours.\nClose to Man on Fire in themes.",
+   "runtime": "1 season, 179 episodes"
   },
   {
    "id": "tt4192812",
@@ -973,24 +973,8 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: found-family, only-sane-person.\nStays good on IMDb for 10.6 hours.",
+   "description": "Narrative match: found-family, only-sane-person.\nClose to Hannibal in cast and crew.",
    "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt0412253",
-   "type": "series",
-   "name": "Veronica Mars",
-   "poster": "https://images.metahub.space/poster/medium/tt0412253/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 36.5 hours.\nYour people: Kristen Bell, J.K. Simmons, Tessa Thompson.\nStreaming on Netflix, Hulu.",
-   "runtime": "4 seasons, 72 episodes"
   },
   {
    "id": "tt1637727",
@@ -1009,6 +993,22 @@
    "runtime": "4 seasons, 44 episodes"
   },
   {
+   "id": "tt0412253",
+   "type": "series",
+   "name": "Veronica Mars",
+   "poster": "https://images.metahub.space/poster/medium/tt0412253/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 36.5 hours.\nYour people: Kristen Bell, J.K. Simmons, Tessa Thompson.\nStreaming on Netflix, Hulu.",
+   "runtime": "4 seasons, 72 episodes"
+  },
+  {
    "id": "tt1466074",
    "type": "series",
    "name": "Columbo",
@@ -1023,6 +1023,22 @@
    ],
    "description": "Stays good on IMDb for 24.7 hours.\nClose to Schindler's List in cast and crew.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
    "runtime": "10 seasons, 67 episodes"
+  },
+  {
+   "id": "tt1634549",
+   "type": "series",
+   "name": "Millennium",
+   "poster": "https://images.metahub.space/poster/medium/tt1634549/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 9.1 hours.\nClose to Mr. Robot in cast and crew.\nStreaming on Prime Video, MZ Choice, Mhz Choice.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt5607616",
@@ -1041,22 +1057,6 @@
    ],
    "description": "Stays good on IMDb for 69.1 hours.\nClose to Counterpart in themes.\nStreaming on Hulu, Crunchyroll.",
    "runtime": "1 season, 85 episodes"
-  },
-  {
-   "id": "tt1634549",
-   "type": "series",
-   "name": "Millennium",
-   "poster": "https://images.metahub.space/poster/medium/tt1634549/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 9.1 hours.\nClose to Mr. Robot in cast and crew.\nStreaming on Prime Video, MZ Choice, Mhz Choice.",
-   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt0050051",
@@ -1232,40 +1232,8 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 20.5 hours.\nClose to House in cast and crew.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
+   "description": "Close to House in cast and crew.\nStays good on IMDb for 20.5 hours.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
    "runtime": "2 seasons, 32 episodes"
-  },
-  {
-   "id": "tt1358522",
-   "type": "series",
-   "name": "White Collar",
-   "poster": "https://images.metahub.space/poster/medium/tt1358522/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.2",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 60.2 hours.\nClose to Halt and Catch Fire in cast and crew.\nStreaming on Disney+, Hulu.",
-   "runtime": "6 seasons, 81 episodes"
-  },
-  {
-   "id": "tt1196946",
-   "type": "series",
-   "name": "The Mentalist",
-   "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.2",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 112.5 hours.\nClose to House in cast and crew.\nStreaming on Hulu.",
-   "runtime": "7 seasons, 151 episodes"
   },
   {
    "id": "tt11639414",
@@ -1285,6 +1253,38 @@
    "runtime": "1 season, 8 episodes"
   },
   {
+   "id": "tt1358522",
+   "type": "series",
+   "name": "White Collar",
+   "poster": "https://images.metahub.space/poster/medium/tt1358522/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 60.2 hours.\nClose to Halt and Catch Fire in cast and crew.\nStreaming on Hulu.",
+   "runtime": "6 seasons, 81 episodes"
+  },
+  {
+   "id": "tt1196946",
+   "type": "series",
+   "name": "The Mentalist",
+   "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 112.5 hours.\nClose to House in cast and crew.\nStreaming on Hulu.",
+   "runtime": "7 seasons, 151 episodes"
+  },
+  {
    "id": "tt2632424",
    "type": "series",
    "name": "The Originals",
@@ -1299,6 +1299,22 @@
    ],
    "description": "Stays good on IMDb for 110.4 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
    "runtime": "5 seasons, 92 episodes"
+  },
+  {
+   "id": "tt0108906",
+   "type": "series",
+   "name": "The Kingdom",
+   "poster": "https://images.metahub.space/poster/medium/tt0108906/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Narrative match: dread-without-horror, gaslit-reality, puzzle-box (+3 more).\nStays good on IMDb for 6.9 hours.\nStreaming on MUBI.",
+   "runtime": "3 seasons, 13 episodes"
   },
   {
    "id": "tt0379632",
@@ -1351,20 +1367,22 @@
    "runtime": "6 seasons, 122 episodes"
   },
   {
-   "id": "tt0108906",
+   "id": "tt1334722",
    "type": "series",
-   "name": "The Kingdom",
-   "poster": "https://images.metahub.space/poster/medium/tt0108906/img",
+   "name": "Baccano!",
+   "poster": "https://images.metahub.space/poster/medium/tt1334722/img",
    "posterShape": "poster",
-   "releaseInfo": "1994",
+   "releaseInfo": "2007",
    "imdbRating": "8.2",
    "genres": [
+    "Action & Adventure",
+    "Animation",
     "Comedy",
-    "Drama",
+    "Crime",
     "Mystery"
    ],
-   "description": "Narrative match: dread-without-horror, gaslit-reality, puzzle-box (+3 more).\nStays good on IMDb for 6.9 hours.\nStreaming on MUBI.",
-   "runtime": "3 seasons, 13 episodes"
+   "description": "Narrative match: found-family, perfect-crime-undone, underdog-network.\nStays good on IMDb for 4.4 hours.",
+   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt0337792",
@@ -1401,21 +1419,6 @@
    "runtime": "2 seasons, 52 episodes"
   },
   {
-   "id": "tt1091909",
-   "type": "series",
-   "name": "Murdoch Mysteries",
-   "poster": "https://images.metahub.space/poster/medium/tt1091909/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 262.7 hours.\nClose to Person of Interest in themes.\nStreaming on Hulu, fuboTV, Philo, YouTube TV, Acorn TV, Hallmark+, AcornTV, Spectrum On Demand, Hallmark TV.",
-   "runtime": "20 seasons, 338 episodes"
-  },
-  {
    "id": "tt0092379",
    "type": "series",
    "name": "Inspector Morse",
@@ -1432,6 +1435,21 @@
    "runtime": "7 seasons, 28 episodes"
   },
   {
+   "id": "tt1091909",
+   "type": "series",
+   "name": "Murdoch Mysteries",
+   "poster": "https://images.metahub.space/poster/medium/tt1091909/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 262.7 hours.\nClose to Mr. Robot in cast and crew.\nStreaming on Hulu, fuboTV, Philo, YouTube TV, Acorn TV, Hallmark+, AcornTV, Spectrum On Demand, Hallmark TV.",
+   "runtime": "20 seasons, 338 episodes"
+  },
+  {
    "id": "tt0874608",
    "type": "series",
    "name": "Lewis",
@@ -1446,24 +1464,6 @@
    ],
    "description": "Stays good on IMDb for 54.8 hours.\nClose to Person of Interest in cast and crew.\nStreaming on Britbox, BritBox.",
    "runtime": "9 seasons, 41 episodes"
-  },
-  {
-   "id": "tt1334722",
-   "type": "series",
-   "name": "Baccano!",
-   "poster": "https://images.metahub.space/poster/medium/tt1334722/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Narrative match: found-family, perfect-crime-undone, underdog-network.\nStays good on IMDb for 4.4 hours.",
-   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt1693592",
@@ -1574,8 +1574,23 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: gaslit-reality, puzzle-box, unknowable-truth.\nStays good on IMDb for 4.9 hours.\nStreaming on Howdy.",
+   "description": "Narrative match: gaslit-reality, puzzle-box, unknowable-truth.\nYour people: Kevin Pollak.\nStreaming on Howdy.",
    "runtime": "Miniseries, 3 episodes"
+  },
+  {
+   "id": "tt5618256",
+   "type": "series",
+   "name": "Manhunt",
+   "poster": "https://images.metahub.space/poster/medium/tt5618256/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Your people: Kevin Spacey, Sam Worthington.\nStays good on IMDb for 11.5 hours.\nStreaming on Prime Video, Lionsgate+, MovieSphere+.",
+   "runtime": "2 seasons, 18 episodes"
   },
   {
    "id": "tt0452046",
@@ -1592,21 +1607,6 @@
    ],
    "description": "Stays good on IMDb for 184 hours.\nClose to Lanterns in cast and crew.\nStreaming on Prime Video, Hulu, Paramount+, Philo, YouTube TV.",
    "runtime": "19 seasons, 364 episodes"
-  },
-  {
-   "id": "tt5618256",
-   "type": "series",
-   "name": "Manhunt",
-   "poster": "https://images.metahub.space/poster/medium/tt5618256/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Mystery"
-   ],
-   "description": "Your people: Kevin Spacey, Sam Worthington.\nStays good on IMDb for 11.5 hours.\nStreaming on Prime Video, Lionsgate+, MovieSphere+.",
-   "runtime": "2 seasons, 18 episodes"
   },
   {
    "id": "tt2183641",

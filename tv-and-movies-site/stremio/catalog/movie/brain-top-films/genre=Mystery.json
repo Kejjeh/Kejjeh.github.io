@@ -16,22 +16,6 @@
    "runtime": "138 min"
   },
   {
-   "id": "tt1568346",
-   "type": "movie",
-   "name": "The Girl with the Dragon Tattoo",
-   "poster": "https://images.metahub.space/poster/medium/tt1568346/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Fans of Gone Girl love it too.\nClose to American Gangster in cast and crew.",
-   "runtime": "158 min"
-  },
-  {
    "id": "tt1791528",
    "type": "movie",
    "name": "Inherent Vice",
@@ -46,6 +30,22 @@
    ],
    "description": "Narrative match: emotionally-brutal-comedy, gaslit-reality, masculinity-in-crisis (+3 more).\nClose to One Battle After Another in cast and crew.",
    "runtime": "149 min"
+  },
+  {
+   "id": "tt1568346",
+   "type": "movie",
+   "name": "The Girl with the Dragon Tattoo",
+   "poster": "https://images.metahub.space/poster/medium/tt1568346/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Fans of Gone Girl love it too.\nYour people: Stellan Skarsgård, Daniel Craig, Joel Kinnaman.",
+   "runtime": "158 min"
   },
   {
    "id": "tt0452623",
@@ -113,6 +113,24 @@
    "runtime": "147 min"
   },
   {
+   "id": "tt0460829",
+   "type": "movie",
+   "name": "Inland Empire",
+   "poster": "https://images.metahub.space/poster/medium/tt0460829/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "6.8",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+4 more).\nYour people: Harry Dean Stanton, Justin Theroux.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "180 min"
+  },
+  {
    "id": "tt0120663",
    "type": "movie",
    "name": "Eyes Wide Shut",
@@ -125,7 +143,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of A Clockwork Orange love it too.\nClose to Full Metal Jacket in cast and crew.",
+   "description": "Close to Full Metal Jacket in cast and crew.\nFans of A Clockwork Orange love it too.",
    "runtime": "159 min"
   },
   {
@@ -145,22 +163,6 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt0084787",
-   "type": "movie",
-   "name": "The Thing",
-   "poster": "https://images.metahub.space/poster/medium/tt0084787/img",
-   "posterShape": "poster",
-   "releaseInfo": "1982",
-   "imdbRating": "8.2",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Science Fiction"
-   ],
-   "description": "Fans of Alien love it too.\nYour people: Kurt Russell, Keith David.",
-   "runtime": "109 min"
-  },
-  {
    "id": "tt0425210",
    "type": "movie",
    "name": "Lucky Number Slevin",
@@ -176,6 +178,22 @@
    ],
    "description": "Fans of Snatch love it too.\nYour people: Bruce Willis, Morgan Freeman, Stanley Tucci.\nStreaming on fuboTV, Lionsgate+.",
    "runtime": "110 min"
+  },
+  {
+   "id": "tt0084787",
+   "type": "movie",
+   "name": "The Thing",
+   "poster": "https://images.metahub.space/poster/medium/tt0084787/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "8.2",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Fans of Alien love it too.\nYour people: Kurt Russell, Keith David.",
+   "runtime": "109 min"
   },
   {
    "id": "tt0167404",
@@ -227,24 +245,6 @@
    "runtime": "136 min"
   },
   {
-   "id": "tt0460829",
-   "type": "movie",
-   "name": "Inland Empire",
-   "poster": "https://images.metahub.space/poster/medium/tt0460829/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "6.8",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+4 more).\nYour people: Harry Dean Stanton, Justin Theroux.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "180 min"
-  },
-  {
    "id": "tt32565993",
    "type": "movie",
    "name": "The Sheep Detectives",
@@ -257,8 +257,23 @@
     "Family",
     "Mystery"
    ],
-   "description": "Close to Chernobyl in cast and crew.\nYour people: Patrick Stewart, Hugh Jackman, Bryan Cranston.\nStreaming on Prime Video.",
+   "description": "Your people: Patrick Stewart, Hugh Jackman, Bryan Cranston.\nClose to Chernobyl in cast and crew.\nStreaming on Prime Video.",
    "runtime": "109 min"
+  },
+  {
+   "id": "tt0368891",
+   "type": "movie",
+   "name": "National Treasure",
+   "poster": "https://images.metahub.space/poster/medium/tt0368891/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mystery"
+   ],
+   "description": "Fans of Mr. & Mrs. Smith love it too.\nYour people: Nicolas Cage, Diane Kruger.\nStreaming on Disney+.",
+   "runtime": "131 min"
   },
   {
    "id": "tt3631112",
@@ -275,6 +290,22 @@
    ],
    "description": "Your people: Allison Janney, Emily Blunt, Justin Theroux (+1 more).\nClose to Scott Pilgrim vs. the World in cast and crew.\nStreaming on Starz.",
    "runtime": "112 min"
+  },
+  {
+   "id": "tt0116922",
+   "type": "movie",
+   "name": "Lost Highway",
+   "poster": "https://images.metahub.space/poster/medium/tt0116922/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+3 more).\nFans of A Clockwork Orange love it too.\nStreaming on Criterion Channel.",
+   "runtime": "134 min"
   },
   {
    "id": "tt0409459",
@@ -308,6 +339,36 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt0090756",
+   "type": "movie",
+   "name": "Blue Velvet",
+   "poster": "https://images.metahub.space/poster/medium/tt0090756/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Narrative match: dread-without-horror, gaslit-reality, return-of-the-repressed (+1 more).\nFans of A Clockwork Orange love it too.",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt30988739",
+   "type": "movie",
+   "name": "Black Bag",
+   "poster": "https://images.metahub.space/poster/medium/tt30988739/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Your people: Cate Blanchett, Naomie Harris, Michael Fassbender.\nClose to Jurassic Park in cast and crew.\nStreaming on Hulu.",
+   "runtime": "94 min"
+  },
+  {
    "id": "tt0118971",
    "type": "movie",
    "name": "The Devil's Advocate",
@@ -339,34 +400,6 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt30988739",
-   "type": "movie",
-   "name": "Black Bag",
-   "poster": "https://images.metahub.space/poster/medium/tt30988739/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Your people: Cate Blanchett, Naomie Harris, Michael Fassbender.\nClose to Jurassic Park in cast and crew.\nStreaming on Hulu.",
-   "runtime": "94 min"
-  },
-  {
-   "id": "tt0382625",
-   "type": "movie",
-   "name": "The Da Vinci Code",
-   "poster": "https://images.metahub.space/poster/medium/tt0382625/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Fans of Ocean's Twelve love it too.\nClose to Cowboys & Aliens in cast and crew.\nStreaming on Netflix, VIX, ViX, Starz, Sony Pictures Core.",
-   "runtime": "149 min"
-  },
-  {
    "id": "tt18270542",
    "type": "movie",
    "name": "Ray Gunn",
@@ -383,36 +416,18 @@
    "runtime": "120 min"
   },
   {
-   "id": "tt0116922",
+   "id": "tt0382625",
    "type": "movie",
-   "name": "Lost Highway",
-   "poster": "https://images.metahub.space/poster/medium/tt0116922/img",
+   "name": "The Da Vinci Code",
+   "poster": "https://images.metahub.space/poster/medium/tt0382625/img",
    "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.6",
+   "releaseInfo": "2006",
    "genres": [
-    "Drama",
     "Mystery",
     "Thriller"
    ],
-   "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+3 more).\nFans of A Clockwork Orange love it too.\nStreaming on Criterion Channel.",
-   "runtime": "134 min"
-  },
-  {
-   "id": "tt0090756",
-   "type": "movie",
-   "name": "Blue Velvet",
-   "poster": "https://images.metahub.space/poster/medium/tt0090756/img",
-   "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Narrative match: dread-without-horror, gaslit-reality, return-of-the-repressed (+1 more).\nFans of A Clockwork Orange love it too.",
-   "runtime": "120 min"
+   "description": "Fans of Ocean's Twelve love it too.\nClose to Cowboys & Aliens in cast and crew.\nStreaming on Netflix, VIX, ViX, Starz, Sony Pictures Core.",
+   "runtime": "149 min"
   },
   {
    "id": "tt0118929",
@@ -430,20 +445,20 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt0230600",
+   "id": "tt0138704",
    "type": "movie",
-   "name": "The Others",
-   "poster": "https://images.metahub.space/poster/medium/tt0230600/img",
+   "name": "Pi",
+   "poster": "https://images.metahub.space/poster/medium/tt0138704/img",
    "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.6",
+   "releaseInfo": "1998",
+   "imdbRating": "7.3",
    "genres": [
-    "Horror",
+    "Drama",
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Minority Report love it too.\nClose to War of the Worlds in cast and crew.\nStreaming on Philo, AMC+, Criterion Channel, Shudder.",
-   "runtime": "101 min"
+   "description": "Narrative match: conspiracy-destroys-you, dread-without-horror, ego-dissolution (+7 more).\nFans of A Clockwork Orange love it too.\nStreaming on JustWatch TV+.",
+   "runtime": "84 min"
   },
   {
    "id": "tt1059786",
@@ -460,6 +475,22 @@
    ],
    "description": "Close to Cowboys & Aliens in cast and crew.\nFans of Now You See Me love it too.",
    "runtime": "118 min"
+  },
+  {
+   "id": "tt0230600",
+   "type": "movie",
+   "name": "The Others",
+   "poster": "https://images.metahub.space/poster/medium/tt0230600/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Fans of Minority Report love it too.\nClose to War of the Worlds in cast and crew.\nStreaming on Philo, AMC+, Criterion Channel, Shudder.",
+   "runtime": "101 min"
   },
   {
    "id": "tt0104348",
@@ -492,38 +523,6 @@
    ],
    "description": "Fans of The Butterfly Effect love it too.\nClose to Backrooms in cast and crew.\nStreaming on MovieSphere+, Howdy.",
    "runtime": "103 min"
-  },
-  {
-   "id": "tt0138704",
-   "type": "movie",
-   "name": "Pi",
-   "poster": "https://images.metahub.space/poster/medium/tt0138704/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "7.3",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Narrative match: conspiracy-destroys-you, dread-without-horror, ego-dissolution (+7 more).\nFans of A Clockwork Orange love it too.\nStreaming on JustWatch TV+.",
-   "runtime": "84 min"
-  },
-  {
-   "id": "tt0119081",
-   "type": "movie",
-   "name": "Event Horizon",
-   "poster": "https://images.metahub.space/poster/medium/tt0119081/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "6.6",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Science Fiction"
-   ],
-   "description": "Fans of Starship Troopers love it too.\nYour people: Laurence Fishburne, Jason Isaacs.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "96 min"
   },
   {
    "id": "tt0365907",
@@ -559,21 +558,20 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt1536537",
+   "id": "tt0119081",
    "type": "movie",
-   "name": "What Happened to Monday",
-   "poster": "https://images.metahub.space/poster/medium/tt1536537/img",
+   "name": "Event Horizon",
+   "poster": "https://images.metahub.space/poster/medium/tt0119081/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "6.8",
+   "releaseInfo": "1997",
+   "imdbRating": "6.6",
    "genres": [
-    "Action",
+    "Horror",
     "Mystery",
-    "Science Fiction",
-    "Thriller"
+    "Science Fiction"
    ],
-   "description": "Close to Source Code in cast and crew.\nFans of Oblivion love it too.\nStreaming on Netflix.",
-   "runtime": "123 min"
+   "description": "Fans of Starship Troopers love it too.\nYour people: Laurence Fishburne, Jason Isaacs.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "96 min"
   },
   {
    "id": "tt27165187",
@@ -592,6 +590,23 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt1536537",
+   "type": "movie",
+   "name": "What Happened to Monday",
+   "poster": "https://images.metahub.space/poster/medium/tt1536537/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Close to Source Code in cast and crew.\nFans of Oblivion love it too.\nStreaming on Netflix.",
+   "runtime": "123 min"
+  },
+  {
    "id": "tt1924429",
    "type": "movie",
    "name": "Trance",
@@ -604,7 +619,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Close to 28 Years Later in cast and crew.\nFans of Predestination love it too.\nStreaming on Disney+, Cinemax.",
+   "description": "Close to 28 Years Later in cast and crew.\nFans of Predestination love it too.\nStreaming on Cinemax.",
    "runtime": "101 min"
   },
   {
@@ -622,6 +637,22 @@
    ],
    "description": "Your people: Tim Robbins, Bruce Willis, Scott Glenn (+1 more).\nClose to American Beauty in cast and crew.\nStreaming on HBO Max, YouTube TV, Criterion Channel, Cinemax.",
    "runtime": "124 min"
+  },
+  {
+   "id": "tt0074119",
+   "type": "movie",
+   "name": "All the President's Men",
+   "poster": "https://images.metahub.space/poster/medium/tt0074119/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Narrative match: complicity-by-inaction, conspiracy-destroys-you, tradecraft.\nYour people: F. Murray Abraham.",
+   "runtime": "138 min"
   },
   {
    "id": "tt7668870",
@@ -705,35 +736,20 @@
    "runtime": "128 min"
   },
   {
-   "id": "tt0074119",
+   "id": "tt9873892",
    "type": "movie",
-   "name": "All the President's Men",
-   "poster": "https://images.metahub.space/poster/medium/tt0074119/img",
+   "name": "They Cloned Tyrone",
+   "poster": "https://images.metahub.space/poster/medium/tt9873892/img",
    "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "7.9",
+   "releaseInfo": "2023",
+   "imdbRating": "6.7",
    "genres": [
-    "Drama",
+    "Comedy",
     "Mystery",
-    "Thriller"
+    "Science Fiction"
    ],
-   "description": "Narrative match: complicity-by-inaction, conspiracy-destroys-you, tradecraft.\nYour people: F. Murray Abraham.",
-   "runtime": "138 min"
-  },
-  {
-   "id": "tt0364569",
-   "type": "movie",
-   "name": "Oldboy",
-   "poster": "https://images.metahub.space/poster/medium/tt0364569/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.3",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to The Nice Guys in themes.",
-   "runtime": "120 min"
+   "description": "Close to Sorry to Bother You in cast and crew.\nYour people: Jamie Foxx.\nStreaming on Netflix.",
+   "runtime": "122 min"
   },
   {
    "id": "tt0106364",
@@ -752,20 +768,20 @@
    "runtime": "77 min"
   },
   {
-   "id": "tt9873892",
+   "id": "tt2298457",
    "type": "movie",
-   "name": "They Cloned Tyrone",
-   "poster": "https://images.metahub.space/poster/medium/tt9873892/img",
+   "name": "Sherlock Holmes: A Game of Shadows: Moriarty's Master Plan Unleashed",
+   "poster": "https://images.metahub.space/poster/medium/tt2298457/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "6.7",
+   "releaseInfo": "2012",
    "genres": [
-    "Comedy",
-    "Mystery",
-    "Science Fiction"
+    "Action",
+    "Adventure",
+    "Documentary",
+    "Mystery"
    ],
-   "description": "Close to Sorry to Bother You in cast and crew.\nYour people: Jamie Foxx.\nStreaming on Netflix.",
-   "runtime": "122 min"
+   "description": "You rated Jared Harris (actor) loved.\nStory like Sherlock Holmes: A Game of Shadows.",
+   "runtime": "8 min"
   },
   {
    "id": "tt1772264",
@@ -784,20 +800,19 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt2298457",
+   "id": "tt0364569",
    "type": "movie",
-   "name": "Sherlock Holmes: A Game of Shadows: Moriarty's Master Plan Unleashed",
-   "poster": "https://images.metahub.space/poster/medium/tt2298457/img",
+   "name": "Oldboy",
+   "poster": "https://images.metahub.space/poster/medium/tt0364569/img",
    "posterShape": "poster",
-   "releaseInfo": "2012",
+   "releaseInfo": "2003",
+   "imdbRating": "8.3",
    "genres": [
-    "Action",
-    "Adventure",
-    "Documentary",
-    "Mystery"
+    "Mystery",
+    "Thriller"
    ],
-   "description": "You rated Jared Harris (actor) loved.\nStory like Sherlock Holmes: A Game of Shadows.",
-   "runtime": "8 min"
+   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to The Nice Guys in themes.",
+   "runtime": "120 min"
   },
   {
    "id": "tt32261958",
@@ -880,6 +895,22 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt1216496",
+   "type": "movie",
+   "name": "Mother",
+   "poster": "https://images.metahub.space/poster/medium/tt1216496/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Close to Parasite in cast and crew.\nFans of Parasite love it too.\nStreaming on JustWatch TV+, Magnolia Selects, Monsters and Nightmares.",
+   "runtime": "129 min"
+  },
+  {
    "id": "tt1188729",
    "type": "movie",
    "name": "Pandorum",
@@ -898,36 +929,20 @@
    "runtime": "108 min"
   },
   {
-   "id": "tt1216496",
+   "id": "tt0101516",
    "type": "movie",
-   "name": "Mother",
-   "poster": "https://images.metahub.space/poster/medium/tt1216496/img",
+   "name": "Bugsy",
+   "poster": "https://images.metahub.space/poster/medium/tt0101516/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.7",
+   "releaseInfo": "1991",
+   "imdbRating": "6.8",
    "genres": [
     "Crime",
     "Drama",
     "Mystery"
    ],
-   "description": "Close to Parasite in cast and crew.\nFans of Parasite love it too.\nStreaming on JustWatch TV+, Magnolia Selects, Monsters and Nightmares.",
-   "runtime": "129 min"
-  },
-  {
-   "id": "tt0054215",
-   "type": "movie",
-   "name": "Psycho",
-   "poster": "https://images.metahub.space/poster/medium/tt0054215/img",
-   "posterShape": "poster",
-   "releaseInfo": "1960",
-   "imdbRating": "8.5",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Se7en in themes.\nStreaming on Netflix.",
-   "runtime": "109 min"
+   "description": "Close to American Beauty in cast and crew.\nStory like Fear and Loathing in Las Vegas.",
+   "runtime": "136 min"
   },
   {
    "id": "tt0120802",
@@ -948,20 +963,20 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt0101516",
+   "id": "tt0054215",
    "type": "movie",
-   "name": "Bugsy",
-   "poster": "https://images.metahub.space/poster/medium/tt0101516/img",
+   "name": "Psycho",
+   "poster": "https://images.metahub.space/poster/medium/tt0054215/img",
    "posterShape": "poster",
-   "releaseInfo": "1991",
-   "imdbRating": "6.8",
+   "releaseInfo": "1960",
+   "imdbRating": "8.5",
    "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
+    "Horror",
+    "Mystery",
+    "Thriller"
    ],
-   "description": "Close to American Beauty in cast and crew.\nStory like Fear and Loathing in Las Vegas.",
-   "runtime": "136 min"
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Se7en in themes.\nStreaming on Netflix.",
+   "runtime": "109 min"
   },
   {
    "id": "tt1217070",
@@ -996,22 +1011,6 @@
    "runtime": "104 min"
   },
   {
-   "id": "tt0071315",
-   "type": "movie",
-   "name": "Chinatown",
-   "poster": "https://images.metahub.space/poster/medium/tt0071315/img",
-   "posterShape": "poster",
-   "releaseInfo": "1974",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Nice Guys.",
-   "runtime": "130 min"
-  },
-  {
    "id": "tt0069281",
    "type": "movie",
    "name": "Sleuth",
@@ -1026,6 +1025,22 @@
    ],
    "description": "Close to Tenet in cast and crew.\nYour people: Michael Caine.",
    "runtime": "138 min"
+  },
+  {
+   "id": "tt0071315",
+   "type": "movie",
+   "name": "Chinatown",
+   "poster": "https://images.metahub.space/poster/medium/tt0071315/img",
+   "posterShape": "poster",
+   "releaseInfo": "1974",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Nice Guys.",
+   "runtime": "130 min"
   },
   {
    "id": "tt50389959",
@@ -1059,22 +1074,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt0070723",
-   "type": "movie",
-   "name": "Soylent Green",
-   "poster": "https://images.metahub.space/poster/medium/tt0070723/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "7.0",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Science Fiction"
-   ],
-   "description": "Fans of Escape from New York love it too.\nStory like Future Man.",
-   "runtime": "97 min"
-  },
-  {
    "id": "tt0071360",
    "type": "movie",
    "name": "The Conversation",
@@ -1091,6 +1090,22 @@
    "runtime": "115 min"
   },
   {
+   "id": "tt0070723",
+   "type": "movie",
+   "name": "Soylent Green",
+   "poster": "https://images.metahub.space/poster/medium/tt0070723/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "7.0",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Fans of Escape from New York love it too.\nStory like Future Man.",
+   "runtime": "97 min"
+  },
+  {
    "id": "tt1305806",
    "type": "movie",
    "name": "The Secret in Their Eyes",
@@ -1103,7 +1118,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Prisoners love it too.\nShares Juan José Campanella (writer) with Halt and Catch Fire (loved), House (loved).",
+   "description": "Shares Juan José Campanella (writer) with Halt and Catch Fire (loved), House (loved).\nFans of Prisoners love it too.",
    "runtime": "130 min"
   },
   {
@@ -1138,22 +1153,6 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt0047396",
-   "type": "movie",
-   "name": "Rear Window",
-   "poster": "https://images.metahub.space/poster/medium/tt0047396/img",
-   "posterShape": "poster",
-   "releaseInfo": "1954",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Under the Silver Lake in themes.\nStreaming on YouTube TV.",
-   "runtime": "113 min"
-  },
-  {
    "id": "tt0260991",
    "type": "movie",
    "name": "Joint Security Area",
@@ -1170,6 +1169,22 @@
    "runtime": "108 min"
   },
   {
+   "id": "tt0047396",
+   "type": "movie",
+   "name": "Rear Window",
+   "poster": "https://images.metahub.space/poster/medium/tt0047396/img",
+   "posterShape": "poster",
+   "releaseInfo": "1954",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Under the Silver Lake in themes.\nStreaming on YouTube TV.",
+   "runtime": "113 min"
+  },
+  {
    "id": "tt23736044",
    "type": "movie",
    "name": "Monster",
@@ -1182,7 +1197,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Close to Godzilla Minus One in cast and crew.\nClose to Saltburn in themes.\nStreaming on Prime Video, MUBI.",
+   "description": "Close to Godzilla Minus One in cast and crew.\nShares Minami Ichikawa (producer) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).\nStreaming on Prime Video, MUBI.",
    "runtime": "125 min"
   },
   {
@@ -1269,6 +1284,21 @@
    "runtime": "112 min"
   },
   {
+   "id": "tt33100314",
+   "type": "movie",
+   "name": "Remarkably Bright Creatures",
+   "poster": "https://images.metahub.space/poster/medium/tt33100314/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Close to The Town in cast and crew.\nShares Peter Craig (producer) with The Town (loved), The Hunger Games: Mockingjay - Part 2 (liked), The Batman (liked).\nStreaming on Netflix.",
+   "runtime": "114 min"
+  },
+  {
    "id": "tt1937149",
    "type": "movie",
    "name": "The Body",
@@ -1300,21 +1330,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt33100314",
-   "type": "movie",
-   "name": "Remarkably Bright Creatures",
-   "poster": "https://images.metahub.space/poster/medium/tt33100314/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Close to The Town in cast and crew.\nShares Peter Craig (producer) with The Town (loved), The Hunger Games: Mockingjay - Part 2 (liked), The Batman (liked).\nStreaming on Netflix.",
-   "runtime": "114 min"
-  },
-  {
    "id": "tt0047849",
    "type": "movie",
    "name": "Bad Day at Black Rock",
@@ -1333,6 +1348,22 @@
    "runtime": "81 min"
   },
   {
+   "id": "tt3704050",
+   "type": "movie",
+   "name": "Remember",
+   "poster": "https://images.metahub.space/poster/medium/tt3704050/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Downfall in cast and crew.\nFans of Prisoners love it too.",
+   "runtime": "94 min"
+  },
+  {
    "id": "tt3262342",
    "type": "movie",
    "name": "Loving Vincent",
@@ -1348,22 +1379,6 @@
    ],
    "description": "Fans of Parasite love it too.\nClose to Scavengers Reign in themes.\nStreaming on Netflix.",
    "runtime": "95 min"
-  },
-  {
-   "id": "tt3704050",
-   "type": "movie",
-   "name": "Remember",
-   "poster": "https://images.metahub.space/poster/medium/tt3704050/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to Downfall in cast and crew.\nFans of Prisoners love it too.",
-   "runtime": "94 min"
   },
   {
    "id": "tt0083922",
@@ -1398,22 +1413,6 @@
    "runtime": "123 min"
   },
   {
-   "id": "tt0069293",
-   "type": "movie",
-   "name": "Solaris",
-   "poster": "https://images.metahub.space/poster/medium/tt0069293/img",
-   "posterShape": "poster",
-   "releaseInfo": "1972",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Science Fiction"
-   ],
-   "description": "Story like Project Hail Mary.\nClose to Dream Scenario in themes.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "167 min"
-  },
-  {
    "id": "tt17009710",
    "type": "movie",
    "name": "Anatomy of a Fall",
@@ -1426,7 +1425,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Prisoners.\nClose to Super 8 in themes.\nStreaming on HBO Max.",
+   "description": "Story like Prisoners.\nShares Sandra Hüller (actor) with Project Hail Mary (loved).\nStreaming on HBO Max.",
    "runtime": "151 min"
   },
   {
@@ -1444,6 +1443,22 @@
    ],
    "description": "Close to Being John Malkovich in cast and crew.\nShares George C. Scott (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nStreaming on Prime Video.",
    "runtime": "161 min"
+  },
+  {
+   "id": "tt0069293",
+   "type": "movie",
+   "name": "Solaris",
+   "poster": "https://images.metahub.space/poster/medium/tt0069293/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Story like Project Hail Mary.\nClose to Dream Scenario in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "167 min"
   },
   {
    "id": "tt10915286",
@@ -1490,7 +1505,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Shares Bruce Dern (actor) with Once Upon a Time... in Hollywood (loved), The Hateful Eight (loved).\nClose to Legion in themes.",
+   "description": "Shares Bruce Dern (actor) with Once Upon a Time... in Hollywood (loved), The Hateful Eight (loved).\nClose to The Hateful Eight in cast and crew.",
    "runtime": "133 min"
   },
   {
@@ -1512,6 +1527,22 @@
    "runtime": "83 min"
   },
   {
+   "id": "tt0048261",
+   "type": "movie",
+   "name": "Kiss Me Deadly",
+   "poster": "https://images.metahub.space/poster/medium/tt0048261/img",
+   "posterShape": "poster",
+   "releaseInfo": "1955",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like The Town.\nShares Cloris Leachman (actor) with The Iron Giant (loved).\nStreaming on JustWatch TV+.",
+   "runtime": "106 min"
+  },
+  {
    "id": "tt2882328",
    "type": "movie",
    "name": "Ugly",
@@ -1527,21 +1558,6 @@
    ],
    "description": "Story like Prisoners.\nClose to Dark in themes.",
    "runtime": "128 min"
-  },
-  {
-   "id": "tt0026029",
-   "type": "movie",
-   "name": "The 39 Steps",
-   "poster": "https://images.metahub.space/poster/medium/tt0026029/img",
-   "posterShape": "poster",
-   "releaseInfo": "1935",
-   "imdbRating": "7.6",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like Kingsman: The Secret Service.\nClose to Sherlock Holmes in themes.\nStreaming on Prime Video, HBO Max, JustWatch TV+, Criterion Channel, Shout! Factory, Artiflix, Cineverse.",
-   "runtime": "86 min"
   },
   {
    "id": "tt0758742",
@@ -1560,6 +1576,21 @@
    "runtime": "126 min"
   },
   {
+   "id": "tt0026029",
+   "type": "movie",
+   "name": "The 39 Steps",
+   "poster": "https://images.metahub.space/poster/medium/tt0026029/img",
+   "posterShape": "poster",
+   "releaseInfo": "1935",
+   "imdbRating": "7.6",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like Kingsman: The Secret Service.\nClose to Sherlock Holmes in themes.\nStreaming on Prime Video, HBO Max, JustWatch TV+, Criterion Channel, Shout! Factory, Artiflix, Cineverse.",
+   "runtime": "86 min"
+  },
+  {
    "id": "tt7060344",
    "type": "movie",
    "name": "Ratsasan",
@@ -1574,37 +1605,6 @@
    ],
    "description": "Close to True Detective in themes.\nStory like MINDHUNTER.\nStreaming on Prime Video, Sun Nxt.",
    "runtime": "170 min"
-  },
-  {
-   "id": "tt0048261",
-   "type": "movie",
-   "name": "Kiss Me Deadly",
-   "poster": "https://images.metahub.space/poster/medium/tt0048261/img",
-   "posterShape": "poster",
-   "releaseInfo": "1955",
-   "imdbRating": "7.5",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like The Town.\nShares Cloris Leachman (actor) with The Iron Giant (loved).\nStreaming on JustWatch TV+.",
-   "runtime": "106 min"
-  },
-  {
-   "id": "tt32358390",
-   "type": "movie",
-   "name": "The Cycle",
-   "poster": "https://images.metahub.space/poster/medium/tt32358390/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to Shutter Island in themes.\nShares Jeffrey Donovan (actor) with Sicario (loved).\nStreaming on AMC+, Shudder.",
-   "runtime": "111 min"
   }
  ]
 }

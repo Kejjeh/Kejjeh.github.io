@@ -13,7 +13,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Close to Inglourious Basterds in cast and crew.\nYour people: Kurt Russell, Josh Brolin, Bruce Willis (+3 more).",
+   "description": "Your people: Kurt Russell, Josh Brolin, Bruce Willis (+3 more).\nClose to Inglourious Basterds in cast and crew.",
    "runtime": "191 min"
   },
   {
@@ -64,6 +64,24 @@
    "runtime": "99 min"
   },
   {
+   "id": "tt0460829",
+   "type": "movie",
+   "name": "Inland Empire",
+   "poster": "https://images.metahub.space/poster/medium/tt0460829/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "6.8",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+4 more).\nYour people: Harry Dean Stanton, Justin Theroux.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "180 min"
+  },
+  {
    "id": "tt0463854",
    "type": "movie",
    "name": "28 Weeks Later",
@@ -96,24 +114,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0460829",
-   "type": "movie",
-   "name": "Inland Empire",
-   "poster": "https://images.metahub.space/poster/medium/tt0460829/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "6.8",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+4 more).\nYour people: Harry Dean Stanton, Justin Theroux.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "180 min"
-  },
-  {
    "id": "tt0110148",
    "type": "movie",
    "name": "Interview with the Vampire",
@@ -130,6 +130,21 @@
    "runtime": "123 min"
   },
   {
+   "id": "tt0363547",
+   "type": "movie",
+   "name": "Dawn of the Dead",
+   "poster": "https://images.metahub.space/poster/medium/tt0363547/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action",
+    "Horror"
+   ],
+   "description": "Close to Children of Men in cast and crew.\nFans of 28 Days Later love it too.\nStreaming on Starz.",
+   "runtime": "101 min"
+  },
+  {
    "id": "tt0947798",
    "type": "movie",
    "name": "Black Swan",
@@ -144,21 +159,6 @@
    ],
    "description": "Fans of Shutter Island love it too.\nClose to Zodiac in cast and crew.",
    "runtime": "108 min"
-  },
-  {
-   "id": "tt0363547",
-   "type": "movie",
-   "name": "Dawn of the Dead",
-   "poster": "https://images.metahub.space/poster/medium/tt0363547/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action",
-    "Horror"
-   ],
-   "description": "Close to Children of Men in cast and crew.\nFans of 28 Days Later love it too.\nStreaming on Starz.",
-   "runtime": "101 min"
   },
   {
    "id": "tt0118971",
@@ -192,6 +192,21 @@
    "runtime": "112 min"
   },
   {
+   "id": "tt34890576",
+   "type": "movie",
+   "name": "Clayface",
+   "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Close to Mickey 17 in cast and crew.\nYour people: Eddie Marsan, Aaron Paul.",
+   "runtime": "109 min"
+  },
+  {
    "id": "tt0230600",
    "type": "movie",
    "name": "The Others",
@@ -206,21 +221,6 @@
    ],
    "description": "Fans of Minority Report love it too.\nClose to War of the Worlds in cast and crew.\nStreaming on Philo, AMC+, Criterion Channel, Shudder.",
    "runtime": "101 min"
-  },
-  {
-   "id": "tt34890576",
-   "type": "movie",
-   "name": "Clayface",
-   "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Horror",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Close to Mickey 17 in cast and crew.\nYour people: Eddie Marsan, Aaron Paul.",
-   "runtime": "109 min"
   },
   {
    "id": "tt3416742",
@@ -301,22 +301,6 @@
    "runtime": "124 min"
   },
   {
-   "id": "tt0120804",
-   "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.metahub.space/poster/medium/tt0120804/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Fans of The Matrix Reloaded love it too.\nYour people: Jason Isaacs.\nStreaming on Netflix, Prime Video, Paramount+.",
-   "runtime": "100 min"
-  },
-  {
    "id": "tt35514120",
    "type": "movie",
    "name": "Werwulf",
@@ -346,6 +330,22 @@
    "runtime": "112 min"
   },
   {
+   "id": "tt0120804",
+   "type": "movie",
+   "name": "Resident Evil",
+   "poster": "https://images.metahub.space/poster/medium/tt0120804/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Matrix Reloaded love it too.\nYour people: Jason Isaacs.\nStreaming on Netflix, Prime Video, Paramount+.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt0077651",
    "type": "movie",
    "name": "Halloween",
@@ -359,6 +359,22 @@
    ],
    "description": "Fans of Alien love it too.\nClose to Escape from New York in cast and crew.\nStreaming on fuboTV, Philo, AMC+, Shudder.",
    "runtime": "91 min"
+  },
+  {
+   "id": "tt3986820",
+   "type": "movie",
+   "name": "The Endless",
+   "poster": "https://images.metahub.space/poster/medium/tt3986820/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "6.5",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of Coherence love it too.\nClose to Loki in cast and crew.\nStreaming on Prime Video, Peacock, AMC+, Fandor, Shudder, Screambox, Peacock Premium+, Midnight Pulp, Bloodstream, Cineverse.",
+   "runtime": "111 min"
   },
   {
    "id": "tt0327597",
@@ -378,22 +394,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt3986820",
-   "type": "movie",
-   "name": "The Endless",
-   "poster": "https://images.metahub.space/poster/medium/tt3986820/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "6.5",
-   "genres": [
-    "Horror",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of Coherence love it too.\nClose to Loki in cast and crew.\nStreaming on Prime Video, Peacock, AMC+, Fandor, Shudder, Screambox, Peacock Premium+, Midnight Pulp, Bloodstream, Cineverse.",
-   "runtime": "111 min"
-  },
-  {
    "id": "tt1772264",
    "type": "movie",
    "name": "Stonehearst Asylum",
@@ -410,20 +410,6 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt0070047",
-   "type": "movie",
-   "name": "The Exorcist",
-   "poster": "https://images.metahub.space/poster/medium/tt0070047/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "8.1",
-   "genres": [
-    "Horror"
-   ],
-   "description": "Fans of Alien love it too.\nClose to Interstellar in cast and crew.",
-   "runtime": "122 min"
-  },
-  {
    "id": "tt18412256",
    "type": "movie",
    "name": "Alien: Romulus",
@@ -437,6 +423,20 @@
    ],
    "description": "Close to Napoleon in cast and crew.\nStory like Prometheus.\nStreaming on HBO Max.",
    "runtime": "119 min"
+  },
+  {
+   "id": "tt0070047",
+   "type": "movie",
+   "name": "The Exorcist",
+   "poster": "https://images.metahub.space/poster/medium/tt0070047/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "8.1",
+   "genres": [
+    "Horror"
+   ],
+   "description": "Fans of Alien love it too.\nClose to Interstellar in cast and crew.",
+   "runtime": "122 min"
   },
   {
    "id": "tt1465522",
@@ -472,6 +472,22 @@
    "runtime": "108 min"
   },
   {
+   "id": "tt0092991",
+   "type": "movie",
+   "name": "Evil Dead II",
+   "poster": "https://images.metahub.space/poster/medium/tt0092991/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Fans of Alien love it too.\nShares Sam Raimi (writer) with Doctor Strange in the Multiverse of Madness (loved).\nStreaming on Lionsgate+, IndieFlix Shorts.",
+   "runtime": "84 min"
+  },
+  {
    "id": "tt5700672",
    "type": "movie",
    "name": "Train to Busan",
@@ -489,22 +505,6 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt0092991",
-   "type": "movie",
-   "name": "Evil Dead II",
-   "poster": "https://images.metahub.space/poster/medium/tt0092991/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Fans of Alien love it too.\nShares Sam Raimi (writer) with Doctor Strange in the Multiverse of Madness (loved).\nStreaming on Lionsgate+, IndieFlix Shorts.",
-   "runtime": "84 min"
-  },
-  {
    "id": "tt1139797",
    "type": "movie",
    "name": "Let the Right One In",
@@ -518,6 +518,19 @@
    ],
    "description": "Fans of Children of Men love it too.\nClose to Tinker Tailor Soldier Spy in cast and crew.\nStreaming on Prime Video, fuboTV, JustWatch TV+, Peacock, Peacock Premium+, Magnolia Selects, Monsters and Nightmares, Warriors and Gangsters.",
    "runtime": "115 min"
+  },
+  {
+   "id": "tt36586020",
+   "type": "movie",
+   "name": "Other Mommy",
+   "poster": "https://images.metahub.space/poster/medium/tt36586020/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Horror"
+   ],
+   "description": "Your people: Jessica Chastain.\nClose to Backrooms in cast and crew.",
+   "runtime": "93 min"
   },
   {
    "id": "tt0054215",
@@ -534,19 +547,6 @@
    ],
    "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Se7en in themes.\nStreaming on Netflix.",
    "runtime": "109 min"
-  },
-  {
-   "id": "tt36586020",
-   "type": "movie",
-   "name": "Other Mommy",
-   "poster": "https://images.metahub.space/poster/medium/tt36586020/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Horror"
-   ],
-   "description": "Close to Backrooms in cast and crew.\nYour people: Jessica Chastain.",
-   "runtime": "93 min"
   },
   {
    "id": "tt1187064",
@@ -669,6 +669,20 @@
    "runtime": "94 min"
   },
   {
+   "id": "tt34374553",
+   "type": "movie",
+   "name": "Victorian Psycho",
+   "poster": "https://images.metahub.space/poster/medium/tt34374553/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "description": "Your people: Jason Isaacs.\nClose to True Detective in cast and crew.",
+   "runtime": "102 min"
+  },
+  {
    "id": "tt1588170",
    "type": "movie",
    "name": "I Saw the Devil",
@@ -682,20 +696,6 @@
    ],
    "description": "Fans of Prisoners love it too.\nClose to Judas and the Black Messiah in themes.\nStreaming on aha.",
    "runtime": "144 min"
-  },
-  {
-   "id": "tt34374553",
-   "type": "movie",
-   "name": "Victorian Psycho",
-   "poster": "https://images.metahub.space/poster/medium/tt34374553/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "description": "Your people: Jason Isaacs.\nClose to True Detective in cast and crew.",
-   "runtime": "102 min"
   },
   {
    "id": "tt32393988",
@@ -738,7 +738,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Fans of Alien love it too.\nClose to The Bourne Ultimatum in themes.",
+   "description": "Fans of Alien love it too.\nShares Richard Donner (director) with X-Men (liked).",
    "runtime": "111 min"
   },
   {
@@ -789,6 +789,21 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt0024184",
+   "type": "movie",
+   "name": "The Invisible Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
+   "posterShape": "poster",
+   "releaseInfo": "1933",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
+   "runtime": "71 min"
+  },
+  {
    "id": "tt1189073",
    "type": "movie",
    "name": "The Skin I Live In",
@@ -804,21 +819,6 @@
    ],
    "description": "Fans of The Lobster love it too.\nClose to The Great Gatsby in themes.",
    "runtime": "120 min"
-  },
-  {
-   "id": "tt0024184",
-   "type": "movie",
-   "name": "The Invisible Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
-   "posterShape": "poster",
-   "releaseInfo": "1933",
-   "imdbRating": "7.6",
-   "genres": [
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
-   "runtime": "71 min"
   },
   {
    "id": "tt7914416",
@@ -896,7 +896,7 @@
     "History",
     "Horror"
    ],
-   "description": "Story like Howl's Moving Castle.\nClose to Shōgun in themes.",
+   "description": "Story like Howl's Moving Castle.\nShares Oliver Reed (actor) with Gladiator (loved).",
    "runtime": "112 min"
   },
   {
@@ -927,7 +927,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Close to The Lobster in themes.\nShares Alan Arkin (actor) with Gattaca (loved).",
+   "description": "Shares Alan Arkin (actor) with Gattaca (loved).\nClose to The Lobster in themes.",
    "runtime": "108 min"
   },
   {
@@ -943,7 +943,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Shares Bruce Dern (actor) with Once Upon a Time... in Hollywood (loved), The Hateful Eight (loved).\nClose to Legion in themes.",
+   "description": "Shares Bruce Dern (actor) with Once Upon a Time... in Hollywood (loved), The Hateful Eight (loved).\nClose to The Hateful Eight in cast and crew.",
    "runtime": "133 min"
   },
   {
@@ -980,21 +980,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt0013442",
-   "type": "movie",
-   "name": "Nosferatu",
-   "poster": "https://images.metahub.space/poster/medium/tt0013442/img",
-   "posterShape": "poster",
-   "releaseInfo": "1922",
-   "imdbRating": "7.8",
-   "genres": [
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Preacher in themes.\nStreaming on Prime Video, JustWatch TV+, AMC+, Night Flight+, Shudder, Screambox, FlixFling, Eternal Family, Cultpix, Kino Film Collection, IndieFlix Shorts, Bloodstream, Cineverse.",
-   "runtime": "94 min"
-  },
-  {
    "id": "tt0018528",
    "type": "movie",
    "name": "The Unknown",
@@ -1009,6 +994,21 @@
    ],
    "description": "Story like Gattaca.\nClose to Zombieland in themes.\nStreaming on Criterion Channel, Bloodstream.",
    "runtime": "68 min"
+  },
+  {
+   "id": "tt0013442",
+   "type": "movie",
+   "name": "Nosferatu",
+   "poster": "https://images.metahub.space/poster/medium/tt0013442/img",
+   "posterShape": "poster",
+   "releaseInfo": "1922",
+   "imdbRating": "7.8",
+   "genres": [
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Preacher in themes.\nStreaming on Prime Video, JustWatch TV+, AMC+, Night Flight+, Shudder, Screambox, FlixFling, Eternal Family, Cultpix, Kino Film Collection, IndieFlix Shorts, Bloodstream, Cineverse.",
+   "runtime": "94 min"
   },
   {
    "id": "tt32358390",
@@ -1041,6 +1041,21 @@
    "runtime": "101 min"
   },
   {
+   "id": "tt0063759",
+   "type": "movie",
+   "name": "Hour of the Wolf",
+   "poster": "https://images.metahub.space/poster/medium/tt0063759/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Horror"
+   ],
+   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Minority Report in cast and crew.\nStreaming on Criterion Channel.",
+   "runtime": "88 min"
+  },
+  {
    "id": "tt0024216",
    "type": "movie",
    "name": "King Kong",
@@ -1055,21 +1070,6 @@
    ],
    "description": "Close to Jurassic Park in themes.\nFans of Alien love it too.",
    "runtime": "100 min"
-  },
-  {
-   "id": "tt0063759",
-   "type": "movie",
-   "name": "Hour of the Wolf",
-   "poster": "https://images.metahub.space/poster/medium/tt0063759/img",
-   "posterShape": "poster",
-   "releaseInfo": "1968",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Horror"
-   ],
-   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Enemy in themes.\nStreaming on Criterion Channel.",
-   "runtime": "88 min"
   },
   {
    "id": "tt0026138",
@@ -1117,6 +1117,21 @@
    "runtime": "99 min"
   },
   {
+   "id": "tt43665190",
+   "type": "movie",
+   "name": "Family Guy Happy Hell-o-ween",
+   "poster": "https://images.metahub.space/poster/medium/tt43665190/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Horror"
+   ],
+   "description": "Close to Scott Pilgrim vs. the World in cast and crew.\nShares Kieran Culkin (actor) with Succession (loved), Movie 43 (loved), Scott Pilgrim vs. the World (loved).",
+   "runtime": "22 min"
+  },
+  {
    "id": "tt8108202",
    "type": "movie",
    "name": "Stree",
@@ -1132,19 +1147,18 @@
    "runtime": "128 min"
   },
   {
-   "id": "tt43665190",
+   "id": "tt0070917",
    "type": "movie",
-   "name": "Family Guy Happy Hell-o-ween",
-   "poster": "https://images.metahub.space/poster/medium/tt43665190/img",
+   "name": "The Wicker Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0070917/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "1973",
+   "imdbRating": "7.5",
    "genres": [
-    "Animation",
-    "Comedy",
     "Horror"
    ],
-   "description": "Close to Scott Pilgrim vs. the World in cast and crew.\nShares Kieran Culkin (actor) with Succession (loved), Movie 43 (loved), Scott Pilgrim vs. the World (loved).",
-   "runtime": "22 min"
+   "description": "Close to Widow's Bay in themes.\nStory like Under the Silver Lake.\nStreaming on Prime Video, BFI Player, MovieSphere+, Howdy.",
+   "runtime": "93 min"
   },
   {
    "id": "tt0010323",
@@ -1162,20 +1176,6 @@
    ],
    "description": "Close to Legend in themes.\nStory like Shutter Island.\nStreaming on fuboTV, JustWatch TV+, Philo, Fandor, Screambox, Eternal Family, Shudder, Kino Film Collection, Midnight Pulp, Bloodstream, Artiflix, Cineverse.",
    "runtime": "76 min"
-  },
-  {
-   "id": "tt0070917",
-   "type": "movie",
-   "name": "The Wicker Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0070917/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "7.5",
-   "genres": [
-    "Horror"
-   ],
-   "description": "Close to Widow's Bay in themes.\nStory like Under the Silver Lake.\nStreaming on Prime Video, BFI Player, MovieSphere+, Howdy.",
-   "runtime": "93 min"
   },
   {
    "id": "tt0016847",
@@ -1242,6 +1242,21 @@
    "runtime": "111 min"
   },
   {
+   "id": "tt14538056",
+   "type": "movie",
+   "name": "The Night Driver",
+   "poster": "https://images.metahub.space/poster/medium/tt14538056/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Horror",
+    "Thriller"
+   ],
+   "description": "Shares Josh Lucas (actor) with American Psycho (loved).\nClose to American Psycho in cast and crew.",
+   "runtime": "83 min"
+  },
+  {
    "id": "tt2585562",
    "type": "movie",
    "name": "Pizza",
@@ -1257,21 +1272,6 @@
    ],
    "description": "Close to Preacher in themes.\nShared genres: Comedy, Horror, Romance, Thriller.\nStreaming on Sun Nxt.",
    "runtime": "127 min"
-  },
-  {
-   "id": "tt8239946",
-   "type": "movie",
-   "name": "Tumbbad",
-   "poster": "https://images.metahub.space/poster/medium/tt8239946/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.2",
-   "genres": [
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Close to House of Lies in themes.\nStory like Shōgun.\nStreaming on Prime Video.",
-   "runtime": "113 min"
   },
   {
    "id": "tt0013257",
@@ -1290,19 +1290,19 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt14538056",
+   "id": "tt8239946",
    "type": "movie",
-   "name": "The Night Driver",
-   "poster": "https://images.metahub.space/poster/medium/tt14538056/img",
+   "name": "Tumbbad",
+   "poster": "https://images.metahub.space/poster/medium/tt8239946/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "2018",
+   "imdbRating": "8.2",
    "genres": [
-    "Action",
-    "Horror",
-    "Thriller"
+    "Fantasy",
+    "Horror"
    ],
-   "description": "Close to American Psycho in cast and crew.\nShares Josh Lucas (actor) with American Psycho (loved).",
-   "runtime": "83 min"
+   "description": "Close to House of Lies in themes.\nStory like Shōgun.\nStreaming on Prime Video.",
+   "runtime": "113 min"
   },
   {
    "id": "tt0091251",
@@ -1399,6 +1399,22 @@
    "runtime": "108 min"
   },
   {
+   "id": "tt0037988",
+   "type": "movie",
+   "name": "The Picture of Dorian Gray",
+   "poster": "https://images.metahub.space/poster/medium/tt0037988/img",
+   "posterShape": "poster",
+   "releaseInfo": "1945",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Story like The Butterfly Effect.\nClose to The Grand Budapest Hotel in themes.",
+   "runtime": "111 min"
+  },
+  {
    "id": "tt0021884",
    "type": "movie",
    "name": "Frankenstein",
@@ -1431,22 +1447,6 @@
    "runtime": "117 min"
   },
   {
-   "id": "tt0037988",
-   "type": "movie",
-   "name": "The Picture of Dorian Gray",
-   "poster": "https://images.metahub.space/poster/medium/tt0037988/img",
-   "posterShape": "poster",
-   "releaseInfo": "1945",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Story like The Butterfly Effect.\nClose to The Grand Budapest Hotel in themes.",
-   "runtime": "111 min"
-  },
-  {
    "id": "tt0056687",
    "type": "movie",
    "name": "What Ever Happened to Baby Jane?",
@@ -1460,6 +1460,21 @@
    ],
    "description": "Close to BoJack Horseman in themes.\nStory like The Hunger Games.",
    "runtime": "134 min"
+  },
+  {
+   "id": "tt0022913",
+   "type": "movie",
+   "name": "Freaks",
+   "poster": "https://images.metahub.space/poster/medium/tt0022913/img",
+   "posterShape": "poster",
+   "releaseInfo": "1932",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Horror"
+   ],
+   "description": "Close to The Legend of Vox Machina in themes.\nStory like Mr. & Mrs. Smith.\nStreaming on YouTube TV, Bloodstream.",
+   "runtime": "64 min"
   },
   {
    "id": "tt0073582",
@@ -1478,6 +1493,21 @@
    "runtime": "127 min"
   },
   {
+   "id": "tt0016220",
+   "type": "movie",
+   "name": "The Phantom of the Opera",
+   "poster": "https://images.metahub.space/poster/medium/tt0016220/img",
+   "posterShape": "poster",
+   "releaseInfo": "1925",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Horror"
+   ],
+   "description": "Story like Joker.\nClose to Sherlock Holmes: A Game of Shadows in themes.\nStreaming on fuboTV, MGM+, AMC+, Shudder, Screambox, FlixFling, IndieFlix, Eternal Family, IndieFlix Shorts, Bloodstream, Artiflix, Cineverse.",
+   "runtime": "107 min"
+  },
+  {
    "id": "tt0059646",
    "type": "movie",
    "name": "Repulsion",
@@ -1492,21 +1522,6 @@
    ],
    "description": "Close to Twelve Monkeys in themes.\nShared genres: Drama, Horror, Thriller.\nStreaming on fuboTV, JustWatch TV+, Brew, Midnight Pulp.",
    "runtime": "105 min"
-  },
-  {
-   "id": "tt0022913",
-   "type": "movie",
-   "name": "Freaks",
-   "poster": "https://images.metahub.space/poster/medium/tt0022913/img",
-   "posterShape": "poster",
-   "releaseInfo": "1932",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Horror"
-   ],
-   "description": "Close to The Legend of Vox Machina in themes.\nStory like Mr. & Mrs. Smith.\nStreaming on YouTube TV, Bloodstream.",
-   "runtime": "64 min"
   },
   {
    "id": "tt0995031",
@@ -1537,21 +1552,6 @@
    ],
    "description": "Close to Backrooms in themes.\nShared genres: Horror, Thriller.",
    "runtime": "82 min"
-  },
-  {
-   "id": "tt0016220",
-   "type": "movie",
-   "name": "The Phantom of the Opera",
-   "poster": "https://images.metahub.space/poster/medium/tt0016220/img",
-   "posterShape": "poster",
-   "releaseInfo": "1925",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Horror"
-   ],
-   "description": "Story like Joker.\nClose to Sherlock Holmes: A Game of Shadows in themes.\nStreaming on fuboTV, MGM+, AMC+, Shudder, Screambox, FlixFling, IndieFlix, Eternal Family, IndieFlix Shorts, Bloodstream, Artiflix, Cineverse.",
-   "runtime": "107 min"
   }
  ]
 }

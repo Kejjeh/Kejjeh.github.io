@@ -48,22 +48,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt0109830",
-   "type": "movie",
-   "name": "Forrest Gump",
-   "poster": "https://images.metahub.space/poster/medium/tt0109830/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.8",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Fans of Schindler's List love it too.\nClose to Flight in cast and crew.\nStreaming on fuboTV, Paramount+, YouTube TV.",
-   "runtime": "142 min"
-  },
-  {
    "id": "tt0108399",
    "type": "movie",
    "name": "True Romance",
@@ -78,6 +62,22 @@
    ],
    "description": "Fans of Reservoir Dogs love it too.\nYour people: Gary Oldman, Brad Pitt, Samuel L. Jackson (+2 more).\nStreaming on Sundance Now, Sony Pictures Core.",
    "runtime": "119 min"
+  },
+  {
+   "id": "tt0109830",
+   "type": "movie",
+   "name": "Forrest Gump",
+   "poster": "https://images.metahub.space/poster/medium/tt0109830/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Fans of Schindler's List love it too.\nClose to Flight in cast and crew.\nStreaming on fuboTV, Paramount+, YouTube TV.",
+   "runtime": "142 min"
   },
   {
    "id": "tt0414993",
@@ -95,6 +95,22 @@
    ],
    "description": "Narrative match: ego-dissolution, forbidden-knowledge, unknowable-truth.\nYour people: Rachel Weisz, Hugh Jackman, Cliff Curtis.",
    "runtime": "96 min"
+  },
+  {
+   "id": "tt0100935",
+   "type": "movie",
+   "name": "Wild at Heart",
+   "poster": "https://images.metahub.space/poster/medium/tt0100935/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.2",
+   "genres": [
+    "Crime",
+    "Romance",
+    "Thriller"
+   ],
+   "description": "Narrative match: dread-without-horror, gaslit-reality.\nYour people: Nicolas Cage, Harry Dean Stanton, Willem Dafoe.\nStreaming on Criterion Channel.",
+   "runtime": "125 min"
   },
   {
    "id": "tt3783958",
@@ -125,7 +141,7 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Fans of Interstellar love it too.\nYour people: Bill Nighy, Rachel McAdams, Domhnall Gleeson (+1 more).\nStreaming on Netflix.",
+   "description": "Your people: Bill Nighy, Rachel McAdams, Domhnall Gleeson (+1 more).\nFans of Interstellar love it too.\nStreaming on Netflix.",
    "runtime": "123 min"
   },
   {
@@ -142,22 +158,6 @@
    ],
    "description": "Close to Avatar in cast and crew.\nFans of Saving Private Ryan love it too.\nStreaming on Apple TV, Paramount+, YouTube TV.",
    "runtime": "194 min"
-  },
-  {
-   "id": "tt0100935",
-   "type": "movie",
-   "name": "Wild at Heart",
-   "poster": "https://images.metahub.space/poster/medium/tt0100935/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "7.2",
-   "genres": [
-    "Crime",
-    "Romance",
-    "Thriller"
-   ],
-   "description": "Narrative match: dread-without-horror, gaslit-reality.\nYour people: Nicolas Cage, Harry Dean Stanton, Willem Dafoe.\nStreaming on Criterion Channel.",
-   "runtime": "125 min"
   },
   {
    "id": "tt1045658",
@@ -193,6 +193,21 @@
    "runtime": "110 min"
   },
   {
+   "id": "tt5776858",
+   "type": "movie",
+   "name": "Phantom Thread",
+   "poster": "https://images.metahub.space/poster/medium/tt5776858/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.4",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Narrative match: failed-fathers, masculinity-in-crisis, obsession-that-consumes.\nClose to Magnolia in cast and crew.\nStreaming on Netflix.",
+   "runtime": "130 min"
+  },
+  {
    "id": "tt0259711",
    "type": "movie",
    "name": "Vanilla Sky",
@@ -209,6 +224,21 @@
    "runtime": "136 min"
   },
   {
+   "id": "tt3281548",
+   "type": "movie",
+   "name": "Little Women",
+   "poster": "https://images.metahub.space/poster/medium/tt3281548/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Fans of Knives Out love it too.\nYour people: Bob Odenkirk, Florence Pugh.\nStreaming on Hulu, YouTube TV.",
+   "runtime": "135 min"
+  },
+  {
    "id": "tt1605783",
    "type": "movie",
    "name": "Midnight in Paris",
@@ -223,21 +253,6 @@
    ],
    "description": "Fans of The Grand Budapest Hotel love it too.\nYour people: Marion Cotillard, Rachel McAdams, Tom Hiddleston (+1 more).\nStreaming on Sony Pictures Core.",
    "runtime": "94 min"
-  },
-  {
-   "id": "tt3281548",
-   "type": "movie",
-   "name": "Little Women",
-   "poster": "https://images.metahub.space/poster/medium/tt3281548/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Fans of Knives Out love it too.\nClose to Barbie in cast and crew.\nStreaming on Hulu, YouTube TV.",
-   "runtime": "135 min"
   },
   {
    "id": "tt0352248",
@@ -288,19 +303,20 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt5776858",
+   "id": "tt14230458",
    "type": "movie",
-   "name": "Phantom Thread",
-   "poster": "https://images.metahub.space/poster/medium/tt5776858/img",
+   "name": "Poor Things",
+   "poster": "https://images.metahub.space/poster/medium/tt14230458/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.4",
+   "releaseInfo": "2023",
+   "imdbRating": "7.7",
    "genres": [
-    "Drama",
-    "Romance"
+    "Comedy",
+    "Romance",
+    "Science Fiction"
    ],
-   "description": "Narrative match: failed-fathers, masculinity-in-crisis, obsession-that-consumes.\nClose to Magnolia in cast and crew.\nStreaming on Netflix.",
-   "runtime": "130 min"
+   "description": "Your people: Mark Ruffalo, Willem Dafoe, Emma Stone (+1 more).\nClose to Bugonia in cast and crew.\nStreaming on Hulu.",
+   "runtime": "141 min"
   },
   {
    "id": "tt0452694",
@@ -333,22 +349,6 @@
    ],
    "description": "Your people: Bill Nighy, Colin Firth, Chiwetel Ejiofor.\nClose to Tinker Tailor Soldier Spy in cast and crew.\nStreaming on Netflix, Peacock, Starz, Peacock Premium+.",
    "runtime": "135 min"
-  },
-  {
-   "id": "tt14230458",
-   "type": "movie",
-   "name": "Poor Things",
-   "poster": "https://images.metahub.space/poster/medium/tt14230458/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Science Fiction"
-   ],
-   "description": "Your people: Mark Ruffalo, Willem Dafoe, Emma Stone (+1 more).\nClose to Bugonia in cast and crew.\nStreaming on Hulu.",
-   "runtime": "141 min"
   },
   {
    "id": "tt1315981",
@@ -412,20 +412,20 @@
    "runtime": "123 min"
   },
   {
-   "id": "tt0335266",
+   "id": "tt5462602",
    "type": "movie",
-   "name": "Lost in Translation",
-   "poster": "https://images.metahub.space/poster/medium/tt0335266/img",
+   "name": "The Big Sick",
+   "poster": "https://images.metahub.space/poster/medium/tt5462602/img",
    "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.7",
+   "releaseInfo": "2017",
+   "imdbRating": "7.5",
    "genres": [
     "Comedy",
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to Saving Private Ryan in cast and crew.",
-   "runtime": "102 min"
+   "description": "Fans of Get Out love it too.\nClose to Pineapple Express in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "120 min"
   },
   {
    "id": "tt0420223",
@@ -445,20 +445,20 @@
    "runtime": "113 min"
   },
   {
-   "id": "tt5462602",
+   "id": "tt0335266",
    "type": "movie",
-   "name": "The Big Sick",
-   "poster": "https://images.metahub.space/poster/medium/tt5462602/img",
+   "name": "Lost in Translation",
+   "poster": "https://images.metahub.space/poster/medium/tt0335266/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.5",
+   "releaseInfo": "2003",
+   "imdbRating": "7.7",
    "genres": [
     "Comedy",
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Get Out love it too.\nClose to Pineapple Express in cast and crew.\nStreaming on Prime Video.",
-   "runtime": "120 min"
+   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to Saving Private Ryan in cast and crew.",
+   "runtime": "102 min"
   },
   {
    "id": "tt0388795",
@@ -474,6 +474,36 @@
    ],
    "description": "Your people: Jake Gyllenhaal, Anne Hathaway, Kate Mara.\nClose to End of Watch in cast and crew.",
    "runtime": "134 min"
+  },
+  {
+   "id": "tt34384900",
+   "type": "movie",
+   "name": "Love of Your Life",
+   "poster": "https://images.metahub.space/poster/medium/tt34384900/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Your people: Catherine Keener, Ryan Gosling, Margaret Qualley.\nClose to Project Hail Mary in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt32063050",
+   "type": "movie",
+   "name": "Bridget Jones: Mad About the Boy",
+   "poster": "https://images.metahub.space/poster/medium/tt32063050/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "6.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Your people: Chiwetel Ejiofor, Colin Firth, James Callis.\nClose to Legend in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "124 min"
   },
   {
    "id": "tt0107048",
@@ -507,36 +537,6 @@
    "runtime": "121 min"
   },
   {
-   "id": "tt34384900",
-   "type": "movie",
-   "name": "Love of Your Life",
-   "poster": "https://images.metahub.space/poster/medium/tt34384900/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Your people: Catherine Keener, Ryan Gosling, Margaret Qualley.\nClose to Project Hail Mary in cast and crew.\nStreaming on Prime Video.",
-   "runtime": "109 min"
-  },
-  {
-   "id": "tt32063050",
-   "type": "movie",
-   "name": "Bridget Jones: Mad About the Boy",
-   "poster": "https://images.metahub.space/poster/medium/tt32063050/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "6.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Your people: Chiwetel Ejiofor, Colin Firth, James Callis.\nClose to Legend in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "124 min"
-  },
-  {
    "id": "tt0203009",
    "type": "movie",
    "name": "Moulin Rouge!",
@@ -566,6 +566,22 @@
    ],
    "description": "Close to One Battle After Another in cast and crew.\nYour people: Lee Pace.\nStreaming on HBO Max.",
    "runtime": "130 min"
+  },
+  {
+   "id": "tt0416320",
+   "type": "movie",
+   "name": "Match Point",
+   "poster": "https://images.metahub.space/poster/medium/tt0416320/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Thriller"
+   ],
+   "description": "Your people: Scarlett Johansson, Eddie Marsan.\nClose to 2001: A Space Odyssey in cast and crew.\nStreaming on Prime Video, fuboTV, Paramount+.",
+   "runtime": "124 min"
   },
   {
    "id": "tt0110322",
@@ -599,22 +615,6 @@
    ],
    "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nYour people: Clark Gregg.",
    "runtime": "95 min"
-  },
-  {
-   "id": "tt0416320",
-   "type": "movie",
-   "name": "Match Point",
-   "poster": "https://images.metahub.space/poster/medium/tt0416320/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Romance",
-    "Thriller"
-   ],
-   "description": "Your people: Scarlett Johansson, Eddie Marsan.\nClose to 2001: A Space Odyssey in cast and crew.\nStreaming on Prime Video, fuboTV, Paramount+.",
-   "runtime": "124 min"
   },
   {
    "id": "tt3104988",
@@ -662,21 +662,6 @@
    "runtime": "120 min"
   },
   {
-   "id": "tt0108550",
-   "type": "movie",
-   "name": "What's Eating Gilbert Grape",
-   "poster": "https://images.metahub.space/poster/medium/tt0108550/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Your people: John C. Reilly, Leonardo DiCaprio.\nClose to The Wolf of Wall Street in cast and crew.",
-   "runtime": "118 min"
-  },
-  {
    "id": "tt0783233",
    "type": "movie",
    "name": "Atonement",
@@ -692,20 +677,19 @@
    "runtime": "123 min"
   },
   {
-   "id": "tt0190332",
+   "id": "tt0108550",
    "type": "movie",
-   "name": "Crouching Tiger, Hidden Dragon",
-   "poster": "https://images.metahub.space/poster/medium/tt0190332/img",
+   "name": "What's Eating Gilbert Grape",
+   "poster": "https://images.metahub.space/poster/medium/tt0108550/img",
    "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "7.8",
+   "releaseInfo": "1993",
+   "imdbRating": "7.7",
    "genres": [
-    "Action",
     "Drama",
     "Romance"
    ],
-   "description": "Fans of The Matrix love it too.\nClose to Total Recall in themes.",
-   "runtime": "120 min"
+   "description": "Your people: John C. Reilly, Leonardo DiCaprio.\nClose to The Wolf of Wall Street in cast and crew.",
+   "runtime": "118 min"
   },
   {
    "id": "tt0245574",
@@ -738,35 +722,20 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0358273",
+   "id": "tt0190332",
    "type": "movie",
-   "name": "Walk the Line",
-   "poster": "https://images.metahub.space/poster/medium/tt0358273/img",
+   "name": "Crouching Tiger, Hidden Dragon",
+   "poster": "https://images.metahub.space/poster/medium/tt0190332/img",
    "posterShape": "poster",
-   "releaseInfo": "2005",
+   "releaseInfo": "2000",
    "imdbRating": "7.8",
    "genres": [
+    "Action",
     "Drama",
-    "Music",
     "Romance"
    ],
-   "description": "Fans of Catch Me If You Can love it too.\nClose to Napoleon in cast and crew.\nStreaming on HBO Max, Cinemax.",
-   "runtime": "136 min"
-  },
-  {
-   "id": "tt0211915",
-   "type": "movie",
-   "name": "Amélie",
-   "poster": "https://images.metahub.space/poster/medium/tt0211915/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to The Nice Guys in themes.",
-   "runtime": "122 min"
+   "description": "Fans of The Matrix love it too.\nClose to Total Recall in themes.",
+   "runtime": "120 min"
   },
   {
    "id": "tt1655442",
@@ -783,6 +752,37 @@
    ],
    "description": "Fans of The Grand Budapest Hotel love it too.\nYour people: John Goodman.\nStreaming on Lionsgate+.",
    "runtime": "100 min"
+  },
+  {
+   "id": "tt1478839",
+   "type": "movie",
+   "name": "The Art of Racing in the Rain",
+   "poster": "https://images.metahub.space/poster/medium/tt1478839/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Dawn of the Planet of the Apes in cast and crew.\nYour people: Gary Cole.\nStreaming on Netflix, Disney+, YouTube TV.",
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt0358273",
+   "type": "movie",
+   "name": "Walk the Line",
+   "poster": "https://images.metahub.space/poster/medium/tt0358273/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "description": "Fans of Catch Me If You Can love it too.\nYour people: Robert Patrick.\nStreaming on HBO Max, Cinemax.",
+   "runtime": "136 min"
   },
   {
    "id": "tt0093779",
@@ -802,19 +802,19 @@
    "runtime": "99 min"
   },
   {
-   "id": "tt1478839",
+   "id": "tt0211915",
    "type": "movie",
-   "name": "The Art of Racing in the Rain",
-   "poster": "https://images.metahub.space/poster/medium/tt1478839/img",
+   "name": "Amélie",
+   "poster": "https://images.metahub.space/poster/medium/tt0211915/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.6",
+   "releaseInfo": "2001",
+   "imdbRating": "8.2",
    "genres": [
-    "Drama",
+    "Comedy",
     "Romance"
    ],
-   "description": "Close to Dawn of the Planet of the Apes in cast and crew.\nYour people: Gary Cole.\nStreaming on Netflix, Disney+, YouTube TV.",
-   "runtime": "109 min"
+   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to The Nice Guys in themes.",
+   "runtime": "122 min"
   },
   {
    "id": "tt2582846",
@@ -828,23 +828,23 @@
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Now You See Me love it too.\nClose to Babylon in cast and crew.\nStreaming on Disney+.",
+   "description": "Close to Babylon in cast and crew.\nFans of Now You See Me love it too.\nStreaming on Disney+.",
    "runtime": "126 min"
   },
   {
-   "id": "tt0113627",
+   "id": "tt0404203",
    "type": "movie",
-   "name": "Leaving Las Vegas",
-   "poster": "https://images.metahub.space/poster/medium/tt0113627/img",
+   "name": "Little Children",
+   "poster": "https://images.metahub.space/poster/medium/tt0404203/img",
    "posterShape": "poster",
-   "releaseInfo": "1995",
+   "releaseInfo": "2006",
    "imdbRating": "7.5",
    "genres": [
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Twelve Monkeys love it too.\nYour people: Nicolas Cage.\nStreaming on fuboTV, MGM+, Philo, Criterion Channel.",
-   "runtime": "111 min"
+   "description": "Close to The Leftovers in cast and crew.\nFans of Michael Clayton love it too.\nStreaming on Howdy.",
+   "runtime": "137 min"
   },
   {
    "id": "tt0095250",
@@ -863,34 +863,34 @@
    "runtime": "168 min"
   },
   {
-   "id": "tt0404203",
+   "id": "tt0113627",
    "type": "movie",
-   "name": "Little Children",
-   "poster": "https://images.metahub.space/poster/medium/tt0404203/img",
+   "name": "Leaving Las Vegas",
+   "poster": "https://images.metahub.space/poster/medium/tt0113627/img",
    "posterShape": "poster",
-   "releaseInfo": "2006",
+   "releaseInfo": "1995",
    "imdbRating": "7.5",
    "genres": [
     "Drama",
     "Romance"
    ],
-   "description": "Close to The Leftovers in cast and crew.\nFans of Michael Clayton love it too.\nStreaming on Howdy.",
-   "runtime": "137 min"
+   "description": "Fans of Twelve Monkeys love it too.\nYour people: Nicolas Cage.\nStreaming on fuboTV, MGM+, Philo, Criterion Channel.",
+   "runtime": "111 min"
   },
   {
-   "id": "tt5726616",
+   "id": "tt14905854",
    "type": "movie",
-   "name": "Call Me by Your Name",
-   "poster": "https://images.metahub.space/poster/medium/tt5726616/img",
+   "name": "Hamnet",
+   "poster": "https://images.metahub.space/poster/medium/tt14905854/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
+   "releaseInfo": "2025",
    "imdbRating": "7.8",
    "genres": [
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Parasite love it too.\nClose to The Social Network in cast and crew.\nStreaming on Netflix.",
-   "runtime": "132 min"
+   "description": "Close to 1917 in cast and crew.\nStory like Napoleon.\nStreaming on Netflix.",
+   "runtime": "125 min"
   },
   {
    "id": "tt0375063",
@@ -909,6 +909,21 @@
    "runtime": "127 min"
   },
   {
+   "id": "tt5726616",
+   "type": "movie",
+   "name": "Call Me by Your Name",
+   "poster": "https://images.metahub.space/poster/medium/tt5726616/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Fans of Parasite love it too.\nClose to The Social Network in cast and crew.\nStreaming on Netflix.",
+   "runtime": "132 min"
+  },
+  {
    "id": "tt0099487",
    "type": "movie",
    "name": "Edward Scissorhands",
@@ -923,21 +938,6 @@
    ],
    "description": "Fans of Being John Malkovich love it too.\nStory like Utopia.\nStreaming on Netflix, Disney+, Hulu, Peacock, Philo, YouTube TV, AMC, Peacock Premium+.",
    "runtime": "105 min"
-  },
-  {
-   "id": "tt14905854",
-   "type": "movie",
-   "name": "Hamnet",
-   "poster": "https://images.metahub.space/poster/medium/tt14905854/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to 1917 in cast and crew.\nStory like Napoleon.\nStreaming on Netflix.",
-   "runtime": "125 min"
   },
   {
    "id": "tt10366460",
@@ -971,6 +971,20 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt34966140",
+   "type": "movie",
+   "name": "Focker In-Law",
+   "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "description": "Close to Tropic Thunder in cast and crew.\nYour people: Robert De Niro.",
+   "runtime": "105 min"
+  },
+  {
    "id": "tt0075686",
    "type": "movie",
    "name": "Annie Hall",
@@ -987,6 +1001,25 @@
    "runtime": "93 min"
   },
   {
+   "id": "tt0452039",
+   "type": "movie",
+   "name": "Mind Game",
+   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Narrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nClose to Squid Game in themes.\nStreaming on HBO Max.",
+   "runtime": "103 min"
+  },
+  {
    "id": "tt3544112",
    "type": "movie",
    "name": "Sing Street",
@@ -1001,20 +1034,6 @@
     "Romance"
    ],
    "description": "Close to John Wick in cast and crew.\nFans of Whiplash love it too.\nStreaming on HBO Max, Starz.",
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt34966140",
-   "type": "movie",
-   "name": "Focker In-Law",
-   "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Close to Tropic Thunder in cast and crew.\nYour people: Robert De Niro.",
    "runtime": "105 min"
   },
   {
@@ -1049,24 +1068,6 @@
    "runtime": "137 min"
   },
   {
-   "id": "tt0054387",
-   "type": "movie",
-   "name": "The Time Machine",
-   "poster": "https://images.metahub.space/poster/medium/tt0054387/img",
-   "posterShape": "poster",
-   "releaseInfo": "1960",
-   "imdbRating": "7.5",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Romance",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of Total Recall love it too.\nStory like Prometheus.",
-   "runtime": "103 min"
-  },
-  {
    "id": "tt0120802",
    "type": "movie",
    "name": "The Red Violin",
@@ -1085,20 +1086,22 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt5311514",
+   "id": "tt0054387",
    "type": "movie",
-   "name": "Your Name.",
-   "poster": "https://images.metahub.space/poster/medium/tt5311514/img",
+   "name": "The Time Machine",
+   "poster": "https://images.metahub.space/poster/medium/tt0054387/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.4",
+   "releaseInfo": "1960",
+   "imdbRating": "7.5",
    "genres": [
-    "Animation",
-    "Drama",
-    "Romance"
+    "Adventure",
+    "Fantasy",
+    "Romance",
+    "Science Fiction",
+    "Thriller"
    ],
-   "description": "Fans of Parasite love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "106 min"
+   "description": "Fans of Total Recall love it too.\nStory like Prometheus.",
+   "runtime": "103 min"
   },
   {
    "id": "tt29611136",
@@ -1114,6 +1117,22 @@
    ],
    "description": "Close to The Green Knight in cast and crew.\nYour people: Elizabeth Debicki.",
    "runtime": "105 min"
+  },
+  {
+   "id": "tt5311514",
+   "type": "movie",
+   "name": "Your Name.",
+   "poster": "https://images.metahub.space/poster/medium/tt5311514/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Fans of Parasite love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "106 min"
   },
   {
    "id": "tt0381681",
@@ -1178,38 +1197,6 @@
    "runtime": "126 min"
   },
   {
-   "id": "tt0119822",
-   "type": "movie",
-   "name": "As Good as It Gets",
-   "poster": "https://images.metahub.space/poster/medium/tt0119822/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Fans of American Beauty love it too.\nClose to The Departed in cast and crew.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "139 min"
-  },
-  {
-   "id": "tt0056193",
-   "type": "movie",
-   "name": "Lolita",
-   "poster": "https://images.metahub.space/poster/medium/tt0056193/img",
-   "posterShape": "poster",
-   "releaseInfo": "1962",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to 2001: A Space Odyssey in cast and crew.\nFans of A Clockwork Orange love it too.\nStreaming on Criterion Channel.",
-   "runtime": "154 min"
-  },
-  {
    "id": "tt21192142",
    "type": "movie",
    "name": "All of Us Strangers",
@@ -1241,23 +1228,20 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt0452039",
+   "id": "tt0119822",
    "type": "movie",
-   "name": "Mind Game",
-   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
+   "name": "As Good as It Gets",
+   "poster": "https://images.metahub.space/poster/medium/tt0119822/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
+   "releaseInfo": "1997",
    "imdbRating": "7.7",
    "genres": [
-    "Adventure",
-    "Animation",
     "Comedy",
     "Drama",
-    "Fantasy",
     "Romance"
    ],
-   "description": "Narrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nClose to Squid Game in themes.\nStreaming on HBO Max.",
-   "runtime": "103 min"
+   "description": "Fans of American Beauty love it too.\nStory like American Fiction.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "139 min"
   },
   {
    "id": "tt0817177",
@@ -1275,6 +1259,22 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt0056193",
+   "type": "movie",
+   "name": "Lolita",
+   "poster": "https://images.metahub.space/poster/medium/tt0056193/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to 2001: A Space Odyssey in cast and crew.\nFans of A Clockwork Orange love it too.\nStreaming on Criterion Channel.",
+   "runtime": "154 min"
+  },
+  {
    "id": "tt0112471",
    "type": "movie",
    "name": "Before Sunrise",
@@ -1286,7 +1286,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nYour people: Ethan Hawke.",
+   "description": "Your people: Ethan Hawke.\nFans of Eternal Sunshine of the Spotless Mind love it too.",
    "runtime": "101 min"
   },
   {
@@ -1323,19 +1323,19 @@
    "runtime": "116 min"
   },
   {
-   "id": "tt2278871",
+   "id": "tt8652728",
    "type": "movie",
-   "name": "Blue Is the Warmest Color",
-   "poster": "https://images.metahub.space/poster/medium/tt2278871/img",
+   "name": "Waves",
+   "poster": "https://images.metahub.space/poster/medium/tt8652728/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.6",
+   "releaseInfo": "2019",
+   "imdbRating": "7.5",
    "genres": [
     "Drama",
     "Romance"
    ],
-   "description": "Your people: Léa Seydoux.\nClose to Spectre in cast and crew.\nStreaming on Sundance Now.",
-   "runtime": "180 min"
+   "description": "Close to Dream Scenario in cast and crew.\nShares Kevin Turen (producer) with The Unbearable Weight of Massive Talent (loved).\nStreaming on JustWatch TV+.",
+   "runtime": "136 min"
   },
   {
    "id": "tt0115751",
@@ -1353,19 +1353,19 @@
    "runtime": "159 min"
   },
   {
-   "id": "tt8652728",
+   "id": "tt2278871",
    "type": "movie",
-   "name": "Waves",
-   "poster": "https://images.metahub.space/poster/medium/tt8652728/img",
+   "name": "Blue Is the Warmest Color",
+   "poster": "https://images.metahub.space/poster/medium/tt2278871/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.5",
+   "releaseInfo": "2013",
+   "imdbRating": "7.6",
    "genres": [
     "Drama",
     "Romance"
    ],
-   "description": "Close to Dream Scenario in cast and crew.\nFans of Parasite love it too.\nStreaming on JustWatch TV+.",
-   "runtime": "136 min"
+   "description": "Your people: Léa Seydoux.\nClose to Spectre in cast and crew.\nStreaming on Sundance Now.",
+   "runtime": "180 min"
   },
   {
    "id": "tt13609648",
@@ -1413,6 +1413,20 @@
    "runtime": "106 min"
   },
   {
+   "id": "tt36429458",
+   "type": "movie",
+   "name": "Doing Life",
+   "poster": "https://images.metahub.space/poster/medium/tt36429458/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Shares Tyler Perry (writer) with Gone Girl (loved), Don't Look Up (loved).\nClose to Gone Girl in cast and crew.\nStreaming on Netflix.",
+   "runtime": "112 min"
+  },
+  {
    "id": "tt0112579",
    "type": "movie",
    "name": "The Bridges of Madison County",
@@ -1428,37 +1442,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt0351817",
-   "type": "movie",
-   "name": "The Twilight Samurai",
-   "poster": "https://images.metahub.space/poster/medium/tt0351817/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to Shōgun in cast and crew.\nYour people: Hiroyuki Sanada.",
-   "runtime": "129 min"
-  },
-  {
-   "id": "tt4016934",
-   "type": "movie",
-   "name": "The Handmaiden",
-   "poster": "https://images.metahub.space/poster/medium/tt4016934/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Romance",
-    "Thriller"
-   ],
-   "description": "Fans of Parasite love it too.\nShares Miky Lee (producer) with Snowpiercer, Parasite (loved), Bugonia (loved).\nStreaming on Prime Video.",
-   "runtime": "145 min"
-  },
-  {
    "id": "tt0107943",
    "type": "movie",
    "name": "The Remains of the Day",
@@ -1472,6 +1455,21 @@
    ],
    "description": "Your people: Lena Headey.\nClose to Charlie Wilson's War in cast and crew.\nStreaming on Prime Video, TCM.",
    "runtime": "134 min"
+  },
+  {
+   "id": "tt0351817",
+   "type": "movie",
+   "name": "The Twilight Samurai",
+   "poster": "https://images.metahub.space/poster/medium/tt0351817/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Your people: Hiroyuki Sanada.\nClose to Shōgun in cast and crew.",
+   "runtime": "129 min"
   },
   {
    "id": "tt5164432",
@@ -1506,18 +1504,36 @@
    "runtime": "133 min"
   },
   {
-   "id": "tt36429458",
+   "id": "tt4016934",
    "type": "movie",
-   "name": "Doing Life",
-   "poster": "https://images.metahub.space/poster/medium/tt36429458/img",
+   "name": "The Handmaiden",
+   "poster": "https://images.metahub.space/poster/medium/tt4016934/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "2016",
+   "imdbRating": "8.1",
    "genres": [
     "Drama",
+    "Romance",
+    "Thriller"
+   ],
+   "description": "Fans of Parasite love it too.\nShares Miky Lee (producer) with Snowpiercer, Parasite (loved), Bugonia (loved).\nStreaming on Prime Video.",
+   "runtime": "145 min"
+  },
+  {
+   "id": "tt2381111",
+   "type": "movie",
+   "name": "Brooklyn",
+   "poster": "https://images.metahub.space/poster/medium/tt2381111/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "History",
     "Romance"
    ],
-   "description": "Shares Tyler Perry (writer) with Gone Girl (loved), Don't Look Up (loved).\nClose to Gone Girl in cast and crew.\nStreaming on Netflix.",
-   "runtime": "112 min"
+   "description": "Your people: Domhnall Gleeson.\nClose to The Trial of the Chicago 7 in cast and crew.",
+   "runtime": "111 min"
   },
   {
    "id": "tt0103639",
@@ -1538,36 +1554,20 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt2381111",
+   "id": "tt1924396",
    "type": "movie",
-   "name": "Brooklyn",
-   "poster": "https://images.metahub.space/poster/medium/tt2381111/img",
+   "name": "The Best Offer",
+   "poster": "https://images.metahub.space/poster/medium/tt1924396/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.5",
+   "releaseInfo": "2013",
+   "imdbRating": "7.7",
    "genres": [
+    "Crime",
     "Drama",
-    "History",
     "Romance"
    ],
-   "description": "Your people: Domhnall Gleeson.\nClose to The Trial of the Chicago 7 in cast and crew.",
-   "runtime": "111 min"
-  },
-  {
-   "id": "tt0089853",
-   "type": "movie",
-   "name": "The Purple Rose of Cairo",
-   "poster": "https://images.metahub.space/poster/medium/tt0089853/img",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Close to Léon: The Professional in cast and crew.\nClose to The Curious Case of Benjamin Button in themes.\nStreaming on Prime Video.",
-   "runtime": "82 min"
+   "description": "Your people: Donald Sutherland.\nStory like Saltburn.\nStreaming on Philo, AMC+, Sundance Now, AcornTV, Acorn TV.",
+   "runtime": "131 min"
   }
  ]
 }

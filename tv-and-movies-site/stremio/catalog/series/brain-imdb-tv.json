@@ -224,7 +224,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 94.3 hours.\nClose to Super 8 in themes.\nStreaming on Prime Video, fuboTV, Pure Flix.",
+   "description": "Stays good on IMDb for 94.3 hours.\nStory like Dune: Part Two.\nStreaming on Prime Video, fuboTV, Pure Flix.",
    "runtime": "7 seasons, 47 episodes"
   },
   {
@@ -425,6 +425,20 @@
    "runtime": "4 seasons, 12 episodes"
   },
   {
+   "id": "tt1806234",
+   "type": "series",
+   "name": "Human Planet",
+   "poster": "https://images.metahub.space/poster/medium/tt1806234/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "9.0",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Stays good on IMDb for 12.1 hours.\nYour people: John Hurt.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
    "id": "tt0103359",
    "type": "series",
    "name": "Batman: The Animated Series",
@@ -440,20 +454,6 @@
    ],
    "description": "Stays good on IMDb for 56.6 hours.\nStory like The Dark Knight.\nStreaming on Prime Video, HBO Max.",
    "runtime": "4 seasons, 85 episodes"
-  },
-  {
-   "id": "tt1806234",
-   "type": "series",
-   "name": "Human Planet",
-   "poster": "https://images.metahub.space/poster/medium/tt1806234/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "9.0",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Stays good on IMDb for 12.1 hours.\nYour people: John Hurt.",
-   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt0388629",
@@ -472,20 +472,6 @@
    "runtime": "23 seasons, 1180 episodes"
   },
   {
-   "id": "tt4934214",
-   "type": "series",
-   "name": "Taskmaster",
-   "poster": "https://images.metahub.space/poster/medium/tt4934214/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "9.0",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 129 hours.\nClose to Squid Game in themes.\nStreaming on Hulu.",
-   "runtime": "23 seasons, 212 episodes"
-  },
-  {
    "id": "tt0052520",
    "type": "series",
    "name": "The Twilight Zone",
@@ -500,6 +486,20 @@
    ],
    "description": "Stays good on IMDb for 28.4 hours.\nStory like Lovecraft Country.\nStreaming on Paramount+.",
    "runtime": "5 seasons, 156 episodes"
+  },
+  {
+   "id": "tt4934214",
+   "type": "series",
+   "name": "Taskmaster",
+   "poster": "https://images.metahub.space/poster/medium/tt4934214/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "9.0",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 129 hours.\nClose to Squid Game in themes.\nStreaming on Hulu.",
+   "runtime": "23 seasons, 212 episodes"
   },
   {
    "id": "tt2098220",
@@ -561,6 +561,20 @@
    "runtime": "6 seasons, 68 episodes"
   },
   {
+   "id": "tt5182866",
+   "type": "series",
+   "name": "Reply 1988",
+   "poster": "https://images.metahub.space/poster/medium/tt5182866/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "9.0",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 41.4 hours.\nClose to Joker in themes.\nStreaming on Netflix, Tencent Video.",
+   "runtime": "1 season, 20 episodes"
+  },
+  {
    "id": "tt1831164",
    "type": "series",
    "name": "Leyla and Mecnun",
@@ -576,20 +590,6 @@
    ],
    "description": "Stays good on IMDb for 270.8 hours.\nShared genres: Comedy, Drama, Family, Sci-Fi & Fantasy.",
    "runtime": "7 seasons, 144 episodes"
-  },
-  {
-   "id": "tt5182866",
-   "type": "series",
-   "name": "Reply 1988",
-   "poster": "https://images.metahub.space/poster/medium/tt5182866/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "9.0",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 41.4 hours.\nClose to Joker in themes.\nStreaming on Netflix, Tencent Video.",
-   "runtime": "1 season, 20 episodes"
   },
   {
    "id": "tt0268093",
@@ -813,8 +813,25 @@
    "genres": [
     "Drama"
    ],
-   "description": "Stays good on IMDb for 40.6 hours.\nClose to Utopia in themes.\nStreaming on Netflix, Tencent Video.",
+   "description": "Stays good on IMDb for 40.6 hours.\nShares Lee Sun-kyun (actor) with Parasite (loved).\nStreaming on Netflix, Tencent Video.",
    "runtime": "1 season, 16 episodes"
+  },
+  {
+   "id": "tt22248376",
+   "type": "series",
+   "name": "Frieren: Beyond Journey's End",
+   "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.9",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 24.3 hours.\nStory like Dune: Part Two.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "1 season, 38 episodes"
   },
   {
    "id": "tt5851616",
@@ -845,23 +862,6 @@
    ],
    "description": "Stays good on IMDb for 46.4 hours.\nClose to Legend in themes.\nStreaming on Shahid VIP.",
    "runtime": "1 season, 31 episodes"
-  },
-  {
-   "id": "tt22248376",
-   "type": "series",
-   "name": "Frieren: Beyond Journey's End",
-   "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "8.9",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 24.3 hours.\nStory like Dune: Part Two.\nStreaming on Netflix, Hulu, Crunchyroll.",
-   "runtime": "1 season, 38 episodes"
   },
   {
    "id": "tt2297757",
@@ -981,20 +981,6 @@
    "runtime": "1 season, 5 episodes"
   },
   {
-   "id": "tt2571774",
-   "type": "series",
-   "name": "Africa",
-   "poster": "https://images.metahub.space/poster/medium/tt2571774/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.9",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Stays good on IMDb for 6.7 hours.\nClose to Tropic Thunder in themes.\nStreaming on HBO Max, Philo, Discovery+, YouTube TV, Discovery +.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt9735318",
    "type": "series",
    "name": "The Beatles: Get Back",
@@ -1009,6 +995,20 @@
    "runtime": "Miniseries, 3 episodes"
   },
   {
+   "id": "tt2571774",
+   "type": "series",
+   "name": "Africa",
+   "poster": "https://images.metahub.space/poster/medium/tt2571774/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.9",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Stays good on IMDb for 6.7 hours.\nStory like Dune.\nStreaming on HBO Max, Philo, Discovery+, YouTube TV, Discovery +.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt7137906",
    "type": "series",
    "name": "When They See Us",
@@ -1019,7 +1019,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Your people: Robert De Niro, John Leguizamo, Jovan Adepo.\nStays good on IMDb for 5.9 hours.\nStreaming on Netflix.",
+   "description": "Your people: Robert De Niro, John Leguizamo, Jovan Adepo.\nClose to Charlie Wilson's War in cast and crew.\nStreaming on Netflix.",
    "runtime": "Miniseries, 4 episodes"
   },
   {
@@ -1054,6 +1054,20 @@
    "runtime": "12 seasons, 120 episodes"
   },
   {
+   "id": "tt0063929",
+   "type": "series",
+   "name": "Monty Python's Flying Circus",
+   "poster": "https://images.metahub.space/poster/medium/tt0063929/img",
+   "posterShape": "poster",
+   "releaseInfo": "1969",
+   "imdbRating": "8.8",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 31.1 hours.\nClose to Portlandia in themes.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "runtime": "4 seasons, 45 episodes"
+  },
+  {
    "id": "tt0108778",
    "type": "series",
    "name": "Friends",
@@ -1068,18 +1082,18 @@
    "runtime": "10 seasons, 228 episodes"
   },
   {
-   "id": "tt0063929",
+   "id": "tt0112130",
    "type": "series",
-   "name": "Monty Python's Flying Circus",
-   "poster": "https://images.metahub.space/poster/medium/tt0063929/img",
+   "name": "Pride and Prejudice",
+   "poster": "https://images.metahub.space/poster/medium/tt0112130/img",
    "posterShape": "poster",
-   "releaseInfo": "1969",
+   "releaseInfo": "1995",
    "imdbRating": "8.8",
    "genres": [
-    "Comedy"
+    "Drama"
    ],
-   "description": "Stays good on IMDb for 31.1 hours.\nClose to Portlandia in themes.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
-   "runtime": "4 seasons, 45 episodes"
+   "description": "Stays good on IMDb for 8.2 hours.\nYour people: Colin Firth.\nStreaming on Hulu, Peacock, Britbox, BritBox, Peacock Premium+, Passionflix, Wonder Project.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt0074006",
@@ -1095,20 +1109,6 @@
    ],
    "description": "Stays good on IMDb for 18.7 hours.\nClose to 2001: A Space Odyssey in cast and crew.\nStreaming on Spectrum On Demand.",
    "runtime": "Miniseries, 12 episodes"
-  },
-  {
-   "id": "tt0112130",
-   "type": "series",
-   "name": "Pride and Prejudice",
-   "poster": "https://images.metahub.space/poster/medium/tt0112130/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "8.8",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 8.2 hours.\nYour people: Colin Firth.\nStreaming on Hulu, Peacock, Britbox, BritBox, Peacock Premium+, Passionflix, Wonder Project.",
-   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt0098904",
@@ -1250,6 +1250,20 @@
    "runtime": "Miniseries, 16 episodes"
   },
   {
+   "id": "tt13868972",
+   "type": "series",
+   "name": "Rocket Boys",
+   "poster": "https://images.metahub.space/poster/medium/tt13868972/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.8",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 19 hours.\nClose to Utopia in themes.",
+   "runtime": "2 seasons, 16 episodes"
+  },
+  {
    "id": "tt0062588",
    "type": "series",
    "name": "Mister Rogers' Neighborhood",
@@ -1264,18 +1278,19 @@
    "runtime": "31 seasons, 871 episodes"
   },
   {
-   "id": "tt13868972",
+   "id": "tt0081834",
    "type": "series",
-   "name": "Rocket Boys",
-   "poster": "https://images.metahub.space/poster/medium/tt13868972/img",
+   "name": "Das Boot",
+   "poster": "https://images.metahub.space/poster/medium/tt0081834/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
+   "releaseInfo": "1985",
    "imdbRating": "8.8",
    "genres": [
-    "Drama"
+    "Drama",
+    "War & Politics"
    ],
-   "description": "Stays good on IMDb for 19 hours.\nClose to Utopia in themes.",
-   "runtime": "2 seasons, 16 episodes"
+   "description": "Stays good on IMDb for 4.3 hours.\nShares Edward R. Pressman (producer) with American Psycho (loved), Thank You for Smoking (loved).",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt7927936",
@@ -1307,19 +1322,19 @@
    "runtime": "2 seasons, 12 episodes"
   },
   {
-   "id": "tt0081834",
+   "id": "tt0384766",
    "type": "series",
-   "name": "Das Boot",
-   "poster": "https://images.metahub.space/poster/medium/tt0081834/img",
+   "name": "Rome",
+   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
    "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "8.8",
+   "releaseInfo": "2005",
+   "imdbRating": "8.7",
    "genres": [
-    "Drama",
-    "War & Politics"
+    "Action & Adventure",
+    "Drama"
    ],
-   "description": "Stays good on IMDb for 4.3 hours.\nClose to Chernobyl in themes.",
-   "runtime": "Miniseries, 6 episodes"
+   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 22 episodes"
   },
   {
    "id": "tt0286486",
@@ -1338,19 +1353,20 @@
    "runtime": "7 seasons, 88 episodes"
   },
   {
-   "id": "tt0384766",
+   "id": "tt13309742",
    "type": "series",
-   "name": "Rome",
-   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
+   "name": "BLUE EYE SAMURAI",
+   "poster": "https://images.metahub.space/poster/medium/tt13309742/img",
    "posterShape": "poster",
-   "releaseInfo": "2005",
+   "releaseInfo": "2023",
    "imdbRating": "8.7",
    "genres": [
     "Action & Adventure",
+    "Animation",
     "Drama"
    ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 22 episodes"
+   "description": "Narrative match: moral-injury, obsession-that-consumes, world-as-character.\nClose to Heroes in cast and crew.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 14 episodes"
   },
   {
    "id": "tt0118421",
@@ -1368,22 +1384,6 @@
    "runtime": "6 seasons, 56 episodes"
   },
   {
-   "id": "tt0106028",
-   "type": "series",
-   "name": "Homicide: Life on the Street",
-   "poster": "https://images.metahub.space/poster/medium/tt0106028/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "8.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 95.1 hours.\nClose to The Wire in cast and crew.",
-   "runtime": "7 seasons, 122 episodes"
-  },
-  {
    "id": "tt0248654",
    "type": "series",
    "name": "Six Feet Under",
@@ -1398,20 +1398,20 @@
    "runtime": "5 seasons, 63 episodes"
   },
   {
-   "id": "tt13309742",
+   "id": "tt0106028",
    "type": "series",
-   "name": "BLUE EYE SAMURAI",
-   "poster": "https://images.metahub.space/poster/medium/tt13309742/img",
+   "name": "Homicide: Life on the Street",
+   "poster": "https://images.metahub.space/poster/medium/tt0106028/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
+   "releaseInfo": "1993",
    "imdbRating": "8.7",
    "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama"
+    "Crime",
+    "Drama",
+    "Mystery"
    ],
-   "description": "Narrative match: moral-injury, obsession-that-consumes, world-as-character.\nClose to Heroes in cast and crew.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 14 episodes"
+   "description": "Stays good on IMDb for 95.1 hours.\nClose to The Wire in cast and crew.",
+   "runtime": "7 seasons, 122 episodes"
   },
   {
    "id": "tt0758745",
@@ -1443,21 +1443,6 @@
    "runtime": "3 seasons, 48 episodes"
   },
   {
-   "id": "tt0193676",
-   "type": "series",
-   "name": "Freaks and Geeks",
-   "poster": "https://images.metahub.space/poster/medium/tt0193676/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.7",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Pineapple Express in cast and crew.\nStays good on IMDb for 22.3 hours.\nStreaming on Prime Video, Paramount+.",
-   "runtime": "1 season, 18 episodes"
-  },
-  {
    "id": "tt2303687",
    "type": "series",
    "name": "Line of Duty",
@@ -1471,7 +1456,7 @@
     "Mystery"
    ],
    "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStays good on IMDb for 49.5 hours.\nStreaming on Prime Video, fuboTV, Peacock, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, Peacock Premium+, Howdy.",
-   "runtime": "7 seasons, 42 episodes"
+   "runtime": "7 seasons, 36 episodes"
   },
   {
    "id": "tt4063800",
@@ -1487,6 +1472,21 @@
    ],
    "description": "Narrative match: conspiracy-destroys-you, man-against-the-world, puzzle-box (+1 more).\nStays good on IMDb for 49.9 hours.\nStreaming on Paramount+, AMC+, Spectrum On Demand.",
    "runtime": "5 seasons, 50 episodes"
+  },
+  {
+   "id": "tt0193676",
+   "type": "series",
+   "name": "Freaks and Geeks",
+   "poster": "https://images.metahub.space/poster/medium/tt0193676/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.7",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Pineapple Express in cast and crew.\nStays good on IMDb for 22.3 hours.\nStreaming on Prime Video, Paramount+.",
+   "runtime": "1 season, 18 episodes"
   },
   {
    "id": "tt6025022",

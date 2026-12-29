@@ -116,7 +116,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Fans of Jurassic Park love it too.\nClose to Warrior in themes.\nStreaming on fuboTV, MGM+, Philo, YouTube TV.",
+   "description": "Fans of Jurassic Park love it too.\nShares Mary McDonnell (actor) with Battlestar Galactica, Donnie Darko (loved).\nStreaming on fuboTV, MGM+, Philo, YouTube TV.",
    "runtime": "181 min"
   },
   {
@@ -132,7 +132,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Your people: Sam Elliott.\nClose to Once Upon a Time... in Hollywood in themes.\nStreaming on A&E Crime Central.",
+   "description": "Your people: Sam Elliott.\nClose to The Iron Giant in cast and crew.\nStreaming on A&E Crime Central.",
    "runtime": "111 min"
   },
   {
@@ -457,8 +457,23 @@
    "genres": [
     "Western"
    ],
-   "description": "Close to Tombstone in themes.\nShares Ron Howard (actor) with Cowboys & Aliens (loved).\nStreaming on AMC+, MGM+.",
+   "description": "Shares Ron Howard (actor) with Cowboys & Aliens (loved).\nClose to Tombstone in themes.\nStreaming on AMC+, MGM+.",
    "runtime": "100 min"
+  },
+  {
+   "id": "tt0049261",
+   "type": "movie",
+   "name": "Giant",
+   "poster": "https://images.metahub.space/poster/medium/tt0049261/img",
+   "posterShape": "poster",
+   "releaseInfo": "1956",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Shares Carroll Baker (actor) with The Game (loved).\nClose to The Unbearable Weight of Massive Talent in themes.",
+   "runtime": "201 min"
   },
   {
    "id": "tt1692190",
@@ -479,21 +494,6 @@
    "runtime": "148 min"
   },
   {
-   "id": "tt0049261",
-   "type": "movie",
-   "name": "Giant",
-   "poster": "https://images.metahub.space/poster/medium/tt0049261/img",
-   "posterShape": "poster",
-   "releaseInfo": "1956",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Close to The Unbearable Weight of Massive Talent in themes.\nShares Carroll Baker (actor) with The Game (loved).",
-   "runtime": "201 min"
-  },
-  {
    "id": "tt0067411",
    "type": "movie",
    "name": "McCabe & Mrs. Miller",
@@ -505,7 +505,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Story like Casino.\nShares Keith Carradine (actor) with Cowboys & Aliens (loved).",
+   "description": "Shares Keith Carradine (actor) with Cowboys & Aliens (loved).\nStory like Casino.",
    "runtime": "120 min"
   },
   {
@@ -645,7 +645,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Close to Cowboys & Aliens in themes.\nStory like SpongeBob SquarePants.\nStreaming on fuboTV, MGM+, Philo.",
+   "description": "Story like SpongeBob SquarePants.\nClose to Cowboys & Aliens in themes.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "139 min"
   },
   {
@@ -659,7 +659,7 @@
    "genres": [
     "Western"
    ],
-   "description": "Close to Prison Break in themes.\nStory like American Gangster.\nStreaming on MGM+.",
+   "description": "Story like American Gangster.\nClose to Prison Break in themes.\nStreaming on MGM+.",
    "runtime": "157 min"
   },
   {

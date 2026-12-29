@@ -242,7 +242,7 @@
     "Comedy",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 47.6 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on Hulu, HBO Max.",
+   "description": "Stays good on IMDb for 194.8 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on Hulu, HBO Max.",
    "runtime": "10 seasons, 279 episodes"
   },
   {
@@ -274,7 +274,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 64.6 hours.\nClose to Heroes in themes.\nStreaming on Disney+, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 64.6 hours.\nClose to Heroes in themes.\nStreaming on Hulu, Crunchyroll.",
    "runtime": "20 seasons, 500 episodes"
   },
   {
@@ -378,21 +378,6 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt0094517",
-   "type": "series",
-   "name": "Mystery Science Theater 3000",
-   "poster": "https://images.metahub.space/poster/medium/tt0094517/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 175.3 hours.\nStory like Source Code.\nStreaming on fuboTV, Peacock, Peacock Premium+.",
-   "runtime": "10 seasons, 176 episodes"
-  },
-  {
    "id": "tt8050756",
    "type": "series",
    "name": "The Owl House",
@@ -409,6 +394,39 @@
    ],
    "description": "Stays good on IMDb for 50.6 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Disney+.",
    "runtime": "3 seasons, 43 episodes"
+  },
+  {
+   "id": "tt11165358",
+   "type": "series",
+   "name": "Adventure Time: Distant Lands",
+   "poster": "https://images.metahub.space/poster/medium/tt11165358/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 5.1 hours.\nClose to Heroes in themes.\nStreaming on Hulu, HBO Max.",
+   "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt0094517",
+   "type": "series",
+   "name": "Mystery Science Theater 3000",
+   "poster": "https://images.metahub.space/poster/medium/tt0094517/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 175.3 hours.\nStory like Source Code.\nStreaming on fuboTV, Peacock, Peacock Premium+.",
+   "runtime": "10 seasons, 176 episodes"
   },
   {
    "id": "tt1710308",
@@ -442,24 +460,6 @@
    ],
    "description": "Stays good on IMDb for 96.2 hours.\nClose to Preacher in themes.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
    "runtime": "6 seasons, 214 episodes"
-  },
-  {
-   "id": "tt11165358",
-   "type": "series",
-   "name": "Adventure Time: Distant Lands",
-   "poster": "https://images.metahub.space/poster/medium/tt11165358/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 5.1 hours.\nClose to Heroes in themes.\nStreaming on Hulu, HBO Max.",
-   "runtime": "Miniseries, 4 episodes"
   },
   {
    "id": "tt0417373",
@@ -578,21 +578,6 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt7908628",
-   "type": "series",
-   "name": "What We Do in the Shadows",
-   "poster": "https://images.metahub.space/poster/medium/tt7908628/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 49.2 hours.\nClose to Jojo Rabbit in cast and crew.\nStreaming on Hulu.",
-   "runtime": "6 seasons, 61 episodes"
-  },
-  {
    "id": "tt2674806",
    "type": "series",
    "name": "Inside No. 9",
@@ -611,6 +596,23 @@
    "runtime": "9 seasons, 53 episodes"
   },
   {
+   "id": "tt0346314",
+   "type": "series",
+   "name": "Ghost in the Shell: Stand Alone Complex",
+   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Crime",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
+   "runtime": "2 seasons, 52 episodes"
+  },
+  {
    "id": "tt0061287",
    "type": "series",
    "name": "The Prisoner",
@@ -627,21 +629,19 @@
    "runtime": "1 season, 17 episodes"
   },
   {
-   "id": "tt0346314",
+   "id": "tt7908628",
    "type": "series",
-   "name": "Ghost in the Shell: Stand Alone Complex",
-   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
+   "name": "What We Do in the Shadows",
+   "poster": "https://images.metahub.space/poster/medium/tt7908628/img",
    "posterShape": "poster",
-   "releaseInfo": "2002",
+   "releaseInfo": "2019",
    "imdbRating": "8.5",
    "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Crime",
+    "Comedy",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
-   "runtime": "2 seasons, 52 episodes"
+   "description": "Stays good on IMDb for 49.2 hours.\nClose to Jojo Rabbit in cast and crew.\nStreaming on Hulu.",
+   "runtime": "6 seasons, 61 episodes"
   },
   {
    "id": "tt0458290",
@@ -678,22 +678,6 @@
    "runtime": "5 seasons, 58 episodes"
   },
   {
-   "id": "tt0149460",
-   "type": "series",
-   "name": "Futurama",
-   "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.5",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 81.2 hours.\nClose to Solar Opposites in themes.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
-   "runtime": "11 seasons, 164 episodes"
-  },
-  {
    "id": "tt0397150",
    "type": "series",
    "name": "Garth Marenghi's Darkplace",
@@ -709,6 +693,22 @@
    ],
    "description": "Narrative match: nihilist-comedy.\nStays good on IMDb for 3.2 hours.\nStreaming on Prime Video.",
    "runtime": "1 season, 6 episodes"
+  },
+  {
+   "id": "tt0149460",
+   "type": "series",
+   "name": "Futurama",
+   "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.5",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 81.2 hours.\nClose to Solar Opposites in themes.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
+   "runtime": "11 seasons, 164 episodes"
   },
   {
    "id": "tt0275137",
@@ -792,6 +792,22 @@
    "runtime": "2 seasons, 24 episodes"
   },
   {
+   "id": "tt0421357",
+   "type": "series",
+   "name": "Fullmetal Alchemist",
+   "poster": "https://images.metahub.space/poster/medium/tt0421357/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 20.2 hours.\nClose to Howl's Moving Castle in themes.",
+   "runtime": "1 season, 51 episodes"
+  },
+  {
    "id": "tt0088509",
    "type": "series",
    "name": "Dragon Ball",
@@ -808,20 +824,20 @@
    "runtime": "1 season, 153 episodes"
   },
   {
-   "id": "tt0421357",
+   "id": "tt0185133",
    "type": "series",
-   "name": "Fullmetal Alchemist",
-   "poster": "https://images.metahub.space/poster/medium/tt0421357/img",
+   "name": "Yu Yu Hakusho",
+   "poster": "https://images.metahub.space/poster/medium/tt0185133/img",
    "posterShape": "poster",
-   "releaseInfo": "2003",
+   "releaseInfo": "1992",
    "imdbRating": "8.5",
    "genres": [
     "Action & Adventure",
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 20.2 hours.\nClose to Howl's Moving Castle in themes.",
-   "runtime": "1 season, 51 episodes"
+   "description": "Stays good on IMDb for 28.2 hours.\nClose to Preacher in themes.\nStreaming on Crunchyroll.",
+   "runtime": "4 seasons, 112 episodes"
   },
   {
    "id": "tt31324295",
@@ -841,20 +857,21 @@
    "runtime": "1 season, 16 episodes"
   },
   {
-   "id": "tt0185133",
+   "id": "tt28618556",
    "type": "series",
-   "name": "Yu Yu Hakusho",
-   "poster": "https://images.metahub.space/poster/medium/tt0185133/img",
+   "name": "Lord of Mysteries",
+   "poster": "https://images.metahub.space/poster/medium/tt28618556/img",
    "posterShape": "poster",
-   "releaseInfo": "1992",
+   "releaseInfo": "2025",
    "imdbRating": "8.5",
    "genres": [
     "Action & Adventure",
     "Animation",
+    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 28.2 hours.\nClose to Preacher in themes.\nStreaming on Crunchyroll.",
-   "runtime": "4 seasons, 112 episodes"
+   "description": "Stays good on IMDb for 16.5 hours.\nStory like Dune: Part Two.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt5994364",
@@ -871,23 +888,6 @@
    ],
    "description": "Stays good on IMDb for 29.4 hours.\nClose to Eternal Sunshine of the Spotless Mind in themes.\nStreaming on Rakuten Viki, Tencent Video.",
    "runtime": "1 season, 16 episodes"
-  },
-  {
-   "id": "tt28618556",
-   "type": "series",
-   "name": "Lord of Mysteries",
-   "poster": "https://images.metahub.space/poster/medium/tt28618556/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 16.5 hours.\nStory like Dune: Part Two.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt13400006",
@@ -918,7 +918,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 11.6 hours.\nClose to Widow's Bay in themes.",
+   "description": "Stays good on IMDb for 11.6 hours.\nStory like Shōgun.",
    "runtime": "2 seasons, 46 episodes"
   },
   {
@@ -954,6 +954,21 @@
    "runtime": "1 season, 10 episodes"
   },
   {
+   "id": "tt0118480",
+   "type": "series",
+   "name": "Stargate SG-1",
+   "poster": "https://images.metahub.space/poster/medium/tt0118480/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 109.4 hours.\nStreaming on Netflix, Prime Video, fuboTV, MGM+, Philo, YouTube TV, Spectrum On Demand.",
+   "runtime": "10 seasons, 214 episodes"
+  },
+  {
    "id": "tt0103584",
    "type": "series",
    "name": "X-Men",
@@ -971,51 +986,21 @@
    "runtime": "5 seasons, 76 episodes"
   },
   {
-   "id": "tt0118480",
+   "id": "tt0478942",
    "type": "series",
-   "name": "Stargate SG-1",
-   "poster": "https://images.metahub.space/poster/medium/tt0118480/img",
+   "name": "Life on Mars",
+   "poster": "https://images.metahub.space/poster/medium/tt0478942/img",
    "posterShape": "poster",
-   "releaseInfo": "1997",
+   "releaseInfo": "2006",
    "imdbRating": "8.4",
    "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 109.4 hours.\nStreaming on Netflix, Prime Video, fuboTV, MGM+, Philo, YouTube TV, Spectrum On Demand.",
-   "runtime": "10 seasons, 214 episodes"
-  },
-  {
-   "id": "tt0460681",
-   "type": "series",
-   "name": "Supernatural",
-   "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.4",
-   "genres": [
+    "Crime",
     "Drama",
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 324.9 hours.\nClose to The Adjustment Bureau in cast and crew.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
-   "runtime": "15 seasons, 327 episodes"
-  },
-  {
-   "id": "tt1227926",
-   "type": "series",
-   "name": "Dr. Horrible's Sing-Along Blog",
-   "poster": "https://images.metahub.space/poster/medium/tt1227926/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to The Avengers in cast and crew.\nStory like Doctor Strange.",
-   "runtime": "Miniseries, 3 episodes"
+   "description": "Narrative match: memory-as-weapon, past-wont-stay-buried, prodigal-son (+4 more).\nStays good on IMDb for 17.5 hours.\nStreaming on Prime Video, BritBox.",
+   "runtime": "2 seasons, 16 episodes"
   },
   {
    "id": "tt0105946",
@@ -1034,6 +1019,38 @@
    "runtime": "5 seasons, 110 episodes"
   },
   {
+   "id": "tt1227926",
+   "type": "series",
+   "name": "Dr. Horrible's Sing-Along Blog",
+   "poster": "https://images.metahub.space/poster/medium/tt1227926/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to The Avengers in cast and crew.\nStory like Doctor Strange.",
+   "runtime": "Miniseries, 3 episodes"
+  },
+  {
+   "id": "tt0460681",
+   "type": "series",
+   "name": "Supernatural",
+   "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 324.9 hours.\nClose to The Adjustment Bureau in cast and crew.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
+   "runtime": "15 seasons, 327 episodes"
+  },
+  {
    "id": "tt1734135",
    "type": "series",
    "name": "Trollhunters: Tales of Arcadia",
@@ -1050,23 +1067,6 @@
    ],
    "description": "Stays good on IMDb for 24.2 hours.\nClose to Pacific Rim in cast and crew.\nStreaming on Netflix.",
    "runtime": "3 seasons, 52 episodes"
-  },
-  {
-   "id": "tt0478942",
-   "type": "series",
-   "name": "Life on Mars",
-   "poster": "https://images.metahub.space/poster/medium/tt0478942/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: memory-as-weapon, past-wont-stay-buried, prodigal-son (+4 more).\nStays good on IMDb for 17.5 hours.\nStreaming on Prime Video, BritBox.",
-   "runtime": "2 seasons, 16 episodes"
   },
   {
    "id": "tt4189022",
@@ -1116,22 +1116,6 @@
    "runtime": "5 seasons, 30 episodes"
   },
   {
-   "id": "tt0056751",
-   "type": "series",
-   "name": "Doctor Who",
-   "poster": "https://images.metahub.space/poster/medium/tt0056751/img",
-   "posterShape": "poster",
-   "releaseInfo": "1963",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 82.6 hours.\nClose to Interstellar in themes.\nStreaming on Britbox, BritBox.",
-   "runtime": "26 seasons, 694 episodes"
-  },
-  {
    "id": "tt8146754",
    "type": "series",
    "name": "Infinity Train",
@@ -1146,6 +1130,22 @@
    ],
    "description": "Stays good on IMDb for 10.2 hours.\nYour people: Bradley Whitford, Lena Headey, Matthew Rhys (+1 more).",
    "runtime": "4 seasons, 40 episodes"
+  },
+  {
+   "id": "tt0056751",
+   "type": "series",
+   "name": "Doctor Who",
+   "poster": "https://images.metahub.space/poster/medium/tt0056751/img",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 82.6 hours.\nClose to Interstellar in themes.\nStreaming on Britbox, BritBox.",
+   "runtime": "26 seasons, 694 episodes"
   },
   {
    "id": "tt0094535",
@@ -1163,21 +1163,20 @@
    "runtime": "12 seasons, 73 episodes"
   },
   {
-   "id": "tt1942683",
+   "id": "tt5514358",
    "type": "series",
-   "name": "The Amazing World of Gumball",
-   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
+   "name": "Steins;Gate 0",
+   "poster": "https://images.metahub.space/poster/medium/tt5514358/img",
    "posterShape": "poster",
-   "releaseInfo": "2011",
+   "releaseInfo": "2018",
    "imdbRating": "8.4",
    "genres": [
     "Animation",
-    "Comedy",
-    "Family",
+    "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 199.5 hours.\nClose to The Eric Andre Show in themes.\nStreaming on Hulu.",
-   "runtime": "6 seasons, 240 episodes"
+   "description": "Stays good on IMDb for 13.7 hours.\nClose to Loki in themes.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 23 episodes"
   },
   {
    "id": "tt0060028",
@@ -1211,20 +1210,21 @@
    "runtime": "19 seasons, 351 episodes"
   },
   {
-   "id": "tt5514358",
+   "id": "tt1942683",
    "type": "series",
-   "name": "Steins;Gate 0",
-   "poster": "https://images.metahub.space/poster/medium/tt5514358/img",
+   "name": "The Amazing World of Gumball",
+   "poster": "https://images.metahub.space/poster/medium/tt1942683/img",
    "posterShape": "poster",
-   "releaseInfo": "2018",
+   "releaseInfo": "2011",
    "imdbRating": "8.4",
    "genres": [
     "Animation",
-    "Drama",
+    "Comedy",
+    "Family",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 13.7 hours.\nClose to Loki in themes.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 23 episodes"
+   "description": "Stays good on IMDb for 199.5 hours.\nClose to The Eric Andre Show in themes.\nStreaming on Hulu.",
+   "runtime": "6 seasons, 240 episodes"
   },
   {
    "id": "tt0235923",
@@ -1261,6 +1261,21 @@
    "runtime": "2 seasons, 24 episodes"
   },
   {
+   "id": "tt26225038",
+   "type": "series",
+   "name": "Death's Game",
+   "poster": "https://images.metahub.space/poster/medium/tt26225038/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 10.2 hours.\nShares Park So-dam (actor) with Parasite (loved).\nStreaming on Prime Video.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
    "id": "tt0161952",
    "type": "series",
    "name": "Saint Seiya",
@@ -1278,21 +1293,6 @@
    "runtime": "1 season, 114 episodes"
   },
   {
-   "id": "tt26225038",
-   "type": "series",
-   "name": "Death's Game",
-   "poster": "https://images.metahub.space/poster/medium/tt26225038/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 10.2 hours.\nClose to The Lobster in themes.\nStreaming on Prime Video.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
    "id": "tt0409591",
    "type": "series",
    "name": "Naruto",
@@ -1305,7 +1305,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 17.6 hours.\nClose to Heroes in themes.\nStreaming on Netflix, Prime Video, Disney+, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 17.6 hours.\nClose to Heroes in themes.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
    "runtime": "4 seasons, 220 episodes"
   },
   {
@@ -1355,7 +1355,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: found-family, only-sane-person.\nStays good on IMDb for 10.6 hours.",
+   "description": "Narrative match: found-family, only-sane-person.\nClose to Hannibal in cast and crew.",
    "runtime": "1 season, 13 episodes"
   },
   {
@@ -1391,23 +1391,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt1626038",
-   "type": "series",
-   "name": "The Avengers: Earth's Mightiest Heroes",
-   "poster": "https://images.metahub.space/poster/medium/tt1626038/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 22.4 hours.\nClose to The Avengers in themes.\nStreaming on Disney+.",
-   "runtime": "2 seasons, 52 episodes"
-  },
-  {
    "id": "tt2234222",
    "type": "series",
    "name": "Orphan Black",
@@ -1423,20 +1406,21 @@
    "runtime": "5 seasons, 50 episodes"
   },
   {
-   "id": "tt0187636",
+   "id": "tt1626038",
    "type": "series",
-   "name": "Farscape",
-   "poster": "https://images.metahub.space/poster/medium/tt0187636/img",
+   "name": "The Avengers: Earth's Mightiest Heroes",
+   "poster": "https://images.metahub.space/poster/medium/tt1626038/img",
    "posterShape": "poster",
-   "releaseInfo": "1999",
+   "releaseInfo": "2010",
    "imdbRating": "8.3",
    "genres": [
     "Action & Adventure",
-    "Drama",
+    "Animation",
+    "Family",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 60.7 hours.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
-   "runtime": "4 seasons, 88 episodes"
+   "description": "Stays good on IMDb for 22.4 hours.\nClose to The Avengers in themes.\nStreaming on Disney+.",
+   "runtime": "2 seasons, 52 episodes"
   },
   {
    "id": "tt12590266",
@@ -1455,6 +1439,39 @@
    ],
    "description": "Narrative match: radicalization-arc, revolution-last-resort.\nStays good on IMDb for 19.4 hours.\nStreaming on Netflix.",
    "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt0187636",
+   "type": "series",
+   "name": "Farscape",
+   "poster": "https://images.metahub.space/poster/medium/tt0187636/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 60.7 hours.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "runtime": "4 seasons, 88 episodes"
+  },
+  {
+   "id": "tt7222086",
+   "type": "series",
+   "name": "Made in Abyss",
+   "poster": "https://images.metahub.space/poster/medium/tt7222086/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: body-as-prison, forbidden-knowledge, love-as-only-weapon (+2 more).\nStays good on IMDb for 12.7 hours.\nStreaming on HiDive, Hidive.",
+   "runtime": "2 seasons, 25 episodes"
   },
   {
    "id": "tt1695360",
@@ -1505,23 +1522,6 @@
    "runtime": "5 seasons, 57 episodes"
   },
   {
-   "id": "tt7222086",
-   "type": "series",
-   "name": "Made in Abyss",
-   "poster": "https://images.metahub.space/poster/medium/tt7222086/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: body-as-prison, forbidden-knowledge, love-as-only-weapon (+2 more).\nStays good on IMDb for 12.7 hours.\nStreaming on HiDive, Hidive.",
-   "runtime": "2 seasons, 25 episodes"
-  },
-  {
    "id": "tt11737520",
    "type": "series",
    "name": "ONE PIECE",
@@ -1553,24 +1553,6 @@
    "runtime": "6 seasons, 161 episodes"
   },
   {
-   "id": "tt5607616",
-   "type": "series",
-   "name": "Re:ZERO -Starting Life in Another World-",
-   "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 69.1 hours.\nClose to Counterpart in themes.\nStreaming on Hulu, Crunchyroll.",
-   "runtime": "1 season, 85 episodes"
-  },
-  {
    "id": "tt8050740",
    "type": "series",
    "name": "Amphibia",
@@ -1587,6 +1569,24 @@
    ],
    "description": "Stays good on IMDb for 14 hours.\nClose to The Social Network in cast and crew.\nStreaming on Disney+.",
    "runtime": "3 seasons, 106 episodes"
+  },
+  {
+   "id": "tt5607616",
+   "type": "series",
+   "name": "Re:ZERO -Starting Life in Another World-",
+   "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 69.1 hours.\nClose to Counterpart in themes.\nStreaming on Hulu, Crunchyroll.",
+   "runtime": "1 season, 85 episodes"
   },
   {
    "id": "tt13718450",
@@ -1606,6 +1606,21 @@
    "runtime": "1 season, 23 episodes"
   },
   {
+   "id": "tt9892936",
+   "type": "series",
+   "name": "One Hundred Years of Solitude",
+   "poster": "https://images.metahub.space/poster/medium/tt9892936/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 15.9 hours.\nClose to The Night Agent in themes.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 16 episodes"
+  },
+  {
    "id": "tt6354518",
    "type": "series",
    "name": "The Disastrous Life of Saiki K.",
@@ -1620,21 +1635,6 @@
    ],
    "description": "Stays good on IMDb for 31.5 hours.\nClose to Portlandia in themes.\nStreaming on Netflix.",
    "runtime": "2 seasons, 48 episodes"
-  },
-  {
-   "id": "tt9892936",
-   "type": "series",
-   "name": "One Hundred Years of Solitude",
-   "poster": "https://images.metahub.space/poster/medium/tt9892936/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 15.9 hours.\nClose to The Night Agent in themes.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 16 episodes"
   }
  ]
 }

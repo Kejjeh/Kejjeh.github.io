@@ -51,22 +51,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0167260",
-   "type": "movie",
-   "name": "The Lord of the Rings: The Return of the King",
-   "poster": "https://images.metahub.space/poster/medium/tt0167260/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "9.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "description": "Fans of The Matrix love it too.\nYour people: Andy Serkis, Cate Blanchett, Hugo Weaving (+1 more).\nStreaming on HBO Max, YouTube TV.",
-   "runtime": "201 min"
-  },
-  {
    "id": "tt1757678",
    "type": "movie",
    "name": "Avatar: Fire and Ash",
@@ -83,19 +67,20 @@
    "runtime": "198 min"
   },
   {
-   "id": "tt0926084",
+   "id": "tt0167260",
    "type": "movie",
-   "name": "Harry Potter and the Deathly Hallows: Part 1",
-   "poster": "https://images.metahub.space/poster/medium/tt0926084/img",
+   "name": "The Lord of the Rings: The Return of the King",
+   "poster": "https://images.metahub.space/poster/medium/tt0167260/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.7",
+   "releaseInfo": "2003",
+   "imdbRating": "9.0",
    "genres": [
+    "Action",
     "Adventure",
     "Fantasy"
    ],
-   "description": "Fans of The Avengers love it too.\nYour people: Bill Nighy, Ralph Fiennes, John Hurt (+2 more).\nStreaming on HBO Max, YouTube TV.",
-   "runtime": "146 min"
+   "description": "Fans of The Matrix love it too.\nYour people: Andy Serkis, Cate Blanchett, Hugo Weaving (+1 more).\nStreaming on HBO Max, YouTube TV.",
+   "runtime": "201 min"
   },
   {
    "id": "tt2194499",
@@ -110,8 +95,23 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Fans of Interstellar love it too.\nYour people: Bill Nighy, Rachel McAdams, Domhnall Gleeson (+1 more).\nStreaming on Netflix.",
+   "description": "Your people: Bill Nighy, Rachel McAdams, Domhnall Gleeson (+1 more).\nFans of Interstellar love it too.\nStreaming on Netflix.",
    "runtime": "123 min"
+  },
+  {
+   "id": "tt0926084",
+   "type": "movie",
+   "name": "Harry Potter and the Deathly Hallows: Part 1",
+   "poster": "https://images.metahub.space/poster/medium/tt0926084/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "Fans of The Avengers love it too.\nYour people: Bill Nighy, Ralph Fiennes, John Hurt (+2 more).\nStreaming on HBO Max, YouTube TV.",
+   "runtime": "146 min"
   },
   {
    "id": "tt0167261",
@@ -162,6 +162,24 @@
    "runtime": "110 min"
   },
   {
+   "id": "tt0460829",
+   "type": "movie",
+   "name": "Inland Empire",
+   "poster": "https://images.metahub.space/poster/medium/tt0460829/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "6.8",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+4 more).\nYour people: Harry Dean Stanton, Justin Theroux.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "180 min"
+  },
+  {
    "id": "tt0120737",
    "type": "movie",
    "name": "The Lord of the Rings: The Fellowship of the Ring",
@@ -176,21 +194,6 @@
    ],
    "description": "Fans of The Matrix love it too.\nYour people: Cate Blanchett, Hugo Weaving, Andy Serkis.\nStreaming on HBO Max, YouTube TV.",
    "runtime": "179 min"
-  },
-  {
-   "id": "tt0373889",
-   "type": "movie",
-   "name": "Harry Potter and the Order of the Phoenix",
-   "poster": "https://images.metahub.space/poster/medium/tt0373889/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.5",
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ],
-   "description": "Fans of Iron Man love it too.\nYour people: Gary Oldman, Ralph Fiennes, Jason Isaacs.\nStreaming on HBO Max, YouTube TV.",
-   "runtime": "138 min"
   },
   {
    "id": "tt1646971",
@@ -211,6 +214,21 @@
    "runtime": "102 min"
   },
   {
+   "id": "tt0373889",
+   "type": "movie",
+   "name": "Harry Potter and the Order of the Phoenix",
+   "poster": "https://images.metahub.space/poster/medium/tt0373889/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "Fans of Iron Man love it too.\nYour people: Gary Oldman, Ralph Fiennes, Jason Isaacs.\nStreaming on HBO Max, YouTube TV.",
+   "runtime": "138 min"
+  },
+  {
    "id": "tt1170358",
    "type": "movie",
    "name": "The Hobbit: The Desolation of Smaug",
@@ -225,6 +243,22 @@
    ],
    "description": "Fans of The Avengers love it too.\nYour people: Evangeline Lilly, Lee Pace, Cate Blanchett.\nStreaming on HBO Max.",
    "runtime": "161 min"
+  },
+  {
+   "id": "tt1488589",
+   "type": "movie",
+   "name": "Guillermo del Toro's Pinocchio",
+   "poster": "https://images.metahub.space/poster/medium/tt1488589/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Your people: Cate Blanchett, John Turturro, Tim Blake Nelson (+1 more).\nClose to Pacific Rim in cast and crew.\nStreaming on Netflix.",
+   "runtime": "117 min"
   },
   {
    "id": "tt0903624",
@@ -259,22 +293,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt1488589",
-   "type": "movie",
-   "name": "Guillermo del Toro's Pinocchio",
-   "poster": "https://images.metahub.space/poster/medium/tt1488589/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.6",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Fantasy"
-   ],
-   "description": "Your people: Cate Blanchett, John Turturro, Tim Blake Nelson (+1 more).\nClose to Pacific Rim in cast and crew.\nStreaming on Netflix.",
-   "runtime": "117 min"
-  },
-  {
    "id": "tt0330373",
    "type": "movie",
    "name": "Harry Potter and the Goblet of Fire",
@@ -286,26 +304,8 @@
     "Adventure",
     "Fantasy"
    ],
-   "description": "Fans of Iron Man love it too.\nYour people: Ralph Fiennes, Robert Pattinson, Gary Oldman (+1 more).\nStreaming on HBO Max, YouTube TV.",
+   "description": "Your people: Ralph Fiennes, Robert Pattinson, Gary Oldman (+1 more).\nFans of Iron Man love it too.\nStreaming on HBO Max, YouTube TV.",
    "runtime": "157 min"
-  },
-  {
-   "id": "tt0460829",
-   "type": "movie",
-   "name": "Inland Empire",
-   "poster": "https://images.metahub.space/poster/medium/tt0460829/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "6.8",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+4 more).\nYour people: Harry Dean Stanton, Justin Theroux.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "180 min"
   },
   {
    "id": "tt0319061",
@@ -322,22 +322,6 @@
    ],
    "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nYour people: Marion Cotillard, Steve Buscemi.\nStreaming on Netflix.",
    "runtime": "125 min"
-  },
-  {
-   "id": "tt0110148",
-   "type": "movie",
-   "name": "Interview with the Vampire",
-   "poster": "https://images.metahub.space/poster/medium/tt0110148/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Fans of Se7en love it too.\nYour people: Kirsten Dunst, Brad Pitt.\nStreaming on YouTube TV.",
-   "runtime": "123 min"
   },
   {
    "id": "tt0486655",
@@ -373,6 +357,22 @@
    "runtime": "107 min"
   },
   {
+   "id": "tt0110148",
+   "type": "movie",
+   "name": "Interview with the Vampire",
+   "poster": "https://images.metahub.space/poster/medium/tt0110148/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Fans of Se7en love it too.\nYour people: Kirsten Dunst, Brad Pitt.\nStreaming on YouTube TV.",
+   "runtime": "123 min"
+  },
+  {
    "id": "tt0325980",
    "type": "movie",
    "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
@@ -401,7 +401,7 @@
     "Adventure",
     "Fantasy"
    ],
-   "description": "Fans of Iron Man 2 love it too.\nClose to Now You See Me in cast and crew.\nStreaming on Disney+.",
+   "description": "Close to Now You See Me in cast and crew.\nFans of Iron Man 2 love it too.\nStreaming on Disney+.",
    "runtime": "116 min"
   },
   {
@@ -436,6 +436,22 @@
    "runtime": "91 min"
   },
   {
+   "id": "tt13521006",
+   "type": "movie",
+   "name": "Beau Is Afraid",
+   "poster": "https://images.metahub.space/poster/medium/tt13521006/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "6.6",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "description": "Close to Bugonia in cast and crew.\nYour people: Bill Hader.\nStreaming on Prime Video.",
+   "runtime": "179 min"
+  },
+  {
    "id": "tt0417741",
    "type": "movie",
    "name": "Harry Potter and the Half-Blood Prince",
@@ -451,20 +467,19 @@
    "runtime": "153 min"
   },
   {
-   "id": "tt13521006",
+   "id": "tt0304141",
    "type": "movie",
-   "name": "Beau Is Afraid",
-   "poster": "https://images.metahub.space/poster/medium/tt13521006/img",
+   "name": "Harry Potter and the Prisoner of Azkaban",
+   "poster": "https://images.metahub.space/poster/medium/tt0304141/img",
    "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "6.6",
+   "releaseInfo": "2004",
+   "imdbRating": "7.9",
    "genres": [
     "Adventure",
-    "Comedy",
     "Fantasy"
    ],
-   "description": "Close to Bugonia in cast and crew.\nFans of The Banshees of Inisherin love it too.\nStreaming on Prime Video.",
-   "runtime": "179 min"
+   "description": "Fans of Iron Man love it too.\nClose to Children of Men in cast and crew.\nStreaming on fuboTV, HBO Max.",
+   "runtime": "141 min"
   },
   {
    "id": "tt0457430",
@@ -481,21 +496,6 @@
    ],
    "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to Pacific Rim in cast and crew.",
    "runtime": "118 min"
-  },
-  {
-   "id": "tt0304141",
-   "type": "movie",
-   "name": "Harry Potter and the Prisoner of Azkaban",
-   "poster": "https://images.metahub.space/poster/medium/tt0304141/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.9",
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ],
-   "description": "Fans of Iron Man love it too.\nClose to Children of Men in cast and crew.\nStreaming on fuboTV, HBO Max.",
-   "runtime": "141 min"
   },
   {
    "id": "tt0420223",
@@ -548,6 +548,22 @@
    "runtime": "117 min"
   },
   {
+   "id": "tt0120789",
+   "type": "movie",
+   "name": "Pleasantville",
+   "poster": "https://images.metahub.space/poster/medium/tt0120789/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "Close to The Hunger Games in cast and crew.\nFans of American Beauty love it too.",
+   "runtime": "124 min"
+  },
+  {
    "id": "tt0096895",
    "type": "movie",
    "name": "Batman",
@@ -562,22 +578,6 @@
    ],
    "description": "Fans of Terminator 2: Judgment Day love it too.\nClose to The Dark Knight Rises in cast and crew.\nStreaming on HBO Max, Cinemax.",
    "runtime": "126 min"
-  },
-  {
-   "id": "tt0107048",
-   "type": "movie",
-   "name": "Groundhog Day",
-   "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Fans of The Terminator love it too.\nYour people: Michael Shannon.\nStreaming on Philo, AMC, Sony Pictures Core.",
-   "runtime": "101 min"
   },
   {
    "id": "tt0198781",
@@ -615,22 +615,6 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt0120789",
-   "type": "movie",
-   "name": "Pleasantville",
-   "poster": "https://images.metahub.space/poster/medium/tt0120789/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "description": "Close to The Hunger Games in cast and crew.\nFans of American Beauty love it too.",
-   "runtime": "124 min"
-  },
-  {
    "id": "tt0096438",
    "type": "movie",
    "name": "Who Framed Roger Rabbit",
@@ -646,6 +630,22 @@
    ],
    "description": "Close to Schindler's List in cast and crew.\nFans of The Terminator love it too.\nStreaming on Disney+.",
    "runtime": "104 min"
+  },
+  {
+   "id": "tt0107048",
+   "type": "movie",
+   "name": "Groundhog Day",
+   "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Fans of The Terminator love it too.\nYour people: Michael Shannon.\nStreaming on Philo, AMC, Sony Pictures Core.",
+   "runtime": "101 min"
   },
   {
    "id": "tt3915174",
@@ -666,6 +666,22 @@
    "runtime": "103 min"
   },
   {
+   "id": "tt0112817",
+   "type": "movie",
+   "name": "Dead Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0112817/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Western"
+   ],
+   "description": "Your people: John Hurt, Jared Harris.\nFans of A Clockwork Orange love it too.\nStreaming on fuboTV, HBO Max, Criterion Channel.",
+   "runtime": "122 min"
+  },
+  {
    "id": "tt0126029",
    "type": "movie",
    "name": "Shrek",
@@ -684,20 +700,20 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt0112817",
+   "id": "tt0396171",
    "type": "movie",
-   "name": "Dead Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0112817/img",
+   "name": "Perfume: The Story of a Murderer",
+   "poster": "https://images.metahub.space/poster/medium/tt0396171/img",
    "posterShape": "poster",
-   "releaseInfo": "1995",
+   "releaseInfo": "2006",
    "imdbRating": "7.5",
    "genres": [
+    "Crime",
     "Drama",
-    "Fantasy",
-    "Western"
+    "Fantasy"
    ],
-   "description": "Your people: John Hurt, Jared Harris.\nFans of A Clockwork Orange love it too.\nStreaming on fuboTV, HBO Max, Criterion Channel.",
-   "runtime": "122 min"
+   "description": "Your people: John Hurt, Ben Whishaw.\nFans of The Prestige love it too.",
+   "runtime": "147 min"
   },
   {
    "id": "tt0082198",
@@ -716,20 +732,19 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt0396171",
+   "id": "tt32588798",
    "type": "movie",
-   "name": "Perfume: The Story of a Murderer",
-   "poster": "https://images.metahub.space/poster/medium/tt0396171/img",
+   "name": "Practical Magic 2",
+   "poster": "https://images.metahub.space/poster/medium/tt32588798/img",
    "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.5",
+   "releaseInfo": "2026",
    "genres": [
-    "Crime",
-    "Drama",
-    "Fantasy"
+    "Comedy",
+    "Fantasy",
+    "Romance"
    ],
-   "description": "Your people: John Hurt, Ben Whishaw.\nFans of The Prestige love it too.",
-   "runtime": "147 min"
+   "description": "Close to One Battle After Another in cast and crew.\nYour people: Lee Pace.\nStreaming on HBO Max.",
+   "runtime": "130 min"
   },
   {
    "id": "tt0241527",
@@ -747,6 +762,37 @@
    "runtime": "152 min"
   },
   {
+   "id": "tt27419420",
+   "type": "movie",
+   "name": "Street Fighter",
+   "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "description": "Close to The Eric Andre Show in cast and crew.\nYour people: Jason Momoa.",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt33428606",
+   "type": "movie",
+   "name": "Solo Leveling -ReAwakening-",
+   "poster": "https://images.metahub.space/poster/medium/tt33428606/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Shares Shunsuke Nakashige (director) with Solo Leveling (loved).\nShares Hiroki Touchi (actor) with Solo Leveling (loved).",
+   "runtime": "116 min"
+  },
+  {
    "id": "tt0165832",
    "type": "movie",
    "name": "Interstate 60",
@@ -761,35 +807,6 @@
    ],
    "description": "Your people: Gary Oldman, James Marsden, Kurt Russell.\nClose to American Beauty in cast and crew.\nStreaming on Prime Video, fuboTV, JustWatch TV+, Warriors and Gangsters.",
    "runtime": "116 min"
-  },
-  {
-   "id": "tt32588798",
-   "type": "movie",
-   "name": "Practical Magic 2",
-   "poster": "https://images.metahub.space/poster/medium/tt32588798/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Close to One Battle After Another in cast and crew.\nYour people: Lee Pace.\nStreaming on HBO Max.",
-   "runtime": "130 min"
-  },
-  {
-   "id": "tt27419420",
-   "type": "movie",
-   "name": "Street Fighter",
-   "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "description": "Close to The Eric Andre Show in cast and crew.\nYour people: Jason Momoa.",
-   "runtime": "120 min"
   },
   {
    "id": "tt38077943",
@@ -809,21 +826,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0308644",
-   "type": "movie",
-   "name": "Finding Neverland",
-   "poster": "https://images.metahub.space/poster/medium/tt0308644/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Fantasy"
-   ],
-   "description": "Close to The Hateful Eight in cast and crew.\nYour people: Kelly Macdonald.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "106 min"
-  },
-  {
    "id": "tt1754656",
    "type": "movie",
    "name": "The Little Prince",
@@ -841,21 +843,19 @@
    "runtime": "106 min"
   },
   {
-   "id": "tt33428606",
+   "id": "tt0308644",
    "type": "movie",
-   "name": "Solo Leveling -ReAwakening-",
-   "poster": "https://images.metahub.space/poster/medium/tt33428606/img",
+   "name": "Finding Neverland",
+   "poster": "https://images.metahub.space/poster/medium/tt0308644/img",
    "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.6",
+   "releaseInfo": "2004",
+   "imdbRating": "7.6",
    "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
+    "Drama",
     "Fantasy"
    ],
-   "description": "Shares Shunsuke Nakashige (director) with Solo Leveling (loved).\nClose to Solo Leveling in cast and crew.",
-   "runtime": "116 min"
+   "description": "Close to The Hateful Eight in cast and crew.\nYour people: Kelly Macdonald.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "106 min"
   },
   {
    "id": "tt38773219",
@@ -868,8 +868,25 @@
     "Comedy",
     "Fantasy"
    ],
-   "description": "Close to Sicario in cast and crew.\nClose to Sherlock Holmes in themes.",
+   "description": "Close to Sicario in cast and crew.\nShares Nathaniel Halpern (writer) with Tales from the Loop, Legion (loved).",
    "runtime": "115 min"
+  },
+  {
+   "id": "tt2321555",
+   "type": "movie",
+   "name": "The Cat in the Hat",
+   "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Your people: Giancarlo Esposito, Bill Hader.\nClose to Barry in cast and crew.",
+   "runtime": "108 min"
   },
   {
    "id": "tt0382932",
@@ -887,23 +904,6 @@
    ],
    "description": "Fans of The Dark Knight love it too.\nClose to The Iron Giant in cast and crew.\nStreaming on Disney+.",
    "runtime": "111 min"
-  },
-  {
-   "id": "tt2321555",
-   "type": "movie",
-   "name": "The Cat in the Hat",
-   "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Close to Barry in cast and crew.\nYour people: Giancarlo Esposito, Bill Hader.",
-   "runtime": "108 min"
   },
   {
    "id": "tt0243017",
@@ -939,21 +939,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0087332",
-   "type": "movie",
-   "name": "Ghostbusters",
-   "poster": "https://images.metahub.space/poster/medium/tt0087332/img",
-   "posterShape": "poster",
-   "releaseInfo": "1984",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "Fantasy"
-   ],
-   "description": "Fans of The Terminator love it too.\nClose to Alien in cast and crew.\nStreaming on Hulu, fuboTV, YouTube TV, AMC.",
-   "runtime": "105 min"
-  },
-  {
    "id": "tt2056785",
    "type": "movie",
    "name": "Wildwood",
@@ -968,6 +953,21 @@
    ],
    "description": "Your people: Charlie Day, Mahershala Ali, Jake Johnson.\nClose to Saltburn in cast and crew.",
    "runtime": "132 min"
+  },
+  {
+   "id": "tt0087332",
+   "type": "movie",
+   "name": "Ghostbusters",
+   "poster": "https://images.metahub.space/poster/medium/tt0087332/img",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "description": "Fans of The Terminator love it too.\nClose to Alien in cast and crew.\nStreaming on Hulu, fuboTV, YouTube TV, AMC.",
+   "runtime": "105 min"
   },
   {
    "id": "tt0093779",
@@ -985,22 +985,6 @@
    ],
    "description": "Fans of The Matrix love it too.\nClose to The Wolf of Wall Street in cast and crew.\nStreaming on Hulu, Philo, AMC+, AMC.",
    "runtime": "99 min"
-  },
-  {
-   "id": "tt0109506",
-   "type": "movie",
-   "name": "The Crow",
-   "poster": "https://images.metahub.space/poster/medium/tt0109506/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Thriller"
-   ],
-   "description": "Fans of Terminator 2: Judgment Day love it too.\nClose to Thank You for Smoking in cast and crew.",
-   "runtime": "102 min"
   },
   {
    "id": "tt18259538",
@@ -1035,6 +1019,22 @@
    "runtime": "134 min"
   },
   {
+   "id": "tt0109506",
+   "type": "movie",
+   "name": "The Crow",
+   "poster": "https://images.metahub.space/poster/medium/tt0109506/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Thriller"
+   ],
+   "description": "Fans of Terminator 2: Judgment Day love it too.\nClose to Thank You for Smoking in cast and crew.",
+   "runtime": "102 min"
+  },
+  {
    "id": "tt0099487",
    "type": "movie",
    "name": "Edward Scissorhands",
@@ -1066,6 +1066,25 @@
    ],
    "description": "Close to The Departed in cast and crew.\nStory like 28 Years Later.\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "125 min"
+  },
+  {
+   "id": "tt0452039",
+   "type": "movie",
+   "name": "Mind Game",
+   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Narrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nClose to Squid Game in themes.\nStreaming on HBO Max.",
+   "runtime": "103 min"
   },
   {
    "id": "tt0092991",
@@ -1147,8 +1166,24 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
    "runtime": "86 min"
+  },
+  {
+   "id": "tt21192142",
+   "type": "movie",
+   "name": "All of Us Strangers",
+   "poster": "https://images.metahub.space/poster/medium/tt21192142/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Close to The Banshees of Inisherin in cast and crew.\nShares Graham Broadbent (producer) with In Bruges (loved), The Banshees of Inisherin (loved).\nStreaming on Hulu.",
+   "runtime": "105 min"
   },
   {
    "id": "tt0104652",
@@ -1179,7 +1214,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
    "runtime": "100 min"
   },
   {
@@ -1198,41 +1233,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt21192142",
-   "type": "movie",
-   "name": "All of Us Strangers",
-   "poster": "https://images.metahub.space/poster/medium/tt21192142/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Close to The Banshees of Inisherin in cast and crew.\nShares Graham Broadbent (producer) with In Bruges (loved), The Banshees of Inisherin (loved).\nStreaming on Hulu.",
-   "runtime": "105 min"
-  },
-  {
-   "id": "tt0452039",
-   "type": "movie",
-   "name": "Mind Game",
-   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.7",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Narrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nClose to Squid Game in themes.\nStreaming on HBO Max.",
-   "runtime": "103 min"
-  },
-  {
    "id": "tt11112140",
    "type": "movie",
    "name": "How to Train Your Dragon: Homecoming",
@@ -1246,7 +1246,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to How to Train Your Dragon in cast and crew.\nFans of Avengers: Endgame love it too.\nStreaming on Hulu.",
+   "description": "Close to How to Train Your Dragon in cast and crew.\nShares Jay Baruchel (actor) with This Is the End (loved), Tropic Thunder (loved), How to Train Your Dragon (liked).\nStreaming on Hulu.",
    "runtime": "22 min"
   },
   {
@@ -1314,8 +1314,24 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
    "runtime": "95 min"
+  },
+  {
+   "id": "tt0097814",
+   "type": "movie",
+   "name": "Kiki's Delivery Service",
+   "poster": "https://images.metahub.space/poster/medium/tt0097814/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Close to Howl's Moving Castle in cast and crew.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
+   "runtime": "103 min"
   },
   {
    "id": "tt36583977",
@@ -1335,6 +1351,22 @@
    "runtime": "109 min"
   },
   {
+   "id": "tt26735127",
+   "type": "movie",
+   "name": "Jumanji: Open World",
+   "poster": "https://images.metahub.space/poster/medium/tt26735127/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "description": "Close to The Other Guys in cast and crew.\nClose to The Green Knight in themes.",
+   "runtime": "121 min"
+  },
+  {
    "id": "tt0100998",
    "type": "movie",
    "name": "Dreams",
@@ -1348,22 +1380,6 @@
    ],
    "description": "Close to Schindler's List in cast and crew.\nShares Steven Spielberg (producer) with Minority Report (loved), Saving Private Ryan (loved)…",
    "runtime": "119 min"
-  },
-  {
-   "id": "tt0097814",
-   "type": "movie",
-   "name": "Kiki's Delivery Service",
-   "poster": "https://images.metahub.space/poster/medium/tt0097814/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Close to Howl's Moving Castle in cast and crew.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
-   "runtime": "103 min"
   },
   {
    "id": "tt0107688",
@@ -1382,22 +1398,6 @@
    "runtime": "76 min"
   },
   {
-   "id": "tt26735127",
-   "type": "movie",
-   "name": "Jumanji: Open World",
-   "poster": "https://images.metahub.space/poster/medium/tt26735127/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "description": "Close to The Other Guys in cast and crew.\nClose to The Green Knight in themes.",
-   "runtime": "121 min"
-  },
-  {
    "id": "tt0101700",
    "type": "movie",
    "name": "Delicatessen",
@@ -1412,6 +1412,22 @@
    ],
    "description": "Fans of A Clockwork Orange love it too.\nClose to War of the Worlds in themes.\nStreaming on Lionsgate+.",
    "runtime": "99 min"
+  },
+  {
+   "id": "tt1568921",
+   "type": "movie",
+   "name": "Arrietty",
+   "poster": "https://images.metahub.space/poster/medium/tt1568921/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Close to Howl's Moving Castle in cast and crew.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "runtime": "95 min"
   },
   {
    "id": "tt0103639",
@@ -1432,22 +1448,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt1568921",
-   "type": "movie",
-   "name": "Arrietty",
-   "poster": "https://images.metahub.space/poster/medium/tt1568921/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.6",
-   "genres": [
-    "Animation",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Close to Howl's Moving Castle in cast and crew.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
-   "runtime": "95 min"
-  },
-  {
    "id": "tt0104940",
    "type": "movie",
    "name": "The Muppet Christmas Carol",
@@ -1466,6 +1466,22 @@
    "runtime": "86 min"
   },
   {
+   "id": "tt0089853",
+   "type": "movie",
+   "name": "The Purple Rose of Cairo",
+   "poster": "https://images.metahub.space/poster/medium/tt0089853/img",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Close to Léon: The Professional in cast and crew.\nShares Danny Aiello (actor) with Léon: The Professional (loved).\nStreaming on Prime Video.",
+   "runtime": "82 min"
+  },
+  {
    "id": "tt29552248",
    "type": "movie",
    "name": "Swapped",
@@ -1479,24 +1495,8 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to World War Z in cast and crew.\nClose to The Game in themes.\nStreaming on Netflix.",
+   "description": "Close to World War Z in cast and crew.\nShares Dana Goldberg (producer) with Foundation, Altered Carbon, Annihilation, World War Z (loved)…\nStreaming on Netflix.",
    "runtime": "102 min"
-  },
-  {
-   "id": "tt0089853",
-   "type": "movie",
-   "name": "The Purple Rose of Cairo",
-   "poster": "https://images.metahub.space/poster/medium/tt0089853/img",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Close to Léon: The Professional in cast and crew.\nClose to The Curious Case of Benjamin Button in themes.\nStreaming on Prime Video.",
-   "runtime": "82 min"
   },
   {
    "id": "tt11079148",
@@ -1532,6 +1532,22 @@
    "runtime": "117 min"
   },
   {
+   "id": "tt16995302",
+   "type": "movie",
+   "name": "The Man with the Bag",
+   "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Close to The Hangover in cast and crew.\nStory like Animals.\nStreaming on Prime Video.",
+   "runtime": "114 min"
+  },
+  {
    "id": "tt5198068",
    "type": "movie",
    "name": "Wolfwalkers",
@@ -1547,22 +1563,6 @@
    ],
    "description": "Fans of Dune love it too.\nClose to How to Train Your Dragon in themes.\nStreaming on Apple TV.",
    "runtime": "102 min"
-  },
-  {
-   "id": "tt16995302",
-   "type": "movie",
-   "name": "The Man with the Bag",
-   "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Close to The Hangover in cast and crew.\nStory like Animals.\nStreaming on Prime Video.",
-   "runtime": "114 min"
   },
   {
    "id": "tt2388725",
@@ -1583,19 +1583,38 @@
    "runtime": "7 min"
   },
   {
-   "id": "tt6752992",
+   "id": "tt0169858",
    "type": "movie",
-   "name": "Happy as Lazzaro",
-   "poster": "https://images.metahub.space/poster/medium/tt6752992/img",
+   "name": "Neon Genesis Evangelion: The End of Evangelion",
+   "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
    "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.5",
+   "releaseInfo": "1997",
+   "imdbRating": "8.1",
    "genres": [
+    "Action",
+    "Animation",
     "Drama",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Synecdoche, New York in themes.\nStreaming on Netflix, Criterion Channel.",
+   "runtime": "87 min"
+  },
+  {
+   "id": "tt1865505",
+   "type": "movie",
+   "name": "Song of the Sea",
+   "poster": "https://images.metahub.space/poster/medium/tt1865505/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Family",
     "Fantasy"
    ],
-   "description": "Close to Casino in cast and crew.\nClose to The Death of Stalin in themes.\nStreaming on Netflix.",
-   "runtime": "128 min"
+   "description": "Close to The Banshees of Inisherin in cast and crew.\nFans of Howl's Moving Castle love it too.",
+   "runtime": "94 min"
   },
   {
    "id": "tt11107074",
@@ -1613,22 +1632,6 @@
    ],
    "description": "Close to Heroes in themes.\nClose to Godzilla Minus Zero in cast and crew.\nStreaming on Netflix, Crunchyroll.",
    "runtime": "104 min"
-  },
-  {
-   "id": "tt1865505",
-   "type": "movie",
-   "name": "Song of the Sea",
-   "poster": "https://images.metahub.space/poster/medium/tt1865505/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.0",
-   "genres": [
-    "Animation",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Close to The Banshees of Inisherin in cast and crew.\nFans of Howl's Moving Castle love it too.",
-   "runtime": "94 min"
   }
  ]
 }

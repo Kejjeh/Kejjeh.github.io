@@ -37,37 +37,8 @@
     "Action & Adventure",
     "Drama"
    ],
-   "description": "Close to Charlie Wilson's War in cast and crew.\nYour people: Tom Hanks, Stephen Root, Adam Baldwin (+6 more).\nStreaming on HBO Max.",
+   "description": "Your people: Tom Hanks, Stephen Root, Adam Baldwin (+6 more).\nClose to Charlie Wilson's War in cast and crew.\nStreaming on HBO Max.",
    "runtime": "Miniseries, 12 episodes"
-  },
-  {
-   "id": "tt1439629",
-   "type": "series",
-   "name": "Community",
-   "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 97 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, Peacock Premium+.",
-   "runtime": "6 seasons, 110 episodes"
-  },
-  {
-   "id": "tt1124373",
-   "type": "series",
-   "name": "Sons of Anarchy",
-   "poster": "https://images.metahub.space/poster/medium/tt1124373/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.5",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 104.8 hours.\nClose to Mayor of Kingstown in cast and crew.\nStreaming on Hulu.",
-   "runtime": "7 seasons, 92 episodes"
   },
   {
    "id": "tt4093826",
@@ -86,6 +57,35 @@
    "runtime": "1 season, 18 episodes"
   },
   {
+   "id": "tt1439629",
+   "type": "series",
+   "name": "Community",
+   "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 97 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, Philo, Peacock Premium+.",
+   "runtime": "6 seasons, 110 episodes"
+  },
+  {
+   "id": "tt1124373",
+   "type": "series",
+   "name": "Sons of Anarchy",
+   "poster": "https://images.metahub.space/poster/medium/tt1124373/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 104.8 hours.\nClose to Mayor of Kingstown in cast and crew.\nStreaming on Hulu.",
+   "runtime": "7 seasons, 92 episodes"
+  },
+  {
    "id": "tt0436992",
    "type": "series",
    "name": "Doctor Who",
@@ -100,20 +100,6 @@
    ],
    "description": "Narrative match: underdog-network.\nStays good on IMDb for 94.1 hours.\nStreaming on Philo, AMC+, Kanopy, Spectrum On Demand.",
    "runtime": "13 seasons, 153 episodes"
-  },
-  {
-   "id": "tt1442437",
-   "type": "series",
-   "name": "Modern Family",
-   "poster": "https://images.metahub.space/poster/medium/tt1442437/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 140.9 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, YouTube TV, Peacock Premium+.",
-   "runtime": "11 seasons, 250 episodes"
   },
   {
    "id": "tt0103466",
@@ -146,6 +132,20 @@
    "runtime": "1 season, 10 episodes"
   },
   {
+   "id": "tt1442437",
+   "type": "series",
+   "name": "Modern Family",
+   "poster": "https://images.metahub.space/poster/medium/tt1442437/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 140.9 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, YouTube TV, Peacock Premium+.",
+   "runtime": "11 seasons, 250 episodes"
+  },
+  {
    "id": "tt3673794",
    "type": "series",
    "name": "Kingdom",
@@ -158,80 +158,6 @@
    ],
    "description": "Stays good on IMDb for 42.6 hours.\nClose to The West Wing in cast and crew.\nStreaming on Prime Video.",
    "runtime": "3 seasons, 40 episodes"
-  },
-  {
-   "id": "tt1299368",
-   "type": "series",
-   "name": "Southland",
-   "poster": "https://images.metahub.space/poster/medium/tt1299368/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 33.1 hours.\nClose to The West Wing in cast and crew.\nStreaming on Netflix, Howdy.",
-   "runtime": "5 seasons, 43 episodes"
-  },
-  {
-   "id": "tt2306299",
-   "type": "series",
-   "name": "Vikings",
-   "poster": "https://images.metahub.space/poster/medium/tt2306299/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 68.1 hours.\nClose to Chernobyl in cast and crew.\nStreaming on Netflix.",
-   "runtime": "6 seasons, 89 episodes"
-  },
-  {
-   "id": "tt0402711",
-   "type": "series",
-   "name": "Boston Legal",
-   "poster": "https://images.metahub.space/poster/medium/tt0402711/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 75.7 hours.\nClose to The West Wing in cast and crew.\nStreaming on Hulu.",
-   "runtime": "5 seasons, 101 episodes"
-  },
-  {
-   "id": "tt0075520",
-   "type": "series",
-   "name": "Jesus of Nazareth",
-   "poster": "https://images.metahub.space/poster/medium/tt0075520/img",
-   "posterShape": "poster",
-   "releaseInfo": "1977",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Your people: Ian McShane, Stacy Keach.\nStays good on IMDb for 9.4 hours.\nStreaming on Peacock, Britbox, UP Faith & Family, Peacock Premium+, Wonder Project.",
-   "runtime": "Miniseries, 4 episodes"
-  },
-  {
-   "id": "tt7908628",
-   "type": "series",
-   "name": "What We Do in the Shadows",
-   "poster": "https://images.metahub.space/poster/medium/tt7908628/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 49.2 hours.\nClose to Jojo Rabbit in cast and crew.\nStreaming on Hulu.",
-   "runtime": "6 seasons, 61 episodes"
   },
   {
    "id": "tt2674806",
@@ -252,6 +178,37 @@
    "runtime": "9 seasons, 53 episodes"
   },
   {
+   "id": "tt0346314",
+   "type": "series",
+   "name": "Ghost in the Shell: Stand Alone Complex",
+   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Crime",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
+   "runtime": "2 seasons, 52 episodes"
+  },
+  {
+   "id": "tt1299368",
+   "type": "series",
+   "name": "Southland",
+   "poster": "https://images.metahub.space/poster/medium/tt1299368/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 33.1 hours.\nClose to The West Wing in cast and crew.\nStreaming on Netflix, Howdy.",
+   "runtime": "5 seasons, 43 episodes"
+  },
+  {
    "id": "tt0061287",
    "type": "series",
    "name": "The Prisoner",
@@ -268,21 +225,64 @@
    "runtime": "1 season, 17 episodes"
   },
   {
-   "id": "tt0346314",
+   "id": "tt2306299",
    "type": "series",
-   "name": "Ghost in the Shell: Stand Alone Complex",
-   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
+   "name": "Vikings",
+   "poster": "https://images.metahub.space/poster/medium/tt2306299/img",
    "posterShape": "poster",
-   "releaseInfo": "2002",
+   "releaseInfo": "2013",
    "imdbRating": "8.5",
    "genres": [
     "Action & Adventure",
-    "Animation",
-    "Crime",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 68.1 hours.\nClose to Chernobyl in cast and crew.\nStreaming on Netflix.",
+   "runtime": "6 seasons, 89 episodes"
+  },
+  {
+   "id": "tt0075520",
+   "type": "series",
+   "name": "Jesus of Nazareth",
+   "poster": "https://images.metahub.space/poster/medium/tt0075520/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Your people: Ian McShane, Stacy Keach.\nStays good on IMDb for 9.4 hours.\nStreaming on Peacock, Britbox, UP Faith & Family, Peacock Premium+, Wonder Project.",
+   "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt0402711",
+   "type": "series",
+   "name": "Boston Legal",
+   "poster": "https://images.metahub.space/poster/medium/tt0402711/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 75.7 hours.\nClose to The West Wing in cast and crew.\nStreaming on Hulu.",
+   "runtime": "5 seasons, 101 episodes"
+  },
+  {
+   "id": "tt7908628",
+   "type": "series",
+   "name": "What We Do in the Shadows",
+   "poster": "https://images.metahub.space/poster/medium/tt7908628/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
-   "runtime": "2 seasons, 52 episodes"
+   "description": "Stays good on IMDb for 49.2 hours.\nClose to Jojo Rabbit in cast and crew.\nStreaming on Hulu.",
+   "runtime": "6 seasons, 61 episodes"
   },
   {
    "id": "tt5425186",
@@ -348,6 +348,23 @@
    "runtime": "5 seasons, 58 episodes"
   },
   {
+   "id": "tt0397150",
+   "type": "series",
+   "name": "Garth Marenghi's Darkplace",
+   "poster": "https://images.metahub.space/poster/medium/tt0397150/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: nihilist-comedy.\nStays good on IMDb for 3.2 hours.\nStreaming on Prime Video.",
+   "runtime": "1 season, 6 episodes"
+  },
+  {
    "id": "tt0863046",
    "type": "series",
    "name": "Flight of the Conchords",
@@ -360,6 +377,22 @@
    ],
    "description": "Stays good on IMDb for 13.2 hours.\nClose to Jojo Rabbit in cast and crew.\nStreaming on HBO Max.",
    "runtime": "2 seasons, 22 episodes"
+  },
+  {
+   "id": "tt0423731",
+   "type": "series",
+   "name": "Samurai Champloo",
+   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Narrative match: found-family, world-as-character.\nStays good on IMDb for 11.5 hours.\nStreaming on Crunchyroll.",
+   "runtime": "1 season, 26 episodes"
   },
   {
    "id": "tt0840979",
@@ -376,20 +409,6 @@
    "runtime": "5 seasons, 60 episodes"
   },
   {
-   "id": "tt0262985",
-   "type": "series",
-   "name": "Queer as Folk",
-   "poster": "https://images.metahub.space/poster/medium/tt0262985/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 82 hours.\nClose to The Newsroom in cast and crew.\nStreaming on fuboTV, Paramount+.",
-   "runtime": "5 seasons, 83 episodes"
-  },
-  {
    "id": "tt10802170",
    "type": "series",
    "name": "The Rehearsal",
@@ -403,22 +422,6 @@
    ],
    "description": "Stays good on IMDb for 16.7 hours.\nStory like Blade Runner.\nStreaming on HBO Max.",
    "runtime": "2 seasons, 12 episodes"
-  },
-  {
-   "id": "tt0149460",
-   "type": "series",
-   "name": "Futurama",
-   "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.5",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 81.2 hours.\nClose to Solar Opposites in themes.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
-   "runtime": "11 seasons, 164 episodes"
   },
   {
    "id": "tt0237123",
@@ -451,21 +454,34 @@
    "runtime": "Miniseries, 4 episodes"
   },
   {
-   "id": "tt0397150",
+   "id": "tt0262985",
    "type": "series",
-   "name": "Garth Marenghi's Darkplace",
-   "poster": "https://images.metahub.space/poster/medium/tt0397150/img",
+   "name": "Queer as Folk",
+   "poster": "https://images.metahub.space/poster/medium/tt0262985/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
+   "releaseInfo": "2000",
    "imdbRating": "8.5",
    "genres": [
-    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 82 hours.\nClose to The Newsroom in cast and crew.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "5 seasons, 83 episodes"
+  },
+  {
+   "id": "tt0149460",
+   "type": "series",
+   "name": "Futurama",
+   "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.5",
+   "genres": [
+    "Animation",
     "Comedy",
-    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: nihilist-comedy.\nStays good on IMDb for 3.2 hours.\nStreaming on Prime Video.",
-   "runtime": "1 season, 6 episodes"
+   "description": "Stays good on IMDb for 81.2 hours.\nClose to Solar Opposites in themes.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
+   "runtime": "11 seasons, 164 episodes"
   },
   {
    "id": "tt0290978",
@@ -480,22 +496,6 @@
    ],
    "description": "Stays good on IMDb for 13.7 hours.\nShares Stephen Merchant (creator) with Jojo Rabbit (loved).\nStreaming on Hulu, Peacock, Britbox, BritBox, Peacock Premium+.",
    "runtime": "2 seasons, 12 episodes"
-  },
-  {
-   "id": "tt0423731",
-   "type": "series",
-   "name": "Samurai Champloo",
-   "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Narrative match: found-family, world-as-character.\nStays good on IMDb for 11.5 hours.\nStreaming on Crunchyroll.",
-   "runtime": "1 season, 26 episodes"
   },
   {
    "id": "tt0275137",
@@ -514,6 +514,37 @@
    "runtime": "2 seasons, 50 episodes"
   },
   {
+   "id": "tt3428912",
+   "type": "series",
+   "name": "Happy Valley",
+   "poster": "https://images.metahub.space/poster/medium/tt3428912/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 24.6 hours.\nShares Matthew Read (producer) with The Gentlemen (loved).\nStreaming on fuboTV, Philo, Britbox, BritBox, Spectrum On Demand.",
+   "runtime": "3 seasons, 18 episodes"
+  },
+  {
+   "id": "tt2155025",
+   "type": "series",
+   "name": "Please Like Me",
+   "poster": "https://images.metahub.space/poster/medium/tt2155025/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 19.5 hours.\nClose to Charlie Wilson's War in cast and crew.",
+   "runtime": "4 seasons, 32 episodes"
+  },
+  {
    "id": "tt0043208",
    "type": "series",
    "name": "I Love Lucy",
@@ -527,22 +558,6 @@
    ],
    "description": "Stays good on IMDb for 165.8 hours.\nStory like Léon: The Professional.\nStreaming on Paramount+.",
    "runtime": "6 seasons, 180 episodes"
-  },
-  {
-   "id": "tt3428912",
-   "type": "series",
-   "name": "Happy Valley",
-   "poster": "https://images.metahub.space/poster/medium/tt3428912/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.5",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 24.6 hours.\nClose to Knives Out in themes.\nStreaming on fuboTV, Philo, Britbox, BritBox, Spectrum On Demand.",
-   "runtime": "3 seasons, 18 episodes"
   },
   {
    "id": "tt1492966",
@@ -575,19 +590,32 @@
    "runtime": "20 seasons, 237 episodes"
   },
   {
-   "id": "tt2155025",
+   "id": "tt0290988",
    "type": "series",
-   "name": "Please Like Me",
-   "poster": "https://images.metahub.space/poster/medium/tt2155025/img",
+   "name": "Trailer Park Boys",
+   "poster": "https://images.metahub.space/poster/medium/tt0290988/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
+   "releaseInfo": "2001",
    "imdbRating": "8.5",
    "genres": [
-    "Comedy",
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 47 hours.\nClose to Tropic Thunder in cast and crew.\nStreaming on Netflix.",
+   "runtime": "12 seasons, 105 episodes"
+  },
+  {
+   "id": "tt10638036",
+   "type": "series",
+   "name": "Heartstopper",
+   "poster": "https://images.metahub.space/poster/medium/tt10638036/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.5",
+   "genres": [
     "Drama"
    ],
-   "description": "Stays good on IMDb for 19.5 hours.\nClose to Charlie Wilson's War in cast and crew.",
-   "runtime": "4 seasons, 32 episodes"
+   "description": "Stays good on IMDb for 31.2 hours.\nClose to Saltburn in themes.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 24 episodes"
   },
   {
    "id": "tt2100976",
@@ -638,32 +666,20 @@
    "runtime": "1 season, 1225 episodes"
   },
   {
-   "id": "tt0290988",
+   "id": "tt6077448",
    "type": "series",
-   "name": "Trailer Park Boys",
-   "poster": "https://images.metahub.space/poster/medium/tt0290988/img",
+   "name": "Sacred Games",
+   "poster": "https://images.metahub.space/poster/medium/tt6077448/img",
    "posterShape": "poster",
-   "releaseInfo": "2001",
+   "releaseInfo": "2018",
    "imdbRating": "8.5",
    "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 47 hours.\nClose to Tropic Thunder in cast and crew.\nStreaming on Netflix.",
-   "runtime": "12 seasons, 105 episodes"
-  },
-  {
-   "id": "tt10638036",
-   "type": "series",
-   "name": "Heartstopper",
-   "poster": "https://images.metahub.space/poster/medium/tt10638036/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.5",
-   "genres": [
+    "Action & Adventure",
+    "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 31.2 hours.\nClose to Saltburn in themes.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 24 episodes"
+   "description": "Stays good on IMDb for 16.3 hours.\nClose to House of Cards in themes.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 16 episodes"
   },
   {
    "id": "tt0487831",
@@ -696,37 +712,6 @@
    "runtime": "5 seasons, 63 episodes"
   },
   {
-   "id": "tt6077448",
-   "type": "series",
-   "name": "Sacred Games",
-   "poster": "https://images.metahub.space/poster/medium/tt6077448/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 16.3 hours.\nClose to House of Cards in themes.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 16 episodes"
-  },
-  {
-   "id": "tt0493331",
-   "type": "series",
-   "name": "Barareh Nights",
-   "poster": "https://images.metahub.space/poster/medium/tt0493331/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "description": "Stays good on IMDb for 146.1 hours.\nStory like Magnolia.",
-   "runtime": "1 season, 92 episodes"
-  },
-  {
    "id": "tt11854694",
    "type": "series",
    "name": "Special Ops",
@@ -756,6 +741,21 @@
    ],
    "description": "Stays good on IMDb for 19.7 hours.\nStory like Mickey 17.\nStreaming on Netflix, Rakuten Viki.",
    "runtime": "1 season, 16 episodes"
+  },
+  {
+   "id": "tt0493331",
+   "type": "series",
+   "name": "Barareh Nights",
+   "poster": "https://images.metahub.space/poster/medium/tt0493331/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Stays good on IMDb for 146.1 hours.\nStory like Magnolia.",
+   "runtime": "1 season, 92 episodes"
   }
  ]
 }
