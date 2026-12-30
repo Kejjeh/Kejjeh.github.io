@@ -303,22 +303,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt5052474",
-   "type": "movie",
-   "name": "Sicario: Day of the Soldado",
-   "poster": "https://images.metahub.space/poster/medium/tt5052474/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.1",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Your people: Benicio del Toro, Catherine Keener, Matthew Modine (+1 more).\nClose to Sicario in cast and crew.\nStreaming on Starz, Sony Pictures Core.",
-   "runtime": "122 min"
-  },
-  {
    "id": "tt0437086",
    "type": "movie",
    "name": "Alita: Battle Angel",
@@ -335,20 +319,20 @@
    "runtime": "122 min"
   },
   {
-   "id": "tt0317919",
+   "id": "tt5052474",
    "type": "movie",
-   "name": "Mission: Impossible III",
-   "poster": "https://images.metahub.space/poster/medium/tt0317919/img",
+   "name": "Sicario: Day of the Soldado",
+   "poster": "https://images.metahub.space/poster/medium/tt5052474/img",
    "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "6.9",
+   "releaseInfo": "2018",
+   "imdbRating": "7.1",
    "genres": [
     "Action",
-    "Adventure",
+    "Crime",
     "Thriller"
    ],
-   "description": "Your people: Philip Seymour Hoffman, Eddie Marsan, Keri Russell (+2 more).\nFans of The Bourne Supremacy love it too.\nStreaming on Paramount+.",
-   "runtime": "126 min"
+   "description": "Your people: Benicio del Toro, Catherine Keener, Matthew Modine (+1 more).\nClose to Sicario in cast and crew.\nStreaming on Starz, Sony Pictures Core.",
+   "runtime": "122 min"
   },
   {
    "id": "tt0378194",
@@ -365,6 +349,22 @@
    ],
    "description": "Fans of Reservoir Dogs love it too.\nClose to Inglourious Basterds in cast and crew.\nStreaming on YouTube TV, MovieSphere+.",
    "runtime": "136 min"
+  },
+  {
+   "id": "tt0317919",
+   "type": "movie",
+   "name": "Mission: Impossible III",
+   "poster": "https://images.metahub.space/poster/medium/tt0317919/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "description": "Your people: Philip Seymour Hoffman, Eddie Marsan, Keri Russell (+2 more).\nFans of The Bourne Supremacy love it too.\nStreaming on Paramount+.",
+   "runtime": "126 min"
   },
   {
    "id": "tt0108399",
@@ -413,22 +413,6 @@
    "runtime": "131 min"
   },
   {
-   "id": "tt0438488",
-   "type": "movie",
-   "name": "Terminator Salvation",
-   "poster": "https://images.metahub.space/poster/medium/tt0438488/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "6.5",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Your people: Christian Bale, Michael Ironside, Sam Worthington.\nClose to The Game in cast and crew.",
-   "runtime": "115 min"
-  },
-  {
    "id": "tt0425112",
    "type": "movie",
    "name": "Hot Fuzz",
@@ -461,6 +445,22 @@
    "runtime": "145 min"
   },
   {
+   "id": "tt0438488",
+   "type": "movie",
+   "name": "Terminator Salvation",
+   "poster": "https://images.metahub.space/poster/medium/tt0438488/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "6.5",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Your people: Christian Bale, Michael Ironside, Sam Worthington.\nClose to The Game in cast and crew.",
+   "runtime": "115 min"
+  },
+  {
    "id": "tt0462322",
    "type": "movie",
    "name": "Grindhouse",
@@ -473,7 +473,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Your people: Kurt Russell, Josh Brolin, Bruce Willis (+3 more).\nClose to Inglourious Basterds in cast and crew.",
+   "description": "Close to Inglourious Basterds in cast and crew.\nYour people: Kurt Russell, Josh Brolin, Bruce Willis (+3 more).",
    "runtime": "191 min"
   },
   {
@@ -493,21 +493,6 @@
    "runtime": "133 min"
   },
   {
-   "id": "tt2381249",
-   "type": "movie",
-   "name": "Mission: Impossible - Rogue Nation",
-   "poster": "https://images.metahub.space/poster/medium/tt2381249/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.4",
-   "genres": [
-    "Action",
-    "Adventure"
-   ],
-   "description": "Fans of Skyfall love it too.\nClose to Super 8 in cast and crew.\nStreaming on Disney+, Paramount+.",
-   "runtime": "131 min"
-  },
-  {
    "id": "tt4912910",
    "type": "movie",
    "name": "Mission: Impossible - Fallout",
@@ -521,6 +506,21 @@
    ],
    "description": "Fans of Avengers: Infinity War love it too.\nClose to The Usual Suspects in cast and crew.\nStreaming on Disney+, Paramount+, YouTube TV, FXNow.",
    "runtime": "147 min"
+  },
+  {
+   "id": "tt2381249",
+   "type": "movie",
+   "name": "Mission: Impossible - Rogue Nation",
+   "poster": "https://images.metahub.space/poster/medium/tt2381249/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "description": "Fans of Skyfall love it too.\nClose to Super 8 in cast and crew.\nStreaming on Paramount+.",
+   "runtime": "131 min"
   },
   {
    "id": "tt1037705",
@@ -539,6 +539,22 @@
    "runtime": "118 min"
   },
   {
+   "id": "tt0416449",
+   "type": "movie",
+   "name": "300",
+   "poster": "https://images.metahub.space/poster/medium/tt0416449/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "War"
+   ],
+   "description": "Fans of The Dark Knight love it too.\nClose to Zack Snyder's Justice League in cast and crew.\nStreaming on ViX.",
+   "runtime": "117 min"
+  },
+  {
    "id": "tt0379786",
    "type": "movie",
    "name": "Serenity",
@@ -554,22 +570,6 @@
    ],
    "description": "Fans of Iron Man love it too.\nYour people: Adam Baldwin, Chiwetel Ejiofor, Morena Baccarin.",
    "runtime": "119 min"
-  },
-  {
-   "id": "tt0416449",
-   "type": "movie",
-   "name": "300",
-   "poster": "https://images.metahub.space/poster/medium/tt0416449/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Adventure",
-    "War"
-   ],
-   "description": "Fans of The Dark Knight love it too.\nClose to Zack Snyder's Justice League in cast and crew.\nStreaming on ViX.",
-   "runtime": "117 min"
   },
   {
    "id": "tt0167260",
@@ -782,6 +782,22 @@
    "runtime": "131 min"
   },
   {
+   "id": "tt1170358",
+   "type": "movie",
+   "name": "The Hobbit: The Desolation of Smaug",
+   "poster": "https://images.metahub.space/poster/medium/tt1170358/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "Fans of The Avengers love it too.\nYour people: Evangeline Lilly, Lee Pace, Cate Blanchett.\nStreaming on HBO Max.",
+   "runtime": "161 min"
+  },
+  {
    "id": "tt9603212",
    "type": "movie",
    "name": "Mission: Impossible - Dead Reckoning Part One",
@@ -798,20 +814,35 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt1170358",
+   "id": "tt10676052",
    "type": "movie",
-   "name": "The Hobbit: The Desolation of Smaug",
-   "poster": "https://images.metahub.space/poster/medium/tt1170358/img",
+   "name": "The Fantastic 4: First Steps",
+   "poster": "https://images.metahub.space/poster/medium/tt10676052/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.8",
+   "releaseInfo": "2025",
+   "imdbRating": "6.8",
    "genres": [
     "Action",
     "Adventure",
-    "Fantasy"
+    "Science Fiction"
    ],
-   "description": "Fans of The Avengers love it too.\nYour people: Evangeline Lilly, Lee Pace, Cate Blanchett.\nStreaming on HBO Max.",
-   "runtime": "161 min"
+   "description": "Close to Avengers: Endgame in cast and crew.\nYour people: Pedro Pascal, Robert Downey Jr..\nStreaming on Disney+.",
+   "runtime": "115 min"
+  },
+  {
+   "id": "tt1979320",
+   "type": "movie",
+   "name": "Rush",
+   "poster": "https://images.metahub.space/poster/medium/tt1979320/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Fans of Moneyball love it too.\nClose to Legend in cast and crew.",
+   "runtime": "123 min"
   },
   {
    "id": "tt1245526",
@@ -832,35 +863,21 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt1979320",
+   "id": "tt0963178",
    "type": "movie",
-   "name": "Rush",
-   "poster": "https://images.metahub.space/poster/medium/tt1979320/img",
+   "name": "The International",
+   "poster": "https://images.metahub.space/poster/medium/tt0963178/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.1",
+   "releaseInfo": "2009",
+   "imdbRating": "6.5",
    "genres": [
     "Action",
-    "Drama"
+    "Crime",
+    "Mystery",
+    "Thriller"
    ],
-   "description": "Fans of Moneyball love it too.\nClose to Legend in cast and crew.",
-   "runtime": "123 min"
-  },
-  {
-   "id": "tt10676052",
-   "type": "movie",
-   "name": "The Fantastic 4: First Steps",
-   "poster": "https://images.metahub.space/poster/medium/tt10676052/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "6.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Close to Avengers: Endgame in cast and crew.\nYour people: Pedro Pascal, Robert Downey Jr..\nStreaming on Disney+.",
-   "runtime": "115 min"
+   "description": "Close to Suicide Squad in cast and crew.\nYour people: Clive Owen, Ben Whishaw.\nStreaming on Sony Pictures Core.",
+   "runtime": "118 min"
   },
   {
    "id": "tt2199571",
@@ -877,23 +894,6 @@
    ],
    "description": "Your people: Ed Harris, Holt McCallany, Joel Kinnaman.\nClose to Suicide Squad in cast and crew.",
    "runtime": "114 min"
-  },
-  {
-   "id": "tt0963178",
-   "type": "movie",
-   "name": "The International",
-   "poster": "https://images.metahub.space/poster/medium/tt0963178/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "6.5",
-   "genres": [
-    "Action",
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to Suicide Squad in cast and crew.\nYour people: Clive Owen, Ben Whishaw.\nStreaming on Sony Pictures Core.",
-   "runtime": "118 min"
   },
   {
    "id": "tt0475394",
@@ -929,21 +929,6 @@
    "runtime": "169 min"
   },
   {
-   "id": "tt35866986",
-   "type": "movie",
-   "name": "How to Rob a Bank",
-   "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Close to Bullet Train in cast and crew.\nYour people: John C. Reilly, Zoë Kravitz.",
-   "runtime": "126 min"
-  },
-  {
    "id": "tt0112864",
    "type": "movie",
    "name": "Die Hard: With a Vengeance",
@@ -957,6 +942,21 @@
    ],
    "description": "Fans of Terminator 2: Judgment Day love it too.\nYour people: Bruce Willis, Samuel L. Jackson.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
    "runtime": "128 min"
+  },
+  {
+   "id": "tt35866986",
+   "type": "movie",
+   "name": "How to Rob a Bank",
+   "poster": "https://images.metahub.space/poster/medium/tt35866986/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Close to Bullet Train in cast and crew.\nYour people: John C. Reilly, Zoë Kravitz.",
+   "runtime": "126 min"
   },
   {
    "id": "tt0082971",
@@ -1145,21 +1145,20 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt0093773",
+   "id": "tt5950044",
    "type": "movie",
-   "name": "Predator",
-   "poster": "https://images.metahub.space/poster/medium/tt0093773/img",
+   "name": "Superman",
+   "poster": "https://images.metahub.space/poster/medium/tt5950044/img",
    "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.8",
+   "releaseInfo": "2025",
+   "imdbRating": "7.0",
    "genres": [
     "Action",
     "Adventure",
-    "Science Fiction",
-    "Thriller"
+    "Science Fiction"
    ],
-   "description": "Fans of The Terminator love it too.\nClose to The Nice Guys in cast and crew.\nStreaming on YouTube TV.",
-   "runtime": "107 min"
+   "description": "Close to Movie 43 in cast and crew.\nYour people: Wendell Pierce, Bradley Cooper.\nStreaming on Prime Video, HBO Max.",
+   "runtime": "130 min"
   },
   {
    "id": "tt0099810",
@@ -1177,20 +1176,21 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt5950044",
+   "id": "tt0093773",
    "type": "movie",
-   "name": "Superman",
-   "poster": "https://images.metahub.space/poster/medium/tt5950044/img",
+   "name": "Predator",
+   "poster": "https://images.metahub.space/poster/medium/tt0093773/img",
    "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.0",
+   "releaseInfo": "1987",
+   "imdbRating": "7.8",
    "genres": [
     "Action",
     "Adventure",
-    "Science Fiction"
+    "Science Fiction",
+    "Thriller"
    ],
-   "description": "Close to Movie 43 in cast and crew.\nYour people: Wendell Pierce, Bradley Cooper.\nStreaming on Prime Video, HBO Max.",
-   "runtime": "130 min"
+   "description": "Fans of The Terminator love it too.\nClose to The Nice Guys in cast and crew.\nStreaming on YouTube TV.",
+   "runtime": "107 min"
   },
   {
    "id": "tt0095016",
@@ -1367,22 +1367,6 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt0113568",
-   "type": "movie",
-   "name": "Ghost in the Shell",
-   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Narrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nFans of Blade Runner love it too.\nStreaming on MovieSphere+, Howdy.",
-   "runtime": "83 min"
-  },
-  {
    "id": "tt0121766",
    "type": "movie",
    "name": "Star Wars: Episode III - Revenge of the Sith",
@@ -1413,6 +1397,22 @@
    ],
    "description": "Fans of John Wick love it too.\nClose to The Invisible Man in cast and crew.\nStreaming on Netflix.",
    "runtime": "100 min"
+  },
+  {
+   "id": "tt0113568",
+   "type": "movie",
+   "name": "Ghost in the Shell",
+   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Narrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nFans of Blade Runner love it too.\nStreaming on MovieSphere+, Howdy.",
+   "runtime": "83 min"
   },
   {
    "id": "tt0120907",
@@ -1480,22 +1480,6 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt1568338",
-   "type": "movie",
-   "name": "Man on a Ledge",
-   "poster": "https://images.metahub.space/poster/medium/tt1568338/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Your people: Ed Harris, Sam Worthington.\nFans of Now You See Me love it too.\nStreaming on Lionsgate+.",
-   "runtime": "102 min"
-  },
-  {
    "id": "tt4873118",
    "type": "movie",
    "name": "Guy Ritchie's The Covenant",
@@ -1510,6 +1494,22 @@
    ],
    "description": "Close to The Gentlemen in cast and crew.\nYour people: Jake Gyllenhaal.\nStreaming on Prime Video.",
    "runtime": "123 min"
+  },
+  {
+   "id": "tt1568338",
+   "type": "movie",
+   "name": "Man on a Ledge",
+   "poster": "https://images.metahub.space/poster/medium/tt1568338/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Your people: Ed Harris, Sam Worthington.\nFans of Now You See Me love it too.\nStreaming on Lionsgate+.",
+   "runtime": "102 min"
   },
   {
    "id": "tt1059786",

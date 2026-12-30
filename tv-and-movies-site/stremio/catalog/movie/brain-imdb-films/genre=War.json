@@ -346,7 +346,7 @@
     "History",
     "War"
    ],
-   "description": "Shares Oliver Reed (actor) with Gladiator (loved).\nClose to Inglourious Basterds in themes.",
+   "description": "Close to Inglourious Basterds in themes.\nShares Oliver Reed (actor) with Gladiator (loved).",
    "runtime": "173 min"
   },
   {
@@ -553,21 +553,6 @@
    "runtime": "99 min"
   },
   {
-   "id": "tt0020629",
-   "type": "movie",
-   "name": "All Quiet on the Western Front",
-   "poster": "https://images.metahub.space/poster/medium/tt0020629/img",
-   "posterShape": "poster",
-   "releaseInfo": "1930",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Story like 1917.\nClose to 1917 in themes.\nStreaming on fuboTV, JustWatch TV+.",
-   "runtime": "133 min"
-  },
-  {
    "id": "tt35511966",
    "type": "movie",
    "name": "LA BOLA NEGRA",
@@ -581,6 +566,21 @@
    ],
    "description": "Close to Black Sails in themes.\nShares Penélope Cruz (actor) with Ferrari (loved), The Invite (liked).\nStreaming on Netflix.",
    "runtime": "159 min"
+  },
+  {
+   "id": "tt0020629",
+   "type": "movie",
+   "name": "All Quiet on the Western Front",
+   "poster": "https://images.metahub.space/poster/medium/tt0020629/img",
+   "posterShape": "poster",
+   "releaseInfo": "1930",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Story like 1917.\nClose to 1917 in themes.\nStreaming on fuboTV, JustWatch TV+.",
+   "runtime": "133 min"
   },
   {
    "id": "tt0017925",
@@ -730,21 +730,6 @@
    "runtime": "170 min"
   },
   {
-   "id": "tt0063611",
-   "type": "movie",
-   "name": "Shame",
-   "poster": "https://images.metahub.space/poster/medium/tt0063611/img",
-   "posterShape": "poster",
-   "releaseInfo": "1968",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Minority Report in cast and crew.\nStreaming on Criterion Channel.",
-   "runtime": "104 min"
-  },
-  {
    "id": "tt8633462",
    "type": "movie",
    "name": "Quo Vadis, Aida?",
@@ -758,6 +743,21 @@
     "War"
    ],
    "description": "Fans of Judas and the Black Messiah love it too.\nClose to Avengers: Infinity War in themes.\nStreaming on Klassiki.",
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt0063611",
+   "type": "movie",
+   "name": "Shame",
+   "poster": "https://images.metahub.space/poster/medium/tt0063611/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Minority Report in cast and crew.\nStreaming on Criterion Channel.",
    "runtime": "104 min"
   },
   {
@@ -795,22 +795,6 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt0028950",
-   "type": "movie",
-   "name": "Grand Illusion",
-   "poster": "https://images.metahub.space/poster/medium/tt0028950/img",
-   "posterShape": "poster",
-   "releaseInfo": "1937",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Close to Prison Break in themes.\nStory like Inglourious Basterds.\nStreaming on Darkroom.",
-   "runtime": "114 min"
-  },
-  {
    "id": "tt10554232",
    "type": "movie",
    "name": "Dara of Jasenovac",
@@ -825,6 +809,22 @@
    ],
    "description": "Close to The Man in the High Castle in themes.\nShared genres: Drama, History, War.",
    "runtime": "130 min"
+  },
+  {
+   "id": "tt0028950",
+   "type": "movie",
+   "name": "Grand Illusion",
+   "poster": "https://images.metahub.space/poster/medium/tt0028950/img",
+   "posterShape": "poster",
+   "releaseInfo": "1937",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to Prison Break in themes.\nStory like Inglourious Basterds.\nStreaming on Darkroom.",
+   "runtime": "114 min"
   },
   {
    "id": "tt0056111",
@@ -873,23 +873,6 @@
    "runtime": "128 min"
   },
   {
-   "id": "tt0118751",
-   "type": "movie",
-   "name": "Border",
-   "poster": "https://images.metahub.space/poster/medium/tt0118751/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Story like 1917.\nClose to GoodFellas in themes.",
-   "runtime": "176 min"
-  },
-  {
    "id": "tt0036112",
    "type": "movie",
    "name": "The Life and Death of Colonel Blimp",
@@ -904,6 +887,23 @@
    ],
    "description": "Close to 1917 in themes.\nStory like Tinker Tailor Soldier Spy.\nStreaming on HBO Max, Criterion Channel, Artiflix.",
    "runtime": "163 min"
+  },
+  {
+   "id": "tt0118751",
+   "type": "movie",
+   "name": "Border",
+   "poster": "https://images.metahub.space/poster/medium/tt0118751/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to GoodFellas in themes.\nStory like 1917.",
+   "runtime": "176 min"
   },
   {
    "id": "tt0038890",
@@ -980,8 +980,24 @@
     "History",
     "War"
    ],
-   "description": "Story like Darkest Hour.\nShares George C. Scott (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nStreaming on fuboTV.",
+   "description": "Story like Darkest Hour.\nClose to Saving Private Ryan in themes.\nStreaming on fuboTV.",
    "runtime": "172 min"
+  },
+  {
+   "id": "tt0059113",
+   "type": "movie",
+   "name": "Doctor Zhivago",
+   "poster": "https://images.metahub.space/poster/medium/tt0059113/img",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Close to Magnolia in themes.\nShares Adrienne Corri (actor) with A Clockwork Orange (loved).",
+   "runtime": "200 min"
   },
   {
    "id": "tt0080979",
@@ -999,22 +1015,6 @@
    ],
    "description": "Story like The Last Kingdom.\nClose to Shōgun in themes.",
    "runtime": "180 min"
-  },
-  {
-   "id": "tt0059113",
-   "type": "movie",
-   "name": "Doctor Zhivago",
-   "poster": "https://images.metahub.space/poster/medium/tt0059113/img",
-   "posterShape": "poster",
-   "releaseInfo": "1965",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Romance",
-    "War"
-   ],
-   "description": "Shares Adrienne Corri (actor) with A Clockwork Orange (loved).\nClose to Magnolia in themes.",
-   "runtime": "200 min"
   },
   {
    "id": "tt0046359",
@@ -1253,22 +1253,6 @@
    "runtime": "133 min"
   },
   {
-   "id": "tt0080310",
-   "type": "movie",
-   "name": "Breaker Morant",
-   "poster": "https://images.metahub.space/poster/medium/tt0080310/img",
-   "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Story like 1917.\nClose to The Accountant in themes.\nStreaming on Prime Video, HBO Max, Criterion Channel, Shout! Factory.",
-   "runtime": "107 min"
-  },
-  {
    "id": "tt0037382",
    "type": "movie",
    "name": "To Have and Have Not",
@@ -1283,6 +1267,22 @@
    ],
    "description": "Close to The Man in the High Castle in themes.\nStory like Black Sails.",
    "runtime": "100 min"
+  },
+  {
+   "id": "tt0080310",
+   "type": "movie",
+   "name": "Breaker Morant",
+   "poster": "https://images.metahub.space/poster/medium/tt0080310/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Story like 1917.\nClose to The Accountant in themes.\nStreaming on Prime Video, HBO Max, Criterion Channel, Shout! Factory.",
+   "runtime": "107 min"
   },
   {
    "id": "tt0092965",
@@ -1395,6 +1395,22 @@
    "runtime": "179 min"
   },
   {
+   "id": "tt0056197",
+   "type": "movie",
+   "name": "The Longest Day",
+   "poster": "https://images.metahub.space/poster/medium/tt0056197/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to Saving Private Ryan in themes.\nStory like Downfall.",
+   "runtime": "178 min"
+  },
+  {
    "id": "tt0041996",
    "type": "movie",
    "name": "Twelve O'Clock High",
@@ -1411,22 +1427,6 @@
    "runtime": "132 min"
   },
   {
-   "id": "tt0056197",
-   "type": "movie",
-   "name": "The Longest Day",
-   "poster": "https://images.metahub.space/poster/medium/tt0056197/img",
-   "posterShape": "poster",
-   "releaseInfo": "1962",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Story like Downfall.\nClose to Saving Private Ryan in themes.",
-   "runtime": "178 min"
-  },
-  {
    "id": "tt3901826",
    "type": "movie",
    "name": "The Breadwinner",
@@ -1439,7 +1439,7 @@
     "Drama",
     "War"
    ],
-   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nShares Angelina Jolie (producer) with Mr. & Mrs. Smith (loved), Eternals (liked).",
+   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nClose to The Leftovers in themes.",
    "runtime": "94 min"
   },
   {
@@ -1475,6 +1475,22 @@
    "runtime": "68 min"
   },
   {
+   "id": "tt1124052",
+   "type": "movie",
+   "name": "City of Life and Death",
+   "poster": "https://images.metahub.space/poster/medium/tt1124052/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to GoodFellas in themes.\nStory like Shōgun.",
+   "runtime": "132 min"
+  },
+  {
    "id": "tt0090315",
    "type": "movie",
    "name": "When the Wind Blows",
@@ -1489,22 +1505,6 @@
    ],
    "description": "Story like Chernobyl.\nClose to Dredd in themes.\nStreaming on Prime Video, Night Flight+, Eternal Family, Midnight Pulp, Bloodstream, Cineverse.",
    "runtime": "84 min"
-  },
-  {
-   "id": "tt1124052",
-   "type": "movie",
-   "name": "City of Life and Death",
-   "poster": "https://images.metahub.space/poster/medium/tt1124052/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Story like Shōgun.\nClose to GoodFellas in themes.",
-   "runtime": "132 min"
   },
   {
    "id": "tt0034167",

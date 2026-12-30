@@ -44,7 +44,7 @@
     "Drama",
     "Thriller"
    ],
-   "description": "Your people: Tom Hanks, Mark Rylance, Jesse Plemons.\nClose to Burn After Reading in cast and crew.\nStreaming on Paramount+.",
+   "description": "Close to Burn After Reading in cast and crew.\nYour people: Tom Hanks, Mark Rylance, Jesse Plemons.\nStreaming on Paramount+.",
    "runtime": "141 min"
   },
   {
@@ -271,20 +271,20 @@
    "runtime": "132 min"
   },
   {
-   "id": "tt0102138",
+   "id": "tt1059786",
    "type": "movie",
-   "name": "JFK",
-   "poster": "https://images.metahub.space/poster/medium/tt0102138/img",
+   "name": "Eagle Eye",
+   "poster": "https://images.metahub.space/poster/medium/tt1059786/img",
    "posterShape": "poster",
-   "releaseInfo": "1991",
-   "imdbRating": "8.0",
+   "releaseInfo": "2008",
+   "imdbRating": "6.6",
    "genres": [
-    "Drama",
-    "History",
+    "Action",
+    "Mystery",
     "Thriller"
    ],
-   "description": "Your people: Gary Oldman, Tommy Lee Jones, Martin Sheen (+1 more).\nFans of GoodFellas love it too.\nStreaming on Prime Video, Howdy.",
-   "runtime": "189 min"
+   "description": "Close to Cowboys & Aliens in cast and crew.\nFans of Now You See Me love it too.",
+   "runtime": "118 min"
   },
   {
    "id": "tt0138704",
@@ -303,20 +303,21 @@
    "runtime": "84 min"
   },
   {
-   "id": "tt1059786",
+   "id": "tt0365907",
    "type": "movie",
-   "name": "Eagle Eye",
-   "poster": "https://images.metahub.space/poster/medium/tt1059786/img",
+   "name": "A Walk Among the Tombstones",
+   "poster": "https://images.metahub.space/poster/medium/tt0365907/img",
    "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "6.6",
+   "releaseInfo": "2014",
+   "imdbRating": "6.5",
    "genres": [
-    "Action",
+    "Crime",
+    "Drama",
     "Mystery",
     "Thriller"
    ],
-   "description": "Close to Cowboys & Aliens in cast and crew.\nFans of Now You See Me love it too.",
-   "runtime": "118 min"
+   "description": "Close to Minority Report in cast and crew.\nYour people: Dan Stevens.",
+   "runtime": "114 min"
   },
   {
    "id": "tt1536537",
@@ -508,7 +509,7 @@
     "Drama",
     "Thriller"
    ],
-   "description": "Narrative match: conspiracy-destroys-you, moral-injury, tradecraft.\nStory like Kingsman: The Secret Service.\nStreaming on fuboTV, MGM+, Philo.",
+   "description": "Narrative match: conspiracy-destroys-you, moral-injury, tradecraft.\nClose to The Usual Suspects in themes.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "126 min"
   },
   {
@@ -574,6 +575,21 @@
    "runtime": "148 min"
   },
   {
+   "id": "tt0066769",
+   "type": "movie",
+   "name": "The Andromeda Strain",
+   "poster": "https://images.metahub.space/poster/medium/tt0066769/img",
+   "posterShape": "poster",
+   "releaseInfo": "1971",
+   "imdbRating": "7.2",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of 2001: A Space Odyssey love it too.\nShares Michael Crichton (writer) with Westworld (loved), Jurassic Park (loved).",
+   "runtime": "131 min"
+  },
+  {
    "id": "tt0070328",
    "type": "movie",
    "name": "Live and Let Die",
@@ -588,21 +604,6 @@
    ],
    "description": "Story like Spectre.\nFans of Total Recall love it too.\nStreaming on Prime Video.",
    "runtime": "121 min"
-  },
-  {
-   "id": "tt0066769",
-   "type": "movie",
-   "name": "The Andromeda Strain",
-   "poster": "https://images.metahub.space/poster/medium/tt0066769/img",
-   "posterShape": "poster",
-   "releaseInfo": "1971",
-   "imdbRating": "7.2",
-   "genres": [
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of 2001: A Space Odyssey love it too.\nShares Michael Crichton (writer) with Westworld (loved), Jurassic Park (loved).",
-   "runtime": "131 min"
   },
   {
    "id": "tt0071360",
@@ -715,7 +716,7 @@
     "Adventure",
     "Thriller"
    ],
-   "description": "Shares Ian Fleming (writer) with Casino Royale (loved).\nStory like The Bourne Supremacy.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
+   "description": "Shares Ian Fleming (writer) with Casino Royale (loved).\nClose to Skyfall in themes.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
    "runtime": "125 min"
   },
   {
@@ -780,6 +781,23 @@
    ],
    "description": "Fans of Coherence love it too.\nClose to Godzilla Minus Zero in cast and crew.",
    "runtime": "107 min"
+  },
+  {
+   "id": "tt0070334",
+   "type": "movie",
+   "name": "The Long Goodbye",
+   "poster": "https://images.metahub.space/poster/medium/tt0070334/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Ocean's Eleven in cast and crew.\nClose to The Nice Guys in themes.\nStreaming on Prime Video, MGM+.",
+   "runtime": "112 min"
   },
   {
    "id": "tt0033870",
@@ -863,6 +881,22 @@
    "runtime": "178 min"
   },
   {
+   "id": "tt7758160",
+   "type": "movie",
+   "name": "Goodachari",
+   "poster": "https://images.metahub.space/poster/medium/tt7758160/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Close to Counterpart in themes.\nStory like Thor.\nStreaming on Prime Video.",
+   "runtime": "147 min"
+  },
+  {
    "id": "tt0058576",
    "type": "movie",
    "name": "Seven Days in May",
@@ -911,20 +945,35 @@
    "runtime": "128 min"
   },
   {
-   "id": "tt7758160",
+   "id": "tt7060344",
    "type": "movie",
-   "name": "Goodachari",
-   "poster": "https://images.metahub.space/poster/medium/tt7758160/img",
+   "name": "Ratsasan",
+   "poster": "https://images.metahub.space/poster/medium/tt7060344/img",
    "posterShape": "poster",
    "releaseInfo": "2018",
-   "imdbRating": "7.8",
+   "imdbRating": "8.3",
    "genres": [
-    "Action",
     "Crime",
+    "Mystery",
     "Thriller"
    ],
-   "description": "Close to Counterpart in themes.\nStory like Thor.\nStreaming on Prime Video.",
-   "runtime": "147 min"
+   "description": "Close to True Detective in themes.\nStory like MINDHUNTER.\nStreaming on Prime Video, Sun Nxt.",
+   "runtime": "170 min"
+  },
+  {
+   "id": "tt0026029",
+   "type": "movie",
+   "name": "The 39 Steps",
+   "poster": "https://images.metahub.space/poster/medium/tt0026029/img",
+   "posterShape": "poster",
+   "releaseInfo": "1935",
+   "imdbRating": "7.6",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like Kingsman: The Secret Service.\nClose to Sherlock Holmes in themes.\nStreaming on Prime Video, HBO Max, JustWatch TV+, Criterion Channel, Shout! Factory, Artiflix, Cineverse.",
+   "runtime": "86 min"
   },
   {
    "id": "tt0054189",
@@ -943,35 +992,19 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt0026029",
+   "id": "tt0041959",
    "type": "movie",
-   "name": "The 39 Steps",
-   "poster": "https://images.metahub.space/poster/medium/tt0026029/img",
+   "name": "The Third Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0041959/img",
    "posterShape": "poster",
-   "releaseInfo": "1935",
-   "imdbRating": "7.6",
+   "releaseInfo": "1949",
+   "imdbRating": "8.1",
    "genres": [
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Kingsman: The Secret Service.\nClose to Sherlock Holmes in themes.\nStreaming on Prime Video, HBO Max, JustWatch TV+, Criterion Channel, Shout! Factory, Artiflix, Cineverse.",
-   "runtime": "86 min"
-  },
-  {
-   "id": "tt7060344",
-   "type": "movie",
-   "name": "Ratsasan",
-   "poster": "https://images.metahub.space/poster/medium/tt7060344/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to True Detective in themes.\nStory like MINDHUNTER.\nStreaming on Prime Video, Sun Nxt.",
-   "runtime": "170 min"
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shutter Island in themes.\nStreaming on IndieFlix, Cineverse, Lionsgate+, BFI Player, IndieFlix Shorts, Artiflix.",
+   "runtime": "105 min"
   },
   {
    "id": "tt39139925",
@@ -988,21 +1021,6 @@
    ],
    "description": "Story like Avatar: The Way of Water.\nClose to Tinker Tailor Soldier Spy in themes.\nStreaming on Netflix.",
    "runtime": "235 min"
-  },
-  {
-   "id": "tt0041959",
-   "type": "movie",
-   "name": "The Third Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0041959/img",
-   "posterShape": "poster",
-   "releaseInfo": "1949",
-   "imdbRating": "8.1",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shutter Island in themes.\nStreaming on IndieFlix, Cineverse, Lionsgate+, BFI Player, IndieFlix Shorts, Artiflix.",
-   "runtime": "105 min"
   },
   {
    "id": "tt6380520",
@@ -1037,6 +1055,22 @@
    "runtime": "119 min"
   },
   {
+   "id": "tt7822438",
+   "type": "movie",
+   "name": "Thadam",
+   "poster": "https://images.metahub.space/poster/medium/tt7822438/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Close to Knives Out in themes.\nStory like Pineapple Express.\nStreaming on Sun Nxt.",
+   "runtime": "138 min"
+  },
+  {
    "id": "tt12361178",
    "type": "movie",
    "name": "Drishyam 2",
@@ -1054,21 +1088,21 @@
    "runtime": "153 min"
   },
   {
-   "id": "tt0057565",
+   "id": "tt8108268",
    "type": "movie",
-   "name": "High and Low",
-   "poster": "https://images.metahub.space/poster/medium/tt0057565/img",
+   "name": "The Tashkent Files",
+   "poster": "https://images.metahub.space/poster/medium/tt8108268/img",
    "posterShape": "poster",
-   "releaseInfo": "1963",
-   "imdbRating": "8.4",
+   "releaseInfo": "2019",
+   "imdbRating": "8.0",
    "genres": [
-    "Crime",
     "Drama",
+    "History",
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Animals.\nClose to Warrior in themes.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "142 min"
+   "description": "Close to Utopia in themes.\nShares Pankaj Tripathi (actor) with Extraction (liked).",
+   "runtime": "144 min"
   },
   {
    "id": "tt0065234",
@@ -1087,37 +1121,21 @@
    "runtime": "122 min"
   },
   {
-   "id": "tt7822438",
+   "id": "tt0057565",
    "type": "movie",
-   "name": "Thadam",
-   "poster": "https://images.metahub.space/poster/medium/tt7822438/img",
+   "name": "High and Low",
+   "poster": "https://images.metahub.space/poster/medium/tt0057565/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.1",
+   "releaseInfo": "1963",
+   "imdbRating": "8.4",
    "genres": [
     "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to Knives Out in themes.\nStory like Pineapple Express.\nStreaming on Sun Nxt.",
-   "runtime": "138 min"
-  },
-  {
-   "id": "tt8108268",
-   "type": "movie",
-   "name": "The Tashkent Files",
-   "poster": "https://images.metahub.space/poster/medium/tt8108268/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.0",
-   "genres": [
     "Drama",
-    "History",
     "Mystery",
     "Thriller"
    ],
-   "description": "Close to Utopia in themes.\nShares Pankaj Tripathi (actor) with Extraction (liked).",
-   "runtime": "144 min"
+   "description": "Story like Animals.\nClose to Warrior in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "142 min"
   },
   {
    "id": "tt0030341",
@@ -1151,20 +1169,20 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt0038787",
+   "id": "tt3447364",
    "type": "movie",
-   "name": "Notorious",
-   "poster": "https://images.metahub.space/poster/medium/tt0038787/img",
+   "name": "Detective Byomkesh Bakshy!",
+   "poster": "https://images.metahub.space/poster/medium/tt3447364/img",
    "posterShape": "poster",
-   "releaseInfo": "1946",
-   "imdbRating": "7.9",
+   "releaseInfo": "2015",
+   "imdbRating": "7.6",
    "genres": [
-    "Drama",
-    "Romance",
+    "Crime",
+    "Mystery",
     "Thriller"
    ],
-   "description": "Close to The Agency in themes.\nStory like The Creator.\nStreaming on FlixFling, IndieFlix, IndieFlix Shorts.",
-   "runtime": "103 min"
+   "description": "Close to Sherlock Holmes: A Game of Shadows in themes.\nShared genres: Crime, Mystery, Thriller.\nStreaming on Netflix.",
+   "runtime": "139 min"
   },
   {
    "id": "tt3848892",
@@ -1180,6 +1198,22 @@
    ],
    "description": "Close to Mr. & Mrs. Smith in themes.\nStory like The Creator.",
    "runtime": "160 min"
+  },
+  {
+   "id": "tt0038787",
+   "type": "movie",
+   "name": "Notorious",
+   "poster": "https://images.metahub.space/poster/medium/tt0038787/img",
+   "posterShape": "poster",
+   "releaseInfo": "1946",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Thriller"
+   ],
+   "description": "Close to The Agency in themes.\nStory like The Creator.\nStreaming on FlixFling, IndieFlix, IndieFlix Shorts.",
+   "runtime": "103 min"
   },
   {
    "id": "tt34610311",
@@ -1199,22 +1233,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt3447364",
-   "type": "movie",
-   "name": "Detective Byomkesh Bakshy!",
-   "poster": "https://images.metahub.space/poster/medium/tt3447364/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Close to Sherlock Holmes: A Game of Shadows in themes.\nShared genres: Crime, Mystery, Thriller.\nStreaming on Netflix.",
-   "runtime": "139 min"
-  },
-  {
    "id": "tt0040636",
    "type": "movie",
    "name": "The Naked City",
@@ -1230,6 +1248,22 @@
    ],
    "description": "Close to The Other Guys in themes.\nStory like Under the Silver Lake.\nStreaming on HBO Max, Criterion Channel, TCM, Artiflix.",
    "runtime": "96 min"
+  },
+  {
+   "id": "tt0471571",
+   "type": "movie",
+   "name": "Athadu",
+   "poster": "https://images.metahub.space/poster/medium/tt0471571/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Close to John Wick in themes.\nStory like Prison Break.",
+   "runtime": "175 min"
   },
   {
    "id": "tt0808357",
@@ -1265,6 +1299,23 @@
    "runtime": "214 min"
   },
   {
+   "id": "tt0023427",
+   "type": "movie",
+   "name": "Scarface",
+   "poster": "https://images.metahub.space/poster/medium/tt0023427/img",
+   "posterShape": "poster",
+   "releaseInfo": "1932",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Close to The Departed in themes.\nStory like American Gangster.\nStreaming on Brew.",
+   "runtime": "93 min"
+  },
+  {
    "id": "tt0023563",
    "type": "movie",
    "name": "The Testament of Dr. Mabuse",
@@ -1297,23 +1348,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt0023427",
-   "type": "movie",
-   "name": "Scarface",
-   "poster": "https://images.metahub.space/poster/medium/tt0023427/img",
-   "posterShape": "poster",
-   "releaseInfo": "1932",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Close to The Departed in themes.\nStory like American Gangster.\nStreaming on Brew.",
-   "runtime": "93 min"
-  },
-  {
    "id": "tt0042788",
    "type": "movie",
    "name": "Night and the City",
@@ -1327,6 +1361,22 @@
     "Thriller"
    ],
    "description": "Close to Escape from New York in themes.\nStory like Casino Royale.\nStreaming on YouTube TV, Criterion Channel.",
+   "runtime": "95 min"
+  },
+  {
+   "id": "tt0037055",
+   "type": "movie",
+   "name": "The Mask of Dimitrios",
+   "poster": "https://images.metahub.space/poster/medium/tt0037055/img",
+   "posterShape": "poster",
+   "releaseInfo": "1944",
+   "imdbRating": "7.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Close to Mr. & Mrs. Smith in themes.\nShared genres: Crime, Drama, Mystery.",
    "runtime": "95 min"
   },
   {
@@ -1345,22 +1395,6 @@
    ],
    "description": "Close to The Game in themes.\nStory like Neighbors.\nStreaming on IndieFlix, IndieFlix Shorts.",
    "runtime": "114 min"
-  },
-  {
-   "id": "tt0037055",
-   "type": "movie",
-   "name": "The Mask of Dimitrios",
-   "poster": "https://images.metahub.space/poster/medium/tt0037055/img",
-   "posterShape": "poster",
-   "releaseInfo": "1944",
-   "imdbRating": "7.2",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Close to Mr. & Mrs. Smith in themes.\nShared genres: Crime, Drama, Mystery.",
-   "runtime": "95 min"
   },
   {
    "id": "tt0040525",

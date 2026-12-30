@@ -74,7 +74,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 94.3 hours.\nStory like Dune: Part Two.\nStreaming on Prime Video, fuboTV, Pure Flix.",
+   "description": "Stays good on IMDb for 94.3 hours.\nClose to Super 8 in themes.\nStreaming on Prime Video, fuboTV, Pure Flix.",
    "runtime": "7 seasons, 47 episodes"
   },
   {
@@ -202,7 +202,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 28.4 hours.\nStory like Lovecraft Country.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 28.4 hours.\nClose to Movie 43 in themes.\nStreaming on Paramount+.",
    "runtime": "5 seasons, 156 episodes"
   },
   {
@@ -384,8 +384,23 @@
    "genres": [
     "Drama"
    ],
-   "description": "Stays good on IMDb for 40.6 hours.\nShares Lee Sun-kyun (actor) with Parasite (loved).\nStreaming on Netflix, Tencent Video.",
+   "description": "Stays good on IMDb for 40.6 hours.\nClose to Utopia in themes.\nStreaming on Netflix, Tencent Video.",
    "runtime": "1 season, 16 episodes"
+  },
+  {
+   "id": "tt5851616",
+   "type": "series",
+   "name": "Tash ma Tash",
+   "poster": "https://images.metahub.space/poster/medium/tt5851616/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "8.9",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 311.7 hours.\nStory like The Eric Andre Show.",
+   "runtime": "19 seasons, 437 episodes"
   },
   {
    "id": "tt22248376",
@@ -403,21 +418,6 @@
    ],
    "description": "Stays good on IMDb for 24.3 hours.\nStory like Dune: Part Two.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "1 season, 38 episodes"
-  },
-  {
-   "id": "tt5851616",
-   "type": "series",
-   "name": "Tash ma Tash",
-   "poster": "https://images.metahub.space/poster/medium/tt5851616/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "8.9",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 311.7 hours.\nStory like The Eric Andre Show.",
-   "runtime": "19 seasons, 437 episodes"
   },
   {
    "id": "tt2063241",
@@ -677,21 +677,6 @@
    "runtime": "4 seasons, 20 episodes"
   },
   {
-   "id": "tt0384766",
-   "type": "series",
-   "name": "Rome",
-   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 22 episodes"
-  },
-  {
    "id": "tt0286486",
    "type": "series",
    "name": "The Shield",
@@ -706,6 +691,21 @@
    ],
    "description": "Narrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStays good on IMDb for 82.5 hours.\nStreaming on Prime Video, Hulu.",
    "runtime": "7 seasons, 88 episodes"
+  },
+  {
+   "id": "tt0384766",
+   "type": "series",
+   "name": "Rome",
+   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 22 episodes"
   },
   {
    "id": "tt13309742",
@@ -798,6 +798,21 @@
    "runtime": "3 seasons, 48 episodes"
   },
   {
+   "id": "tt0193676",
+   "type": "series",
+   "name": "Freaks and Geeks",
+   "poster": "https://images.metahub.space/poster/medium/tt0193676/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.7",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Pineapple Express in cast and crew.\nStays good on IMDb for 22.3 hours.\nStreaming on Prime Video, Paramount+.",
+   "runtime": "1 season, 18 episodes"
+  },
+  {
    "id": "tt2303687",
    "type": "series",
    "name": "Line of Duty",
@@ -827,21 +842,6 @@
    ],
    "description": "Narrative match: conspiracy-destroys-you, man-against-the-world, puzzle-box (+1 more).\nStays good on IMDb for 49.9 hours.\nStreaming on Paramount+, AMC+, Spectrum On Demand.",
    "runtime": "5 seasons, 50 episodes"
-  },
-  {
-   "id": "tt0193676",
-   "type": "series",
-   "name": "Freaks and Geeks",
-   "poster": "https://images.metahub.space/poster/medium/tt0193676/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.7",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Pineapple Express in cast and crew.\nStays good on IMDb for 22.3 hours.\nStreaming on Prime Video, Paramount+.",
-   "runtime": "1 season, 18 episodes"
   },
   {
    "id": "tt0434706",
@@ -1089,7 +1089,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 11.9 hours.\nStory like Sherlock Holmes.\nStreaming on Prime Video, Britbox, BritBox, Best tv ever, Shout! Factory.",
+   "description": "Stays good on IMDb for 11.9 hours.\nClose to Sherlock Holmes: A Game of Shadows in themes.\nStreaming on Prime Video, Britbox, BritBox, Best tv ever, Shout! Factory.",
    "runtime": "7 seasons, 41 episodes"
   },
   {
@@ -1289,21 +1289,6 @@
    "runtime": "5 seasons, 58 episodes"
   },
   {
-   "id": "tt9174558",
-   "type": "series",
-   "name": "Dopesick",
-   "poster": "https://images.metahub.space/poster/medium/tt9174558/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 8.6 hours.\nYour people: Michael Stuhlbarg.\nStreaming on Hulu.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
    "id": "tt5788792",
    "type": "series",
    "name": "The Marvelous Mrs. Maisel",
@@ -1317,6 +1302,21 @@
    ],
    "description": "Stays good on IMDb for 44.4 hours.\nYour people: Kevin Pollak.\nStreaming on Prime Video.",
    "runtime": "5 seasons, 43 episodes"
+  },
+  {
+   "id": "tt9174558",
+   "type": "series",
+   "name": "Dopesick",
+   "poster": "https://images.metahub.space/poster/medium/tt9174558/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 8.6 hours.\nYour people: Michael Stuhlbarg.\nStreaming on Hulu.",
+   "runtime": "Miniseries, 8 episodes"
   },
   {
    "id": "tt5421602",
@@ -1376,22 +1376,8 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 38.1 hours.\nStory like Sherlock Holmes.\nStreaming on Hulu, Britbox, PBS, Acorn TV, BritBox, PBS Masterpiece, AcornTV, Spectrum On Demand, Thirteen, WETA+.",
+   "description": "Stays good on IMDb for 38.1 hours.\nClose to Knives Out in themes.\nStreaming on Hulu, Britbox, PBS, Acorn TV, BritBox, PBS Masterpiece, AcornTV, Spectrum On Demand, Thirteen, WETA+.",
    "runtime": "13 seasons, 70 episodes"
-  },
-  {
-   "id": "tt7562112",
-   "type": "series",
-   "name": "POSE",
-   "poster": "https://images.metahub.space/poster/medium/tt7562112/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 32.2 hours.\nStory like Babylon.\nStreaming on Hulu.",
-   "runtime": "3 seasons, 26 episodes"
   },
   {
    "id": "tt0310455",
@@ -1409,6 +1395,20 @@
    ],
    "description": "Stays good on IMDb for 74.6 hours.\nClose to Darkest Hour in themes.\nStreaming on Acorn TV, AcornTV, Spectrum On Demand.",
    "runtime": "9 seasons, 28 episodes"
+  },
+  {
+   "id": "tt7562112",
+   "type": "series",
+   "name": "POSE",
+   "poster": "https://images.metahub.space/poster/medium/tt7562112/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 32.2 hours.\nStory like Babylon.\nStreaming on Hulu.",
+   "runtime": "3 seasons, 26 episodes"
   },
   {
    "id": "tt1983079",
@@ -1516,19 +1516,18 @@
    "runtime": "Miniseries, 5 episodes"
   },
   {
-   "id": "tt9544034",
+   "id": "tt10383046",
    "type": "series",
-   "name": "The Family Man",
-   "poster": "https://images.metahub.space/poster/medium/tt9544034/img",
+   "name": "Veneno",
+   "poster": "https://images.metahub.space/poster/medium/tt10383046/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
+   "releaseInfo": "2020",
    "imdbRating": "8.6",
    "genres": [
-    "Action & Adventure",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 25 hours.\nStory like Kingsman: The Secret Service.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 26 episodes"
+   "description": "Stays good on IMDb for 12.3 hours.\nClose to Legend in themes.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 8 episodes"
   }
  ]
 }

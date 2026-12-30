@@ -291,6 +291,21 @@
    "runtime": "126 min"
   },
   {
+   "id": "tt21357150",
+   "type": "movie",
+   "name": "Avengers: Doomsday",
+   "poster": "https://images.metahub.space/poster/medium/tt21357150/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Close to Avengers: Endgame in cast and crew.\nYour people: Robert Downey Jr., Chris Evans, Paul Rudd (+13 more).",
+   "runtime": "152 min"
+  },
+  {
    "id": "tt0414993",
    "type": "movie",
    "name": "The Fountain",
@@ -306,21 +321,6 @@
    ],
    "description": "Narrative match: ego-dissolution, forbidden-knowledge, unknowable-truth.\nYour people: Rachel Weisz, Hugh Jackman, Cliff Curtis.",
    "runtime": "96 min"
-  },
-  {
-   "id": "tt21357150",
-   "type": "movie",
-   "name": "Avengers: Doomsday",
-   "poster": "https://images.metahub.space/poster/medium/tt21357150/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Close to Avengers: Endgame in cast and crew.\nYour people: Robert Downey Jr., Chris Evans, Paul Rudd (+13 more).",
-   "runtime": "152 min"
   },
   {
    "id": "tt0116629",
@@ -369,19 +369,20 @@
    "runtime": "151 min"
   },
   {
-   "id": "tt2381249",
+   "id": "tt1757678",
    "type": "movie",
-   "name": "Mission: Impossible - Rogue Nation",
-   "poster": "https://images.metahub.space/poster/medium/tt2381249/img",
+   "name": "Avatar: Fire and Ash",
+   "poster": "https://images.metahub.space/poster/medium/tt1757678/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.4",
+   "releaseInfo": "2025",
+   "imdbRating": "7.2",
    "genres": [
-    "Action",
-    "Adventure"
+    "Adventure",
+    "Fantasy",
+    "Science Fiction"
    ],
-   "description": "Fans of Skyfall love it too.\nClose to Super 8 in cast and crew.\nStreaming on Disney+, Paramount+.",
-   "runtime": "131 min"
+   "description": "Close to Avatar: The Way of Water in cast and crew.\nYour people: Cliff Curtis, Zoe Saldaña, Stephen Lang (+1 more).\nStreaming on Disney+.",
+   "runtime": "198 min"
   },
   {
    "id": "tt4912910",
@@ -399,20 +400,35 @@
    "runtime": "147 min"
   },
   {
-   "id": "tt1757678",
+   "id": "tt2381249",
    "type": "movie",
-   "name": "Avatar: Fire and Ash",
-   "poster": "https://images.metahub.space/poster/medium/tt1757678/img",
+   "name": "Mission: Impossible - Rogue Nation",
+   "poster": "https://images.metahub.space/poster/medium/tt2381249/img",
    "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.2",
+   "releaseInfo": "2015",
+   "imdbRating": "7.4",
    "genres": [
-    "Adventure",
-    "Fantasy",
-    "Science Fiction"
+    "Action",
+    "Adventure"
    ],
-   "description": "Close to Avatar: The Way of Water in cast and crew.\nYour people: Cliff Curtis, Zoe Saldaña, Stephen Lang (+1 more).\nStreaming on Disney+.",
-   "runtime": "198 min"
+   "description": "Fans of Skyfall love it too.\nClose to Super 8 in cast and crew.\nStreaming on Paramount+.",
+   "runtime": "131 min"
+  },
+  {
+   "id": "tt0416449",
+   "type": "movie",
+   "name": "300",
+   "poster": "https://images.metahub.space/poster/medium/tt0416449/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "War"
+   ],
+   "description": "Fans of The Dark Knight love it too.\nClose to Zack Snyder's Justice League in cast and crew.\nStreaming on ViX.",
+   "runtime": "117 min"
   },
   {
    "id": "tt0379786",
@@ -432,20 +448,19 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt0416449",
+   "id": "tt0758758",
    "type": "movie",
-   "name": "300",
-   "poster": "https://images.metahub.space/poster/medium/tt0416449/img",
+   "name": "Into the Wild",
+   "poster": "https://images.metahub.space/poster/medium/tt0758758/img",
    "posterShape": "poster",
    "releaseInfo": "2007",
-   "imdbRating": "7.6",
+   "imdbRating": "8.0",
    "genres": [
-    "Action",
     "Adventure",
-    "War"
+    "Drama"
    ],
-   "description": "Fans of The Dark Knight love it too.\nClose to Zack Snyder's Justice League in cast and crew.\nStreaming on ViX.",
-   "runtime": "117 min"
+   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nYour people: Sean Penn, Catherine Keener, Vince Vaughn.",
+   "runtime": "148 min"
   },
   {
    "id": "tt0167260",
@@ -462,21 +477,6 @@
    ],
    "description": "Fans of The Matrix love it too.\nYour people: Andy Serkis, Cate Blanchett, Hugo Weaving (+1 more).\nStreaming on HBO Max, YouTube TV.",
    "runtime": "201 min"
-  },
-  {
-   "id": "tt0758758",
-   "type": "movie",
-   "name": "Into the Wild",
-   "poster": "https://images.metahub.space/poster/medium/tt0758758/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.0",
-   "genres": [
-    "Adventure",
-    "Drama"
-   ],
-   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nYour people: Sean Penn, Catherine Keener, Vince Vaughn.",
-   "runtime": "148 min"
   },
   {
    "id": "tt0096754",
@@ -526,22 +526,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt1663202",
-   "type": "movie",
-   "name": "The Revenant",
-   "poster": "https://images.metahub.space/poster/medium/tt1663202/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.0",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Western"
-   ],
-   "description": "Fans of The Hateful Eight love it too.\nYour people: Tom Hardy, Leonardo DiCaprio, Domhnall Gleeson.\nStreaming on HBO Max.",
-   "runtime": "157 min"
-  },
-  {
    "id": "tt0167261",
    "type": "movie",
    "name": "The Lord of the Rings: The Two Towers",
@@ -556,6 +540,22 @@
    ],
    "description": "Fans of The Matrix love it too.\nYour people: Andy Serkis, Cate Blanchett, Hugo Weaving (+1 more).\nStreaming on HBO Max, YouTube TV.",
    "runtime": "179 min"
+  },
+  {
+   "id": "tt1663202",
+   "type": "movie",
+   "name": "The Revenant",
+   "poster": "https://images.metahub.space/poster/medium/tt1663202/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.0",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Fans of The Hateful Eight love it too.\nYour people: Tom Hardy, Leonardo DiCaprio, Domhnall Gleeson.\nStreaming on HBO Max.",
+   "runtime": "157 min"
   },
   {
    "id": "tt1201607",
@@ -687,6 +687,22 @@
    "runtime": "126 min"
   },
   {
+   "id": "tt1170358",
+   "type": "movie",
+   "name": "The Hobbit: The Desolation of Smaug",
+   "poster": "https://images.metahub.space/poster/medium/tt1170358/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "Fans of The Avengers love it too.\nYour people: Evangeline Lilly, Lee Pace, Cate Blanchett.\nStreaming on HBO Max.",
+   "runtime": "161 min"
+  },
+  {
    "id": "tt9603212",
    "type": "movie",
    "name": "Mission: Impossible - Dead Reckoning Part One",
@@ -703,20 +719,20 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt1170358",
+   "id": "tt10676052",
    "type": "movie",
-   "name": "The Hobbit: The Desolation of Smaug",
-   "poster": "https://images.metahub.space/poster/medium/tt1170358/img",
+   "name": "The Fantastic 4: First Steps",
+   "poster": "https://images.metahub.space/poster/medium/tt10676052/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.8",
+   "releaseInfo": "2025",
+   "imdbRating": "6.8",
    "genres": [
     "Action",
     "Adventure",
-    "Fantasy"
+    "Science Fiction"
    ],
-   "description": "Fans of The Avengers love it too.\nYour people: Evangeline Lilly, Lee Pace, Cate Blanchett.\nStreaming on HBO Max.",
-   "runtime": "161 min"
+   "description": "Close to Avengers: Endgame in cast and crew.\nYour people: Pedro Pascal, Robert Downey Jr..\nStreaming on Disney+.",
+   "runtime": "115 min"
   },
   {
    "id": "tt1245526",
@@ -735,22 +751,6 @@
    ],
    "description": "Fans of Sherlock Holmes love it too.\nYour people: Bruce Willis, Morgan Freeman, Karl Urban (+1 more).\nStreaming on Prime Video, YouTube TV, Lionsgate+.",
    "runtime": "111 min"
-  },
-  {
-   "id": "tt10676052",
-   "type": "movie",
-   "name": "The Fantastic 4: First Steps",
-   "poster": "https://images.metahub.space/poster/medium/tt10676052/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "6.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Close to Avengers: Endgame in cast and crew.\nYour people: Pedro Pascal, Robert Downey Jr..\nStreaming on Disney+.",
-   "runtime": "115 min"
   },
   {
    "id": "tt1488589",
@@ -990,6 +990,22 @@
    "runtime": "127 min"
   },
   {
+   "id": "tt5950044",
+   "type": "movie",
+   "name": "Superman",
+   "poster": "https://images.metahub.space/poster/medium/tt5950044/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Close to Movie 43 in cast and crew.\nYour people: Wendell Pierce, Bradley Cooper.\nStreaming on Prime Video, HBO Max.",
+   "runtime": "130 min"
+  },
+  {
    "id": "tt0093773",
    "type": "movie",
    "name": "Predator",
@@ -1005,22 +1021,6 @@
    ],
    "description": "Fans of The Terminator love it too.\nClose to The Nice Guys in cast and crew.\nStreaming on YouTube TV.",
    "runtime": "107 min"
-  },
-  {
-   "id": "tt5950044",
-   "type": "movie",
-   "name": "Superman",
-   "poster": "https://images.metahub.space/poster/medium/tt5950044/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Close to Movie 43 in cast and crew.\nYour people: Wendell Pierce, Bradley Cooper.\nStreaming on Prime Video, HBO Max.",
-   "runtime": "130 min"
   },
   {
    "id": "tt0325980",
@@ -1069,22 +1069,6 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt0076759",
-   "type": "movie",
-   "name": "Star Wars",
-   "poster": "https://images.metahub.space/poster/medium/tt0076759/img",
-   "posterShape": "poster",
-   "releaseInfo": "1977",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science Fiction"
-   ],
-   "description": "Fans of The Matrix love it too.\nYour people: Harrison Ford.\nStreaming on Disney+.",
-   "runtime": "121 min"
-  },
-  {
    "id": "tt1979376",
    "type": "movie",
    "name": "Toy Story 4",
@@ -1100,6 +1084,22 @@
    ],
    "description": "Fans of Avengers: Endgame love it too.\nYour people: Tom Hanks, Bill Hader.\nStreaming on Disney+.",
    "runtime": "100 min"
+  },
+  {
+   "id": "tt0076759",
+   "type": "movie",
+   "name": "Star Wars",
+   "poster": "https://images.metahub.space/poster/medium/tt0076759/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "description": "Fans of The Matrix love it too.\nYour people: Harrison Ford.\nStreaming on Disney+.",
+   "runtime": "121 min"
   },
   {
    "id": "tt2948356",
@@ -1168,22 +1168,6 @@
    "runtime": "115 min"
   },
   {
-   "id": "tt0070909",
-   "type": "movie",
-   "name": "Westworld",
-   "poster": "https://images.metahub.space/poster/medium/tt0070909/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "6.9",
-   "genres": [
-    "Adventure",
-    "Science Fiction",
-    "Western"
-   ],
-   "description": "Narrative match: body-as-prison, civilization-is-a-story, forbidden-knowledge (+6 more).\nFans of Escape from New York love it too.",
-   "runtime": "89 min"
-  },
-  {
    "id": "tt0121766",
    "type": "movie",
    "name": "Star Wars: Episode III - Revenge of the Sith",
@@ -1213,6 +1197,22 @@
    ],
    "description": "Fans of Ocean's Eleven love it too.\nYour people: Kenneth Branagh, Jason Isaacs.\nStreaming on HBO Max.",
    "runtime": "161 min"
+  },
+  {
+   "id": "tt0070909",
+   "type": "movie",
+   "name": "Westworld",
+   "poster": "https://images.metahub.space/poster/medium/tt0070909/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "6.9",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Western"
+   ],
+   "description": "Narrative match: body-as-prison, civilization-is-a-story, forbidden-knowledge (+6 more).\nFans of Escape from New York love it too.",
+   "runtime": "89 min"
   },
   {
    "id": "tt0087469",
@@ -1456,7 +1456,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+.",
+   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+, fuboTV.",
    "runtime": "95 min"
   },
   {
@@ -1526,22 +1526,6 @@
    "runtime": "131 min"
   },
   {
-   "id": "tt7979580",
-   "type": "movie",
-   "name": "The Mitchells vs. the Machines",
-   "poster": "https://images.metahub.space/poster/medium/tt7979580/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.6",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Close to Project Hail Mary in cast and crew.\nFans of Everything Everywhere All at Once love it too.\nStreaming on Netflix.",
-   "runtime": "110 min"
-  },
-  {
    "id": "tt0099088",
    "type": "movie",
    "name": "Back to the Future Part III",
@@ -1556,6 +1540,22 @@
    ],
    "description": "Close to Flight in cast and crew.\nFans of The Terminator love it too.",
    "runtime": "119 min"
+  },
+  {
+   "id": "tt7979580",
+   "type": "movie",
+   "name": "The Mitchells vs. the Machines",
+   "poster": "https://images.metahub.space/poster/medium/tt7979580/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.6",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Close to Project Hail Mary in cast and crew.\nFans of Everything Everywhere All at Once love it too.\nStreaming on Netflix.",
+   "runtime": "110 min"
   },
   {
    "id": "tt2245084",

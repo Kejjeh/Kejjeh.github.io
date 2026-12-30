@@ -245,20 +245,20 @@
    "runtime": "99 min"
   },
   {
-   "id": "tt0851578",
+   "id": "tt0119698",
    "type": "movie",
-   "name": "Paprika",
-   "poster": "https://images.metahub.space/poster/medium/tt0851578/img",
+   "name": "Princess Mononoke",
+   "poster": "https://images.metahub.space/poster/medium/tt0119698/img",
    "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.7",
+   "releaseInfo": "1997",
+   "imdbRating": "8.3",
    "genres": [
+    "Adventure",
     "Animation",
-    "Science Fiction",
-    "Thriller"
+    "Fantasy"
    ],
-   "description": "Narrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+1 more).\nFans of Howl's Moving Castle love it too.\nStreaming on Sony Pictures Core.",
-   "runtime": "90 min"
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "134 min"
   },
   {
    "id": "tt2166834",
@@ -278,20 +278,20 @@
    "runtime": "78 min"
   },
   {
-   "id": "tt0119698",
+   "id": "tt0851578",
    "type": "movie",
-   "name": "Princess Mononoke",
-   "poster": "https://images.metahub.space/poster/medium/tt0119698/img",
+   "name": "Paprika",
+   "poster": "https://images.metahub.space/poster/medium/tt0851578/img",
    "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.3",
+   "releaseInfo": "2006",
+   "imdbRating": "7.7",
    "genres": [
-    "Adventure",
     "Animation",
-    "Fantasy"
+    "Science Fiction",
+    "Thriller"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "134 min"
+   "description": "Narrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+1 more).\nFans of Howl's Moving Castle love it too.\nStreaming on Sony Pictures Core.",
+   "runtime": "90 min"
   },
   {
    "id": "tt0452039",
@@ -311,6 +311,23 @@
    ],
    "description": "Narrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nClose to Squid Game in themes.\nStreaming on HBO Max.",
    "runtime": "103 min"
+  },
+  {
+   "id": "tt3576728",
+   "type": "movie",
+   "name": "Bilal: A New Breed of Hero",
+   "poster": "https://images.metahub.space/poster/medium/tt3576728/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "History"
+   ],
+   "description": "Close to Ferrari in cast and crew.\nYour people: Ian McShane.\nStreaming on Prime Video, Aspire TV, Demand Africa.",
+   "runtime": "109 min"
   },
   {
    "id": "tt0156887",
@@ -344,23 +361,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt3576728",
-   "type": "movie",
-   "name": "Bilal: A New Breed of Hero",
-   "poster": "https://images.metahub.space/poster/medium/tt3576728/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
-    "History"
-   ],
-   "description": "Close to Ferrari in cast and crew.\nYour people: Ian McShane.\nStreaming on Prime Video, Aspire TV, Demand Africa.",
-   "runtime": "109 min"
-  },
-  {
    "id": "tt0094625",
    "type": "movie",
    "name": "Akira",
@@ -389,7 +389,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
    "runtime": "86 min"
   },
   {
@@ -551,7 +551,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Your people: Philip Seymour Hoffman.\nClose to Black Hawk Down in cast and crew.\nStreaming on Philo, AMC+, Sundance Now.",
+   "description": "Close to Black Hawk Down in cast and crew.\nYour people: Philip Seymour Hoffman.\nStreaming on Philo, AMC+, Sundance Now.",
    "runtime": "92 min"
   },
   {
@@ -615,7 +615,7 @@
     "Adventure",
     "Animation"
    ],
-   "description": "Story like The Dark Knight Rises.\nClose to X-Men '97 in themes.",
+   "description": "Close to X-Men '97 in themes.\nStory like The Dark Knight Rises.",
    "runtime": "76 min"
   },
   {
@@ -652,6 +652,22 @@
    "runtime": "101 min"
   },
   {
+   "id": "tt11032374",
+   "type": "movie",
+   "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+   "poster": "https://images.metahub.space/poster/medium/tt11032374/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Masanori Miyake (producer) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
+   "runtime": "117 min"
+  },
+  {
    "id": "tt11079148",
    "type": "movie",
    "name": "Justice League Dark: Apokolips War",
@@ -682,55 +698,8 @@
     "Crime",
     "Science Fiction"
    ],
-   "description": "Story like The Night Agent.\nFans of Howl's Moving Castle love it too.",
+   "description": "Fans of Howl's Moving Castle love it too.\nStory like The Night Agent.",
    "runtime": "85 min"
-  },
-  {
-   "id": "tt11032374",
-   "type": "movie",
-   "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-   "poster": "https://images.metahub.space/poster/medium/tt11032374/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action",
-    "Animation",
-    "Fantasy"
-   ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Masanori Miyake (producer) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
-   "runtime": "117 min"
-  },
-  {
-   "id": "tt0275277",
-   "type": "movie",
-   "name": "Cowboy Bebop: The Movie",
-   "poster": "https://images.metahub.space/poster/medium/tt0275277/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Story like John Wick: Chapter 3 - Parabellum.\nFans of Howl's Moving Castle love it too.",
-   "runtime": "115 min"
-  },
-  {
-   "id": "tt8430054",
-   "type": "movie",
-   "name": "Flee",
-   "poster": "https://images.metahub.space/poster/medium/tt8430054/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.9",
-   "genres": [
-    "Animation",
-    "Documentary"
-   ],
-   "description": "Close to Oblivion in cast and crew.\nFans of The Banshees of Inisherin love it too.",
-   "runtime": "89 min"
   },
   {
    "id": "tt2458948",
@@ -750,21 +719,52 @@
    "runtime": "155 min"
   },
   {
-   "id": "tt33175825",
+   "id": "tt8430054",
    "type": "movie",
-   "name": "Attack on Titan: THE LAST ATTACK",
-   "poster": "https://images.metahub.space/poster/medium/tt33175825/img",
+   "name": "Flee",
+   "poster": "https://images.metahub.space/poster/medium/tt8430054/img",
    "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "8.9",
+   "releaseInfo": "2021",
+   "imdbRating": "7.9",
+   "genres": [
+    "Animation",
+    "Documentary"
+   ],
+   "description": "Close to Oblivion in cast and crew.\nFans of The Banshees of Inisherin love it too.",
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt0275277",
+   "type": "movie",
+   "name": "Cowboy Bebop: The Movie",
+   "poster": "https://images.metahub.space/poster/medium/tt0275277/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Story like John Wick: Chapter 3 - Parabellum.\nFans of Howl's Moving Castle love it too.",
+   "runtime": "115 min"
+  },
+  {
+   "id": "tt11107074",
+   "type": "movie",
+   "name": "My Hero Academia: Heroes Rising",
+   "poster": "https://images.metahub.space/poster/medium/tt11107074/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
    "genres": [
     "Action",
     "Adventure",
     "Animation",
-    "Drama"
+    "Fantasy"
    ],
-   "description": "Story like The Terminator.\nClose to Pacific Rim in themes.\nStreaming on Crunchyroll.",
-   "runtime": "145 min"
+   "description": "Close to Heroes in themes.\nClose to Godzilla Minus Zero in cast and crew.\nStreaming on Netflix, Crunchyroll.",
+   "runtime": "104 min"
   },
   {
    "id": "tt0860906",
@@ -782,6 +782,23 @@
    ],
    "description": "Close to Pacific Rim in themes.\nStory like The Creator.\nStreaming on Netflix, Prime Video.",
    "runtime": "112 min"
+  },
+  {
+   "id": "tt33175825",
+   "type": "movie",
+   "name": "Attack on Titan: THE LAST ATTACK",
+   "poster": "https://images.metahub.space/poster/medium/tt33175825/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Drama"
+   ],
+   "description": "Story like The Terminator.\nClose to Pacific Rim in themes.\nStreaming on Crunchyroll.",
+   "runtime": "145 min"
   },
   {
    "id": "tt0169858",
@@ -816,23 +833,6 @@
    ],
    "description": "Close to The Banshees of Inisherin in cast and crew.\nFans of Howl's Moving Castle love it too.",
    "runtime": "94 min"
-  },
-  {
-   "id": "tt11107074",
-   "type": "movie",
-   "name": "My Hero Academia: Heroes Rising",
-   "poster": "https://images.metahub.space/poster/medium/tt11107074/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
-    "Fantasy"
-   ],
-   "description": "Close to Heroes in themes.\nClose to Godzilla Minus Zero in cast and crew.\nStreaming on Netflix, Crunchyroll.",
-   "runtime": "104 min"
   },
   {
    "id": "tt2967286",
@@ -883,23 +883,6 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt14205554",
-   "type": "movie",
-   "name": "KPop Demon Hunters",
-   "poster": "https://images.metahub.space/poster/medium/tt14205554/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Fantasy",
-    "Music"
-   ],
-   "description": "Story like The Legend of Vox Machina.\nClose to The Hangover in cast and crew.\nStreaming on Netflix.",
-   "runtime": "96 min"
-  },
-  {
    "id": "tt0455326",
    "type": "movie",
    "name": "Aqua Teen Hunger Force Colon Movie Film for Theaters",
@@ -917,6 +900,23 @@
    ],
    "description": "Close to Spider-Man: Into the Spider-Verse in themes.\nFans of Fear and Loathing in Las Vegas love it too.",
    "runtime": "86 min"
+  },
+  {
+   "id": "tt14205554",
+   "type": "movie",
+   "name": "KPop Demon Hunters",
+   "poster": "https://images.metahub.space/poster/medium/tt14205554/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Fantasy",
+    "Music"
+   ],
+   "description": "Story like The Legend of Vox Machina.\nClose to The Hangover in cast and crew.\nStreaming on Netflix.",
+   "runtime": "96 min"
   },
   {
    "id": "tt12415546",
@@ -1016,7 +1016,7 @@
     "Science Fiction",
     "TV Movie"
    ],
-   "description": "Close to Spider-Man: Into the Spider-Verse in themes.\nStory like Future Man.\nStreaming on HBO Max, Paramount+.",
+   "description": "Close to Spider-Man: Into the Spider-Verse in themes.\nClose to Team America: World Police in cast and crew.\nStreaming on HBO Max, Paramount+.",
    "runtime": "49 min"
   },
   {
@@ -1032,7 +1032,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Shares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nShares Robin Atkin Downes (actor) with X-Men '97 (loved), How to Train Your Dragon (liked).\nStreaming on ViX.",
+   "description": "Close to Arcane in themes.\nShares Grey DeLisle (actor) with INVINCIBLE, The Legend of Vox Machina (loved), Sausage Party: Foodtopia (liked).\nStreaming on ViX.",
    "runtime": "80 min"
   },
   {
@@ -1079,7 +1079,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Fans of 2001: A Space Odyssey love it too.\nClose to The Man Who Fell to Earth in themes.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
+   "description": "Close to The Man Who Fell to Earth in themes.\nFans of 2001: A Space Odyssey love it too.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
    "runtime": "72 min"
   },
   {
@@ -1111,7 +1111,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Fans of Dredd love it too.\nShares Takuya Kimura (actor) with Howl's Moving Castle (loved).\nStreaming on MovieSphere+.",
+   "description": "Fans of Dredd love it too.\nClose to War of the Worlds in themes.\nStreaming on MovieSphere+.",
    "runtime": "102 min"
   },
   {
@@ -1129,40 +1129,6 @@
    ],
    "description": "Close to Black Hawk Down in cast and crew.\nClose to Arcane in themes.\nStreaming on Hulu, Philo, AMC+, Sundance Now.",
    "runtime": "94 min"
-  },
-  {
-   "id": "tt2210479",
-   "type": "movie",
-   "name": "Berserk: The Golden Age Arc I - The Egg of the King",
-   "poster": "https://images.metahub.space/poster/medium/tt2210479/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
-    "Drama",
-    "Fantasy"
-   ],
-   "description": "Story like Castlevania: Nocturne.\nClose to Deadpool in themes.",
-   "runtime": "76 min"
-  },
-  {
-   "id": "tt14888874",
-   "type": "movie",
-   "name": "Demon Slayer: Kimetsu no Yaiba Mt. Natagumo Arc",
-   "poster": "https://images.metahub.space/poster/medium/tt14888874/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action",
-    "Animation",
-    "Fantasy"
-   ],
-   "description": "Shares Reina Ueda (actor) with Solo Leveling (loved).\nClose to Preacher in themes.",
-   "runtime": "138 min"
   },
   {
    "id": "tt4272866",
@@ -1200,20 +1166,38 @@
    "runtime": "79 min"
   },
   {
-   "id": "tt0179955",
+   "id": "tt14888874",
    "type": "movie",
-   "name": "Cat City",
-   "poster": "https://images.metahub.space/poster/medium/tt0179955/img",
+   "name": "Demon Slayer: Kimetsu no Yaiba Mt. Natagumo Arc",
+   "poster": "https://images.metahub.space/poster/medium/tt14888874/img",
    "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "8.2",
+   "releaseInfo": "2021",
+   "imdbRating": "8.7",
    "genres": [
+    "Action",
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Shares Reina Ueda (actor) with Solo Leveling (loved).\nClose to Preacher in themes.",
+   "runtime": "138 min"
+  },
+  {
+   "id": "tt2210479",
+   "type": "movie",
+   "name": "Berserk: The Golden Age Arc I - The Egg of the King",
+   "poster": "https://images.metahub.space/poster/medium/tt2210479/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
     "Adventure",
     "Animation",
-    "Comedy"
+    "Drama",
+    "Fantasy"
    ],
-   "description": "Story like Future Man.\nClose to Adaptation. in themes.\nStreaming on Philo, Night Flight+, Fandor, Darkroom, Eternal Family, Midnight Pulp.",
-   "runtime": "96 min"
+   "description": "Story like Castlevania: Nocturne.\nClose to Deadpool in themes.",
+   "runtime": "76 min"
   },
   {
    "id": "tt3262342",
@@ -1233,20 +1217,20 @@
    "runtime": "95 min"
   },
   {
-   "id": "tt0095327",
+   "id": "tt0179955",
    "type": "movie",
-   "name": "Grave of the Fireflies",
-   "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
+   "name": "Cat City",
+   "poster": "https://images.metahub.space/poster/medium/tt0179955/img",
    "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.5",
+   "releaseInfo": "1986",
+   "imdbRating": "8.2",
    "genres": [
+    "Adventure",
     "Animation",
-    "Drama",
-    "War"
+    "Comedy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to The Grand Budapest Hotel in themes.\nStreaming on Netflix.",
-   "runtime": "89 min"
+   "description": "Story like Future Man.\nClose to Adaptation. in themes.\nStreaming on Philo, Night Flight+, Fandor, Darkroom, Eternal Family, Midnight Pulp.",
+   "runtime": "96 min"
   },
   {
    "id": "tt2358911",
@@ -1263,7 +1247,7 @@
     "Drama",
     "Fantasy"
    ],
-   "description": "Fans of Doctor Strange love it too.\nClose to Deadpool in themes.",
+   "description": "Close to Deadpool in themes.\nFans of Doctor Strange love it too.",
    "runtime": "98 min"
   },
   {
@@ -1284,6 +1268,22 @@
    "runtime": "80 min"
   },
   {
+   "id": "tt0095327",
+   "type": "movie",
+   "name": "Grave of the Fireflies",
+   "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.5",
+   "genres": [
+    "Animation",
+    "Drama",
+    "War"
+   ],
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to The Grand Budapest Hotel in themes.\nStreaming on Netflix.",
+   "runtime": "89 min"
+  },
+  {
    "id": "tt7961060",
    "type": "movie",
    "name": "Dragon Ball Super: Broly",
@@ -1296,7 +1296,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nStory like Shōgun.\nStreaming on Disney+, Hulu, Crunchyroll.",
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nClose to The Expanse in themes.\nStreaming on Disney+, Hulu, Crunchyroll.",
    "runtime": "101 min"
   },
   {
@@ -1383,21 +1383,21 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0368667",
+   "id": "tt0107692",
    "type": "movie",
-   "name": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
-   "poster": "https://images.metahub.space/poster/medium/tt0368667/img",
+   "name": "Ninja Scroll",
+   "poster": "https://images.metahub.space/poster/medium/tt0107692/img",
    "posterShape": "poster",
-   "releaseInfo": "2003",
+   "releaseInfo": "1993",
    "imdbRating": "7.8",
    "genres": [
-    "Adventure",
+    "Action",
     "Animation",
-    "Music",
-    "Science Fiction"
+    "Fantasy",
+    "Horror"
    ],
-   "description": "Story like Bugonia.\nClose to Gattaca in themes.",
-   "runtime": "68 min"
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Castlevania in themes.\nStreaming on HiDive, Hidive.",
+   "runtime": "94 min"
   },
   {
    "id": "tt2061702",
@@ -1416,21 +1416,21 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt0107692",
+   "id": "tt0368667",
    "type": "movie",
-   "name": "Ninja Scroll",
-   "poster": "https://images.metahub.space/poster/medium/tt0107692/img",
+   "name": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
+   "poster": "https://images.metahub.space/poster/medium/tt0368667/img",
    "posterShape": "poster",
-   "releaseInfo": "1993",
+   "releaseInfo": "2003",
    "imdbRating": "7.8",
    "genres": [
-    "Action",
+    "Adventure",
     "Animation",
-    "Fantasy",
-    "Horror"
+    "Music",
+    "Science Fiction"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to Castlevania in themes.\nStreaming on HiDive, Hidive.",
-   "runtime": "94 min"
+   "description": "Close to Gattaca in themes.\nStory like Bugonia.",
+   "runtime": "68 min"
   },
   {
    "id": "tt4769824",
@@ -1466,21 +1466,6 @@
    "runtime": "108 min"
   },
   {
-   "id": "tt49317723",
-   "type": "movie",
-   "name": "Hot Wheels Let's Race: Attack of the T-Rex",
-   "poster": "https://images.metahub.space/poster/medium/tt49317723/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Animation",
-    "Family"
-   ],
-   "description": "Story like Pacific Rim.\nClose to Ferrari in themes.\nStreaming on Netflix.",
-   "runtime": "47 min"
-  },
-  {
    "id": "tt9430698",
    "type": "movie",
    "name": "One Piece: Stampede",
@@ -1510,7 +1495,7 @@
     "Drama",
     "War"
    ],
-   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nShares Angelina Jolie (producer) with Mr. & Mrs. Smith (loved), Eternals (liked).",
+   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nClose to The Leftovers in themes.",
    "runtime": "94 min"
   },
   {
@@ -1530,36 +1515,19 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0085218",
+   "id": "tt49317723",
    "type": "movie",
-   "name": "Barefoot Gen",
-   "poster": "https://images.metahub.space/poster/medium/tt0085218/img",
+   "name": "Hot Wheels Let's Race: Attack of the T-Rex",
+   "poster": "https://images.metahub.space/poster/medium/tt49317723/img",
    "posterShape": "poster",
-   "releaseInfo": "1983",
-   "imdbRating": "8.0",
+   "releaseInfo": "2026",
    "genres": [
-    "Adventure",
+    "Action",
     "Animation",
-    "Drama",
-    "War"
+    "Family"
    ],
-   "description": "Story like Oppenheimer.\nClose to Godzilla Minus Zero in themes.\nStreaming on JustWatch TV+, RetroCrush.",
-   "runtime": "83 min"
-  },
-  {
-   "id": "tt0102587",
-   "type": "movie",
-   "name": "Only Yesterday",
-   "poster": "https://images.metahub.space/poster/medium/tt0102587/img",
-   "posterShape": "poster",
-   "releaseInfo": "1991",
-   "imdbRating": "7.6",
-   "genres": [
-    "Animation",
-    "Drama"
-   ],
-   "description": "Shares Toshio Suzuki (producer) with Howl's Moving Castle (loved).\nClose to Mr. & Mrs. Smith in themes.\nStreaming on HBO Max.",
-   "runtime": "119 min"
+   "description": "Story like Pacific Rim.\nClose to Ferrari in themes.\nStreaming on Netflix.",
+   "runtime": "47 min"
   },
   {
    "id": "tt3717532",
@@ -1593,6 +1561,38 @@
    ],
    "description": "Fans of Howl's Moving Castle love it too.\nClose to Donnie Darko in themes.\nStreaming on HBO Max.",
    "runtime": "98 min"
+  },
+  {
+   "id": "tt0102587",
+   "type": "movie",
+   "name": "Only Yesterday",
+   "poster": "https://images.metahub.space/poster/medium/tt0102587/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Drama"
+   ],
+   "description": "Shares Toshio Suzuki (producer) with Howl's Moving Castle (loved).\nClose to Mr. & Mrs. Smith in themes.\nStreaming on HBO Max.",
+   "runtime": "119 min"
+  },
+  {
+   "id": "tt0085218",
+   "type": "movie",
+   "name": "Barefoot Gen",
+   "poster": "https://images.metahub.space/poster/medium/tt0085218/img",
+   "posterShape": "poster",
+   "releaseInfo": "1983",
+   "imdbRating": "8.0",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Drama",
+    "War"
+   ],
+   "description": "Story like Oppenheimer.\nClose to Godzilla Minus Zero in themes.\nStreaming on JustWatch TV+, RetroCrush.",
+   "runtime": "83 min"
   },
   {
    "id": "tt1185616",

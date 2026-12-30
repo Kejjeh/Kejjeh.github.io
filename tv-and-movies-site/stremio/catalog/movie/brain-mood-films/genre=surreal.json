@@ -17,22 +17,6 @@
    "runtime": "119 min"
   },
   {
-   "id": "tt1791528",
-   "type": "movie",
-   "name": "Inherent Vice",
-   "poster": "https://images.metahub.space/poster/medium/tt1791528/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "6.6",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Narrative match: emotionally-brutal-comedy, gaslit-reality, masculinity-in-crisis (+3 more).\nClose to One Battle After Another in cast and crew.",
-   "runtime": "149 min"
-  },
-  {
    "id": "tt5104604",
    "type": "movie",
    "name": "Isle of Dogs",
@@ -47,6 +31,22 @@
    ],
    "description": "Close to Asteroid City in cast and crew.\nYour people: Edward Norton, Jeff Goldblum, Bryan Cranston (+4 more).\nStreaming on HBO Max, Cinemax.",
    "runtime": "101 min"
+  },
+  {
+   "id": "tt1791528",
+   "type": "movie",
+   "name": "Inherent Vice",
+   "poster": "https://images.metahub.space/poster/medium/tt1791528/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "6.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Narrative match: emotionally-brutal-comedy, gaslit-reality, masculinity-in-crisis (+3 more).\nClose to One Battle After Another in cast and crew.",
+   "runtime": "149 min"
   },
   {
    "id": "tt1490017",
@@ -67,21 +67,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0118749",
-   "type": "movie",
-   "name": "Boogie Nights",
-   "poster": "https://images.metahub.space/poster/medium/tt0118749/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Fans of Magnolia love it too.\nYour people: Julianne Moore, Philip Seymour Hoffman, Don Cheadle (+1 more).",
-   "runtime": "156 min"
-  },
-  {
    "id": "tt1748122",
    "type": "movie",
    "name": "Moonrise Kingdom",
@@ -96,6 +81,21 @@
    ],
    "description": "Fans of The Grand Budapest Hotel love it too.\nClose to Asteroid City in cast and crew.",
    "runtime": "94 min"
+  },
+  {
+   "id": "tt0118749",
+   "type": "movie",
+   "name": "Boogie Nights",
+   "poster": "https://images.metahub.space/poster/medium/tt0118749/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Fans of Magnolia love it too.\nYour people: Julianne Moore, Philip Seymour Hoffman, Don Cheadle (+1 more).",
+   "runtime": "156 min"
   },
   {
    "id": "tt0432283",
@@ -148,22 +148,6 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt0100935",
-   "type": "movie",
-   "name": "Wild at Heart",
-   "poster": "https://images.metahub.space/poster/medium/tt0100935/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "7.2",
-   "genres": [
-    "Crime",
-    "Romance",
-    "Thriller"
-   ],
-   "description": "Narrative match: dread-without-horror, gaslit-reality.\nYour people: Nicolas Cage, Harry Dean Stanton, Willem Dafoe.\nStreaming on Criterion Channel.",
-   "runtime": "125 min"
-  },
-  {
    "id": "tt1757678",
    "type": "movie",
    "name": "Avatar: Fire and Ash",
@@ -178,6 +162,22 @@
    ],
    "description": "Close to Avatar: The Way of Water in cast and crew.\nYour people: Cliff Curtis, Zoe Saldaña, Stephen Lang (+1 more).\nStreaming on Disney+.",
    "runtime": "198 min"
+  },
+  {
+   "id": "tt0100935",
+   "type": "movie",
+   "name": "Wild at Heart",
+   "poster": "https://images.metahub.space/poster/medium/tt0100935/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.2",
+   "genres": [
+    "Crime",
+    "Romance",
+    "Thriller"
+   ],
+   "description": "Narrative match: dread-without-horror, gaslit-reality.\nYour people: Nicolas Cage, Harry Dean Stanton, Willem Dafoe.\nStreaming on Criterion Channel.",
+   "runtime": "125 min"
   },
   {
    "id": "tt3783958",
@@ -273,6 +273,21 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt1306980",
+   "type": "movie",
+   "name": "50/50",
+   "poster": "https://images.metahub.space/poster/medium/tt1306980/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to This Is the End in cast and crew.\nFans of The Social Network love it too.\nStreaming on Lionsgate+.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt0443543",
    "type": "movie",
    "name": "The Illusionist",
@@ -288,21 +303,6 @@
    ],
    "description": "Fans of The Prestige love it too.\nYour people: Edward Norton, Eddie Marsan, Paul Giamatti (+1 more).\nStreaming on Philo, AMC+, Sundance Now, FlixFling.",
    "runtime": "110 min"
-  },
-  {
-   "id": "tt1306980",
-   "type": "movie",
-   "name": "50/50",
-   "poster": "https://images.metahub.space/poster/medium/tt1306980/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to This Is the End in cast and crew.\nFans of The Social Network love it too.\nStreaming on Lionsgate+.",
-   "runtime": "100 min"
   },
   {
    "id": "tt0088846",
@@ -473,7 +473,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Your people: George Clooney, Robert Downey Jr., Woody Harrelson.\nFans of Fear and Loathing in Las Vegas love it too.",
+   "description": "Your people: George Clooney, Robert Downey Jr., Woody Harrelson.\nClose to Michael Clayton in cast and crew.",
    "runtime": "100 min"
   },
   {
@@ -509,22 +509,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt1605783",
-   "type": "movie",
-   "name": "Midnight in Paris",
-   "poster": "https://images.metahub.space/poster/medium/tt1605783/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Fans of The Grand Budapest Hotel love it too.\nYour people: Marion Cotillard, Rachel McAdams, Tom Hiddleston (+1 more).\nStreaming on Sony Pictures Core.",
-   "runtime": "94 min"
-  },
-  {
    "id": "tt5083738",
    "type": "movie",
    "name": "The Favourite",
@@ -541,6 +525,22 @@
    "runtime": "120 min"
   },
   {
+   "id": "tt1605783",
+   "type": "movie",
+   "name": "Midnight in Paris",
+   "poster": "https://images.metahub.space/poster/medium/tt1605783/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Fans of The Grand Budapest Hotel love it too.\nYour people: Marion Cotillard, Rachel McAdams, Tom Hiddleston (+1 more).\nStreaming on Sony Pictures Core.",
+   "runtime": "94 min"
+  },
+  {
    "id": "tt0330373",
    "type": "movie",
    "name": "Harry Potter and the Goblet of Fire",
@@ -554,22 +554,6 @@
    ],
    "description": "Your people: Ralph Fiennes, Robert Pattinson, Gary Oldman (+1 more).\nFans of Iron Man love it too.\nStreaming on HBO Max, YouTube TV.",
    "runtime": "157 min"
-  },
-  {
-   "id": "tt31450459",
-   "type": "movie",
-   "name": "Digger",
-   "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Your people: John Goodman, Robert John Burke, Michael Stuhlbarg (+1 more).\nClose to The Agency in cast and crew.",
-   "runtime": "129 min"
   },
   {
    "id": "tt0319061",
@@ -605,22 +589,6 @@
    "runtime": "127 min"
   },
   {
-   "id": "tt14230458",
-   "type": "movie",
-   "name": "Poor Things",
-   "poster": "https://images.metahub.space/poster/medium/tt14230458/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Science Fiction"
-   ],
-   "description": "Your people: Mark Ruffalo, Willem Dafoe, Emma Stone (+1 more).\nClose to Bugonia in cast and crew.\nStreaming on Hulu.",
-   "runtime": "141 min"
-  },
-  {
    "id": "tt0452694",
    "type": "movie",
    "name": "The Time Traveler's Wife",
@@ -637,6 +605,22 @@
    "runtime": "107 min"
   },
   {
+   "id": "tt14230458",
+   "type": "movie",
+   "name": "Poor Things",
+   "poster": "https://images.metahub.space/poster/medium/tt14230458/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Science Fiction"
+   ],
+   "description": "Your people: Mark Ruffalo, Willem Dafoe, Emma Stone (+1 more).\nClose to Bugonia in cast and crew.\nStreaming on Hulu.",
+   "runtime": "141 min"
+  },
+  {
    "id": "tt0083866",
    "type": "movie",
    "name": "E.T. the Extra-Terrestrial",
@@ -651,22 +635,6 @@
    ],
    "description": "Close to Schindler's List in cast and crew.\nFans of The Terminator love it too.\nStreaming on Peacock, Starz, Peacock Premium+.",
    "runtime": "115 min"
-  },
-  {
-   "id": "tt0116922",
-   "type": "movie",
-   "name": "Lost Highway",
-   "poster": "https://images.metahub.space/poster/medium/tt0116922/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+3 more).\nFans of A Clockwork Orange love it too.\nStreaming on Criterion Channel.",
-   "runtime": "134 min"
   },
   {
    "id": "tt0088763",
@@ -717,6 +685,21 @@
    "runtime": "135 min"
   },
   {
+   "id": "tt0387808",
+   "type": "movie",
+   "name": "Idiocracy",
+   "poster": "https://images.metahub.space/poster/medium/tt0387808/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "6.5",
+   "genres": [
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Your people: Stephen Root, Patrick Fischler.\nFans of Tropic Thunder love it too.\nStreaming on Prime Video.",
+   "runtime": "85 min"
+  },
+  {
    "id": "tt1315981",
    "type": "movie",
    "name": "A Single Man",
@@ -732,35 +715,20 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0090756",
+   "id": "tt0116922",
    "type": "movie",
-   "name": "Blue Velvet",
-   "poster": "https://images.metahub.space/poster/medium/tt0090756/img",
+   "name": "Lost Highway",
+   "poster": "https://images.metahub.space/poster/medium/tt0116922/img",
    "posterShape": "poster",
-   "releaseInfo": "1986",
-   "imdbRating": "7.7",
+   "releaseInfo": "1997",
+   "imdbRating": "7.6",
    "genres": [
-    "Crime",
+    "Drama",
     "Mystery",
     "Thriller"
    ],
-   "description": "Narrative match: dread-without-horror, gaslit-reality, return-of-the-repressed (+1 more).\nFans of A Clockwork Orange love it too.",
-   "runtime": "120 min"
-  },
-  {
-   "id": "tt0387808",
-   "type": "movie",
-   "name": "Idiocracy",
-   "poster": "https://images.metahub.space/poster/medium/tt0387808/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "6.5",
-   "genres": [
-    "Comedy",
-    "Science Fiction"
-   ],
-   "description": "Your people: Stephen Root, Patrick Fischler.\nFans of Tropic Thunder love it too.\nStreaming on Prime Video.",
-   "runtime": "85 min"
+   "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+3 more).\nFans of A Clockwork Orange love it too.\nStreaming on Criterion Channel.",
+   "runtime": "134 min"
   },
   {
    "id": "tt0947798",
@@ -777,6 +745,22 @@
    ],
    "description": "Fans of Shutter Island love it too.\nClose to Zodiac in cast and crew.",
    "runtime": "108 min"
+  },
+  {
+   "id": "tt0090756",
+   "type": "movie",
+   "name": "Blue Velvet",
+   "poster": "https://images.metahub.space/poster/medium/tt0090756/img",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Narrative match: dread-without-horror, gaslit-reality, return-of-the-repressed (+1 more).\nFans of A Clockwork Orange love it too.",
+   "runtime": "120 min"
   },
   {
    "id": "tt0118971",
@@ -937,22 +921,6 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt0138704",
-   "type": "movie",
-   "name": "Pi",
-   "poster": "https://images.metahub.space/poster/medium/tt0138704/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "7.3",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Narrative match: conspiracy-destroys-you, dread-without-horror, ego-dissolution (+7 more).\nFans of A Clockwork Orange love it too.\nStreaming on JustWatch TV+.",
-   "runtime": "84 min"
-  },
-  {
    "id": "tt0417741",
    "type": "movie",
    "name": "Harry Potter and the Half-Blood Prince",
@@ -996,6 +964,22 @@
    ],
    "description": "Fans of Iron Man love it too.\nClose to Children of Men in cast and crew.\nStreaming on fuboTV, HBO Max.",
    "runtime": "141 min"
+  },
+  {
+   "id": "tt0138704",
+   "type": "movie",
+   "name": "Pi",
+   "poster": "https://images.metahub.space/poster/medium/tt0138704/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Narrative match: conspiracy-destroys-you, dread-without-horror, ego-dissolution (+7 more).\nFans of A Clockwork Orange love it too.\nStreaming on JustWatch TV+.",
+   "runtime": "84 min"
   },
   {
    "id": "tt1049413",
@@ -1096,21 +1080,6 @@
    "runtime": "108 min"
   },
   {
-   "id": "tt1527186",
-   "type": "movie",
-   "name": "Melancholia",
-   "poster": "https://images.metahub.space/poster/medium/tt1527186/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.1",
-   "genres": [
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Your people: Kirsten Dunst, Stellan Skarsgård, John Hurt.\nClose to Casino Royale in cast and crew.\nStreaming on fuboTV, Peacock, Peacock Premium+, Magnolia Selects, Monsters and Nightmares.",
-   "runtime": "136 min"
-  },
-  {
    "id": "tt0460791",
    "type": "movie",
    "name": "The Fall",
@@ -1127,18 +1096,19 @@
    "runtime": "117 min"
   },
   {
-   "id": "tt0113677",
+   "id": "tt1527186",
    "type": "movie",
-   "name": "Living in Oblivion",
-   "poster": "https://images.metahub.space/poster/medium/tt0113677/img",
+   "name": "Melancholia",
+   "poster": "https://images.metahub.space/poster/medium/tt1527186/img",
    "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.5",
+   "releaseInfo": "2011",
+   "imdbRating": "7.1",
    "genres": [
-    "Comedy"
+    "Drama",
+    "Science Fiction"
    ],
-   "description": "Your people: Steve Buscemi, Catherine Keener, Kevin Corrigan.\nClose to We're the Millers in cast and crew.\nStreaming on Philo, Fandor, Shout! Factory, Cineverse.",
-   "runtime": "90 min"
+   "description": "Your people: Kirsten Dunst, Stellan Skarsgård, John Hurt.\nClose to Casino Royale in cast and crew.\nStreaming on fuboTV, Peacock, Peacock Premium+, Magnolia Selects, Monsters and Nightmares.",
+   "runtime": "136 min"
   },
   {
    "id": "tt0268380",
@@ -1172,7 +1142,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+.",
+   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+, fuboTV.",
    "runtime": "95 min"
   },
   {
@@ -1192,6 +1162,20 @@
    "runtime": "124 min"
   },
   {
+   "id": "tt0113677",
+   "type": "movie",
+   "name": "Living in Oblivion",
+   "poster": "https://images.metahub.space/poster/medium/tt0113677/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Your people: Steve Buscemi, Catherine Keener, Kevin Corrigan.\nClose to We're the Millers in cast and crew.\nStreaming on Philo, Fandor, Shout! Factory, Cineverse.",
+   "runtime": "90 min"
+  },
+  {
    "id": "tt0435761",
    "type": "movie",
    "name": "Toy Story 3",
@@ -1204,7 +1188,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Fans of Inception love it too.\nYour people: Tom Hanks.\nStreaming on Disney+.",
+   "description": "Fans of Inception love it too.\nClose to Oblivion in cast and crew.\nStreaming on Disney+.",
    "runtime": "103 min"
   },
   {
@@ -1287,22 +1271,6 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt0107048",
-   "type": "movie",
-   "name": "Groundhog Day",
-   "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Fans of The Terminator love it too.\nYour people: Michael Shannon.\nStreaming on Philo, AMC, Sony Pictures Core.",
-   "runtime": "101 min"
-  },
-  {
    "id": "tt3915174",
    "type": "movie",
    "name": "Puss in Boots: The Last Wish",
@@ -1321,20 +1289,36 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0327137",
+   "id": "tt0107048",
    "type": "movie",
-   "name": "Secondhand Lions",
-   "poster": "https://images.metahub.space/poster/medium/tt0327137/img",
+   "name": "Groundhog Day",
+   "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
    "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.5",
+   "releaseInfo": "1993",
+   "imdbRating": "8.0",
    "genres": [
     "Comedy",
-    "Drama",
-    "Family"
+    "Fantasy",
+    "Romance"
    ],
-   "description": "Close to The Iron Giant in cast and crew.\nYour people: Michael Caine.\nStreaming on Philo.",
-   "runtime": "111 min"
+   "description": "Fans of The Terminator love it too.\nYour people: Michael Shannon.\nStreaming on Philo, AMC, Sony Pictures Core.",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt0099088",
+   "type": "movie",
+   "name": "Back to the Future Part III",
+   "poster": "https://images.metahub.space/poster/medium/tt0099088/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Science Fiction"
+   ],
+   "description": "Close to Flight in cast and crew.\nFans of The Terminator love it too.",
+   "runtime": "119 min"
   },
   {
    "id": "tt7979580",
@@ -1353,20 +1337,20 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt0099088",
+   "id": "tt0327137",
    "type": "movie",
-   "name": "Back to the Future Part III",
-   "poster": "https://images.metahub.space/poster/medium/tt0099088/img",
+   "name": "Secondhand Lions",
+   "poster": "https://images.metahub.space/poster/medium/tt0327137/img",
    "posterShape": "poster",
-   "releaseInfo": "1990",
+   "releaseInfo": "2003",
    "imdbRating": "7.5",
    "genres": [
-    "Adventure",
     "Comedy",
-    "Science Fiction"
+    "Drama",
+    "Family"
    ],
-   "description": "Close to Flight in cast and crew.\nFans of The Terminator love it too.",
-   "runtime": "119 min"
+   "description": "Close to The Iron Giant in cast and crew.\nYour people: Michael Caine.\nStreaming on Philo.",
+   "runtime": "111 min"
   },
   {
    "id": "tt0126029",
@@ -1479,21 +1463,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0085794",
-   "type": "movie",
-   "name": "The King of Comedy",
-   "poster": "https://images.metahub.space/poster/medium/tt0085794/img",
-   "posterShape": "poster",
-   "releaseInfo": "1982",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Casino in cast and crew.\nYour people: Robert De Niro.\nStreaming on Prime Video, Criterion Channel.",
-   "runtime": "109 min"
-  },
-  {
    "id": "tt0114709",
    "type": "movie",
    "name": "Toy Story",
@@ -1509,6 +1478,35 @@
    ],
    "description": "Fans of Jurassic Park love it too.\nClose to The Avengers in cast and crew.\nStreaming on Disney+.",
    "runtime": "81 min"
+  },
+  {
+   "id": "tt0085794",
+   "type": "movie",
+   "name": "The King of Comedy",
+   "poster": "https://images.metahub.space/poster/medium/tt0085794/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Casino in cast and crew.\nYour people: Robert De Niro.\nStreaming on Prime Video, Criterion Channel.",
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt38773219",
+   "type": "movie",
+   "name": "Ebenezer",
+   "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "description": "Close to Sicario in cast and crew.\nShares Nathaniel Halpern (writer) with Tales from the Loop, Legion (loved).",
+   "runtime": "115 min"
   },
   {
    "id": "tt0085959",
@@ -1540,20 +1538,6 @@
    "runtime": "113 min"
   },
   {
-   "id": "tt38773219",
-   "type": "movie",
-   "name": "Ebenezer",
-   "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Fantasy"
-   ],
-   "description": "Close to Sicario in cast and crew.\nShares Nathaniel Halpern (writer) with Tales from the Loop, Legion (loved).",
-   "runtime": "115 min"
-  },
-  {
    "id": "tt0072431",
    "type": "movie",
    "name": "Young Frankenstein",
@@ -1582,6 +1566,23 @@
    ],
    "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nYour people: Clark Gregg.",
    "runtime": "95 min"
+  },
+  {
+   "id": "tt2321555",
+   "type": "movie",
+   "name": "The Cat in the Hat",
+   "poster": "https://images.metahub.space/poster/medium/tt2321555/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Your people: Giancarlo Esposito, Bill Hader.\nClose to Barry in cast and crew.",
+   "runtime": "108 min"
   }
  ]
 }

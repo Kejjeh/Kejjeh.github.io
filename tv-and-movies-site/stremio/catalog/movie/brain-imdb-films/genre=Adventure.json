@@ -321,7 +321,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Story like Ferrari.\nClose to Ferrari in themes.",
+   "description": "Close to Ferrari in themes.\nStory like Ferrari.",
    "runtime": "88 min"
   },
   {
@@ -561,7 +561,7 @@
     "Adventure",
     "Fantasy"
    ],
-   "description": "Story like The Last Kingdom.\nClose to Game of Thrones in themes.\nStreaming on Netflix, Hulu.",
+   "description": "Close to Game of Thrones in themes.\nStory like The Last Kingdom.\nStreaming on Netflix, Hulu.",
    "runtime": "167 min"
   },
   {
@@ -594,7 +594,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Shared genres: Adventure, Comedy, Drama.\nStreaming on Criterion Channel.",
+   "description": "Close to Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb in themes.\nShared genres: Adventure, Comedy, Drama.\nStreaming on Criterion Channel.",
    "runtime": "105 min"
   },
   {
@@ -659,7 +659,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+.",
+   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+, fuboTV.",
    "runtime": "95 min"
   },
   {
@@ -1061,7 +1061,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Fans of Jurassic Park love it too.\nShares Mary McDonnell (actor) with Battlestar Galactica, Donnie Darko (loved).\nStreaming on fuboTV, MGM+, Philo, YouTube TV.",
+   "description": "Fans of Jurassic Park love it too.\nClose to Warrior in themes.\nStreaming on fuboTV, MGM+, Philo, YouTube TV.",
    "runtime": "181 min"
   },
   {
@@ -1368,21 +1368,6 @@
    "runtime": "113 min"
   },
   {
-   "id": "tt0454876",
-   "type": "movie",
-   "name": "Life of Pi",
-   "poster": "https://images.metahub.space/poster/medium/tt0454876/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.9",
-   "genres": [
-    "Adventure",
-    "Drama"
-   ],
-   "description": "Fans of Interstellar love it too.\nClose to The Big Short in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "127 min"
-  },
-  {
    "id": "tt0299977",
    "type": "movie",
    "name": "Hero",
@@ -1398,6 +1383,21 @@
    ],
    "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to Reservoir Dogs in cast and crew.",
    "runtime": "99 min"
+  },
+  {
+   "id": "tt0454876",
+   "type": "movie",
+   "name": "Life of Pi",
+   "poster": "https://images.metahub.space/poster/medium/tt0454876/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.9",
+   "genres": [
+    "Adventure",
+    "Drama"
+   ],
+   "description": "Fans of Interstellar love it too.\nClose to The Big Short in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "127 min"
   },
   {
    "id": "tt0054331",
@@ -1444,7 +1444,7 @@
     "Adventure",
     "Drama"
    ],
-   "description": "Story like The Game.\nShares Werner Herzog (writer) with Jack Reacher (liked).\nStreaming on Prime Video, fuboTV, Philo, Fandor, Night Flight+, Shout! Factory, Cineverse.",
+   "description": "Story like The Game.\nClose to Django Unchained in themes.\nStreaming on Prime Video, fuboTV, Philo, Fandor, Night Flight+, Shout! Factory, Cineverse.",
    "runtime": "157 min"
   },
   {
@@ -1515,6 +1515,22 @@
    "runtime": "161 min"
   },
   {
+   "id": "tt0034240",
+   "type": "movie",
+   "name": "Sullivan's Travels",
+   "poster": "https://images.metahub.space/poster/medium/tt0034240/img",
+   "posterShape": "poster",
+   "releaseInfo": "1941",
+   "imdbRating": "7.9",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Romance"
+   ],
+   "description": "Story like Being John Malkovich.\nClose to The Good Place in themes.\nStreaming on YouTube TV.",
+   "runtime": "91 min"
+  },
+  {
    "id": "tt0028691",
    "type": "movie",
    "name": "Captains Courageous",
@@ -1531,20 +1547,20 @@
    "runtime": "115 min"
   },
   {
-   "id": "tt0034240",
+   "id": "tt0029843",
    "type": "movie",
-   "name": "Sullivan's Travels",
-   "poster": "https://images.metahub.space/poster/medium/tt0034240/img",
+   "name": "The Adventures of Robin Hood",
+   "poster": "https://images.metahub.space/poster/medium/tt0029843/img",
    "posterShape": "poster",
-   "releaseInfo": "1941",
+   "releaseInfo": "1938",
    "imdbRating": "7.9",
    "genres": [
+    "Action",
     "Adventure",
-    "Comedy",
     "Romance"
    ],
-   "description": "Story like Being John Malkovich.\nClose to The Good Place in themes.\nStreaming on YouTube TV.",
-   "runtime": "91 min"
+   "description": "Close to Black Sails in themes.\nStory like Deadpool 2.",
+   "runtime": "102 min"
   },
   {
    "id": "tt34956443",
@@ -1562,22 +1578,6 @@
    ],
    "description": "Close to Arcane in themes.\nStory like Mr. Nobody.\nStreaming on HBO Max.",
    "runtime": "144 min"
-  },
-  {
-   "id": "tt0029843",
-   "type": "movie",
-   "name": "The Adventures of Robin Hood",
-   "poster": "https://images.metahub.space/poster/medium/tt0029843/img",
-   "posterShape": "poster",
-   "releaseInfo": "1938",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Romance"
-   ],
-   "description": "Close to Black Sails in themes.\nStory like Deadpool 2.",
-   "runtime": "102 min"
   },
   {
    "id": "tt5104604",

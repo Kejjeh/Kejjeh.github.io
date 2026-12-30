@@ -253,7 +253,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Your people: George Clooney, Robert Downey Jr., Woody Harrelson.\nFans of Fear and Loathing in Las Vegas love it too.",
+   "description": "Your people: George Clooney, Robert Downey Jr., Woody Harrelson.\nClose to Michael Clayton in cast and crew.",
    "runtime": "100 min"
   },
   {
@@ -402,6 +402,36 @@
    "runtime": "121 min"
   },
   {
+   "id": "tt6499752",
+   "type": "movie",
+   "name": "Upgrade",
+   "poster": "https://images.metahub.space/poster/medium/tt6499752/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of John Wick love it too.\nClose to The Invisible Man in cast and crew.\nStreaming on Netflix.",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt0382625",
+   "type": "movie",
+   "name": "The Da Vinci Code",
+   "poster": "https://images.metahub.space/poster/medium/tt0382625/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Fans of Ocean's Twelve love it too.\nClose to Cowboys & Aliens in cast and crew.\nStreaming on Netflix, VIX, ViX, Starz, Sony Pictures Core.",
+   "runtime": "149 min"
+  },
+  {
    "id": "tt0113568",
    "type": "movie",
    "name": "Ghost in the Shell",
@@ -432,22 +462,6 @@
    ],
    "description": "Narrative match: body-as-prison, civilization-is-a-story, forbidden-knowledge (+6 more).\nFans of Escape from New York love it too.",
    "runtime": "89 min"
-  },
-  {
-   "id": "tt6499752",
-   "type": "movie",
-   "name": "Upgrade",
-   "poster": "https://images.metahub.space/poster/medium/tt6499752/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of John Wick love it too.\nClose to The Invisible Man in cast and crew.\nStreaming on Netflix.",
-   "runtime": "100 min"
   },
   {
    "id": "tt0075860",
@@ -732,6 +746,20 @@
    "runtime": "129 min"
   },
   {
+   "id": "tt1187064",
+   "type": "movie",
+   "name": "Triangle",
+   "poster": "https://images.metahub.space/poster/medium/tt1187064/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "6.9",
+   "genres": [
+    "Horror"
+   ],
+   "description": "Fans of Coherence love it too.\nYour people: Michael Dorman.\nStreaming on Prime Video, fuboTV, Peacock, Philo, Peacock Premium+.",
+   "runtime": "99 min"
+  },
+  {
    "id": "tt0094625",
    "type": "movie",
    "name": "Akira",
@@ -746,20 +774,6 @@
    ],
    "description": "Fans of Blade Runner love it too.\nClose to The Matrix in themes.\nStreaming on Crunchyroll.",
    "runtime": "124 min"
-  },
-  {
-   "id": "tt1187064",
-   "type": "movie",
-   "name": "Triangle",
-   "poster": "https://images.metahub.space/poster/medium/tt1187064/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "6.9",
-   "genres": [
-    "Horror"
-   ],
-   "description": "Fans of Coherence love it too.\nYour people: Michael Dorman.\nStreaming on Prime Video, fuboTV, Peacock, Philo, Peacock Premium+.",
-   "runtime": "99 min"
   },
   {
    "id": "tt0054387",
@@ -826,21 +840,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt0480669",
-   "type": "movie",
-   "name": "Timecrimes",
-   "poster": "https://images.metahub.space/poster/medium/tt0480669/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.1",
-   "genres": [
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of Primer love it too.\nStory like The Butterfly Effect.\nStreaming on JustWatch TV+, Magnolia Selects, Monsters and Nightmares.",
-   "runtime": "92 min"
-  },
-  {
    "id": "tt2669336",
    "type": "movie",
    "name": "Time Lapse",
@@ -855,6 +854,21 @@
    ],
    "description": "Fans of Coherence love it too.\nStory like Halt and Catch Fire.\nStreaming on XLTV.",
    "runtime": "104 min"
+  },
+  {
+   "id": "tt0480669",
+   "type": "movie",
+   "name": "Timecrimes",
+   "poster": "https://images.metahub.space/poster/medium/tt0480669/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.1",
+   "genres": [
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of Primer love it too.\nStory like The Butterfly Effect.\nStreaming on JustWatch TV+, Magnolia Selects, Monsters and Nightmares.",
+   "runtime": "92 min"
   },
   {
    "id": "tt0074812",
@@ -962,7 +976,7 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Fans of 2001: A Space Odyssey love it too.\nStory like Project Hail Mary.",
+   "description": "Fans of 2001: A Space Odyssey love it too.\nClose to The Expanse in themes.",
    "runtime": "89 min"
   },
   {
@@ -981,21 +995,6 @@
    "runtime": "148 min"
   },
   {
-   "id": "tt11464826",
-   "type": "movie",
-   "name": "The Social Dilemma",
-   "poster": "https://images.metahub.space/poster/medium/tt11464826/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.6",
-   "genres": [
-    "Documentary",
-    "Drama"
-   ],
-   "description": "Fans of The Trial of the Chicago 7 love it too.\nStory like Mr. Robot.\nStreaming on Netflix.",
-   "runtime": "95 min"
-  },
-  {
    "id": "tt1260502",
    "type": "movie",
    "name": "Ghost in the Shell 2.0",
@@ -1009,8 +1008,23 @@
     "Crime",
     "Science Fiction"
    ],
-   "description": "Story like The Night Agent.\nFans of Howl's Moving Castle love it too.",
+   "description": "Fans of Howl's Moving Castle love it too.\nStory like The Night Agent.",
    "runtime": "85 min"
+  },
+  {
+   "id": "tt11464826",
+   "type": "movie",
+   "name": "The Social Dilemma",
+   "poster": "https://images.metahub.space/poster/medium/tt11464826/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.6",
+   "genres": [
+    "Documentary",
+    "Drama"
+   ],
+   "description": "Fans of The Trial of the Chicago 7 love it too.\nStory like Mr. Robot.\nStreaming on Netflix.",
+   "runtime": "95 min"
   },
   {
    "id": "tt2458948",
@@ -1080,21 +1094,6 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt12446086",
-   "type": "movie",
-   "name": "Legend of the White Dragon",
-   "poster": "https://images.metahub.space/poster/medium/tt12446086/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Science Fiction"
-   ],
-   "description": "Close to John Wick: Chapter 3 - Parabellum in cast and crew.\nClose to Prison Break in themes.\nStreaming on Prime Video.",
-   "runtime": "97 min"
-  },
-  {
    "id": "tt0052357",
    "type": "movie",
    "name": "Vertigo",
@@ -1126,21 +1125,6 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt0024184",
-   "type": "movie",
-   "name": "The Invisible Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
-   "posterShape": "poster",
-   "releaseInfo": "1933",
-   "imdbRating": "7.6",
-   "genres": [
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
-   "runtime": "71 min"
-  },
-  {
    "id": "tt0929629",
    "type": "movie",
    "name": "Stargate: Continuum",
@@ -1156,6 +1140,21 @@
    ],
    "description": "Close to Avengers: Endgame in themes.\nStory like Terminator 2: Judgment Day.\nStreaming on Prime Video.",
    "runtime": "98 min"
+  },
+  {
+   "id": "tt0024184",
+   "type": "movie",
+   "name": "The Invisible Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
+   "posterShape": "poster",
+   "releaseInfo": "1933",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
+   "runtime": "71 min"
   },
   {
    "id": "tt4981966",
@@ -1174,6 +1173,22 @@
    "runtime": "164 min"
   },
   {
+   "id": "tt0083922",
+   "type": "movie",
+   "name": "Fanny and Alexander",
+   "poster": "https://images.metahub.space/poster/medium/tt0083922/img",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Mystery"
+   ],
+   "description": "Your people: Peter Stormare.\nClose to Magnolia in themes.\nStreaming on HBO Max, Criterion Channel, TCM.",
+   "runtime": "188 min"
+  },
+  {
    "id": "tt0069293",
    "type": "movie",
    "name": "Solaris",
@@ -1186,24 +1201,8 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Story like Project Hail Mary.\nClose to Dream Scenario in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Dream Scenario in themes.\nStory like Project Hail Mary.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "167 min"
-  },
-  {
-   "id": "tt0093191",
-   "type": "movie",
-   "name": "Wings of Desire",
-   "poster": "https://images.metahub.space/poster/medium/tt0093191/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Story like Under the Silver Lake.\nShares Bruno Ganz (actor) with Downfall (loved).\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "128 min"
   },
   {
    "id": "tt0758742",
@@ -1222,19 +1221,20 @@
    "runtime": "126 min"
   },
   {
-   "id": "tt0079944",
+   "id": "tt0093191",
    "type": "movie",
-   "name": "Stalker",
-   "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
+   "name": "Wings of Desire",
+   "poster": "https://images.metahub.space/poster/medium/tt0093191/img",
    "posterShape": "poster",
-   "releaseInfo": "1979",
-   "imdbRating": "8.0",
+   "releaseInfo": "1987",
+   "imdbRating": "7.9",
    "genres": [
     "Drama",
-    "Science Fiction"
+    "Fantasy",
+    "Romance"
    ],
-   "description": "Close to Pantheon in themes.\nFans of 2001: A Space Odyssey love it too.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "162 min"
+   "description": "Story like Under the Silver Lake.\nShares Bruno Ganz (actor) with Downfall (loved).\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "128 min"
   },
   {
    "id": "tt4983780",
@@ -1251,6 +1251,21 @@
    ],
    "description": "Close to Animals in themes.\nStory like The Trial of the Chicago 7.\nStreaming on Prime Video.",
    "runtime": "147 min"
+  },
+  {
+   "id": "tt0079944",
+   "type": "movie",
+   "name": "Stalker",
+   "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Close to Pantheon in themes.\nFans of 2001: A Space Odyssey love it too.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "162 min"
   },
   {
    "id": "tt0038733",
@@ -1382,6 +1397,21 @@
    "runtime": "132 min"
   },
   {
+   "id": "tt0068205",
+   "type": "movie",
+   "name": "Love in the Afternoon",
+   "poster": "https://images.metahub.space/poster/medium/tt0068205/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Adaptation. in themes.\nShares Barbet Schroeder (producer) with Mad Men.\nStreaming on HBO Max, Criterion Channel, TCM.",
+   "runtime": "97 min"
+  },
+  {
    "id": "tt2358592",
    "type": "movie",
    "name": "Lucia",
@@ -1398,21 +1428,6 @@
    "runtime": "136 min"
   },
   {
-   "id": "tt0068205",
-   "type": "movie",
-   "name": "Love in the Afternoon",
-   "poster": "https://images.metahub.space/poster/medium/tt0068205/img",
-   "posterShape": "poster",
-   "releaseInfo": "1972",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to Adaptation. in themes.\nShares Barbet Schroeder (producer) with Mad Men.\nStreaming on HBO Max, Criterion Channel, TCM.",
-   "runtime": "97 min"
-  },
-  {
    "id": "tt0249241",
    "type": "movie",
    "name": "Werckmeister Harmonies",
@@ -1425,6 +1440,21 @@
    ],
    "description": "Close to Enemy in themes.\nStory like Gone Girl.\nStreaming on Criterion Channel, Klassiki.",
    "runtime": "139 min"
+  },
+  {
+   "id": "tt0086022",
+   "type": "movie",
+   "name": "Nostalgia",
+   "poster": "https://images.metahub.space/poster/medium/tt0086022/img",
+   "posterShape": "poster",
+   "releaseInfo": "1983",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Inception in themes.\nShared genres: Drama, Romance.\nStreaming on Klassiki, Kino Film Collection.",
+   "runtime": "124 min"
   },
   {
    "id": "tt0111495",
@@ -1441,21 +1471,6 @@
    ],
    "description": "Close to Oblivion in themes.\nStory like The Lobster.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "100 min"
-  },
-  {
-   "id": "tt0086022",
-   "type": "movie",
-   "name": "Nostalgia",
-   "poster": "https://images.metahub.space/poster/medium/tt0086022/img",
-   "posterShape": "poster",
-   "releaseInfo": "1983",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to Inception in themes.\nShared genres: Drama, Romance.\nStreaming on Klassiki, Kino Film Collection.",
-   "runtime": "124 min"
   },
   {
    "id": "tt0133363",
@@ -1503,36 +1518,6 @@
    "runtime": "139 min"
   },
   {
-   "id": "tt0374546",
-   "type": "movie",
-   "name": "Spring, Summer, Fall, Winter... and Spring",
-   "poster": "https://images.metahub.space/poster/medium/tt0374546/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to The Matrix Revolutions in themes.\nFans of Eternal Sunshine of the Spotless Mind love it too.",
-   "runtime": "103 min"
-  },
-  {
-   "id": "tt0021884",
-   "type": "movie",
-   "name": "Frankenstein",
-   "poster": "https://images.metahub.space/poster/medium/tt0021884/img",
-   "posterShape": "poster",
-   "releaseInfo": "1931",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Close to Godzilla Minus One in themes.\nStory like The Creator.",
-   "runtime": "70 min"
-  },
-  {
    "id": "tt0038348",
    "type": "movie",
    "name": "Beauty and the Beast",
@@ -1547,6 +1532,20 @@
    ],
    "description": "Close to Moneyball in themes.\nShared genres: Drama, Fantasy, Romance.\nStreaming on HBO Max, Kanopy, Criterion Channel.",
    "runtime": "96 min"
+  },
+  {
+   "id": "tt0374546",
+   "type": "movie",
+   "name": "Spring, Summer, Fall, Winter... and Spring",
+   "poster": "https://images.metahub.space/poster/medium/tt0374546/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to The Matrix Revolutions in themes.\nFans of Eternal Sunshine of the Spotless Mind love it too.",
+   "runtime": "103 min"
   },
   {
    "id": "tt1037850",
@@ -1565,19 +1564,20 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt0061065",
+   "id": "tt0021884",
    "type": "movie",
-   "name": "The Face of Another",
-   "poster": "https://images.metahub.space/poster/medium/tt0061065/img",
+   "name": "Frankenstein",
+   "poster": "https://images.metahub.space/poster/medium/tt0021884/img",
    "posterShape": "poster",
-   "releaseInfo": "1966",
-   "imdbRating": "7.8",
+   "releaseInfo": "1931",
+   "imdbRating": "7.7",
    "genres": [
     "Drama",
+    "Horror",
     "Science Fiction"
    ],
-   "description": "Close to Primer in themes.\nStory like Enemy.\nStreaming on Criterion Channel.",
-   "runtime": "122 min"
+   "description": "Close to Godzilla Minus One in themes.\nStory like The Creator.",
+   "runtime": "70 min"
   }
  ]
 }

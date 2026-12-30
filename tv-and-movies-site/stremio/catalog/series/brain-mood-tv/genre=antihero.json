@@ -87,23 +87,23 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Narrative match: emotionally-brutal-comedy, found-family, masculinity-in-crisis (+2 more).\nYour people: John Goodman, Walton Goggins.\nStreaming on HBO Max.",
+   "description": "Narrative match: emotionally-brutal-comedy, found-family, masculinity-in-crisis (+2 more).\nYour people: John Goodman, Walton Goggins.\nStreaming on HBO Max, Paramount+.",
    "runtime": "4 seasons, 36 episodes"
   },
   {
-   "id": "tt0384766",
+   "id": "tt18335752",
    "type": "series",
-   "name": "Rome",
-   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
+   "name": "1923",
+   "poster": "https://images.metahub.space/poster/medium/tt18335752/img",
    "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.7",
+   "releaseInfo": "2022",
+   "imdbRating": "8.3",
    "genres": [
-    "Action & Adventure",
-    "Drama"
+    "Drama",
+    "Western"
    ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 22 episodes"
+   "description": "Close to Mayor of Kingstown in cast and crew.\nYour people: Harrison Ford, Peter Stormare, Robert Patrick.\nStreaming on Paramount+.",
+   "runtime": "2 seasons, 15 episodes"
   },
   {
    "id": "tt0286486",
@@ -122,19 +122,34 @@
    "runtime": "7 seasons, 88 episodes"
   },
   {
-   "id": "tt18335752",
+   "id": "tt0384766",
    "type": "series",
-   "name": "1923",
-   "poster": "https://images.metahub.space/poster/medium/tt18335752/img",
+   "name": "Rome",
+   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.3",
+   "releaseInfo": "2005",
+   "imdbRating": "8.7",
    "genres": [
-    "Drama",
-    "Western"
+    "Action & Adventure",
+    "Drama"
    ],
-   "description": "Close to Mayor of Kingstown in cast and crew.\nYour people: Harrison Ford, Peter Stormare, Robert Patrick.\nStreaming on Paramount+.",
-   "runtime": "2 seasons, 15 episodes"
+   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 22 episodes"
+  },
+  {
+   "id": "tt31121364",
+   "type": "series",
+   "name": "Death by Lightning",
+   "poster": "https://images.metahub.space/poster/medium/tt31121364/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Your people: Michael Shannon, Matt Ross, Bradley Whitford (+2 more).\nClose to Game of Thrones in cast and crew.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 4 episodes"
   },
   {
    "id": "tt2017109",
@@ -167,21 +182,6 @@
    "runtime": "2 seasons, 18 episodes"
   },
   {
-   "id": "tt31121364",
-   "type": "series",
-   "name": "Death by Lightning",
-   "poster": "https://images.metahub.space/poster/medium/tt31121364/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Your people: Michael Shannon, Matt Ross, Bradley Whitford (+2 more).\nClose to Game of Thrones in cast and crew.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 4 episodes"
-  },
-  {
    "id": "tt0914387",
    "type": "series",
    "name": "Damages",
@@ -196,6 +196,22 @@
    ],
    "description": "Narrative match: corporate-hellscape, failed-fathers, obsession-that-consumes (+2 more).\nStays good on IMDb for 48.4 hours.\nStreaming on Prime Video, Hulu.",
    "runtime": "5 seasons, 59 episodes"
+  },
+  {
+   "id": "tt3322312",
+   "type": "series",
+   "name": "Marvel's Daredevil",
+   "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to The Martian in cast and crew.\nStays good on IMDb for 53.6 hours.\nStreaming on Disney+.",
+   "runtime": "3 seasons, 39 episodes"
   },
   {
    "id": "tt0118421",
@@ -227,22 +243,6 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt3322312",
-   "type": "series",
-   "name": "Marvel's Daredevil",
-   "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to The Martian in cast and crew.\nStays good on IMDb for 53.6 hours.\nStreaming on Disney+.",
-   "runtime": "3 seasons, 39 episodes"
-  },
-  {
    "id": "tt0248654",
    "type": "series",
    "name": "Six Feet Under",
@@ -270,21 +270,6 @@
    ],
    "description": "Narrative match: empires-decline, masculinity-in-crisis, power-demands-cruelty (+2 more).\nClose to The Wire in cast and crew.\nStreaming on HBO Max.",
    "runtime": "3 seasons, 25 episodes"
-  },
-  {
-   "id": "tt2183404",
-   "type": "series",
-   "name": "Rectify",
-   "poster": "https://images.metahub.space/poster/medium/tt2183404/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Narrative match: failed-fathers, masculinity-in-crisis, moral-injury (+4 more).\nStays good on IMDb for 44.2 hours.\nStreaming on Netflix, Philo, AMC+, Spectrum On Demand.",
-   "runtime": "4 seasons, 30 episodes"
   },
   {
    "id": "tt10160804",
@@ -318,20 +303,19 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
-   "id": "tt2980696",
+   "id": "tt2183404",
    "type": "series",
-   "name": "Quarry",
-   "poster": "https://images.metahub.space/poster/medium/tt2980696/img",
+   "name": "Rectify",
+   "poster": "https://images.metahub.space/poster/medium/tt2183404/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.0",
+   "releaseInfo": "2013",
+   "imdbRating": "8.3",
    "genres": [
-    "Action & Adventure",
     "Crime",
     "Drama"
    ],
-   "description": "Narrative match: man-against-the-world, masculinity-in-crisis, moral-injury (+4 more).\nClose to True Detective in cast and crew.\nStreaming on Cinemax, Spectrum On Demand.",
-   "runtime": "1 season, 8 episodes"
+   "description": "Narrative match: failed-fathers, masculinity-in-crisis, moral-injury (+4 more).\nStays good on IMDb for 44.2 hours.\nStreaming on Netflix, Philo, AMC+, Spectrum On Demand.",
+   "runtime": "4 seasons, 30 episodes"
   },
   {
    "id": "tt10244600",
@@ -376,6 +360,22 @@
    ],
    "description": "Your people: Jeffrey Tambor, Michael Cera, Chris Diamantopoulos.\nStays good on IMDb for 63.5 hours.\nStreaming on Netflix.",
    "runtime": "5 seasons, 84 episodes"
+  },
+  {
+   "id": "tt2980696",
+   "type": "series",
+   "name": "Quarry",
+   "poster": "https://images.metahub.space/poster/medium/tt2980696/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Narrative match: man-against-the-world, masculinity-in-crisis, moral-injury (+4 more).\nClose to True Detective in cast and crew.\nStreaming on Cinemax, Spectrum On Demand.",
+   "runtime": "1 season, 8 episodes"
   },
   {
    "id": "tt5516154",
@@ -456,6 +456,21 @@
    "runtime": "1 season, 8 episodes"
   },
   {
+   "id": "tt37196475",
+   "type": "series",
+   "name": "Frisco King",
+   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Mayor of Kingstown in cast and crew.\nYour people: Samuel L. Jackson.\nStreaming on Paramount+.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
    "id": "tt1255913",
    "type": "series",
    "name": "Bored to Death",
@@ -487,19 +502,20 @@
    "runtime": "Miniseries, 9 episodes"
   },
   {
-   "id": "tt37196475",
+   "id": "tt0368479",
    "type": "series",
-   "name": "Frisco King",
-   "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
+   "name": "Cold Case",
+   "poster": "https://images.metahub.space/poster/medium/tt0368479/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "2003",
+   "imdbRating": "7.7",
    "genres": [
-    "Comedy",
     "Crime",
-    "Drama"
+    "Drama",
+    "Mystery"
    ],
-   "description": "Close to Mayor of Kingstown in cast and crew.\nYour people: Samuel L. Jackson.\nStreaming on Paramount+.",
-   "runtime": "1 season, 8 episodes"
+   "description": "Stays good on IMDb for 92.6 hours.\nClose to Person of Interest in cast and crew.\nStreaming on YouTube TV.",
+   "runtime": "7 seasons, 156 episodes"
   },
   {
    "id": "tt0874936",
@@ -516,22 +532,6 @@
    ],
    "description": "Close to House in cast and crew.\nStays good on IMDb for 20.5 hours.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
    "runtime": "2 seasons, 32 episodes"
-  },
-  {
-   "id": "tt0368479",
-   "type": "series",
-   "name": "Cold Case",
-   "poster": "https://images.metahub.space/poster/medium/tt0368479/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 92.6 hours.\nClose to Person of Interest in cast and crew.\nStreaming on YouTube TV.",
-   "runtime": "7 seasons, 156 episodes"
   },
   {
    "id": "tt5640558",
@@ -625,20 +625,18 @@
    "runtime": "8 seasons, 96 episodes"
   },
   {
-   "id": "tt5460226",
+   "id": "tt3766376",
    "type": "series",
-   "name": "Search Party",
-   "poster": "https://images.metahub.space/poster/medium/tt5460226/img",
+   "name": "Vice Principals",
+   "poster": "https://images.metahub.space/poster/medium/tt3766376/img",
    "posterShape": "poster",
    "releaseInfo": "2016",
-   "imdbRating": "7.6",
+   "imdbRating": "8.0",
    "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
+    "Comedy"
    ],
-   "description": "Narrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+3 more).\nStays good on IMDb for 13.8 hours.\nStreaming on Netflix.",
-   "runtime": "5 seasons, 50 episodes"
+   "description": "Close to Pineapple Express in cast and crew.\nStays good on IMDb for 17.2 hours.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 18 episodes"
   },
   {
    "id": "tt6866266",
@@ -654,20 +652,6 @@
    ],
    "description": "Your people: David Morse, Benicio del Toro.\nClose to Tropic Thunder in cast and crew.\nStreaming on fuboTV, Paramount+.",
    "runtime": "Miniseries, 7 episodes"
-  },
-  {
-   "id": "tt3766376",
-   "type": "series",
-   "name": "Vice Principals",
-   "poster": "https://images.metahub.space/poster/medium/tt3766376/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Close to Pineapple Express in cast and crew.\nStays good on IMDb for 17.2 hours.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 18 episodes"
   },
   {
    "id": "tt2406376",
@@ -714,6 +698,22 @@
    ],
    "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 21.2 hours.\nStreaming on Paramount+.",
    "runtime": "4 seasons, 39 episodes"
+  },
+  {
+   "id": "tt5460226",
+   "type": "series",
+   "name": "Search Party",
+   "poster": "https://images.metahub.space/poster/medium/tt5460226/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Narrative match: emotionally-brutal-comedy, masculinity-in-crisis, nihilist-comedy (+3 more).\nStays good on IMDb for 13.8 hours.\nStreaming on Netflix.",
+   "runtime": "5 seasons, 50 episodes"
   },
   {
    "id": "tt1637727",
@@ -807,22 +807,6 @@
    "runtime": "1 season, 13 episodes"
   },
   {
-   "id": "tt0247082",
-   "type": "series",
-   "name": "CSI: Crime Scene Investigation",
-   "poster": "https://images.metahub.space/poster/medium/tt0247082/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 169.4 hours.\nClose to Nikita in cast and crew.\nStreaming on Hulu, Paramount+.",
-   "runtime": "15 seasons, 335 episodes"
-  },
-  {
    "id": "tt0197182",
    "type": "series",
    "name": "Third Watch",
@@ -838,19 +822,20 @@
    "runtime": "6 seasons, 131 episodes"
   },
   {
-   "id": "tt4301160",
+   "id": "tt0247082",
    "type": "series",
-   "name": "Black Bird",
-   "poster": "https://images.metahub.space/poster/medium/tt4301160/img",
+   "name": "CSI: Crime Scene Investigation",
+   "poster": "https://images.metahub.space/poster/medium/tt0247082/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.1",
+   "releaseInfo": "2000",
+   "imdbRating": "7.7",
    "genres": [
     "Crime",
-    "Drama"
+    "Drama",
+    "Mystery"
    ],
-   "description": "Close to Shutter Island in cast and crew.\nYour people: Taron Egerton.\nStreaming on Apple TV.",
-   "runtime": "Miniseries, 6 episodes"
+   "description": "Stays good on IMDb for 169.4 hours.\nClose to Nikita in cast and crew.\nStreaming on Hulu, Paramount+.",
+   "runtime": "15 seasons, 335 episodes"
   },
   {
    "id": "tt0387199",
@@ -883,6 +868,21 @@
    "runtime": "Miniseries, 13 episodes"
   },
   {
+   "id": "tt4301160",
+   "type": "series",
+   "name": "Black Bird",
+   "poster": "https://images.metahub.space/poster/medium/tt4301160/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Shutter Island in cast and crew.\nYour people: Taron Egerton.\nStreaming on Apple TV.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt2357547",
    "type": "series",
    "name": "Marvel's Jessica Jones",
@@ -896,22 +896,6 @@
    ],
    "description": "Stays good on IMDb for 25.3 hours.\nClose to House in cast and crew.\nStreaming on Disney+.",
    "runtime": "3 seasons, 39 episodes"
-  },
-  {
-   "id": "tt1699748",
-   "type": "series",
-   "name": "Hell on Wheels",
-   "poster": "https://images.metahub.space/poster/medium/tt1699748/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Western"
-   ],
-   "description": "Stays good on IMDb for 52.5 hours.\nClose to Lanterns in cast and crew.\nStreaming on Paramount+, Philo, AMC+, Spectrum On Demand, Lionsgate+.",
-   "runtime": "5 seasons, 57 episodes"
   },
   {
    "id": "tt1600194",
@@ -930,6 +914,22 @@
    "runtime": "10 seasons, 240 episodes"
   },
   {
+   "id": "tt1699748",
+   "type": "series",
+   "name": "Hell on Wheels",
+   "poster": "https://images.metahub.space/poster/medium/tt1699748/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Stays good on IMDb for 52.5 hours.\nClose to Lanterns in cast and crew.\nStreaming on Paramount+, Philo, AMC+, Spectrum On Demand, Lionsgate+.",
+   "runtime": "5 seasons, 57 episodes"
+  },
+  {
    "id": "tt14586350",
    "type": "series",
    "name": "Love & Death",
@@ -943,21 +943,6 @@
    ],
    "description": "Your people: Jesse Plemons, Elizabeth Olsen.\nClose to The Newsroom in cast and crew.\nStreaming on Netflix, HBO Max.",
    "runtime": "Miniseries, 7 episodes"
-  },
-  {
-   "id": "tt34991493",
-   "type": "series",
-   "name": "Dutton Ranch",
-   "poster": "https://images.metahub.space/poster/medium/tt34991493/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 8 hours.\nStreaming on Paramount+.",
-   "runtime": "1 season, 9 episodes"
   },
   {
    "id": "tt8064302",
@@ -976,19 +961,19 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
-   "id": "tt7440726",
+   "id": "tt34991493",
    "type": "series",
-   "name": "Your Honor",
-   "poster": "https://images.metahub.space/poster/medium/tt7440726/img",
+   "name": "Dutton Ranch",
+   "poster": "https://images.metahub.space/poster/medium/tt34991493/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.6",
+   "releaseInfo": "2026",
+   "imdbRating": "8.2",
    "genres": [
-    "Crime",
-    "Drama"
+    "Drama",
+    "Western"
    ],
-   "description": "Your people: Bryan Cranston, Michael Stuhlbarg.\nClose to Conclave in cast and crew.\nStreaming on fuboTV, Paramount+.",
-   "runtime": "2 seasons, 20 episodes"
+   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 8 hours.\nStreaming on Paramount+.",
+   "runtime": "1 season, 9 episodes"
   },
   {
    "id": "tt2193021",
@@ -1021,20 +1006,6 @@
    "runtime": "7 seasons, 84 episodes"
   },
   {
-   "id": "tt0275140",
-   "type": "series",
-   "name": "Law & Order: Criminal Intent",
-   "poster": "https://images.metahub.space/poster/medium/tt0275140/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 125.5 hours.\nClose to The Wire in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "10 seasons, 195 episodes"
-  },
-  {
    "id": "tt2467372",
    "type": "series",
    "name": "Brooklyn Nine-Nine",
@@ -1050,19 +1021,33 @@
    "runtime": "8 seasons, 152 episodes"
   },
   {
-   "id": "tt1034007",
+   "id": "tt7440726",
    "type": "series",
-   "name": "Alias Grace",
-   "poster": "https://images.metahub.space/poster/medium/tt1034007/img",
+   "name": "Your Honor",
+   "poster": "https://images.metahub.space/poster/medium/tt7440726/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
+   "releaseInfo": "2020",
    "imdbRating": "7.6",
    "genres": [
     "Crime",
     "Drama"
    ],
-   "description": "Close to Mr. Nobody in cast and crew.\nYour people: Anna Paquin.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 6 episodes"
+   "description": "Your people: Bryan Cranston, Michael Stuhlbarg.\nClose to Conclave in cast and crew.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt0275140",
+   "type": "series",
+   "name": "Law & Order: Criminal Intent",
+   "poster": "https://images.metahub.space/poster/medium/tt0275140/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 125.5 hours.\nClose to The Wire in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "10 seasons, 195 episodes"
   },
   {
    "id": "tt10155688",
@@ -1079,6 +1064,21 @@
    ],
    "description": "Close to The Accountant in cast and crew.\nStays good on IMDb for 7.7 hours.\nStreaming on HBO Max.",
    "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt1034007",
+   "type": "series",
+   "name": "Alias Grace",
+   "poster": "https://images.metahub.space/poster/medium/tt1034007/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Mr. Nobody in cast and crew.\nYour people: Anna Paquin.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt2006374",
@@ -1112,6 +1112,20 @@
    "runtime": "6 seasons, 81 episodes"
   },
   {
+   "id": "tt0106079",
+   "type": "series",
+   "name": "NYPD Blue",
+   "poster": "https://images.metahub.space/poster/medium/tt0106079/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 279.3 hours.\nClose to Prison Break in cast and crew.",
+   "runtime": "12 seasons, 261 episodes"
+  },
+  {
    "id": "tt28013708",
    "type": "series",
    "name": "Task",
@@ -1125,20 +1139,6 @@
    ],
    "description": "Close to Collateral in cast and crew.\nYour people: Mark Ruffalo.\nStreaming on HBO Max, Spectrum On Demand.",
    "runtime": "2 seasons, 7 episodes"
-  },
-  {
-   "id": "tt0106079",
-   "type": "series",
-   "name": "NYPD Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0106079/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 279.3 hours.\nClose to Prison Break in cast and crew.",
-   "runtime": "12 seasons, 261 episodes"
   },
   {
    "id": "tt0460627",
@@ -1156,6 +1156,20 @@
    "runtime": "12 seasons, 246 episodes"
   },
   {
+   "id": "tt1442437",
+   "type": "series",
+   "name": "Modern Family",
+   "poster": "https://images.metahub.space/poster/medium/tt1442437/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 140.9 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, YouTube TV, Peacock Premium+.",
+   "runtime": "11 seasons, 250 episodes"
+  },
+  {
    "id": "tt3216586",
    "type": "series",
    "name": "The Brink",
@@ -1168,21 +1182,6 @@
    ],
    "description": "Close to Ocean's Eleven in cast and crew.\nYour people: Tim Robbins.",
    "runtime": "1 season, 10 episodes"
-  },
-  {
-   "id": "tt26670955",
-   "type": "series",
-   "name": "A Man on the Inside",
-   "poster": "https://images.metahub.space/poster/medium/tt26670955/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Close to The Good Place in cast and crew.\nStays good on IMDb for 6.7 hours.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 16 episodes"
   },
   {
    "id": "tt2191671",
@@ -1201,20 +1200,6 @@
    "runtime": "7 seasons, 154 episodes"
   },
   {
-   "id": "tt1442437",
-   "type": "series",
-   "name": "Modern Family",
-   "poster": "https://images.metahub.space/poster/medium/tt1442437/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 140.9 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, YouTube TV, Peacock Premium+.",
-   "runtime": "11 seasons, 250 episodes"
-  },
-  {
    "id": "tt1190689",
    "type": "series",
    "name": "Nurse Jackie",
@@ -1228,6 +1213,21 @@
    ],
    "description": "Stays good on IMDb for 33.6 hours.\nYour people: Steve Buscemi, Bobby Cannavale.\nStreaming on Lionsgate+.",
    "runtime": "7 seasons, 80 episodes"
+  },
+  {
+   "id": "tt26670955",
+   "type": "series",
+   "name": "A Man on the Inside",
+   "poster": "https://images.metahub.space/poster/medium/tt26670955/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Close to The Good Place in cast and crew.\nStays good on IMDb for 6.7 hours.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 16 episodes"
   },
   {
    "id": "tt2137109",
@@ -1255,7 +1255,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Your people: Daniel Kaluuya, Dev Patel.\nStays good on IMDb for 39.3 hours.\nStreaming on Hulu.",
+   "description": "Stays good on IMDb for 39.3 hours.\nYour people: Daniel Kaluuya, Dev Patel.\nStreaming on Hulu.",
    "runtime": "7 seasons, 61 episodes"
   },
   {
@@ -1284,7 +1284,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Your people: Brad Pitt, Stanley Tucci.\nClose to The Big Short in cast and crew.\nStreaming on Hulu.",
+   "description": "Close to The Big Short in cast and crew.\nYour people: Brad Pitt, Stanley Tucci.\nStreaming on Hulu.",
    "runtime": "2 seasons, 16 episodes"
   },
   {
@@ -1318,36 +1318,6 @@
    "runtime": "2 seasons, 17 episodes"
   },
   {
-   "id": "tt31806037",
-   "type": "series",
-   "name": "Adolescence",
-   "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Snatch in cast and crew.\nYour people: Brad Pitt.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 4 episodes"
-  },
-  {
-   "id": "tt6040674",
-   "type": "series",
-   "name": "Waco",
-   "poster": "https://images.metahub.space/poster/medium/tt6040674/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.8",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Your people: Michael Shannon, John Leguizamo.\nClose to Whiplash in cast and crew.\nStreaming on Paramount+.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt3502172",
    "type": "series",
    "name": "Mozart in the Jungle",
@@ -1379,34 +1349,34 @@
    "runtime": "5 seasons, 20 episodes"
   },
   {
-   "id": "tt2393813",
+   "id": "tt31806037",
    "type": "series",
-   "name": "Graceland",
-   "poster": "https://images.metahub.space/poster/medium/tt2393813/img",
+   "name": "Adolescence",
+   "poster": "https://images.metahub.space/poster/medium/tt31806037/img",
    "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.6",
+   "releaseInfo": "2025",
+   "imdbRating": "8.1",
    "genres": [
-    "Action & Adventure",
     "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 28.3 hours.\nClose to American Psycho in cast and crew.\nStreaming on Hulu.",
-   "runtime": "3 seasons, 38 episodes"
+   "description": "Close to Snatch in cast and crew.\nYour people: Brad Pitt.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 4 episodes"
   },
   {
-   "id": "tt0442632",
+   "id": "tt6040674",
    "type": "series",
-   "name": "Bleak House",
-   "poster": "https://images.metahub.space/poster/medium/tt0442632/img",
+   "name": "Waco",
+   "poster": "https://images.metahub.space/poster/medium/tt6040674/img",
    "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.3",
+   "releaseInfo": "2018",
+   "imdbRating": "7.8",
    "genres": [
+    "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 16.1 hours.\nYour people: Gillian Anderson.\nStreaming on Prime Video, Hulu, Peacock, Britbox, BritBox, Peacock Premium+.",
-   "runtime": "1 season, 15 episodes"
+   "description": "Your people: Michael Shannon, John Leguizamo.\nClose to Whiplash in cast and crew.\nStreaming on Paramount+.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt2183641",
@@ -1425,6 +1395,20 @@
    "runtime": "5 seasons, 36 episodes"
   },
   {
+   "id": "tt0442632",
+   "type": "series",
+   "name": "Bleak House",
+   "poster": "https://images.metahub.space/poster/medium/tt0442632/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 16.1 hours.\nYour people: Gillian Anderson.\nStreaming on Prime Video, Hulu, Peacock, Britbox, BritBox, Peacock Premium+.",
+   "runtime": "1 season, 15 episodes"
+  },
+  {
    "id": "tt3673794",
    "type": "series",
    "name": "Kingdom",
@@ -1437,6 +1421,38 @@
    ],
    "description": "Stays good on IMDb for 42.6 hours.\nClose to The West Wing in cast and crew.\nStreaming on Prime Video.",
    "runtime": "3 seasons, 40 episodes"
+  },
+  {
+   "id": "tt2188671",
+   "type": "series",
+   "name": "Bates Motel",
+   "poster": "https://images.metahub.space/poster/medium/tt2188671/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 51.8 hours.\nClose to The Departed in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "5 seasons, 50 episodes"
+  },
+  {
+   "id": "tt2393813",
+   "type": "series",
+   "name": "Graceland",
+   "poster": "https://images.metahub.space/poster/medium/tt2393813/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 28.3 hours.\nClose to American Psycho in cast and crew.\nStreaming on Hulu.",
+   "runtime": "3 seasons, 38 episodes"
   },
   {
    "id": "tt5164196",
@@ -1456,37 +1472,6 @@
    "runtime": "3 seasons, 55 episodes"
   },
   {
-   "id": "tt4635276",
-   "type": "series",
-   "name": "Master of None",
-   "poster": "https://images.metahub.space/poster/medium/tt4635276/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 22.1 hours.\nClose to The Good Place in cast and crew.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 25 episodes"
-  },
-  {
-   "id": "tt2188671",
-   "type": "series",
-   "name": "Bates Motel",
-   "poster": "https://images.metahub.space/poster/medium/tt2188671/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 51.8 hours.\nClose to The Departed in cast and crew.\nStreaming on Prime Video.",
-   "runtime": "5 seasons, 50 episodes"
-  },
-  {
    "id": "tt5052460",
    "type": "series",
    "name": "Taken",
@@ -1504,20 +1489,34 @@
    "runtime": "2 seasons, 26 episodes"
   },
   {
-   "id": "tt1778108",
+   "id": "tt4635276",
    "type": "series",
-   "name": "The Hour",
-   "poster": "https://images.metahub.space/poster/medium/tt1778108/img",
+   "name": "Master of None",
+   "poster": "https://images.metahub.space/poster/medium/tt4635276/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 22.1 hours.\nClose to The Good Place in cast and crew.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 25 episodes"
+  },
+  {
+   "id": "tt1600199",
+   "type": "series",
+   "name": "Franklin & Bash",
+   "poster": "https://images.metahub.space/poster/medium/tt1600199/img",
    "posterShape": "poster",
    "releaseInfo": "2011",
-   "imdbRating": "8.0",
+   "imdbRating": "7.6",
    "genres": [
-    "Crime",
-    "Drama",
-    "War & Politics"
+    "Comedy",
+    "Drama"
    ],
-   "description": "Your people: Ben Whishaw, Hannah John-Kamen.\nStays good on IMDb for 13.3 hours.\nStreaming on AcornTV, Spectrum On Demand, Acorn TV.",
-   "runtime": "2 seasons, 12 episodes"
+   "description": "Stays good on IMDb for 13.9 hours.\nClose to The West Wing in cast and crew.\nStreaming on Philo.",
+   "runtime": "4 seasons, 40 episodes"
   }
  ]
 }

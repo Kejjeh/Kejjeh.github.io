@@ -313,6 +313,22 @@
    "runtime": "90 min"
   },
   {
+   "id": "tt2358592",
+   "type": "movie",
+   "name": "Lucia",
+   "poster": "https://images.metahub.space/poster/medium/tt2358592/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.3",
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Thriller"
+   ],
+   "description": "Close to Legion in themes.\nStory like Westworld.\nStreaming on Sun Nxt.",
+   "runtime": "136 min"
+  },
+  {
    "id": "tt8652818",
    "type": "movie",
    "name": "Violet Evergarden: The Movie",
@@ -328,22 +344,6 @@
    ],
    "description": "Close to The Leftovers in themes.\nShares Yoko Kogawa (producer) with Attack on Titan.\nStreaming on Netflix.",
    "runtime": "140 min"
-  },
-  {
-   "id": "tt2358592",
-   "type": "movie",
-   "name": "Lucia",
-   "poster": "https://images.metahub.space/poster/medium/tt2358592/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.3",
-   "genres": [
-    "Fantasy",
-    "Romance",
-    "Thriller"
-   ],
-   "description": "Close to Legion in themes.\nStory like Westworld.\nStreaming on Sun Nxt.",
-   "runtime": "136 min"
   },
   {
    "id": "tt0457430",
@@ -438,7 +438,7 @@
     "Adventure",
     "Fantasy"
    ],
-   "description": "Story like The Last Kingdom.\nClose to Game of Thrones in themes.\nStreaming on Netflix, Hulu.",
+   "description": "Close to Game of Thrones in themes.\nStory like The Last Kingdom.\nStreaming on Netflix, Hulu.",
    "runtime": "167 min"
   },
   {
@@ -535,7 +535,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
    "runtime": "86 min"
   },
   {
@@ -601,24 +601,8 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to Nope in themes.\nStreaming on HBO Max.",
+   "description": "Close to Nope in themes.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
    "runtime": "117 min"
-  },
-  {
-   "id": "tt0016847",
-   "type": "movie",
-   "name": "Faust",
-   "poster": "https://images.metahub.space/poster/medium/tt0016847/img",
-   "posterShape": "poster",
-   "releaseInfo": "1926",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Close to 12 Monkeys in themes.\nStory like Schindler's List.\nStreaming on MUBI, Kino Film Collection.",
-   "runtime": "106 min"
   },
   {
    "id": "tt0032138",
@@ -635,6 +619,22 @@
    ],
    "description": "Close to Howl's Moving Castle in themes.\nStory like Howl's Moving Castle.\nStreaming on HBO Max.",
    "runtime": "102 min"
+  },
+  {
+   "id": "tt0016847",
+   "type": "movie",
+   "name": "Faust",
+   "poster": "https://images.metahub.space/poster/medium/tt0016847/img",
+   "posterShape": "poster",
+   "releaseInfo": "1926",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Close to 12 Monkeys in themes.\nStory like Schindler's List.\nStreaming on MUBI, Kino Film Collection.",
+   "runtime": "106 min"
   },
   {
    "id": "tt0044008",
@@ -1394,22 +1394,6 @@
    "runtime": "158 min"
   },
   {
-   "id": "tt2061702",
-   "type": "movie",
-   "name": "Hotarubi no Mori e",
-   "poster": "https://images.metahub.space/poster/medium/tt2061702/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nClose to Solo Leveling in cast and crew.",
-   "runtime": "45 min"
-  },
-  {
    "id": "tt0107692",
    "type": "movie",
    "name": "Ninja Scroll",
@@ -1425,6 +1409,22 @@
    ],
    "description": "Fans of Howl's Moving Castle love it too.\nClose to Castlevania in themes.\nStreaming on HiDive, Hidive.",
    "runtime": "94 min"
+  },
+  {
+   "id": "tt2061702",
+   "type": "movie",
+   "name": "Hotarubi no Mori e",
+   "poster": "https://images.metahub.space/poster/medium/tt2061702/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Shares Masanori Miyake (producer) with Solo Leveling (loved).\nClose to Solo Leveling in cast and crew.",
+   "runtime": "45 min"
   },
   {
    "id": "tt0013442",

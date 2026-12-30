@@ -7,16 +7,6 @@ X-WR-CALNAME:TV & Movies
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:radar-movie-1170608@tv-and-movies-brain
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Dune: Part Three (movie)
-DESCRIPTION:Directed by Denis Villeneuve\, who you follow · Next in the Du
- ne Collection\, which you've partly seen
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:radar-movie-1003596@tv-and-movies-brain
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -161,10 +151,9 @@ DTSTAMP:20271215T000000Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
 SUMMARY:Avengers: Secret Wars (movie)
-DESCRIPTION:Directed by Joe Russo\, who you follow · Directed by Martin Sc
- orsese\, who you follow · Written by Stephen McFeely\, who you follow · 
- Directed by Anthony Russo\, who you follow · Next in The Avengers Collect
- ion\, which you've partly seen
+DESCRIPTION:Directed by Joe Russo\, who you follow · Written by Stephen Mc
+ Feely\, who you follow · Directed by Anthony Russo\, who you follow · Ne
+ xt in The Avengers Collection\, which you've partly seen
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

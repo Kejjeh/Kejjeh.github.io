@@ -162,6 +162,22 @@
    "runtime": "110 min"
   },
   {
+   "id": "tt0120737",
+   "type": "movie",
+   "name": "The Lord of the Rings: The Fellowship of the Ring",
+   "poster": "https://images.metahub.space/poster/medium/tt0120737/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "8.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "Fans of The Matrix love it too.\nYour people: Cate Blanchett, Hugo Weaving, Andy Serkis.\nStreaming on HBO Max, YouTube TV.",
+   "runtime": "179 min"
+  },
+  {
    "id": "tt0460829",
    "type": "movie",
    "name": "Inland Empire",
@@ -178,22 +194,6 @@
    ],
    "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+4 more).\nYour people: Harry Dean Stanton, Justin Theroux.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "180 min"
-  },
-  {
-   "id": "tt0120737",
-   "type": "movie",
-   "name": "The Lord of the Rings: The Fellowship of the Ring",
-   "poster": "https://images.metahub.space/poster/medium/tt0120737/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "description": "Fans of The Matrix love it too.\nYour people: Cate Blanchett, Hugo Weaving, Andy Serkis.\nStreaming on HBO Max, YouTube TV.",
-   "runtime": "179 min"
   },
   {
    "id": "tt1646971",
@@ -632,22 +632,6 @@
    "runtime": "104 min"
   },
   {
-   "id": "tt0107048",
-   "type": "movie",
-   "name": "Groundhog Day",
-   "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Fans of The Terminator love it too.\nYour people: Michael Shannon.\nStreaming on Philo, AMC, Sony Pictures Core.",
-   "runtime": "101 min"
-  },
-  {
    "id": "tt3915174",
    "type": "movie",
    "name": "Puss in Boots: The Last Wish",
@@ -664,6 +648,22 @@
    ],
    "description": "Fans of Spider-Man: Across the Spider-Verse love it too.\nYour people: Wagner Moura, Florence Pugh.\nStreaming on Netflix.",
    "runtime": "103 min"
+  },
+  {
+   "id": "tt0107048",
+   "type": "movie",
+   "name": "Groundhog Day",
+   "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Fans of The Terminator love it too.\nYour people: Michael Shannon.\nStreaming on Philo, AMC, Sony Pictures Core.",
+   "runtime": "101 min"
   },
   {
    "id": "tt0112817",
@@ -700,22 +700,6 @@
    "runtime": "90 min"
   },
   {
-   "id": "tt0396171",
-   "type": "movie",
-   "name": "Perfume: The Story of a Murderer",
-   "poster": "https://images.metahub.space/poster/medium/tt0396171/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.5",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Fantasy"
-   ],
-   "description": "Your people: John Hurt, Ben Whishaw.\nFans of The Prestige love it too.",
-   "runtime": "147 min"
-  },
-  {
    "id": "tt0082198",
    "type": "movie",
    "name": "Conan the Barbarian",
@@ -730,6 +714,22 @@
    ],
    "description": "Fans of RoboCop love it too.\nClose to Dune in cast and crew.\nStreaming on Netflix, YouTube TV.",
    "runtime": "130 min"
+  },
+  {
+   "id": "tt0396171",
+   "type": "movie",
+   "name": "Perfume: The Story of a Murderer",
+   "poster": "https://images.metahub.space/poster/medium/tt0396171/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "Your people: John Hurt, Ben Whishaw.\nFans of The Prestige love it too.",
+   "runtime": "147 min"
   },
   {
    "id": "tt32588798",
@@ -747,6 +747,20 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt27419420",
+   "type": "movie",
+   "name": "Street Fighter",
+   "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "description": "Close to The Eric Andre Show in cast and crew.\nYour people: Jason Momoa.",
+   "runtime": "120 min"
+  },
+  {
    "id": "tt0241527",
    "type": "movie",
    "name": "Harry Potter and the Philosopher's Stone",
@@ -760,20 +774,6 @@
    ],
    "description": "Fans of Ocean's Eleven love it too.\nClose to Oblivion in cast and crew.\nStreaming on fuboTV, HBO Max.",
    "runtime": "152 min"
-  },
-  {
-   "id": "tt27419420",
-   "type": "movie",
-   "name": "Street Fighter",
-   "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "description": "Close to The Eric Andre Show in cast and crew.\nYour people: Jason Momoa.",
-   "runtime": "120 min"
   },
   {
    "id": "tt33428606",
@@ -1068,6 +1068,22 @@
    "runtime": "125 min"
   },
   {
+   "id": "tt0092991",
+   "type": "movie",
+   "name": "Evil Dead II",
+   "poster": "https://images.metahub.space/poster/medium/tt0092991/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Fans of Alien love it too.\nShares Sam Raimi (writer) with Doctor Strange in the Multiverse of Madness (loved).\nStreaming on Lionsgate+, IndieFlix Shorts.",
+   "runtime": "84 min"
+  },
+  {
    "id": "tt0452039",
    "type": "movie",
    "name": "Mind Game",
@@ -1085,22 +1101,6 @@
    ],
    "description": "Narrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nClose to Squid Game in themes.\nStreaming on HBO Max.",
    "runtime": "103 min"
-  },
-  {
-   "id": "tt0092991",
-   "type": "movie",
-   "name": "Evil Dead II",
-   "poster": "https://images.metahub.space/poster/medium/tt0092991/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Fans of Alien love it too.\nShares Sam Raimi (writer) with Doctor Strange in the Multiverse of Madness (loved).\nStreaming on Lionsgate+, IndieFlix Shorts.",
-   "runtime": "84 min"
   },
   {
    "id": "tt15339456",
@@ -1121,6 +1121,21 @@
    "runtime": "90 min"
   },
   {
+   "id": "tt29611136",
+   "type": "movie",
+   "name": "Wicker",
+   "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Close to The Green Knight in cast and crew.\nYour people: Elizabeth Debicki.",
+   "runtime": "105 min"
+  },
+  {
    "id": "tt0054387",
    "type": "movie",
    "name": "The Time Machine",
@@ -1139,21 +1154,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt29611136",
-   "type": "movie",
-   "name": "Wicker",
-   "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Close to The Green Knight in cast and crew.\nYour people: Elizabeth Debicki.",
-   "runtime": "105 min"
-  },
-  {
    "id": "tt0096283",
    "type": "movie",
    "name": "My Neighbor Totoro",
@@ -1166,7 +1166,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
    "runtime": "86 min"
   },
   {
@@ -1478,7 +1478,7 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Close to Léon: The Professional in cast and crew.\nShares Danny Aiello (actor) with Léon: The Professional (loved).\nStreaming on Prime Video.",
+   "description": "Close to Léon: The Professional in cast and crew.\nClose to The Curious Case of Benjamin Button in themes.\nStreaming on Prime Video.",
    "runtime": "82 min"
   },
   {
@@ -1499,6 +1499,22 @@
    "runtime": "102 min"
   },
   {
+   "id": "tt11032374",
+   "type": "movie",
+   "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+   "poster": "https://images.metahub.space/poster/medium/tt11032374/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Masanori Miyake (producer) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
+   "runtime": "117 min"
+  },
+  {
    "id": "tt11079148",
    "type": "movie",
    "name": "Justice League Dark: Apokolips War",
@@ -1514,22 +1530,6 @@
    ],
    "description": "Story like Future Man.\nClose to Spider-Man: Into the Spider-Verse in themes.\nStreaming on HBO Max.",
    "runtime": "90 min"
-  },
-  {
-   "id": "tt11032374",
-   "type": "movie",
-   "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-   "poster": "https://images.metahub.space/poster/medium/tt11032374/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action",
-    "Animation",
-    "Fantasy"
-   ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Masanori Miyake (producer) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
-   "runtime": "117 min"
   },
   {
    "id": "tt16995302",
@@ -1583,6 +1583,23 @@
    "runtime": "7 min"
   },
   {
+   "id": "tt11107074",
+   "type": "movie",
+   "name": "My Hero Academia: Heroes Rising",
+   "poster": "https://images.metahub.space/poster/medium/tt11107074/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Close to Heroes in themes.\nClose to Godzilla Minus Zero in cast and crew.\nStreaming on Netflix, Crunchyroll.",
+   "runtime": "104 min"
+  },
+  {
    "id": "tt0169858",
    "type": "movie",
    "name": "Neon Genesis Evangelion: The End of Evangelion",
@@ -1615,23 +1632,6 @@
    ],
    "description": "Close to The Banshees of Inisherin in cast and crew.\nFans of Howl's Moving Castle love it too.",
    "runtime": "94 min"
-  },
-  {
-   "id": "tt11107074",
-   "type": "movie",
-   "name": "My Hero Academia: Heroes Rising",
-   "poster": "https://images.metahub.space/poster/medium/tt11107074/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
-    "Fantasy"
-   ],
-   "description": "Close to Heroes in themes.\nClose to Godzilla Minus Zero in cast and crew.\nStreaming on Netflix, Crunchyroll.",
-   "runtime": "104 min"
   }
  ]
 }

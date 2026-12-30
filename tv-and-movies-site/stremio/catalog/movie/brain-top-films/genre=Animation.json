@@ -99,7 +99,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Your people: George Clooney, Robert Downey Jr., Woody Harrelson.\nFans of Fear and Loathing in Las Vegas love it too.",
+   "description": "Your people: George Clooney, Robert Downey Jr., Woody Harrelson.\nClose to Michael Clayton in cast and crew.",
    "runtime": "100 min"
   },
   {
@@ -348,7 +348,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+.",
+   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+, fuboTV.",
    "runtime": "95 min"
   },
   {
@@ -364,7 +364,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Fans of Inception love it too.\nYour people: Tom Hanks.\nStreaming on Disney+.",
+   "description": "Fans of Inception love it too.\nClose to Oblivion in cast and crew.\nStreaming on Disney+.",
    "runtime": "103 min"
   },
   {
@@ -791,39 +791,6 @@
    "runtime": "99 min"
   },
   {
-   "id": "tt0851578",
-   "type": "movie",
-   "name": "Paprika",
-   "poster": "https://images.metahub.space/poster/medium/tt0851578/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.7",
-   "genres": [
-    "Animation",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Narrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+1 more).\nFans of Howl's Moving Castle love it too.\nStreaming on Sony Pictures Core.",
-   "runtime": "90 min"
-  },
-  {
-   "id": "tt2166834",
-   "type": "movie",
-   "name": "Batman: The Dark Knight Returns, Part 2",
-   "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Animation",
-    "Mystery",
-    "Science Fiction"
-   ],
-   "description": "Close to The Dark Knight Rises in cast and crew.\nStory like The Dark Knight.",
-   "runtime": "78 min"
-  },
-  {
    "id": "tt4729430",
    "type": "movie",
    "name": "Klaus",
@@ -854,6 +821,39 @@
    ],
    "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
    "runtime": "134 min"
+  },
+  {
+   "id": "tt2166834",
+   "type": "movie",
+   "name": "Batman: The Dark Knight Returns, Part 2",
+   "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Animation",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "description": "Close to The Dark Knight Rises in cast and crew.\nStory like The Dark Knight.",
+   "runtime": "78 min"
+  },
+  {
+   "id": "tt0851578",
+   "type": "movie",
+   "name": "Paprika",
+   "poster": "https://images.metahub.space/poster/medium/tt0851578/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.7",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Narrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+1 more).\nFans of Howl's Moving Castle love it too.\nStreaming on Sony Pictures Core.",
+   "runtime": "90 min"
   },
   {
    "id": "tt2380307",
@@ -902,27 +902,8 @@
     "Comedy",
     "Family"
    ],
-   "description": "Fans of Doctor Strange love it too.\nClose to Avatar: The Way of Water in cast and crew.\nStreaming on Disney+, fuboTV.",
+   "description": "Fans of Doctor Strange love it too.\nClose to Widow's Bay in themes.\nStreaming on Disney+, fuboTV.",
    "runtime": "107 min"
-  },
-  {
-   "id": "tt0452039",
-   "type": "movie",
-   "name": "Mind Game",
-   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.7",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Narrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nClose to Squid Game in themes.\nStreaming on HBO Max.",
-   "runtime": "103 min"
   },
   {
    "id": "tt0317219",
@@ -942,35 +923,23 @@
    "runtime": "117 min"
   },
   {
-   "id": "tt0156887",
+   "id": "tt0452039",
    "type": "movie",
-   "name": "Perfect Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
+   "name": "Mind Game",
+   "poster": "https://images.metahub.space/poster/medium/tt0452039/img",
    "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.0",
+   "releaseInfo": "2004",
+   "imdbRating": "7.7",
    "genres": [
-    "Animation",
-    "Thriller"
-   ],
-   "description": "Narrative match: body-as-prison, dread-without-horror, ego-dissolution (+3 more).\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
-   "runtime": "82 min"
-  },
-  {
-   "id": "tt0388473",
-   "type": "movie",
-   "name": "Tokyo Godfathers",
-   "poster": "https://images.metahub.space/poster/medium/tt0388473/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.8",
-   "genres": [
+    "Adventure",
     "Animation",
     "Comedy",
-    "Drama"
+    "Drama",
+    "Fantasy",
+    "Romance"
    ],
-   "description": "Narrative match: found-family, love-as-only-weapon.\nStory like Dark.",
-   "runtime": "92 min"
+   "description": "Narrative match: ego-dissolution, gaslit-reality, simulation (+1 more).\nClose to Squid Game in themes.\nStreaming on HBO Max.",
+   "runtime": "103 min"
   },
   {
    "id": "tt3576728",
@@ -1007,6 +976,21 @@
    "runtime": "103 min"
   },
   {
+   "id": "tt0156887",
+   "type": "movie",
+   "name": "Perfect Blue",
+   "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Thriller"
+   ],
+   "description": "Narrative match: body-as-prison, dread-without-horror, ego-dissolution (+3 more).\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
+   "runtime": "82 min"
+  },
+  {
    "id": "tt15339456",
    "type": "movie",
    "name": "Marcel the Shell with Shoes On",
@@ -1023,6 +1007,22 @@
    ],
    "description": "Fans of Everything Everywhere All at Once love it too.\nClose to Sorry to Bother You in cast and crew.",
    "runtime": "90 min"
+  },
+  {
+   "id": "tt0388473",
+   "type": "movie",
+   "name": "Tokyo Godfathers",
+   "poster": "https://images.metahub.space/poster/medium/tt0388473/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Narrative match: found-family, love-as-only-weapon.\nStory like Dark.",
+   "runtime": "92 min"
   },
   {
    "id": "tt0094625",
@@ -1053,7 +1053,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
    "runtime": "86 min"
   },
   {
@@ -1351,24 +1351,8 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Your people: Philip Seymour Hoffman.\nClose to Black Hawk Down in cast and crew.\nStreaming on Philo, AMC+, Sundance Now.",
+   "description": "Close to Black Hawk Down in cast and crew.\nYour people: Philip Seymour Hoffman.\nStreaming on Philo, AMC+, Sundance Now.",
    "runtime": "92 min"
-  },
-  {
-   "id": "tt26915336",
-   "type": "movie",
-   "name": "Mars Express",
-   "poster": "https://images.metahub.space/poster/medium/tt26915336/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.5",
-   "genres": [
-    "Animation",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Your people: Mathieu Amalric.\nStory like The Agency.",
-   "runtime": "89 min"
   },
   {
    "id": "tt0107688",
@@ -1385,6 +1369,22 @@
    ],
    "description": "Fans of Twelve Monkeys love it too.\nShares Catherine O'Hara (actor) with The Studio (loved), The Outer Limits.\nStreaming on Disney+, fuboTV, Freeform.",
    "runtime": "76 min"
+  },
+  {
+   "id": "tt26915336",
+   "type": "movie",
+   "name": "Mars Express",
+   "poster": "https://images.metahub.space/poster/medium/tt26915336/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.5",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Your people: Mathieu Amalric.\nStory like The Agency.",
+   "runtime": "89 min"
   },
   {
    "id": "tt32333324",
@@ -1448,7 +1448,7 @@
     "Adventure",
     "Animation"
    ],
-   "description": "Story like The Dark Knight Rises.\nClose to X-Men '97 in themes.",
+   "description": "Close to X-Men '97 in themes.\nStory like The Dark Knight Rises.",
    "runtime": "76 min"
   },
   {
@@ -1535,6 +1535,22 @@
    "runtime": "6 min"
   },
   {
+   "id": "tt11032374",
+   "type": "movie",
+   "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+   "poster": "https://images.metahub.space/poster/medium/tt11032374/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Masanori Miyake (producer) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
+   "runtime": "117 min"
+  },
+  {
    "id": "tt11079148",
    "type": "movie",
    "name": "Justice League Dark: Apokolips War",
@@ -1565,24 +1581,8 @@
     "Crime",
     "Science Fiction"
    ],
-   "description": "Story like The Night Agent.\nFans of Howl's Moving Castle love it too.",
+   "description": "Fans of Howl's Moving Castle love it too.\nStory like The Night Agent.",
    "runtime": "85 min"
-  },
-  {
-   "id": "tt11032374",
-   "type": "movie",
-   "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-   "poster": "https://images.metahub.space/poster/medium/tt11032374/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action",
-    "Animation",
-    "Fantasy"
-   ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Masanori Miyake (producer) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
-   "runtime": "117 min"
   },
   {
    "id": "tt5198068",
@@ -1600,37 +1600,6 @@
    ],
    "description": "Fans of Dune love it too.\nClose to How to Train Your Dragon in themes.\nStreaming on Apple TV.",
    "runtime": "102 min"
-  },
-  {
-   "id": "tt0275277",
-   "type": "movie",
-   "name": "Cowboy Bebop: The Movie",
-   "poster": "https://images.metahub.space/poster/medium/tt0275277/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Story like John Wick: Chapter 3 - Parabellum.\nFans of Howl's Moving Castle love it too.",
-   "runtime": "115 min"
-  },
-  {
-   "id": "tt8430054",
-   "type": "movie",
-   "name": "Flee",
-   "poster": "https://images.metahub.space/poster/medium/tt8430054/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.9",
-   "genres": [
-    "Animation",
-    "Documentary"
-   ],
-   "description": "Close to Oblivion in cast and crew.\nFans of The Banshees of Inisherin love it too.",
-   "runtime": "89 min"
   },
   {
    "id": "tt2458948",
@@ -1666,6 +1635,37 @@
    ],
    "description": "Fans of Howl's Moving Castle love it too.\nShares Kari Wahlgren (actor) with Rick and Morty, Solar Opposites (loved).\nStreaming on Disney+.",
    "runtime": "7 min"
+  },
+  {
+   "id": "tt8430054",
+   "type": "movie",
+   "name": "Flee",
+   "poster": "https://images.metahub.space/poster/medium/tt8430054/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.9",
+   "genres": [
+    "Animation",
+    "Documentary"
+   ],
+   "description": "Close to Oblivion in cast and crew.\nFans of The Banshees of Inisherin love it too.",
+   "runtime": "89 min"
+  },
+  {
+   "id": "tt0275277",
+   "type": "movie",
+   "name": "Cowboy Bebop: The Movie",
+   "poster": "https://images.metahub.space/poster/medium/tt0275277/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Story like John Wick: Chapter 3 - Parabellum.\nFans of Howl's Moving Castle love it too.",
+   "runtime": "115 min"
   }
  ]
 }

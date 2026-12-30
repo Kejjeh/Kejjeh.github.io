@@ -96,7 +96,7 @@
     "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 28.4 hours.\nStory like Lovecraft Country.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 28.4 hours.\nClose to Movie 43 in themes.\nStreaming on Paramount+.",
    "runtime": "5 seasons, 156 episodes"
   },
   {
@@ -414,21 +414,6 @@
    "runtime": "Miniseries, 4 episodes"
   },
   {
-   "id": "tt0094517",
-   "type": "series",
-   "name": "Mystery Science Theater 3000",
-   "poster": "https://images.metahub.space/poster/medium/tt0094517/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 175.3 hours.\nStory like Source Code.\nStreaming on fuboTV, Peacock, Peacock Premium+.",
-   "runtime": "10 seasons, 176 episodes"
-  },
-  {
    "id": "tt1710308",
    "type": "series",
    "name": "Regular Show",
@@ -444,6 +429,21 @@
    ],
    "description": "Stays good on IMDb for 62.1 hours.\nClose to Peep Show in themes.\nStreaming on Hulu, YouTube TV.",
    "runtime": "8 seasons, 245 episodes"
+  },
+  {
+   "id": "tt0094517",
+   "type": "series",
+   "name": "Mystery Science Theater 3000",
+   "poster": "https://images.metahub.space/poster/medium/tt0094517/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 175.3 hours.\nStory like Source Code.\nStreaming on fuboTV, Peacock, Peacock Premium+.",
+   "runtime": "10 seasons, 176 episodes"
   },
   {
    "id": "tt2359704",
@@ -674,7 +674,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 35.5 hours.\nStory like The Adjustment Bureau.\nStreaming on YouTube TV.",
+   "description": "Stays good on IMDb for 35.5 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on YouTube TV.",
    "runtime": "5 seasons, 58 episodes"
   },
   {
@@ -824,6 +824,23 @@
    "runtime": "1 season, 153 episodes"
   },
   {
+   "id": "tt31324295",
+   "type": "series",
+   "name": "Lovely Runner",
+   "poster": "https://images.metahub.space/poster/medium/tt31324295/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 28.7 hours.\nClose to Moneyball in themes.\nStreaming on Rakuten Viki.",
+   "runtime": "1 season, 16 episodes"
+  },
+  {
    "id": "tt0185133",
    "type": "series",
    "name": "Yu Yu Hakusho",
@@ -840,20 +857,19 @@
    "runtime": "4 seasons, 112 episodes"
   },
   {
-   "id": "tt31324295",
+   "id": "tt5994364",
    "type": "series",
-   "name": "Lovely Runner",
-   "poster": "https://images.metahub.space/poster/medium/tt31324295/img",
+   "name": "Guardian: The Lonely and Great God",
+   "poster": "https://images.metahub.space/poster/medium/tt5994364/img",
    "posterShape": "poster",
-   "releaseInfo": "2024",
+   "releaseInfo": "2016",
    "imdbRating": "8.5",
    "genres": [
     "Comedy",
     "Drama",
-    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 28.7 hours.\nClose to Moneyball in themes.\nStreaming on Rakuten Viki.",
+   "description": "Stays good on IMDb for 29.4 hours.\nClose to Eternal Sunshine of the Spotless Mind in themes.\nStreaming on Rakuten Viki, Tencent Video.",
    "runtime": "1 season, 16 episodes"
   },
   {
@@ -872,22 +888,6 @@
    ],
    "description": "Stays good on IMDb for 16.5 hours.\nStory like Dune: Part Two.\nStreaming on Crunchyroll.",
    "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt5994364",
-   "type": "series",
-   "name": "Guardian: The Lonely and Great God",
-   "poster": "https://images.metahub.space/poster/medium/tt5994364/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 29.4 hours.\nClose to Eternal Sunshine of the Spotless Mind in themes.\nStreaming on Rakuten Viki, Tencent Video.",
-   "runtime": "1 season, 16 episodes"
   },
   {
    "id": "tt13400006",
@@ -918,7 +918,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 11.6 hours.\nStory like Shōgun.",
+   "description": "Stays good on IMDb for 11.6 hours.\nClose to Widow's Bay in themes.",
    "runtime": "2 seasons, 46 episodes"
   },
   {
@@ -986,6 +986,22 @@
    "runtime": "5 seasons, 76 episodes"
   },
   {
+   "id": "tt0105946",
+   "type": "series",
+   "name": "Babylon 5",
+   "poster": "https://images.metahub.space/poster/medium/tt0105946/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: civilization-is-a-story, found-family, revolution-last-resort (+2 more).\nStays good on IMDb for 65.1 hours.",
+   "runtime": "5 seasons, 110 episodes"
+  },
+  {
    "id": "tt0478942",
    "type": "series",
    "name": "Life on Mars",
@@ -1003,22 +1019,6 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
-   "id": "tt0105946",
-   "type": "series",
-   "name": "Babylon 5",
-   "poster": "https://images.metahub.space/poster/medium/tt0105946/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: civilization-is-a-story, found-family, revolution-last-resort (+2 more).\nStays good on IMDb for 65.1 hours.",
-   "runtime": "5 seasons, 110 episodes"
-  },
-  {
    "id": "tt1227926",
    "type": "series",
    "name": "Dr. Horrible's Sing-Along Blog",
@@ -1031,7 +1031,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to The Avengers in cast and crew.\nStory like Doctor Strange.",
+   "description": "Close to The Avengers in cast and crew.\nShares Joss Whedon (creator) with Buffy the Vampire Slayer, The Avengers (loved), Firefly (started)…",
    "runtime": "Miniseries, 3 episodes"
   },
   {
@@ -1194,22 +1194,6 @@
    "runtime": "3 seasons, 79 episodes"
   },
   {
-   "id": "tt0401747",
-   "type": "series",
-   "name": "Red vs. Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0401747/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 36.2 hours.\nStory like Mad Max: Fury Road.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
-   "runtime": "19 seasons, 351 episodes"
-  },
-  {
    "id": "tt1942683",
    "type": "series",
    "name": "The Amazing World of Gumball",
@@ -1225,6 +1209,22 @@
    ],
    "description": "Stays good on IMDb for 199.5 hours.\nClose to The Eric Andre Show in themes.\nStreaming on Hulu.",
    "runtime": "6 seasons, 240 episodes"
+  },
+  {
+   "id": "tt0401747",
+   "type": "series",
+   "name": "Red vs. Blue",
+   "poster": "https://images.metahub.space/poster/medium/tt0401747/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 36.2 hours.\nClose to Castlevania: Nocturne in themes.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
+   "runtime": "19 seasons, 351 episodes"
   },
   {
    "id": "tt0235923",
@@ -1272,7 +1272,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 10.2 hours.\nShares Park So-dam (actor) with Parasite (loved).\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 10.2 hours.\nClose to The Lobster in themes.\nStreaming on Prime Video.",
    "runtime": "Miniseries, 8 episodes"
   },
   {
@@ -1457,6 +1457,22 @@
    "runtime": "4 seasons, 88 episodes"
   },
   {
+   "id": "tt1695360",
+   "type": "series",
+   "name": "The Legend of Korra",
+   "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 27 hours.\nYour people: J.K. Simmons, Aubrey Plaza, Steven Yeun.\nStreaming on Paramount+.",
+   "runtime": "4 seasons, 52 episodes"
+  },
+  {
    "id": "tt7222086",
    "type": "series",
    "name": "Made in Abyss",
@@ -1472,22 +1488,6 @@
    ],
    "description": "Narrative match: body-as-prison, forbidden-knowledge, love-as-only-weapon (+2 more).\nStays good on IMDb for 12.7 hours.\nStreaming on HiDive, Hidive.",
    "runtime": "2 seasons, 25 episodes"
-  },
-  {
-   "id": "tt1695360",
-   "type": "series",
-   "name": "The Legend of Korra",
-   "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 27 hours.\nYour people: J.K. Simmons, Aubrey Plaza, Steven Yeun.\nStreaming on Paramount+.",
-   "runtime": "4 seasons, 52 episodes"
   },
   {
    "id": "tt3006802",

@@ -334,7 +334,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+.",
+   "description": "Fans of The Martian love it too.\nYour people: Bill Hader.\nStreaming on Disney+, fuboTV.",
    "runtime": "95 min"
   },
   {
@@ -350,7 +350,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Fans of Inception love it too.\nYour people: Tom Hanks.\nStreaming on Disney+.",
+   "description": "Fans of Inception love it too.\nClose to Oblivion in cast and crew.\nStreaming on Disney+.",
    "runtime": "103 min"
   },
   {
@@ -773,7 +773,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Fans of Doctor Strange love it too.\nClose to Avatar: The Way of Water in cast and crew.\nStreaming on Disney+, fuboTV.",
+   "description": "Fans of Doctor Strange love it too.\nClose to Widow's Bay in themes.\nStreaming on Disney+, fuboTV.",
    "runtime": "107 min"
   },
   {
@@ -841,7 +841,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
+   "description": "Fans of Howl's Moving Castle love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
    "runtime": "86 min"
   },
   {
@@ -1028,21 +1028,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0099785",
-   "type": "movie",
-   "name": "Home Alone",
-   "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "description": "Fans of Jurassic Park love it too.\nClose to Casino in cast and crew.\nStreaming on Disney+, fuboTV.",
-   "runtime": "103 min"
-  },
-  {
    "id": "tt36583977",
    "type": "movie",
    "name": "Forgotten Island",
@@ -1058,6 +1043,21 @@
    ],
    "description": "Your people: Wagner Moura.\nClose to Neighbors in cast and crew.",
    "runtime": "109 min"
+  },
+  {
+   "id": "tt0099785",
+   "type": "movie",
+   "name": "Home Alone",
+   "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Fans of Jurassic Park love it too.\nClose to Casino in cast and crew.\nStreaming on Disney+, fuboTV.",
+   "runtime": "103 min"
   },
   {
    "id": "tt0428803",
@@ -1118,7 +1118,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Close to Léon: The Professional in cast and crew.\nStory like The Leftovers.",
+   "description": "Close to Léon: The Professional in cast and crew.\nShares Luc Besson (producer) with Léon: The Professional (loved), Lucy (liked).",
    "runtime": "95 min"
   },
   {
@@ -1189,6 +1189,21 @@
    "runtime": "86 min"
   },
   {
+   "id": "tt38420997",
+   "type": "movie",
+   "name": "The Gospel of Christmas",
+   "poster": "https://images.metahub.space/poster/medium/tt38420997/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Family",
+    "Music"
+   ],
+   "description": "Close to Gone Girl in cast and crew.\nShares Tyler Perry (writer) with Gone Girl (loved), Don't Look Up (loved).\nStreaming on Netflix.",
+   "runtime": "103 min"
+  },
+  {
    "id": "tt29552248",
    "type": "movie",
    "name": "Swapped",
@@ -1204,21 +1219,6 @@
    ],
    "description": "Close to World War Z in cast and crew.\nShares Dana Goldberg (producer) with Foundation, Altered Carbon, Annihilation, World War Z (loved)…\nStreaming on Netflix.",
    "runtime": "102 min"
-  },
-  {
-   "id": "tt38420997",
-   "type": "movie",
-   "name": "The Gospel of Christmas",
-   "poster": "https://images.metahub.space/poster/medium/tt38420997/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "Family",
-    "Music"
-   ],
-   "description": "Shares Tyler Perry (writer) with Gone Girl (loved), Don't Look Up (loved).\nClose to Gone Girl in cast and crew.\nStreaming on Netflix.",
-   "runtime": "103 min"
   },
   {
    "id": "tt5613056",
@@ -1252,22 +1252,6 @@
    "runtime": "114 min"
   },
   {
-   "id": "tt8385474",
-   "type": "movie",
-   "name": "A Dog's Journey",
-   "poster": "https://images.metahub.space/poster/medium/tt8385474/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.5",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Family"
-   ],
-   "description": "Close to Zombieland in cast and crew.\nShares Gavin Polone (producer) with Zombieland (loved).",
-   "runtime": "109 min"
-  },
-  {
    "id": "tt0298228",
    "type": "movie",
    "name": "Whale Rider",
@@ -1297,6 +1281,22 @@
    ],
    "description": "Fans of Blazing Saddles love it too.\nClose to Blazing Saddles in cast and crew.\nStreaming on Disney+.",
    "runtime": "97 min"
+  },
+  {
+   "id": "tt8385474",
+   "type": "movie",
+   "name": "A Dog's Journey",
+   "poster": "https://images.metahub.space/poster/medium/tt8385474/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Family"
+   ],
+   "description": "Close to Zombieland in cast and crew.\nShares Gavin Polone (producer) with Zombieland (loved).",
+   "runtime": "109 min"
   },
   {
    "id": "tt5198068",
@@ -1415,6 +1415,22 @@
    "runtime": "100 min"
   },
   {
+   "id": "tt0113670",
+   "type": "movie",
+   "name": "A Little Princess",
+   "poster": "https://images.metahub.space/poster/medium/tt0113670/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Family",
+    "Fantasy"
+   ],
+   "description": "Close to Children of Men in cast and crew.\nShares Mark Johnson (producer) with Breaking Bad, Better Call Saul, Halt and Catch Fire (loved)…",
+   "runtime": "97 min"
+  },
+  {
    "id": "tt0101414",
    "type": "movie",
    "name": "Beauty and the Beast",
@@ -1432,22 +1448,6 @@
    "runtime": "84 min"
   },
   {
-   "id": "tt0113670",
-   "type": "movie",
-   "name": "A Little Princess",
-   "poster": "https://images.metahub.space/poster/medium/tt0113670/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Family",
-    "Fantasy"
-   ],
-   "description": "Close to Children of Men in cast and crew.\nShares Mark Johnson (producer) with Breaking Bad, Better Call Saul, Halt and Catch Fire (loved)…",
-   "runtime": "97 min"
-  },
-  {
    "id": "tt43589736",
    "type": "movie",
    "name": "Mickey's Home Alone",
@@ -1462,21 +1462,6 @@
    ],
    "description": "Shares Aury Wallington (writer) with Heroes (loved).\nClose to 12 Monkeys in themes.\nStreaming on Disney+, fuboTV.",
    "runtime": "31 min"
-  },
-  {
-   "id": "tt0377752",
-   "type": "movie",
-   "name": "Dear Frankie",
-   "poster": "https://images.metahub.space/poster/medium/tt0377752/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "description": "Close to Shutter Island in cast and crew.\nShares Emily Mortimer (actor) with The Newsroom (loved), Shutter Island (loved).",
-   "runtime": "105 min"
   },
   {
    "id": "tt4272866",
@@ -1530,6 +1515,21 @@
    "runtime": "101 min"
   },
   {
+   "id": "tt0377752",
+   "type": "movie",
+   "name": "Dear Frankie",
+   "poster": "https://images.metahub.space/poster/medium/tt0377752/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Close to Shutter Island in cast and crew.\nShares Emily Mortimer (actor) with The Newsroom (loved), Shutter Island (loved).",
+   "runtime": "105 min"
+  },
+  {
    "id": "tt3666024",
    "type": "movie",
    "name": "The Red Turtle",
@@ -1543,7 +1543,7 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Shares Toshio Suzuki (producer) with Howl's Moving Castle (loved).\nStory like SpongeBob SquarePants.",
+   "description": "Shares Toshio Suzuki (producer) with Howl's Moving Castle (loved).\nClose to SpongeBob SquarePants in themes.",
    "runtime": "81 min"
   },
   {
@@ -1559,8 +1559,24 @@
     "Family",
     "Fantasy"
    ],
-   "description": "Close to Skyfall in cast and crew.\nStory like Lovecraft Country.\nStreaming on fuboTV, MGM+, Paramount+, Philo, Fandor.",
+   "description": "Close to Skyfall in cast and crew.\nShares Albert Finney (actor) with Skyfall (loved), The Bourne Ultimatum (loved), The Bourne Legacy (loved).\nStreaming on fuboTV, MGM+, Paramount+, Philo, Fandor.",
    "runtime": "114 min"
+  },
+  {
+   "id": "tt36841161",
+   "type": "movie",
+   "name": "Shaun the Sheep: The Beast of Mossy Bottom",
+   "poster": "https://images.metahub.space/poster/medium/tt36841161/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ],
+   "description": "Close to Tinker Tailor Soldier Spy in cast and crew.\nShares Ron Halpern (producer) with Tinker Tailor Soldier Spy (loved), Legend (loved).",
+   "runtime": "81 min"
   },
   {
    "id": "tt0072901",
@@ -1578,22 +1594,6 @@
    ],
    "description": "Story like Dune: Part Two.\nClose to Gladiator in themes.",
    "runtime": "82 min"
-  },
-  {
-   "id": "tt36841161",
-   "type": "movie",
-   "name": "Shaun the Sheep: The Beast of Mossy Bottom",
-   "poster": "https://images.metahub.space/poster/medium/tt36841161/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family",
-    "Science Fiction"
-   ],
-   "description": "Close to Tinker Tailor Soldier Spy in cast and crew.\nShares Ron Halpern (producer) with Tinker Tailor Soldier Spy (loved), Legend (loved).",
-   "runtime": "81 min"
   },
   {
    "id": "tt0084649",
@@ -1629,20 +1629,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt28459771",
-   "type": "movie",
-   "name": "Oficina do Diabo",
-   "poster": "https://images.metahub.space/poster/medium/tt28459771/img",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "description": "Story like Doctor Strange.\nClose to O Brother, Where Art Thou? in themes."
-  },
-  {
    "id": "tt0029583",
    "type": "movie",
    "name": "Snow White and the Seven Dwarfs",
@@ -1657,6 +1643,24 @@
    ],
    "description": "Fans of Jurassic Park love it too.\nClose to The Legend of Vox Machina in themes.\nStreaming on Disney+.",
    "runtime": "83 min"
+  },
+  {
+   "id": "tt12816348",
+   "type": "movie",
+   "name": "Miraculous World: New York, United HeroeZ",
+   "poster": "https://images.metahub.space/poster/medium/tt12816348/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Family",
+    "TV Movie"
+   ],
+   "description": "Close to Doctor Strange in the Multiverse of Madness in themes.\nStory like Spider-Man: Across the Spider-Verse.\nStreaming on Netflix, Disney+.",
+   "runtime": "61 min"
   }
  ]
 }

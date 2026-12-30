@@ -434,7 +434,7 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Story like Project Hail Mary.\nClose to Dream Scenario in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Dream Scenario in themes.\nStory like Project Hail Mary.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "167 min"
   },
   {
@@ -546,7 +546,7 @@
     "Crime",
     "Science Fiction"
    ],
-   "description": "Story like The Night Agent.\nFans of Howl's Moving Castle love it too.",
+   "description": "Fans of Howl's Moving Castle love it too.\nStory like The Night Agent.",
    "runtime": "85 min"
   },
   {
@@ -595,7 +595,7 @@
     "Science Fiction",
     "TV Movie"
    ],
-   "description": "Close to Spider-Man: Into the Spider-Verse in themes.\nStory like Future Man.\nStreaming on HBO Max, Paramount+.",
+   "description": "Close to Spider-Man: Into the Spider-Verse in themes.\nClose to Team America: World Police in cast and crew.\nStreaming on HBO Max, Paramount+.",
    "runtime": "49 min"
   },
   {
@@ -612,7 +612,7 @@
     "Music",
     "Science Fiction"
    ],
-   "description": "Story like Bugonia.\nClose to Gattaca in themes.",
+   "description": "Close to Gattaca in themes.\nStory like Bugonia.",
    "runtime": "68 min"
   },
   {
@@ -819,7 +819,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nStory like Shōgun.\nStreaming on Disney+, Hulu, Crunchyroll.",
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nClose to The Expanse in themes.\nStreaming on Disney+, Hulu, Crunchyroll.",
    "runtime": "101 min"
   },
   {
@@ -1042,7 +1042,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Fans of 2001: A Space Odyssey love it too.\nClose to The Man Who Fell to Earth in themes.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
+   "description": "Close to The Man Who Fell to Earth in themes.\nFans of 2001: A Space Odyssey love it too.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
    "runtime": "72 min"
   },
   {
@@ -1255,22 +1255,6 @@
    "runtime": "140 min"
   },
   {
-   "id": "tt31450459",
-   "type": "movie",
-   "name": "Digger",
-   "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Your people: John Goodman, Robert John Burke, Michael Stuhlbarg (+1 more).\nClose to The Agency in cast and crew.",
-   "runtime": "129 min"
-  },
-  {
    "id": "tt6499752",
    "type": "movie",
    "name": "Upgrade",
@@ -1415,7 +1399,7 @@
     "Action",
     "Science Fiction"
    ],
-   "description": "Story like Zack Snyder's Justice League.\nClose to X-Men '97 in themes.",
+   "description": "Close to X-Men '97 in themes.\nStory like Zack Snyder's Justice League.",
    "runtime": "116 min"
   },
   {
@@ -1448,7 +1432,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Fans of Dredd love it too.\nShares Takuya Kimura (actor) with Howl's Moving Castle (loved).\nStreaming on MovieSphere+.",
+   "description": "Fans of Dredd love it too.\nClose to War of the Worlds in themes.\nStreaming on MovieSphere+.",
    "runtime": "102 min"
   },
   {
@@ -1610,6 +1594,23 @@
    ],
    "description": "Fans of Get Out love it too.\nClose to Cloverfield in cast and crew.",
    "runtime": "104 min"
+  },
+  {
+   "id": "tt0114558",
+   "type": "movie",
+   "name": "Strange Days",
+   "poster": "https://images.metahub.space/poster/medium/tt0114558/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Close to Terminator 2: Judgment Day in cast and crew.\nFans of Twelve Monkeys love it too.\nStreaming on Prime Video, Disney+, Hulu, Criterion Channel.",
+   "runtime": "145 min"
   }
  ]
 }

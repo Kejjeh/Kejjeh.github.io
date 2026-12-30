@@ -168,7 +168,7 @@
     "Drama",
     "Thriller"
    ],
-   "description": "Your people: Tom Hanks, Mark Rylance, Jesse Plemons.\nClose to Burn After Reading in cast and crew.\nStreaming on Paramount+.",
+   "description": "Close to Burn After Reading in cast and crew.\nYour people: Tom Hanks, Mark Rylance, Jesse Plemons.\nStreaming on Paramount+.",
    "runtime": "141 min"
   },
   {
@@ -234,21 +234,6 @@
    "runtime": "136 min"
   },
   {
-   "id": "tt0118749",
-   "type": "movie",
-   "name": "Boogie Nights",
-   "poster": "https://images.metahub.space/poster/medium/tt0118749/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Fans of Magnolia love it too.\nYour people: Julianne Moore, Philip Seymour Hoffman, Don Cheadle (+1 more).",
-   "runtime": "156 min"
-  },
-  {
    "id": "tt1748122",
    "type": "movie",
    "name": "Moonrise Kingdom",
@@ -263,6 +248,21 @@
    ],
    "description": "Fans of The Grand Budapest Hotel love it too.\nClose to Asteroid City in cast and crew.",
    "runtime": "94 min"
+  },
+  {
+   "id": "tt0118749",
+   "type": "movie",
+   "name": "Boogie Nights",
+   "poster": "https://images.metahub.space/poster/medium/tt0118749/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Fans of Magnolia love it too.\nYour people: Julianne Moore, Philip Seymour Hoffman, Don Cheadle (+1 more).",
+   "runtime": "156 min"
   },
   {
    "id": "tt0111161",
@@ -280,21 +280,6 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt1019452",
-   "type": "movie",
-   "name": "A Serious Man",
-   "poster": "https://images.metahub.space/poster/medium/tt1019452/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.0",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Narrative match: ego-dissolution, emotionally-brutal-comedy, gaslit-reality (+3 more).\nClose to Burn After Reading in cast and crew.",
-   "runtime": "106 min"
-  },
-  {
    "id": "tt1318514",
    "type": "movie",
    "name": "Rise of the Planet of the Apes",
@@ -310,6 +295,21 @@
    ],
    "description": "Fans of Dawn of the Planet of the Apes love it too.\nClose to Dawn of the Planet of the Apes in cast and crew.\nStreaming on HBO Max, Cinemax.",
    "runtime": "105 min"
+  },
+  {
+   "id": "tt1019452",
+   "type": "movie",
+   "name": "A Serious Man",
+   "poster": "https://images.metahub.space/poster/medium/tt1019452/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Narrative match: ego-dissolution, emotionally-brutal-comedy, gaslit-reality (+3 more).\nClose to Burn After Reading in cast and crew.",
+   "runtime": "106 min"
   },
   {
    "id": "tt0452623",
@@ -391,21 +391,18 @@
    "runtime": "142 min"
   },
   {
-   "id": "tt0414993",
+   "id": "tt0338751",
    "type": "movie",
-   "name": "The Fountain",
-   "poster": "https://images.metahub.space/poster/medium/tt0414993/img",
+   "name": "The Aviator",
+   "poster": "https://images.metahub.space/poster/medium/tt0338751/img",
    "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.1",
+   "releaseInfo": "2004",
+   "imdbRating": "7.5",
    "genres": [
-    "Adventure",
-    "Drama",
-    "Romance",
-    "Science Fiction"
+    "Drama"
    ],
-   "description": "Narrative match: ego-dissolution, forbidden-knowledge, unknowable-truth.\nYour people: Rachel Weisz, Hugh Jackman, Cliff Curtis.",
-   "runtime": "96 min"
+   "description": "Close to The Wolf of Wall Street in cast and crew.\nYour people: Cate Blanchett, John C. Reilly, Leonardo DiCaprio (+2 more).\nStreaming on fuboTV, Paramount+.",
+   "runtime": "170 min"
   },
   {
    "id": "tt1745960",
@@ -423,18 +420,21 @@
    "runtime": "131 min"
   },
   {
-   "id": "tt0338751",
+   "id": "tt0414993",
    "type": "movie",
-   "name": "The Aviator",
-   "poster": "https://images.metahub.space/poster/medium/tt0338751/img",
+   "name": "The Fountain",
+   "poster": "https://images.metahub.space/poster/medium/tt0414993/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.5",
+   "releaseInfo": "2006",
+   "imdbRating": "7.1",
    "genres": [
-    "Drama"
+    "Adventure",
+    "Drama",
+    "Romance",
+    "Science Fiction"
    ],
-   "description": "Close to The Wolf of Wall Street in cast and crew.\nYour people: Cate Blanchett, John C. Reilly, Leonardo DiCaprio (+2 more).\nStreaming on fuboTV, Paramount+.",
-   "runtime": "170 min"
+   "description": "Narrative match: ego-dissolution, forbidden-knowledge, unknowable-truth.\nYour people: Rachel Weisz, Hugh Jackman, Cliff Curtis.",
+   "runtime": "96 min"
   },
   {
    "id": "tt2024544",
@@ -596,21 +596,6 @@
    "runtime": "104 min"
   },
   {
-   "id": "tt0758758",
-   "type": "movie",
-   "name": "Into the Wild",
-   "poster": "https://images.metahub.space/poster/medium/tt0758758/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.0",
-   "genres": [
-    "Adventure",
-    "Drama"
-   ],
-   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nYour people: Sean Penn, Catherine Keener, Vince Vaughn.",
-   "runtime": "148 min"
-  },
-  {
    "id": "tt0327056",
    "type": "movie",
    "name": "Mystic River",
@@ -626,6 +611,21 @@
    ],
    "description": "Fans of The Departed love it too.\nYour people: Tim Robbins, Sean Penn, Laurence Fishburne.",
    "runtime": "138 min"
+  },
+  {
+   "id": "tt0758758",
+   "type": "movie",
+   "name": "Into the Wild",
+   "poster": "https://images.metahub.space/poster/medium/tt0758758/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.0",
+   "genres": [
+    "Adventure",
+    "Drama"
+   ],
+   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nYour people: Sean Penn, Catherine Keener, Vince Vaughn.",
+   "runtime": "148 min"
   },
   {
    "id": "tt0140352",
@@ -689,22 +689,6 @@
    "runtime": "194 min"
   },
   {
-   "id": "tt0181865",
-   "type": "movie",
-   "name": "Traffic",
-   "poster": "https://images.metahub.space/poster/medium/tt0181865/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "7.5",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Fans of American Beauty love it too.\nYour people: Benicio del Toro, Don Cheadle, Michael Douglas (+1 more).",
-   "runtime": "147 min"
-  },
-  {
    "id": "tt0375912",
    "type": "movie",
    "name": "Layer Cake",
@@ -719,6 +703,22 @@
    ],
    "description": "Your people: Tom Hardy, Daniel Craig, Ben Whishaw.\nFans of Snatch love it too.",
    "runtime": "105 min"
+  },
+  {
+   "id": "tt0181865",
+   "type": "movie",
+   "name": "Traffic",
+   "poster": "https://images.metahub.space/poster/medium/tt0181865/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Fans of American Beauty love it too.\nYour people: Benicio del Toro, Don Cheadle, Michael Douglas (+1 more).",
+   "runtime": "147 min"
   },
   {
    "id": "tt1663202",
@@ -846,6 +846,21 @@
    "runtime": "137 min"
   },
   {
+   "id": "tt1306980",
+   "type": "movie",
+   "name": "50/50",
+   "poster": "https://images.metahub.space/poster/medium/tt1306980/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to This Is the End in cast and crew.\nFans of The Social Network love it too.\nStreaming on Lionsgate+.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt0443543",
    "type": "movie",
    "name": "The Illusionist",
@@ -877,21 +892,6 @@
    ],
    "description": "Fans of Training Day love it too.\nYour people: Christopher Walken, Denzel Washington.",
    "runtime": "146 min"
-  },
-  {
-   "id": "tt1306980",
-   "type": "movie",
-   "name": "50/50",
-   "poster": "https://images.metahub.space/poster/medium/tt1306980/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to This Is the End in cast and crew.\nFans of The Social Network love it too.\nStreaming on Lionsgate+.",
-   "runtime": "100 min"
   },
   {
    "id": "tt0449059",
@@ -1034,6 +1034,21 @@
    "runtime": "120 min"
   },
   {
+   "id": "tt0117951",
+   "type": "movie",
+   "name": "Trainspotting",
+   "poster": "https://images.metahub.space/poster/medium/tt0117951/img",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Fans of Reservoir Dogs love it too.\nClose to 28 Days Later in cast and crew.\nStreaming on Criterion Channel.",
+   "runtime": "94 min"
+  },
+  {
    "id": "tt0091763",
    "type": "movie",
    "name": "Platoon",
@@ -1064,21 +1079,6 @@
    ],
    "description": "Fans of Terminator 2: Judgment Day love it too.\nYour people: Harrison Ford, Tommy Lee Jones, Julianne Moore.",
    "runtime": "131 min"
-  },
-  {
-   "id": "tt0117951",
-   "type": "movie",
-   "name": "Trainspotting",
-   "poster": "https://images.metahub.space/poster/medium/tt0117951/img",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Fans of Reservoir Dogs love it too.\nClose to 28 Days Later in cast and crew.\nStreaming on Criterion Channel.",
-   "runtime": "94 min"
   },
   {
    "id": "tt0970179",
@@ -1113,21 +1113,6 @@
    "runtime": "139 min"
   },
   {
-   "id": "tt0307901",
-   "type": "movie",
-   "name": "25th Hour",
-   "poster": "https://images.metahub.space/poster/medium/tt0307901/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Your people: Edward Norton, Philip Seymour Hoffman, Tobey Maguire (+1 more).\nFans of Adaptation. love it too.\nStreaming on Prime Video.",
-   "runtime": "135 min"
-  },
-  {
    "id": "tt0112384",
    "type": "movie",
    "name": "Apollo 13",
@@ -1141,6 +1126,21 @@
    ],
    "description": "Fans of Jurassic Park love it too.\nYour people: Tom Hanks, Ed Harris, Bill Paxton.\nStreaming on MGM+.",
    "runtime": "140 min"
+  },
+  {
+   "id": "tt0307901",
+   "type": "movie",
+   "name": "25th Hour",
+   "poster": "https://images.metahub.space/poster/medium/tt0307901/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Your people: Edward Norton, Philip Seymour Hoffman, Tobey Maguire (+1 more).\nFans of Adaptation. love it too.\nStreaming on Prime Video.",
+   "runtime": "135 min"
   },
   {
    "id": "tt0425210",
@@ -1160,6 +1160,21 @@
    "runtime": "110 min"
   },
   {
+   "id": "tt0243133",
+   "type": "movie",
+   "name": "The Man Who Wasn't There",
+   "poster": "https://images.metahub.space/poster/medium/tt0243133/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to Burn After Reading in cast and crew.\nFans of Adaptation. love it too.",
+   "runtime": "116 min"
+  },
+  {
    "id": "tt0167404",
    "type": "movie",
    "name": "The Sixth Sense",
@@ -1174,21 +1189,6 @@
    ],
    "description": "Fans of The Matrix love it too.\nClose to The Curious Case of Benjamin Button in cast and crew.\nStreaming on Netflix, YouTube TV.",
    "runtime": "107 min"
-  },
-  {
-   "id": "tt0243133",
-   "type": "movie",
-   "name": "The Man Who Wasn't There",
-   "poster": "https://images.metahub.space/poster/medium/tt0243133/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.5",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Burn After Reading in cast and crew.\nFans of Adaptation. love it too.",
-   "runtime": "116 min"
   },
   {
    "id": "tt0120863",
@@ -1267,21 +1267,6 @@
    "runtime": "122 min"
   },
   {
-   "id": "tt5776858",
-   "type": "movie",
-   "name": "Phantom Thread",
-   "poster": "https://images.metahub.space/poster/medium/tt5776858/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.4",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Narrative match: failed-fathers, masculinity-in-crisis, obsession-that-consumes.\nClose to Magnolia in cast and crew.\nStreaming on Netflix.",
-   "runtime": "130 min"
-  },
-  {
    "id": "tt0114558",
    "type": "movie",
    "name": "Strange Days",
@@ -1315,20 +1300,19 @@
    "runtime": "149 min"
   },
   {
-   "id": "tt1212450",
+   "id": "tt9071322",
    "type": "movie",
-   "name": "Lawless",
-   "poster": "https://images.metahub.space/poster/medium/tt1212450/img",
+   "name": "Dark Waters",
+   "poster": "https://images.metahub.space/poster/medium/tt9071322/img",
    "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.2",
+   "releaseInfo": "2019",
+   "imdbRating": "7.6",
    "genres": [
-    "Crime",
     "Drama",
-    "Western"
+    "Thriller"
    ],
-   "description": "Your people: Gary Oldman, Tom Hardy, Jason Clarke (+1 more).\nClose to The Great Gatsby in cast and crew.\nStreaming on Peacock, Lionsgate+, Peacock Premium+, Howdy.",
-   "runtime": "115 min"
+   "description": "Your people: Mark Ruffalo, Tim Robbins, Anne Hathaway.\nClose to World War Z in cast and crew.",
+   "runtime": "127 min"
   },
   {
    "id": "tt3281548",
@@ -1346,35 +1330,35 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt9071322",
+   "id": "tt1212450",
    "type": "movie",
-   "name": "Dark Waters",
-   "poster": "https://images.metahub.space/poster/medium/tt9071322/img",
+   "name": "Lawless",
+   "poster": "https://images.metahub.space/poster/medium/tt1212450/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.6",
+   "releaseInfo": "2012",
+   "imdbRating": "7.2",
    "genres": [
+    "Crime",
     "Drama",
-    "Thriller"
+    "Western"
    ],
-   "description": "Your people: Mark Ruffalo, Tim Robbins, Anne Hathaway.\nClose to World War Z in cast and crew.",
-   "runtime": "127 min"
+   "description": "Your people: Gary Oldman, Tom Hardy, Jason Clarke (+1 more).\nClose to The Great Gatsby in cast and crew.\nStreaming on fuboTV, Peacock, Lionsgate+, Peacock Premium+, Howdy.",
+   "runtime": "115 min"
   },
   {
-   "id": "tt1542344",
+   "id": "tt5776858",
    "type": "movie",
-   "name": "127 Hours",
-   "poster": "https://images.metahub.space/poster/medium/tt1542344/img",
+   "name": "Phantom Thread",
+   "poster": "https://images.metahub.space/poster/medium/tt5776858/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.5",
+   "releaseInfo": "2017",
+   "imdbRating": "7.4",
    "genres": [
-    "Adventure",
     "Drama",
-    "Thriller"
+    "Romance"
    ],
-   "description": "Fans of The Social Network love it too.\nClose to 28 Years Later in cast and crew.",
-   "runtime": "94 min"
+   "description": "Narrative match: failed-fathers, masculinity-in-crisis, obsession-that-consumes.\nClose to Magnolia in cast and crew.\nStreaming on Netflix.",
+   "runtime": "130 min"
   },
   {
    "id": "tt5537002",
@@ -1393,18 +1377,20 @@
    "runtime": "206 min"
   },
   {
-   "id": "tt0964517",
+   "id": "tt1542344",
    "type": "movie",
-   "name": "The Fighter",
-   "poster": "https://images.metahub.space/poster/medium/tt0964517/img",
+   "name": "127 Hours",
+   "poster": "https://images.metahub.space/poster/medium/tt1542344/img",
    "posterShape": "poster",
    "releaseInfo": "2010",
-   "imdbRating": "7.8",
+   "imdbRating": "7.5",
    "genres": [
-    "Drama"
+    "Adventure",
+    "Drama",
+    "Thriller"
    ],
-   "description": "Fans of The Town love it too.\nClose to Prisoners in cast and crew.\nStreaming on Paramount+.",
-   "runtime": "116 min"
+   "description": "Fans of The Social Network love it too.\nClose to 28 Years Later in cast and crew.",
+   "runtime": "94 min"
   },
   {
    "id": "tt5083738",
@@ -1421,6 +1407,20 @@
    ],
    "description": "Fans of The Lobster love it too.\nClose to The Lobster in cast and crew.",
    "runtime": "120 min"
+  },
+  {
+   "id": "tt0964517",
+   "type": "movie",
+   "name": "The Fighter",
+   "poster": "https://images.metahub.space/poster/medium/tt0964517/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Fans of The Town love it too.\nClose to Prisoners in cast and crew.\nStreaming on Paramount+.",
+   "runtime": "116 min"
   },
   {
    "id": "tt0107818",
@@ -1468,22 +1468,6 @@
    "runtime": "202 min"
   },
   {
-   "id": "tt0119008",
-   "type": "movie",
-   "name": "Donnie Brasco",
-   "poster": "https://images.metahub.space/poster/medium/tt0119008/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Fans of GoodFellas love it too.\nYour people: Tim Blake Nelson, Paul Giamatti.\nStreaming on Netflix, YouTube TV, Sundance Now, Sony Pictures Core.",
-   "runtime": "127 min"
-  },
-  {
    "id": "tt1013753",
    "type": "movie",
    "name": "Milk",
@@ -1513,6 +1497,22 @@
    ],
    "description": "Close to Burn After Reading in cast and crew.\nYour people: Steve Buscemi, John Turturro.",
    "runtime": "115 min"
+  },
+  {
+   "id": "tt0119008",
+   "type": "movie",
+   "name": "Donnie Brasco",
+   "poster": "https://images.metahub.space/poster/medium/tt0119008/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Fans of GoodFellas love it too.\nYour people: Tim Blake Nelson, Paul Giamatti.\nStreaming on Netflix, YouTube TV, Sundance Now, Sony Pictures Core.",
+   "runtime": "127 min"
   },
   {
    "id": "tt2980516",

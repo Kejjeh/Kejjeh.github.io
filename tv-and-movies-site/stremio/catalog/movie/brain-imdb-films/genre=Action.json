@@ -237,7 +237,7 @@
     "Action",
     "Drama"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like Cowboys & Aliens.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "207 min"
   },
   {
@@ -609,6 +609,21 @@
    "runtime": "174 min"
   },
   {
+   "id": "tt0213969",
+   "type": "movie",
+   "name": "Padayappa",
+   "poster": "https://images.metahub.space/poster/medium/tt0213969/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Close to Iron Man 2 in themes.\nShared genres: Action, Drama.",
+   "runtime": "172 min"
+  },
+  {
    "id": "tt9006564",
    "type": "movie",
    "name": "2018 - Everyone Is a Hero",
@@ -623,21 +638,6 @@
    ],
    "description": "Story like Cloverfield.\nShared genres: Action, Adventure, Thriller.\nStreaming on Prime Video.",
    "runtime": "150 min"
-  },
-  {
-   "id": "tt0213969",
-   "type": "movie",
-   "name": "Padayappa",
-   "poster": "https://images.metahub.space/poster/medium/tt0213969/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "description": "Close to Iron Man 2 in themes.\nShared genres: Action, Drama.",
-   "runtime": "172 min"
   },
   {
    "id": "tt1745960",
@@ -728,7 +728,7 @@
     "Drama",
     "History"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Last Kingdom.\nStreaming on Lionsgate+, BFI Player.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on Lionsgate+, BFI Player.",
    "runtime": "160 min"
   },
   {
@@ -903,7 +903,7 @@
     "Adventure",
     "Fantasy"
    ],
-   "description": "Story like The Last Kingdom.\nClose to Game of Thrones in themes.\nStreaming on Netflix, Hulu.",
+   "description": "Close to Game of Thrones in themes.\nStory like The Last Kingdom.\nStreaming on Netflix, Hulu.",
    "runtime": "167 min"
   },
   {
@@ -1175,24 +1175,8 @@
     "Drama",
     "Romance"
    ],
-   "description": "Story like Jojo Rabbit.\nClose to The Lobster in themes.\nStreaming on Sun Nxt.",
+   "description": "Close to The Lobster in themes.\nStory like Jojo Rabbit.\nStreaming on Sun Nxt.",
    "runtime": "137 min"
-  },
-  {
-   "id": "tt27988879",
-   "type": "movie",
-   "name": "Ramayana: Rise of a Legend",
-   "poster": "https://images.metahub.space/poster/medium/tt27988879/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
-   ],
-   "description": "Story like The Last Kingdom.\nClose to The Odyssey in themes.",
-   "runtime": "195 min"
   },
   {
    "id": "tt0116630",
@@ -1224,6 +1208,22 @@
    ],
    "description": "Close to Black Sails in themes.\nStory like Prison Break.\nStreaming on Prime Video, Sun Nxt.",
    "runtime": "179 min"
+  },
+  {
+   "id": "tt27988879",
+   "type": "movie",
+   "name": "Ramayana: Rise of a Legend",
+   "poster": "https://images.metahub.space/poster/medium/tt27988879/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "description": "Story like The Last Kingdom.\nClose to The Odyssey in themes.",
+   "runtime": "195 min"
   },
   {
    "id": "tt0200087",
@@ -1403,22 +1403,6 @@
    "runtime": "112 min"
   },
   {
-   "id": "tt0094625",
-   "type": "movie",
-   "name": "Akira",
-   "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Fans of Blade Runner love it too.\nClose to The Matrix in themes.\nStreaming on Crunchyroll.",
-   "runtime": "124 min"
-  },
-  {
    "id": "tt1555149",
    "type": "movie",
    "name": "Elite Squad: The Enemy Within",
@@ -1433,6 +1417,22 @@
    ],
    "description": "Fans of Inglourious Basterds love it too.\nYour people: Wagner Moura.\nStreaming on Cinefest.",
    "runtime": "115 min"
+  },
+  {
+   "id": "tt0094625",
+   "type": "movie",
+   "name": "Akira",
+   "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Fans of Blade Runner love it too.\nClose to The Matrix in themes.\nStreaming on Crunchyroll.",
+   "runtime": "124 min"
   },
   {
    "id": "tt1220719",
@@ -1597,7 +1597,7 @@
     "History",
     "War"
    ],
-   "description": "Story like 1917.\nClose to GoodFellas in themes.",
+   "description": "Close to GoodFellas in themes.\nStory like 1917.",
    "runtime": "176 min"
   }
  ]

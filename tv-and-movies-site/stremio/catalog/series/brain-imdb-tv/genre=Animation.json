@@ -299,22 +299,6 @@
    "runtime": "10 seasons, 279 episodes"
   },
   {
-   "id": "tt0988818",
-   "type": "series",
-   "name": "Gintama",
-   "poster": "https://images.metahub.space/poster/medium/tt0988818/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 183.5 hours.\nClose to Prometheus in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
-   "runtime": "11 seasons, 367 episodes"
-  },
-  {
    "id": "tt3398540",
    "type": "series",
    "name": "Haikyu!!",
@@ -329,6 +313,22 @@
    ],
    "description": "Stays good on IMDb for 51.2 hours.\nClose to 21 Jump Street in themes.\nStreaming on Netflix, Hulu, Crunchyroll, Tencent Video.",
    "runtime": "4 seasons, 85 episodes"
+  },
+  {
+   "id": "tt0988818",
+   "type": "series",
+   "name": "Gintama",
+   "poster": "https://images.metahub.space/poster/medium/tt0988818/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 183.5 hours.\nClose to Prometheus in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "runtime": "11 seasons, 367 episodes"
   },
   {
    "id": "tt0988824",
@@ -396,6 +396,22 @@
    "runtime": "38 seasons, 816 episodes"
   },
   {
+   "id": "tt1641384",
+   "type": "series",
+   "name": "Young Justice",
+   "poster": "https://images.metahub.space/poster/medium/tt1641384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 63 hours.\nClose to The Avengers in themes.\nStreaming on HBO Max.",
+   "runtime": "4 seasons, 98 episodes"
+  },
+  {
    "id": "tt10332508",
    "type": "series",
    "name": "Primal",
@@ -411,20 +427,20 @@
    "runtime": "4 seasons, 30 episodes"
   },
   {
-   "id": "tt1641384",
+   "id": "tt1486217",
    "type": "series",
-   "name": "Young Justice",
-   "poster": "https://images.metahub.space/poster/medium/tt1641384/img",
+   "name": "Archer",
+   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
+   "releaseInfo": "2009",
    "imdbRating": "8.6",
    "genres": [
     "Action & Adventure",
     "Animation",
-    "Sci-Fi & Fantasy"
+    "Comedy"
    ],
-   "description": "Stays good on IMDb for 63 hours.\nClose to The Avengers in themes.\nStreaming on HBO Max.",
-   "runtime": "4 seasons, 98 episodes"
+   "description": "Stays good on IMDb for 46.3 hours.\nClose to BoJack Horseman in cast and crew.\nStreaming on Hulu.",
+   "runtime": "14 seasons, 140 episodes"
   },
   {
    "id": "tt15248880",
@@ -442,22 +458,6 @@
    ],
    "description": "Stays good on IMDb for 23.1 hours.\nClose to Castlevania in cast and crew.\nStreaming on HBO Max.",
    "runtime": "2 seasons, 20 episodes"
-  },
-  {
-   "id": "tt1486217",
-   "type": "series",
-   "name": "Archer",
-   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 46.3 hours.\nClose to BoJack Horseman in cast and crew.\nStreaming on Hulu.",
-   "runtime": "14 seasons, 140 episodes"
   },
   {
    "id": "tt8050756",
@@ -692,7 +692,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 35.5 hours.\nStory like The Adjustment Bureau.\nStreaming on YouTube TV.",
+   "description": "Stays good on IMDb for 35.5 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on YouTube TV.",
    "runtime": "5 seasons, 58 episodes"
   },
   {
@@ -872,22 +872,6 @@
    "runtime": "2 seasons, 24 episodes"
   },
   {
-   "id": "tt0421357",
-   "type": "series",
-   "name": "Fullmetal Alchemist",
-   "poster": "https://images.metahub.space/poster/medium/tt0421357/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 20.2 hours.\nClose to Howl's Moving Castle in themes.",
-   "runtime": "1 season, 51 episodes"
-  },
-  {
    "id": "tt0182629",
    "type": "series",
    "name": "Rurouni Kenshin",
@@ -902,6 +886,22 @@
    ],
    "description": "Stays good on IMDb for 26.1 hours.\nClose to Pantheon in themes.",
    "runtime": "3 seasons, 94 episodes"
+  },
+  {
+   "id": "tt0421357",
+   "type": "series",
+   "name": "Fullmetal Alchemist",
+   "poster": "https://images.metahub.space/poster/medium/tt0421357/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 20.2 hours.\nClose to Howl's Moving Castle in themes.",
+   "runtime": "1 season, 51 episodes"
   },
   {
    "id": "tt0088509",
@@ -981,7 +981,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 11.6 hours.\nStory like Shōgun.",
+   "description": "Stays good on IMDb for 11.6 hours.\nClose to Widow's Bay in themes.",
    "runtime": "2 seasons, 46 episodes"
   },
   {
@@ -1064,7 +1064,7 @@
     "Comedy"
    ],
    "description": "Close to Office Space in cast and crew.\nStays good on IMDb for 9.5 hours.\nStreaming on Netflix, fuboTV, Paramount+, Philo.",
-   "runtime": "4 seasons, 93 episodes"
+   "runtime": "4 seasons, 95 episodes"
   },
   {
    "id": "tt14134550",
@@ -1164,22 +1164,6 @@
    "runtime": "1 season, 23 episodes"
   },
   {
-   "id": "tt0401747",
-   "type": "series",
-   "name": "Red vs. Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0401747/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.4",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 36.2 hours.\nStory like Mad Max: Fury Road.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
-   "runtime": "19 seasons, 351 episodes"
-  },
-  {
    "id": "tt1942683",
    "type": "series",
    "name": "The Amazing World of Gumball",
@@ -1195,6 +1179,22 @@
    ],
    "description": "Stays good on IMDb for 199.5 hours.\nClose to The Eric Andre Show in themes.\nStreaming on Hulu.",
    "runtime": "6 seasons, 240 episodes"
+  },
+  {
+   "id": "tt0401747",
+   "type": "series",
+   "name": "Red vs. Blue",
+   "poster": "https://images.metahub.space/poster/medium/tt0401747/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 36.2 hours.\nClose to Castlevania: Nocturne in themes.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
+   "runtime": "19 seasons, 351 episodes"
   },
   {
    "id": "tt0235923",
@@ -1315,6 +1315,22 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
+   "id": "tt1695360",
+   "type": "series",
+   "name": "The Legend of Korra",
+   "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 27 hours.\nYour people: J.K. Simmons, Aubrey Plaza, Steven Yeun.\nStreaming on Paramount+.",
+   "runtime": "4 seasons, 52 episodes"
+  },
+  {
    "id": "tt7222086",
    "type": "series",
    "name": "Made in Abyss",
@@ -1330,22 +1346,6 @@
    ],
    "description": "Narrative match: body-as-prison, forbidden-knowledge, love-as-only-weapon (+2 more).\nStays good on IMDb for 12.7 hours.\nStreaming on HiDive, Hidive.",
    "runtime": "2 seasons, 25 episodes"
-  },
-  {
-   "id": "tt1695360",
-   "type": "series",
-   "name": "The Legend of Korra",
-   "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 27 hours.\nYour people: J.K. Simmons, Aubrey Plaza, Steven Yeun.\nStreaming on Paramount+.",
-   "runtime": "4 seasons, 52 episodes"
   },
   {
    "id": "tt7658402",
@@ -1465,6 +1465,21 @@
    "runtime": "2 seasons, 48 episodes"
   },
   {
+   "id": "tt21030032",
+   "type": "series",
+   "name": "【OSHI NO KO】",
+   "poster": "https://images.metahub.space/poster/medium/tt21030032/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.3",
+   "genres": [
+    "Animation",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 39.8 hours.\nClose to Solo Leveling in themes.\nStreaming on Hulu, Crunchyroll, HiDive, Hidive.",
+   "runtime": "1 season, 35 episodes"
+  },
+  {
    "id": "tt30217403",
    "type": "series",
    "name": "Dan Da Dan",
@@ -1480,21 +1495,6 @@
    ],
    "description": "Stays good on IMDb for 22.4 hours.\nStory like Heroes.\nStreaming on Netflix, Hulu, Crunchyroll, YouTube TV, Adult Swim, Rakuten Viki.",
    "runtime": "1 season, 24 episodes"
-  },
-  {
-   "id": "tt21030032",
-   "type": "series",
-   "name": "【OSHI NO KO】",
-   "poster": "https://images.metahub.space/poster/medium/tt21030032/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "8.3",
-   "genres": [
-    "Animation",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 39.8 hours.\nClose to Solo Leveling in themes.\nStreaming on Hulu, Crunchyroll, HiDive, Hidive.",
-   "runtime": "1 season, 35 episodes"
   },
   {
    "id": "tt13409432",
@@ -1609,7 +1609,7 @@
     "Sci-Fi & Fantasy"
    ],
    "description": "Stays good on IMDb for 7.1 hours.\nClose to Solo Leveling in themes.\nStreaming on Hulu, Crunchyroll.",
-   "runtime": "1 season, 12 episodes"
+   "runtime": "2 seasons, 12 episodes"
   },
   {
    "id": "tt0179552",

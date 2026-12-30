@@ -1,48 +1,20 @@
 {
  "metas": [
   {
-   "id": "tt4679210",
+   "id": "tt9052870",
    "type": "movie",
-   "name": "Premam",
-   "poster": "https://images.metahub.space/poster/medium/tt4679210/img",
+   "name": "Chhichhore",
+   "poster": "https://images.metahub.space/poster/medium/tt9052870/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
+   "releaseInfo": "2019",
    "imdbRating": "8.3",
    "genres": [
     "Comedy",
-    "Romance"
-   ],
-   "description": "Close to Barbie in themes.\nStory like Dark.",
-   "runtime": "157 min"
-  },
-  {
-   "id": "tt0044741",
-   "type": "movie",
-   "name": "Ikiru",
-   "poster": "https://images.metahub.space/poster/medium/tt0044741/img",
-   "posterShape": "poster",
-   "releaseInfo": "1952",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to Severance in themes.\nStory like Shōgun.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "143 min"
-  },
-  {
-   "id": "tt5312232",
-   "type": "movie",
-   "name": "Sairat",
-   "poster": "https://images.metahub.space/poster/medium/tt5312232/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.3",
-   "genres": [
     "Drama",
     "Romance"
    ],
-   "description": "Close to Edge of Tomorrow in themes.\nShared genres: Drama, Romance.",
-   "runtime": "170 min"
+   "description": "Close to 22 Jump Street in themes.\nStory like House.\nStreaming on Hulu.",
+   "runtime": "146 min"
   },
   {
    "id": "tt3668162",
@@ -59,6 +31,49 @@
    ],
    "description": "Close to Mr. & Mrs. Smith in themes.\nShared genres: Drama, Family, Romance.",
    "runtime": "172 min"
+  },
+  {
+   "id": "tt0044741",
+   "type": "movie",
+   "name": "Ikiru",
+   "poster": "https://images.metahub.space/poster/medium/tt0044741/img",
+   "posterShape": "poster",
+   "releaseInfo": "1952",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to Severance in themes.\nStory like Shōgun.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "143 min"
+  },
+  {
+   "id": "tt0301634",
+   "type": "movie",
+   "name": "Frozen Stiff",
+   "poster": "https://images.metahub.space/poster/medium/tt0301634/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Story like Avatar: The Way of Water.\nShared genres: Comedy, Drama.",
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt0252488",
+   "type": "movie",
+   "name": "The Chaos Class Failed the Class",
+   "poster": "https://images.metahub.space/poster/medium/tt0252488/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Close to The Man Who Fell to Earth in themes.\nShared genres: Comedy.",
+   "runtime": "91 min"
   },
   {
    "id": "tt0037674",
@@ -91,20 +106,6 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt0252488",
-   "type": "movie",
-   "name": "The Chaos Class Failed the Class",
-   "poster": "https://images.metahub.space/poster/medium/tt0252488/img",
-   "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Close to The Man Who Fell to Earth in themes.\nShared genres: Comedy.",
-   "runtime": "91 min"
-  },
-  {
    "id": "tt18568902",
    "type": "movie",
    "name": "Kaun Pravin Tambe?",
@@ -117,63 +118,6 @@
    ],
    "description": "Close to Moneyball in themes.\nShared genres: Drama.",
    "runtime": "133 min"
-  },
-  {
-   "id": "tt0986264",
-   "type": "movie",
-   "name": "Like Stars on Earth",
-   "poster": "https://images.metahub.space/poster/medium/tt0986264/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to The Butterfly Effect in themes.\nStory like The Butterfly Effect.\nStreaming on fuboTV.",
-   "runtime": "162 min"
-  },
-  {
-   "id": "tt1832382",
-   "type": "movie",
-   "name": "A Separation",
-   "poster": "https://images.metahub.space/poster/medium/tt1832382/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to The Prestige in themes.\nStory like Neighbors.",
-   "runtime": "123 min"
-  },
-  {
-   "id": "tt10687070",
-   "type": "movie",
-   "name": "Mandela",
-   "poster": "https://images.metahub.space/poster/medium/tt10687070/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Story like The Butterfly Effect.\nClose to The Death of Stalin in themes.\nStreaming on Netflix.",
-   "runtime": "140 min"
-  },
-  {
-   "id": "tt0047445",
-   "type": "movie",
-   "name": "Sansho the Bailiff",
-   "poster": "https://images.metahub.space/poster/medium/tt0047445/img",
-   "posterShape": "poster",
-   "releaseInfo": "1954",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Close to Shōgun in themes.\nStory like Shōgun.\nStreaming on Criterion Channel.",
-   "runtime": "124 min"
   },
   {
    "id": "tt0059246",
@@ -207,6 +151,48 @@
    "runtime": "97 min"
   },
   {
+   "id": "tt0986264",
+   "type": "movie",
+   "name": "Like Stars on Earth",
+   "poster": "https://images.metahub.space/poster/medium/tt0986264/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to The Butterfly Effect in themes.\nStory like The Butterfly Effect.\nStreaming on fuboTV.",
+   "runtime": "162 min"
+  },
+  {
+   "id": "tt1832382",
+   "type": "movie",
+   "name": "A Separation",
+   "poster": "https://images.metahub.space/poster/medium/tt1832382/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to The Prestige in themes.\nStory like Neighbors.",
+   "runtime": "123 min"
+  },
+  {
+   "id": "tt0047445",
+   "type": "movie",
+   "name": "Sansho the Bailiff",
+   "poster": "https://images.metahub.space/poster/medium/tt0047445/img",
+   "posterShape": "poster",
+   "releaseInfo": "1954",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Close to Shōgun in themes.\nStory like Shōgun.\nStreaming on Criterion Channel.",
+   "runtime": "124 min"
+  },
+  {
    "id": "tt0061847",
    "type": "movie",
    "name": "Samurai Rebellion",
@@ -219,6 +205,21 @@
    ],
    "description": "Close to Shōgun in themes.\nShared genres: Drama.\nStreaming on Criterion Channel.",
    "runtime": "121 min"
+  },
+  {
+   "id": "tt10687070",
+   "type": "movie",
+   "name": "Mandela",
+   "poster": "https://images.metahub.space/poster/medium/tt10687070/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Story like The Butterfly Effect.\nClose to The Death of Stalin in themes.\nStreaming on Netflix.",
+   "runtime": "140 min"
   },
   {
    "id": "tt21626284",
@@ -268,6 +269,21 @@
    "runtime": "84 min"
   },
   {
+   "id": "tt0312859",
+   "type": "movie",
+   "name": "Kannathil Muthamittal",
+   "poster": "https://images.metahub.space/poster/medium/tt0312859/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Close to Shōgun in themes.\nShared genres: Drama, War.",
+   "runtime": "137 min"
+  },
+  {
    "id": "tt13391710",
    "type": "movie",
    "name": "Jana Gana Mana",
@@ -314,35 +330,6 @@
    "runtime": "144 min"
   },
   {
-   "id": "tt0312859",
-   "type": "movie",
-   "name": "Kannathil Muthamittal",
-   "poster": "https://images.metahub.space/poster/medium/tt0312859/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Close to Shōgun in themes.\nShared genres: Drama, War.",
-   "runtime": "137 min"
-  },
-  {
-   "id": "tt4908644",
-   "type": "movie",
-   "name": "Winter on Fire: Ukraine's Fight for Freedom",
-   "poster": "https://images.metahub.space/poster/medium/tt4908644/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.3",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Fans of The Big Short love it too.\nClose to Lanterns in themes.\nStreaming on Netflix.",
-   "runtime": "98 min"
-  },
-  {
    "id": "tt3394420",
    "type": "movie",
    "name": "Ulidavaru Kandanthe",
@@ -357,6 +344,20 @@
    ],
    "description": "Shared genres: Drama, Romance, Thriller.\nStreaming on Sun Nxt.",
    "runtime": "154 min"
+  },
+  {
+   "id": "tt4908644",
+   "type": "movie",
+   "name": "Winter on Fire: Ukraine's Fight for Freedom",
+   "poster": "https://images.metahub.space/poster/medium/tt4908644/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.3",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Fans of The Big Short love it too.\nClose to Lanterns in themes.\nStreaming on Netflix.",
+   "runtime": "98 min"
   },
   {
    "id": "tt5867800",

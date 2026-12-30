@@ -60,7 +60,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Your people: Gary Oldman, Tom Hardy, Jason Clarke (+1 more).\nClose to The Great Gatsby in cast and crew.\nStreaming on Peacock, Lionsgate+, Peacock Premium+, Howdy.",
+   "description": "Your people: Gary Oldman, Tom Hardy, Jason Clarke (+1 more).\nClose to The Great Gatsby in cast and crew.\nStreaming on fuboTV, Peacock, Lionsgate+, Peacock Premium+, Howdy.",
    "runtime": "115 min"
   },
   {
@@ -183,7 +183,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Fans of Jurassic Park love it too.\nShares Mary McDonnell (actor) with Battlestar Galactica, Donnie Darko (loved).\nStreaming on fuboTV, MGM+, Philo, YouTube TV.",
+   "description": "Fans of Jurassic Park love it too.\nClose to Warrior in themes.\nStreaming on fuboTV, MGM+, Philo, YouTube TV.",
    "runtime": "181 min"
   },
   {
@@ -228,7 +228,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Your people: Sam Elliott.\nClose to The Iron Giant in cast and crew.\nStreaming on A&E Crime Central.",
+   "description": "Your people: Sam Elliott.\nClose to Once Upon a Time... in Hollywood in themes.\nStreaming on A&E Crime Central.",
    "runtime": "111 min"
   },
   {
@@ -354,6 +354,20 @@
    "runtime": "97 min"
   },
   {
+   "id": "tt0075213",
+   "type": "movie",
+   "name": "The Shootist",
+   "poster": "https://images.metahub.space/poster/medium/tt0075213/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "7.6",
+   "genres": [
+    "Western"
+   ],
+   "description": "Close to Tombstone in themes.\nShares Ron Howard (actor) with Cowboys & Aliens (loved).\nStreaming on AMC+, MGM+.",
+   "runtime": "100 min"
+  },
+  {
    "id": "tt0061619",
    "type": "movie",
    "name": "El Dorado",
@@ -369,20 +383,6 @@
    "runtime": "126 min"
   },
   {
-   "id": "tt0075213",
-   "type": "movie",
-   "name": "The Shootist",
-   "poster": "https://images.metahub.space/poster/medium/tt0075213/img",
-   "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "7.6",
-   "genres": [
-    "Western"
-   ],
-   "description": "Shares Ron Howard (actor) with Cowboys & Aliens (loved).\nClose to Tombstone in themes.\nStreaming on AMC+, MGM+.",
-   "runtime": "100 min"
-  },
-  {
    "id": "tt0044706",
    "type": "movie",
    "name": "High Noon",
@@ -395,6 +395,24 @@
    ],
    "description": "Shares Lloyd Bridges (actor) with Airplane! (loved).\nClose to The Bourne Supremacy in themes.\nStreaming on MGM+.",
    "runtime": "85 min"
+  },
+  {
+   "id": "tt1692190",
+   "type": "movie",
+   "name": "El Infierno",
+   "poster": "https://images.metahub.space/poster/medium/tt1692190/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "description": "Close to Mayor of Kingstown in themes.\nStory like We're the Millers.\nStreaming on Prime Video, fuboTV, Howdy.",
+   "runtime": "148 min"
   },
   {
    "id": "tt0049261",
@@ -428,24 +446,6 @@
    "runtime": "128 min"
   },
   {
-   "id": "tt1692190",
-   "type": "movie",
-   "name": "El Infierno",
-   "poster": "https://images.metahub.space/poster/medium/tt1692190/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime",
-    "Drama",
-    "Western"
-   ],
-   "description": "Close to Mayor of Kingstown in themes.\nStory like We're the Millers.\nStreaming on Prime Video, fuboTV, Howdy.",
-   "runtime": "148 min"
-  },
-  {
    "id": "tt0067411",
    "type": "movie",
    "name": "McCabe & Mrs. Miller",
@@ -471,7 +471,7 @@
    "genres": [
     "Western"
    ],
-   "description": "Fans of Blazing Saddles love it too.\nClose to Django Unchained in themes.",
+   "description": "Close to Django Unchained in themes.\nFans of Blazing Saddles love it too.",
    "runtime": "135 min"
   },
   {
@@ -503,6 +503,39 @@
    ],
    "description": "Story like The Town.\nClose to Tombstone in themes.\nStreaming on fuboTV.",
    "runtime": "76 min"
+  },
+  {
+   "id": "tt0065988",
+   "type": "movie",
+   "name": "Little Big Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0065988/img",
+   "posterShape": "poster",
+   "releaseInfo": "1970",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Western"
+   ],
+   "description": "Close to Cowboys & Aliens in themes.\nStory like SpongeBob SquarePants.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "139 min"
+  },
+  {
+   "id": "tt0051411",
+   "type": "movie",
+   "name": "The Big Country",
+   "poster": "https://images.metahub.space/poster/medium/tt0051411/img",
+   "posterShape": "poster",
+   "releaseInfo": "1958",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Western"
+   ],
+   "description": "Shares Carroll Baker (actor) with The Game (loved).\nClose to American Beauty in themes.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
+   "runtime": "167 min"
   },
   {
    "id": "tt0031971",
@@ -548,23 +581,6 @@
    "runtime": "141 min"
   },
   {
-   "id": "tt0065988",
-   "type": "movie",
-   "name": "Little Big Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0065988/img",
-   "posterShape": "poster",
-   "releaseInfo": "1970",
-   "imdbRating": "7.5",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Western"
-   ],
-   "description": "Story like SpongeBob SquarePants.\nClose to Cowboys & Aliens in themes.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "139 min"
-  },
-  {
    "id": "tt0043137",
    "type": "movie",
    "name": "Winchester '73",
@@ -594,22 +610,6 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt0051411",
-   "type": "movie",
-   "name": "The Big Country",
-   "poster": "https://images.metahub.space/poster/medium/tt0051411/img",
-   "posterShape": "poster",
-   "releaseInfo": "1958",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Romance",
-    "Western"
-   ],
-   "description": "Shares Carroll Baker (actor) with The Game (loved).\nClose to American Beauty in themes.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
-   "runtime": "167 min"
-  },
-  {
    "id": "tt0042531",
    "type": "movie",
    "name": "The Gunfighter",
@@ -634,7 +634,7 @@
    "genres": [
     "Western"
    ],
-   "description": "Story like American Gangster.\nClose to Prison Break in themes.\nStreaming on MGM+.",
+   "description": "Close to Prison Break in themes.\nStory like American Gangster.\nStreaming on MGM+.",
    "runtime": "157 min"
   },
   {

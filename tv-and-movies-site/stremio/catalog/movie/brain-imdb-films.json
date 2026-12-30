@@ -449,35 +449,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt45368240",
-   "type": "movie",
-   "name": "You Can See Everything",
-   "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.7",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Story like The Expanse.\nClose to Halt and Catch Fire in themes.",
-   "runtime": "175 min"
-  },
-  {
-   "id": "tt10534500",
-   "type": "movie",
-   "name": "#Home",
-   "poster": "https://images.metahub.space/poster/medium/tt10534500/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.7",
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "description": "Story like Mr. Robot.\nShared genres: Drama, Family.\nStreaming on Prime Video.",
-   "runtime": "162 min"
-  },
-  {
    "id": "tt16747572",
    "type": "movie",
    "name": "The Silence of Swastika",
@@ -507,6 +478,35 @@
    ],
    "description": "Close to The Leftovers in themes.\nStory like One Battle After Another.",
    "runtime": "164 min"
+  },
+  {
+   "id": "tt10534500",
+   "type": "movie",
+   "name": "#Home",
+   "poster": "https://images.metahub.space/poster/medium/tt10534500/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Story like Mr. Robot.\nShared genres: Drama, Family.\nStreaming on Prime Video.",
+   "runtime": "162 min"
+  },
+  {
+   "id": "tt45368240",
+   "type": "movie",
+   "name": "You Can See Everything",
+   "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.7",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Story like The Expanse.\nClose to Halt and Catch Fire in themes.",
+   "runtime": "175 min"
   },
   {
    "id": "tt0090015",
@@ -782,7 +782,7 @@
     "Action",
     "Drama"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like Cowboys & Aliens.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "207 min"
   },
   {
@@ -876,21 +876,6 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt0093603",
-   "type": "movie",
-   "name": "Nayakan",
-   "poster": "https://images.metahub.space/poster/medium/tt0093603/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to John Wick in themes.\nStory like Pineapple Express.",
-   "runtime": "156 min"
-  },
-  {
    "id": "tt0056058",
    "type": "movie",
    "name": "Harakiri",
@@ -905,6 +890,21 @@
    ],
    "description": "Close to Shōgun in themes.\nShared genres: Action, Drama, History.\nStreaming on Criterion Channel.",
    "runtime": "135 min"
+  },
+  {
+   "id": "tt0093603",
+   "type": "movie",
+   "name": "Nayakan",
+   "poster": "https://images.metahub.space/poster/medium/tt0093603/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to John Wick in themes.\nStory like Pineapple Express.",
+   "runtime": "156 min"
   },
   {
    "id": "tt0038650",
@@ -953,20 +953,6 @@
    "runtime": "149 min"
   },
   {
-   "id": "tt0267351",
-   "type": "movie",
-   "name": "My Dear Brother",
-   "poster": "https://images.metahub.space/poster/medium/tt0267351/img",
-   "posterShape": "poster",
-   "releaseInfo": "1973",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Story like Sinners.\nShared genres: Drama.",
-   "runtime": "92 min"
-  },
-  {
    "id": "tt7466810",
    "type": "movie",
    "name": "777 Charlie",
@@ -981,6 +967,20 @@
    ],
    "description": "Close to John Wick: Chapter 3 - Parabellum in themes.\nShared genres: Adventure, Comedy, Drama.",
    "runtime": "166 min"
+  },
+  {
+   "id": "tt0267351",
+   "type": "movie",
+   "name": "My Dear Brother",
+   "poster": "https://images.metahub.space/poster/medium/tt0267351/img",
+   "posterShape": "poster",
+   "releaseInfo": "1973",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Story like Sinners.\nShared genres: Drama.",
+   "runtime": "92 min"
   },
   {
    "id": "tt15097216",
@@ -1227,7 +1227,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Close to Léon: The Professional in cast and crew.\nStory like The Leftovers.",
+   "description": "Close to Léon: The Professional in cast and crew.\nShares Luc Besson (producer) with Léon: The Professional (loved), Lucy (liked).",
    "runtime": "95 min"
   },
   {
@@ -1336,21 +1336,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt0095765",
-   "type": "movie",
-   "name": "Cinema Paradiso",
-   "poster": "https://images.metahub.space/poster/medium/tt0095765/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Story like Synecdoche, New York.\nClose to Once Upon a Time... in Hollywood in themes.",
-   "runtime": "124 min"
-  },
-  {
    "id": "tt26758372",
    "type": "movie",
    "name": "Meiyazhagan",
@@ -1364,6 +1349,21 @@
    ],
    "description": "Close to WandaVision in themes.\nShared genres: Drama, Family.\nStreaming on Netflix.",
    "runtime": "177 min"
+  },
+  {
+   "id": "tt0095765",
+   "type": "movie",
+   "name": "Cinema Paradiso",
+   "poster": "https://images.metahub.space/poster/medium/tt0095765/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Once Upon a Time... in Hollywood in themes.\nStory like Synecdoche, New York.",
+   "runtime": "124 min"
   },
   {
    "id": "tt0054407",
@@ -1382,6 +1382,22 @@
    "runtime": "132 min"
   },
   {
+   "id": "tt0053114",
+   "type": "movie",
+   "name": "The Human Condition I: No Greater Love",
+   "poster": "https://images.metahub.space/poster/medium/tt0053114/img",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to Castlevania: Nocturne in themes.\nShared genres: Drama, History, War.\nStreaming on Criterion Channel.",
+   "runtime": "204 min"
+  },
+  {
    "id": "tt0253991",
    "type": "movie",
    "name": "Zübük",
@@ -1396,20 +1412,20 @@
    "runtime": "88 min"
   },
   {
-   "id": "tt0253997",
+   "id": "tt20850406",
    "type": "movie",
-   "name": "The King of the Street Cleaners",
-   "poster": "https://images.metahub.space/poster/medium/tt0253997/img",
+   "name": "Sita Ramam",
+   "poster": "https://images.metahub.space/poster/medium/tt20850406/img",
    "posterShape": "poster",
-   "releaseInfo": "1977",
+   "releaseInfo": "2022",
    "imdbRating": "8.5",
    "genres": [
-    "Comedy",
     "Drama",
+    "History",
     "Romance"
    ],
-   "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
-   "runtime": "80 min"
+   "description": "Close to Skyfall in themes.\nShared genres: Drama, History, Romance.\nStreaming on Prime Video.",
+   "runtime": "158 min"
   },
   {
    "id": "tt0101649",
@@ -1428,36 +1444,20 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt0053114",
+   "id": "tt0253997",
    "type": "movie",
-   "name": "The Human Condition I: No Greater Love",
-   "poster": "https://images.metahub.space/poster/medium/tt0053114/img",
+   "name": "The King of the Street Cleaners",
+   "poster": "https://images.metahub.space/poster/medium/tt0253997/img",
    "posterShape": "poster",
-   "releaseInfo": "1959",
+   "releaseInfo": "1977",
    "imdbRating": "8.5",
    "genres": [
+    "Comedy",
     "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Close to Castlevania: Nocturne in themes.\nShared genres: Drama, History, War.\nStreaming on Criterion Channel.",
-   "runtime": "204 min"
-  },
-  {
-   "id": "tt20850406",
-   "type": "movie",
-   "name": "Sita Ramam",
-   "poster": "https://images.metahub.space/poster/medium/tt20850406/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama",
-    "History",
     "Romance"
    ],
-   "description": "Close to Skyfall in themes.\nShared genres: Drama, History, Romance.\nStreaming on Prime Video.",
-   "runtime": "158 min"
+   "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
+   "runtime": "80 min"
   },
   {
    "id": "tt44090278",

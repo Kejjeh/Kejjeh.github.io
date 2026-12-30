@@ -168,7 +168,7 @@
     "Documentary",
     "Music"
    ],
-   "description": "Close to The Iron Giant in cast and crew.\nStory like The Trial of the Chicago 7.",
+   "description": "Close to The Iron Giant in cast and crew.\nShares Pete Townshend (actor) with The Iron Giant (loved).",
    "runtime": "224 min"
   },
   {
@@ -682,7 +682,7 @@
     "Music",
     "Science Fiction"
    ],
-   "description": "Story like Bugonia.\nClose to Gattaca in themes.",
+   "description": "Close to Gattaca in themes.\nStory like Bugonia.",
    "runtime": "68 min"
   },
   {
@@ -698,7 +698,7 @@
     "Comedy",
     "Music"
    ],
-   "description": "Story like Dredd.\nClose to Get Out in themes.",
+   "description": "Close to Get Out in themes.\nStory like Dredd.",
    "runtime": "101 min"
   },
   {
@@ -713,7 +713,7 @@
     "Comedy",
     "Music"
    ],
-   "description": "Story like Casino.\nClose to 22 Jump Street in themes.\nStreaming on YouTube TV.",
+   "description": "Close to 22 Jump Street in themes.\nStory like Casino.\nStreaming on YouTube TV.",
    "runtime": "91 min"
   },
   {
@@ -1219,21 +1219,6 @@
    "runtime": "125 min"
   },
   {
-   "id": "tt0450188",
-   "type": "movie",
-   "name": "La Vie en Rose",
-   "poster": "https://images.metahub.space/poster/medium/tt0450188/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Music"
-   ],
-   "description": "Your people: Marion Cotillard.\nClose to Inception in cast and crew.\nStreaming on YouTube TV.",
-   "runtime": "140 min"
-  },
-  {
    "id": "tt14260836",
    "type": "movie",
    "name": "Better Man",
@@ -1247,6 +1232,21 @@
    ],
    "description": "Close to The Trial of the Chicago 7 in cast and crew.\nClose to The Wolf of Wall Street in themes.\nStreaming on Prime Video, fuboTV, MGM+, Paramount+, Philo.",
    "runtime": "135 min"
+  },
+  {
+   "id": "tt0450188",
+   "type": "movie",
+   "name": "La Vie en Rose",
+   "poster": "https://images.metahub.space/poster/medium/tt0450188/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "description": "Your people: Marion Cotillard.\nClose to Inception in cast and crew.\nStreaming on YouTube TV.",
+   "runtime": "140 min"
   },
   {
    "id": "tt6543652",
@@ -1339,7 +1339,7 @@
     "Music",
     "Romance"
    ],
-   "description": "Close to John Wick in cast and crew.\nClose to Being John Malkovich in themes.\nStreaming on Viaplay.",
+   "description": "Close to Being John Malkovich in themes.\nClose to John Wick in cast and crew.\nStreaming on Viaplay.",
    "runtime": "132 min"
   },
   {
@@ -1374,21 +1374,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0385277",
-   "type": "movie",
-   "name": "The Music Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0385277/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Music"
-   ],
-   "description": "Story like Léon: The Professional.\nClose to Extraction in cast and crew.",
-   "runtime": "107 min"
-  },
-  {
    "id": "tt0058182",
    "type": "movie",
    "name": "A Hard Day's Night",
@@ -1402,6 +1387,21 @@
    ],
    "description": "Close to Jury Duty in themes.\nStory like Dream Scenario.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
    "runtime": "88 min"
+  },
+  {
+   "id": "tt0385277",
+   "type": "movie",
+   "name": "The Music Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0385277/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "description": "Story like Léon: The Professional.\nClose to Extraction in cast and crew.",
+   "runtime": "107 min"
   },
   {
    "id": "tt0172684",

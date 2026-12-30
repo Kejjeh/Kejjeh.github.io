@@ -502,7 +502,7 @@
     "Drama",
     "History"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Last Kingdom.\nStreaming on Lionsgate+, BFI Player.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on Lionsgate+, BFI Player.",
    "runtime": "160 min"
   },
   {
@@ -548,7 +548,7 @@
     "History",
     "War"
    ],
-   "description": "Shares Oliver Reed (actor) with Gladiator (loved).\nClose to Inglourious Basterds in themes.",
+   "description": "Close to Inglourious Basterds in themes.\nShares Oliver Reed (actor) with Gladiator (loved).",
    "runtime": "173 min"
   },
   {
@@ -1034,7 +1034,7 @@
     "Documentary",
     "History"
    ],
-   "description": "Fans of Thank You for Smoking love it too.\nStory like The Man in the High Castle.\nStreaming on Artiflix.",
+   "description": "Fans of Thank You for Smoking love it too.\nClose to Gattaca in cast and crew.\nStreaming on Artiflix.",
    "runtime": "98 min"
   },
   {
@@ -1152,22 +1152,6 @@
    "runtime": "144 min"
   },
   {
-   "id": "tt0028950",
-   "type": "movie",
-   "name": "Grand Illusion",
-   "poster": "https://images.metahub.space/poster/medium/tt0028950/img",
-   "posterShape": "poster",
-   "releaseInfo": "1937",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Close to Prison Break in themes.\nStory like Inglourious Basterds.\nStreaming on Darkroom.",
-   "runtime": "114 min"
-  },
-  {
    "id": "tt10554232",
    "type": "movie",
    "name": "Dara of Jasenovac",
@@ -1184,21 +1168,20 @@
    "runtime": "130 min"
   },
   {
-   "id": "tt2150209",
+   "id": "tt0028950",
    "type": "movie",
-   "name": "My Grandfather's People",
-   "poster": "https://images.metahub.space/poster/medium/tt2150209/img",
+   "name": "Grand Illusion",
+   "poster": "https://images.metahub.space/poster/medium/tt0028950/img",
    "posterShape": "poster",
-   "releaseInfo": "2011",
+   "releaseInfo": "1937",
    "imdbRating": "8.0",
    "genres": [
-    "Comedy",
     "Drama",
-    "Family",
-    "History"
+    "History",
+    "War"
    ],
-   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama, Family, History.",
-   "runtime": "123 min"
+   "description": "Close to Prison Break in themes.\nStory like Inglourious Basterds.\nStreaming on Darkroom.",
+   "runtime": "114 min"
   },
   {
    "id": "tt0050613",
@@ -1229,23 +1212,25 @@
     "History",
     "War"
    ],
-   "description": "Story like 1917.\nClose to GoodFellas in themes.",
+   "description": "Close to GoodFellas in themes.\nStory like 1917.",
    "runtime": "176 min"
   },
   {
-   "id": "tt0036506",
+   "id": "tt2150209",
    "type": "movie",
-   "name": "Day of Wrath",
-   "poster": "https://images.metahub.space/poster/medium/tt0036506/img",
+   "name": "My Grandfather's People",
+   "poster": "https://images.metahub.space/poster/medium/tt2150209/img",
    "posterShape": "poster",
-   "releaseInfo": "1943",
+   "releaseInfo": "2011",
    "imdbRating": "8.0",
    "genres": [
+    "Comedy",
     "Drama",
+    "Family",
     "History"
    ],
-   "description": "Close to Under the Silver Lake in themes.\nStory like Howl's Moving Castle.\nStreaming on Criterion Channel.",
-   "runtime": "97 min"
+   "description": "Story like The Grand Budapest Hotel.\nShared genres: Comedy, Drama, Family, History.",
+   "runtime": "123 min"
   },
   {
    "id": "tt11555492",
@@ -1262,6 +1247,21 @@
    ],
    "description": "Close to Darkest Hour in themes.\nStory like Schindler's List.\nStreaming on Shahid VIP.",
    "runtime": "92 min"
+  },
+  {
+   "id": "tt0036506",
+   "type": "movie",
+   "name": "Day of Wrath",
+   "poster": "https://images.metahub.space/poster/medium/tt0036506/img",
+   "posterShape": "poster",
+   "releaseInfo": "1943",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Under the Silver Lake in themes.\nStory like Howl's Moving Castle.\nStreaming on Criterion Channel.",
+   "runtime": "97 min"
   },
   {
    "id": "tt0060107",
@@ -1418,7 +1418,7 @@
     "History",
     "War"
    ],
-   "description": "Story like Darkest Hour.\nShares George C. Scott (actor) with Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (loved).\nStreaming on fuboTV.",
+   "description": "Story like Darkest Hour.\nClose to Saving Private Ryan in themes.\nStreaming on fuboTV.",
    "runtime": "172 min"
   },
   {

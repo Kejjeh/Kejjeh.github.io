@@ -392,6 +392,21 @@
    "runtime": "118 min"
   },
   {
+   "id": "tt1020072",
+   "type": "movie",
+   "name": "Selma",
+   "poster": "https://images.metahub.space/poster/medium/tt1020072/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Your people: Tom Wilkinson, Brad Pitt, Wendell Pierce (+4 more).\nClose to The Big Short in cast and crew.\nStreaming on Paramount+, Starz.",
+   "runtime": "128 min"
+  },
+  {
    "id": "tt0102138",
    "type": "movie",
    "name": "JFK",
@@ -406,21 +421,6 @@
    ],
    "description": "Your people: Gary Oldman, Tommy Lee Jones, Martin Sheen (+1 more).\nFans of GoodFellas love it too.\nStreaming on Prime Video, Howdy.",
    "runtime": "189 min"
-  },
-  {
-   "id": "tt1020072",
-   "type": "movie",
-   "name": "Selma",
-   "poster": "https://images.metahub.space/poster/medium/tt1020072/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Your people: Tom Wilkinson, Brad Pitt, Wendell Pierce (+4 more).\nClose to The Big Short in cast and crew.\nStreaming on Paramount+, Starz.",
-   "runtime": "128 min"
   },
   {
    "id": "tt4846340",
@@ -910,6 +910,21 @@
    "runtime": "113 min"
   },
   {
+   "id": "tt0104797",
+   "type": "movie",
+   "name": "Malcolm X",
+   "poster": "https://images.metahub.space/poster/medium/tt0104797/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Your people: Denzel Washington, William Fichtner, Giancarlo Esposito (+2 more).\nFans of GoodFellas love it too.\nStreaming on YouTube TV, Starz.",
+   "runtime": "202 min"
+  },
+  {
    "id": "tt0109707",
    "type": "movie",
    "name": "Ed Wood",
@@ -924,21 +939,6 @@
    ],
    "description": "Fans of Twelve Monkeys love it too.\nClose to GoodFellas in cast and crew.",
    "runtime": "127 min"
-  },
-  {
-   "id": "tt0104797",
-   "type": "movie",
-   "name": "Malcolm X",
-   "poster": "https://images.metahub.space/poster/medium/tt0104797/img",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Your people: Denzel Washington, William Fichtner, Giancarlo Esposito (+2 more).\nFans of GoodFellas love it too.\nStreaming on YouTube TV, Starz.",
-   "runtime": "202 min"
   },
   {
    "id": "tt8404614",
@@ -1002,21 +1002,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt11995650",
-   "type": "movie",
-   "name": "I Play Rocky",
-   "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Close to Movie 43 in cast and crew.\nStory like Synecdoche, New York.",
-   "runtime": "128 min"
-  },
-  {
    "id": "tt0401383",
    "type": "movie",
    "name": "The Diving Bell and the Butterfly",
@@ -1030,6 +1015,21 @@
    ],
    "description": "Close to The Curious Case of Benjamin Button in cast and crew.\nYour people: Mathieu Amalric.",
    "runtime": "112 min"
+  },
+  {
+   "id": "tt11995650",
+   "type": "movie",
+   "name": "I Play Rocky",
+   "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Movie 43 in cast and crew.\nStory like Synecdoche, New York.",
+   "runtime": "128 min"
   },
   {
    "id": "tt0299977",
@@ -1079,6 +1079,38 @@
    "runtime": "126 min"
   },
   {
+   "id": "tt1276419",
+   "type": "movie",
+   "name": "A Royal Affair",
+   "poster": "https://images.metahub.space/poster/medium/tt1276419/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "History",
+    "Romance"
+   ],
+   "description": "Your people: Mads Mikkelsen, Alicia Vikander.\nClose to Tinker Tailor Soldier Spy in cast and crew.\nStreaming on Netflix, JustWatch TV+, Magnolia Selects.",
+   "runtime": "137 min"
+  },
+  {
+   "id": "tt0412080",
+   "type": "movie",
+   "name": "The World's Fastest Indian",
+   "poster": "https://images.metahub.space/poster/medium/tt0412080/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "History"
+   ],
+   "description": "Close to The Great Gatsby in cast and crew.\nYour people: Walton Goggins.\nStreaming on Prime Video, fuboTV, JustWatch TV+, Dox, Magnolia Selects.",
+   "runtime": "127 min"
+  },
+  {
    "id": "tt3576728",
    "type": "movie",
    "name": "Bilal: A New Breed of Hero",
@@ -1096,22 +1128,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt1276419",
-   "type": "movie",
-   "name": "A Royal Affair",
-   "poster": "https://images.metahub.space/poster/medium/tt1276419/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "History",
-    "Romance"
-   ],
-   "description": "Your people: Mads Mikkelsen, Alicia Vikander.\nClose to Tinker Tailor Soldier Spy in cast and crew.\nStreaming on Netflix, JustWatch TV+, Magnolia Selects.",
-   "runtime": "137 min"
-  },
-  {
    "id": "tt0420901",
    "type": "movie",
    "name": "Shooting Dogs",
@@ -1125,22 +1141,6 @@
    ],
    "description": "Your people: John Hurt, David Gyasi.\nClose to Children of Men in cast and crew.",
    "runtime": "115 min"
-  },
-  {
-   "id": "tt0412080",
-   "type": "movie",
-   "name": "The World's Fastest Indian",
-   "poster": "https://images.metahub.space/poster/medium/tt0412080/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "7.7",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "History"
-   ],
-   "description": "Close to The Great Gatsby in cast and crew.\nYour people: Walton Goggins.\nStreaming on Prime Video, fuboTV, JustWatch TV+, Dox, Magnolia Selects.",
-   "runtime": "127 min"
   },
   {
    "id": "tt8178634",
@@ -1174,21 +1174,6 @@
    "runtime": "192 min"
   },
   {
-   "id": "tt0074084",
-   "type": "movie",
-   "name": "1900",
-   "poster": "https://images.metahub.space/poster/medium/tt0074084/img",
-   "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Your people: Robert De Niro, Donald Sutherland.\nClose to Casino in cast and crew.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "317 min"
-  },
-  {
    "id": "tt2013293",
    "type": "movie",
    "name": "The Wind Rises",
@@ -1204,6 +1189,21 @@
    ],
    "description": "Close to Howl's Moving Castle in cast and crew.\nShares Hayao Miyazaki (writer) with Howl's Moving Castle (loved).\nStreaming on HBO Max.",
    "runtime": "126 min"
+  },
+  {
+   "id": "tt0074084",
+   "type": "movie",
+   "name": "1900",
+   "poster": "https://images.metahub.space/poster/medium/tt0074084/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Your people: Robert De Niro, Donald Sutherland.\nClose to Casino in cast and crew.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "317 min"
   },
   {
    "id": "tt8503618",
@@ -1237,6 +1237,20 @@
    "runtime": "160 min"
   },
   {
+   "id": "tt15095848",
+   "type": "movie",
+   "name": "Being Heumann",
+   "poster": "https://images.metahub.space/poster/medium/tt15095848/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Napoleon in cast and crew.\nYour people: Mark Ruffalo.\nStreaming on Apple TV.",
+   "runtime": "127 min"
+  },
+  {
    "id": "tt0472043",
    "type": "movie",
    "name": "Apocalypto",
@@ -1251,20 +1265,6 @@
    ],
    "description": "Fans of The Departed love it too.\nStory like The Adjustment Bureau.\nStreaming on Prime Video, Hulu, Peacock, Peacock Premium+.",
    "runtime": "138 min"
-  },
-  {
-   "id": "tt15095848",
-   "type": "movie",
-   "name": "Being Heumann",
-   "poster": "https://images.metahub.space/poster/medium/tt15095848/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Close to Napoleon in cast and crew.\nYour people: Mark Ruffalo.\nStreaming on Apple TV.",
-   "runtime": "127 min"
   },
   {
    "id": "tt1649419",
@@ -1490,22 +1490,6 @@
    "runtime": "111 min"
   },
   {
-   "id": "tt1386932",
-   "type": "movie",
-   "name": "Ip Man 2",
-   "poster": "https://images.metahub.space/poster/medium/tt1386932/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Drama",
-    "History"
-   ],
-   "description": "Fans of John Wick love it too.\nClose to Rogue One: A Star Wars Story in cast and crew.\nStreaming on Prime Video, fuboTV, Peacock, FlixFling, Hi-YAH, ViX, Peacock Premium+, Midnight Pulp, Cineverse.",
-   "runtime": "108 min"
-  },
-  {
    "id": "tt15301048",
    "type": "movie",
    "name": "Argentina 1985",
@@ -1520,6 +1504,22 @@
    ],
    "description": "Close to Doctor Strange in the Multiverse of Madness in cast and crew.\nFans of The Trial of the Chicago 7 love it too.\nStreaming on Prime Video.",
    "runtime": "141 min"
+  },
+  {
+   "id": "tt1386932",
+   "type": "movie",
+   "name": "Ip Man 2",
+   "poster": "https://images.metahub.space/poster/medium/tt1386932/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Fans of John Wick love it too.\nClose to Pacific Rim in themes.\nStreaming on Prime Video, fuboTV, Peacock, FlixFling, Hi-YAH, ViX, Peacock Premium+, Midnight Pulp, Cineverse.",
+   "runtime": "108 min"
   },
   {
    "id": "tt0056172",

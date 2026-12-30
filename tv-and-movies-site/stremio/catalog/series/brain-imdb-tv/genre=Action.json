@@ -46,7 +46,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 94.3 hours.\nStory like Dune: Part Two.\nStreaming on Prime Video, fuboTV, Pure Flix.",
+   "description": "Stays good on IMDb for 94.3 hours.\nClose to Super 8 in themes.\nStreaming on Prime Video, fuboTV, Pure Flix.",
    "runtime": "7 seasons, 47 episodes"
   },
   {
@@ -282,21 +282,6 @@
    "runtime": "3 seasons, 126 episodes"
   },
   {
-   "id": "tt0384766",
-   "type": "series",
-   "name": "Rome",
-   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 22 episodes"
-  },
-  {
    "id": "tt0286486",
    "type": "series",
    "name": "The Shield",
@@ -311,6 +296,21 @@
    ],
    "description": "Narrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStays good on IMDb for 82.5 hours.\nStreaming on Prime Video, Hulu.",
    "runtime": "7 seasons, 88 episodes"
+  },
+  {
+   "id": "tt0384766",
+   "type": "series",
+   "name": "Rome",
+   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 22 episodes"
   },
   {
    "id": "tt13309742",
@@ -459,6 +459,22 @@
    "runtime": "3 seasons, 39 episodes"
   },
   {
+   "id": "tt1641384",
+   "type": "series",
+   "name": "Young Justice",
+   "poster": "https://images.metahub.space/poster/medium/tt1641384/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 63 hours.\nClose to The Avengers in themes.\nStreaming on HBO Max.",
+   "runtime": "4 seasons, 98 episodes"
+  },
+  {
    "id": "tt10332508",
    "type": "series",
    "name": "Primal",
@@ -474,20 +490,20 @@
    "runtime": "4 seasons, 30 episodes"
   },
   {
-   "id": "tt1641384",
+   "id": "tt1486217",
    "type": "series",
-   "name": "Young Justice",
-   "poster": "https://images.metahub.space/poster/medium/tt1641384/img",
+   "name": "Archer",
+   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
+   "releaseInfo": "2009",
    "imdbRating": "8.6",
    "genres": [
     "Action & Adventure",
     "Animation",
-    "Sci-Fi & Fantasy"
+    "Comedy"
    ],
-   "description": "Stays good on IMDb for 63 hours.\nClose to The Avengers in themes.\nStreaming on HBO Max.",
-   "runtime": "4 seasons, 98 episodes"
+   "description": "Stays good on IMDb for 46.3 hours.\nClose to BoJack Horseman in cast and crew.\nStreaming on Hulu.",
+   "runtime": "14 seasons, 140 episodes"
   },
   {
    "id": "tt15248880",
@@ -505,22 +521,6 @@
    ],
    "description": "Stays good on IMDb for 23.1 hours.\nClose to Castlevania in cast and crew.\nStreaming on HBO Max.",
    "runtime": "2 seasons, 20 episodes"
-  },
-  {
-   "id": "tt1486217",
-   "type": "series",
-   "name": "Archer",
-   "poster": "https://images.metahub.space/poster/medium/tt1486217/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 46.3 hours.\nClose to BoJack Horseman in cast and crew.\nStreaming on Hulu.",
-   "runtime": "14 seasons, 140 episodes"
   },
   {
    "id": "tt8050756",
@@ -801,7 +801,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 35.5 hours.\nStory like The Adjustment Bureau.\nStreaming on YouTube TV.",
+   "description": "Stays good on IMDb for 35.5 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on YouTube TV.",
    "runtime": "5 seasons, 58 episodes"
   },
   {
@@ -919,22 +919,6 @@
    "runtime": "2 seasons, 24 episodes"
   },
   {
-   "id": "tt0421357",
-   "type": "series",
-   "name": "Fullmetal Alchemist",
-   "poster": "https://images.metahub.space/poster/medium/tt0421357/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 20.2 hours.\nClose to Howl's Moving Castle in themes.",
-   "runtime": "1 season, 51 episodes"
-  },
-  {
    "id": "tt0182629",
    "type": "series",
    "name": "Rurouni Kenshin",
@@ -949,6 +933,22 @@
    ],
    "description": "Stays good on IMDb for 26.1 hours.\nClose to Pantheon in themes.",
    "runtime": "3 seasons, 94 episodes"
+  },
+  {
+   "id": "tt0421357",
+   "type": "series",
+   "name": "Fullmetal Alchemist",
+   "poster": "https://images.metahub.space/poster/medium/tt0421357/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 20.2 hours.\nClose to Howl's Moving Castle in themes.",
+   "runtime": "1 season, 51 episodes"
   },
   {
    "id": "tt0088509",
@@ -1385,7 +1385,7 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 2.8 hours.\nStory like Downfall.\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 2.8 hours.\nClose to Inglourious Basterds in themes.\nStreaming on Prime Video.",
    "runtime": "Miniseries, 3 episodes"
   },
   {
@@ -1437,22 +1437,6 @@
    "runtime": "3 seasons, 26 episodes"
   },
   {
-   "id": "tt1699748",
-   "type": "series",
-   "name": "Hell on Wheels",
-   "poster": "https://images.metahub.space/poster/medium/tt1699748/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Western"
-   ],
-   "description": "Stays good on IMDb for 52.5 hours.\nClose to Lanterns in cast and crew.\nStreaming on Paramount+, Philo, AMC+, Spectrum On Demand, Lionsgate+.",
-   "runtime": "5 seasons, 57 episodes"
-  },
-  {
    "id": "tt1626038",
    "type": "series",
    "name": "The Avengers: Earth's Mightiest Heroes",
@@ -1468,6 +1452,22 @@
    ],
    "description": "Stays good on IMDb for 22.4 hours.\nClose to The Avengers in themes.\nStreaming on Disney+.",
    "runtime": "2 seasons, 52 episodes"
+  },
+  {
+   "id": "tt1699748",
+   "type": "series",
+   "name": "Hell on Wheels",
+   "poster": "https://images.metahub.space/poster/medium/tt1699748/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Western"
+   ],
+   "description": "Stays good on IMDb for 52.5 hours.\nClose to Lanterns in cast and crew.\nStreaming on Paramount+, Philo, AMC+, Spectrum On Demand, Lionsgate+.",
+   "runtime": "5 seasons, 57 episodes"
   },
   {
    "id": "tt4565380",
@@ -1520,6 +1520,22 @@
    "runtime": "4 seasons, 88 episodes"
   },
   {
+   "id": "tt1695360",
+   "type": "series",
+   "name": "The Legend of Korra",
+   "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 27 hours.\nYour people: J.K. Simmons, Aubrey Plaza, Steven Yeun.\nStreaming on Paramount+.",
+   "runtime": "4 seasons, 52 episodes"
+  },
+  {
    "id": "tt7222086",
    "type": "series",
    "name": "Made in Abyss",
@@ -1535,22 +1551,6 @@
    ],
    "description": "Narrative match: body-as-prison, forbidden-knowledge, love-as-only-weapon (+2 more).\nStays good on IMDb for 12.7 hours.\nStreaming on HiDive, Hidive.",
    "runtime": "2 seasons, 25 episodes"
-  },
-  {
-   "id": "tt1695360",
-   "type": "series",
-   "name": "The Legend of Korra",
-   "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 27 hours.\nYour people: J.K. Simmons, Aubrey Plaza, Steven Yeun.\nStreaming on Paramount+.",
-   "runtime": "4 seasons, 52 episodes"
   },
   {
    "id": "tt7658402",
@@ -1601,22 +1601,6 @@
    "runtime": "6 seasons, 161 episodes"
   },
   {
-   "id": "tt7765404",
-   "type": "series",
-   "name": "Wayne",
-   "poster": "https://images.metahub.space/poster/medium/tt7765404/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 8 hours.\nClose to Preacher in cast and crew.\nStreaming on Netflix, JustWatch TV+, YouTube.",
-   "runtime": "1 season, 10 episodes"
-  },
-  {
    "id": "tt1634549",
    "type": "series",
    "name": "Millennium",
@@ -1631,6 +1615,22 @@
    ],
    "description": "Stays good on IMDb for 9.1 hours.\nClose to Mr. Robot in cast and crew.\nStreaming on Prime Video, MZ Choice, Mhz Choice.",
    "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt7765404",
+   "type": "series",
+   "name": "Wayne",
+   "poster": "https://images.metahub.space/poster/medium/tt7765404/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 8 hours.\nClose to Preacher in cast and crew.\nStreaming on Netflix, JustWatch TV+, YouTube.",
+   "runtime": "1 season, 10 episodes"
   }
  ]
 }
