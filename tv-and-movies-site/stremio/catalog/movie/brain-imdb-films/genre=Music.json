@@ -92,7 +92,7 @@
     "Family",
     "Music"
    ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Benjamin Bratt (actor) with Doctor Strange (loved).\nStreaming on Disney+, fuboTV.",
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Benjamin Bratt (actor) with Doctor Strange (loved).\nStreaming on Disney+.",
    "runtime": "105 min"
   },
   {
@@ -234,7 +234,7 @@
     "Fantasy",
     "Music"
    ],
-   "description": "Fans of Knives Out love it too.\nYour people: Jamie Foxx.\nStreaming on Disney+.",
+   "description": "Fans of Knives Out love it too.\nYour people: Jamie Foxx.\nStreaming on Disney+, fuboTV.",
    "runtime": "101 min"
   },
   {
@@ -1339,7 +1339,7 @@
     "Music",
     "Romance"
    ],
-   "description": "Close to Being John Malkovich in themes.\nClose to John Wick in cast and crew.\nStreaming on Viaplay.",
+   "description": "Close to John Wick in cast and crew.\nClose to Being John Malkovich in themes.\nStreaming on Viaplay.",
    "runtime": "132 min"
   },
   {
@@ -1374,21 +1374,6 @@
    "runtime": "109 min"
   },
   {
-   "id": "tt0058182",
-   "type": "movie",
-   "name": "A Hard Day's Night",
-   "poster": "https://images.metahub.space/poster/medium/tt0058182/img",
-   "posterShape": "poster",
-   "releaseInfo": "1964",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Music"
-   ],
-   "description": "Close to Jury Duty in themes.\nStory like Dream Scenario.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
-   "runtime": "88 min"
-  },
-  {
    "id": "tt0385277",
    "type": "movie",
    "name": "The Music Man",
@@ -1402,6 +1387,21 @@
    ],
    "description": "Story like Léon: The Professional.\nClose to Extraction in cast and crew.",
    "runtime": "107 min"
+  },
+  {
+   "id": "tt0058182",
+   "type": "movie",
+   "name": "A Hard Day's Night",
+   "poster": "https://images.metahub.space/poster/medium/tt0058182/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Music"
+   ],
+   "description": "Close to Jury Duty in themes.\nStory like Dream Scenario.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
+   "runtime": "88 min"
   },
   {
    "id": "tt0172684",

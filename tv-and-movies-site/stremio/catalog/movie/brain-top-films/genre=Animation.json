@@ -399,7 +399,7 @@
     "Fantasy",
     "Music"
    ],
-   "description": "Fans of Knives Out love it too.\nYour people: Jamie Foxx.\nStreaming on Disney+.",
+   "description": "Fans of Knives Out love it too.\nYour people: Jamie Foxx.\nStreaming on Disney+, fuboTV.",
    "runtime": "101 min"
   },
   {
@@ -869,7 +869,7 @@
     "Family",
     "Music"
    ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Benjamin Bratt (actor) with Doctor Strange (loved).\nStreaming on Disney+, fuboTV.",
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Benjamin Bratt (actor) with Doctor Strange (loved).\nStreaming on Disney+.",
    "runtime": "105 min"
   },
   {
@@ -976,21 +976,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0156887",
-   "type": "movie",
-   "name": "Perfect Blue",
-   "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.0",
-   "genres": [
-    "Animation",
-    "Thriller"
-   ],
-   "description": "Narrative match: body-as-prison, dread-without-horror, ego-dissolution (+3 more).\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
-   "runtime": "82 min"
-  },
-  {
    "id": "tt15339456",
    "type": "movie",
    "name": "Marcel the Shell with Shoes On",
@@ -1007,6 +992,21 @@
    ],
    "description": "Fans of Everything Everywhere All at Once love it too.\nClose to Sorry to Bother You in cast and crew.",
    "runtime": "90 min"
+  },
+  {
+   "id": "tt0156887",
+   "type": "movie",
+   "name": "Perfect Blue",
+   "poster": "https://images.metahub.space/poster/medium/tt0156887/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Thriller"
+   ],
+   "description": "Narrative match: body-as-prison, dread-without-horror, ego-dissolution (+3 more).\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
+   "runtime": "82 min"
   },
   {
    "id": "tt0388473",
@@ -1387,6 +1387,22 @@
    "runtime": "89 min"
   },
   {
+   "id": "tt0078480",
+   "type": "movie",
+   "name": "Watership Down",
+   "poster": "https://images.metahub.space/poster/medium/tt0078480/img",
+   "posterShape": "poster",
+   "releaseInfo": "1978",
+   "imdbRating": "7.5",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Drama"
+   ],
+   "description": "Your people: John Hurt.\nFans of Alien love it too.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "92 min"
+  },
+  {
    "id": "tt32333324",
    "type": "movie",
    "name": "Batman: Knightfall Part 1: Knightfall",
@@ -1402,22 +1418,6 @@
    ],
    "description": "Story like The Dark Knight.\nClose to The Dark Knight Rises in cast and crew.\nStreaming on HBO Max.",
    "runtime": "79 min"
-  },
-  {
-   "id": "tt0078480",
-   "type": "movie",
-   "name": "Watership Down",
-   "poster": "https://images.metahub.space/poster/medium/tt0078480/img",
-   "posterShape": "poster",
-   "releaseInfo": "1978",
-   "imdbRating": "7.5",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Drama"
-   ],
-   "description": "Your people: John Hurt.\nFans of Alien love it too.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "92 min"
   },
   {
    "id": "tt0079833",
@@ -1602,23 +1602,6 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt2458948",
-   "type": "movie",
-   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
-   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Animation",
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Story like Dune: Part Two.\nClose to Silo in themes.",
-   "runtime": "155 min"
-  },
-  {
    "id": "tt2388725",
    "type": "movie",
    "name": "Paperman",
@@ -1635,6 +1618,23 @@
    ],
    "description": "Fans of Howl's Moving Castle love it too.\nShares Kari Wahlgren (actor) with Rick and Morty, Solar Opposites (loved).\nStreaming on Disney+.",
    "runtime": "7 min"
+  },
+  {
+   "id": "tt2458948",
+   "type": "movie",
+   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+   "poster": "https://images.metahub.space/poster/medium/tt2458948/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Animation",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Story like Dune: Part Two.\nClose to Silo in themes.\nStreaming on Netflix.",
+   "runtime": "155 min"
   },
   {
    "id": "tt8430054",

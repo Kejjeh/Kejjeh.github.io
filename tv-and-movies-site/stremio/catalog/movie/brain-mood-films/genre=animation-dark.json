@@ -715,7 +715,7 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Story like Dune: Part Two.\nClose to Silo in themes.",
+   "description": "Story like Dune: Part Two.\nClose to Silo in themes.\nStreaming on Netflix.",
    "runtime": "155 min"
   },
   {
@@ -999,7 +999,7 @@
     "Animation",
     "Fantasy"
    ],
-   "description": "Close to Howl's Moving Castle in themes.\nFans of Spider-Man: Across the Spider-Verse love it too.\nStreaming on Netflix, Prime Video, Disney+, Hulu, Crunchyroll.",
+   "description": "Close to Howl's Moving Castle in themes.\nFans of Spider-Man: Across the Spider-Verse love it too.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll.",
    "runtime": "105 min"
   },
   {
@@ -1016,7 +1016,7 @@
     "Science Fiction",
     "TV Movie"
    ],
-   "description": "Close to Spider-Man: Into the Spider-Verse in themes.\nClose to Team America: World Police in cast and crew.\nStreaming on HBO Max, Paramount+.",
+   "description": "Close to Spider-Man: Into the Spider-Verse in themes.\nStory like Future Man.\nStreaming on HBO Max, Paramount+.",
    "runtime": "49 min"
   },
   {
@@ -1213,7 +1213,7 @@
     "History",
     "Mystery"
    ],
-   "description": "Fans of Parasite love it too.\nClose to Scavengers Reign in themes.\nStreaming on Netflix.",
+   "description": "Fans of Parasite love it too.\nClose to Scavengers Reign in themes.\nStreaming on Netflix, Peacock, Peacock Premium+.",
    "runtime": "95 min"
   },
   {
@@ -1296,7 +1296,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nClose to The Expanse in themes.\nStreaming on Disney+, Hulu, Crunchyroll.",
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nClose to The Expanse in themes.\nStreaming on Hulu, Crunchyroll.",
    "runtime": "101 min"
   },
   {
@@ -1347,7 +1347,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Close to Deadpool in themes.\nStory like Suicide Squad.\nStreaming on Disney+, Hulu, Crunchyroll.",
+   "description": "Close to Deadpool in themes.\nStory like Suicide Squad.\nStreaming on Hulu, Crunchyroll.",
    "runtime": "100 min"
   },
   {
@@ -1563,21 +1563,6 @@
    "runtime": "98 min"
   },
   {
-   "id": "tt0102587",
-   "type": "movie",
-   "name": "Only Yesterday",
-   "poster": "https://images.metahub.space/poster/medium/tt0102587/img",
-   "posterShape": "poster",
-   "releaseInfo": "1991",
-   "imdbRating": "7.6",
-   "genres": [
-    "Animation",
-    "Drama"
-   ],
-   "description": "Shares Toshio Suzuki (producer) with Howl's Moving Castle (loved).\nClose to Mr. & Mrs. Smith in themes.\nStreaming on HBO Max.",
-   "runtime": "119 min"
-  },
-  {
    "id": "tt0085218",
    "type": "movie",
    "name": "Barefoot Gen",
@@ -1593,6 +1578,21 @@
    ],
    "description": "Story like Oppenheimer.\nClose to Godzilla Minus Zero in themes.\nStreaming on JustWatch TV+, RetroCrush.",
    "runtime": "83 min"
+  },
+  {
+   "id": "tt0102587",
+   "type": "movie",
+   "name": "Only Yesterday",
+   "poster": "https://images.metahub.space/poster/medium/tt0102587/img",
+   "posterShape": "poster",
+   "releaseInfo": "1991",
+   "imdbRating": "7.6",
+   "genres": [
+    "Animation",
+    "Drama"
+   ],
+   "description": "Shares Toshio Suzuki (producer) with Howl's Moving Castle (loved).\nClose to Mr. & Mrs. Smith in themes.\nStreaming on HBO Max.",
+   "runtime": "119 min"
   },
   {
    "id": "tt1185616",

@@ -106,7 +106,7 @@
     "Fantasy",
     "Music"
    ],
-   "description": "Fans of Knives Out love it too.\nYour people: Jamie Foxx.\nStreaming on Disney+.",
+   "description": "Fans of Knives Out love it too.\nYour people: Jamie Foxx.\nStreaming on Disney+, fuboTV.",
    "runtime": "101 min"
   },
   {
@@ -245,7 +245,7 @@
     "Family",
     "Music"
    ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Benjamin Bratt (actor) with Doctor Strange (loved).\nStreaming on Disney+, fuboTV.",
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Benjamin Bratt (actor) with Doctor Strange (loved).\nStreaming on Disney+.",
    "runtime": "105 min"
   },
   {
@@ -984,20 +984,6 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt28814949",
-   "type": "movie",
-   "name": "TAYLOR SWIFT | THE ERAS TOUR",
-   "poster": "https://images.metahub.space/poster/medium/tt28814949/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "8.0",
-   "genres": [
-    "Music"
-   ],
-   "description": "Close to Deadpool in themes.\nStory like Babylon.\nStreaming on Disney+.",
-   "runtime": "169 min"
-  },
-  {
    "id": "tt4229236",
    "type": "movie",
    "name": "Cobain: Montage of Heck",
@@ -1011,6 +997,20 @@
    ],
    "description": "Fans of Gone Girl love it too.\nClose to American Beauty in themes.\nStreaming on HBO Max, Qello Concerts by Stingray.",
    "runtime": "132 min"
+  },
+  {
+   "id": "tt28814949",
+   "type": "movie",
+   "name": "TAYLOR SWIFT | THE ERAS TOUR",
+   "poster": "https://images.metahub.space/poster/medium/tt28814949/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.0",
+   "genres": [
+    "Music"
+   ],
+   "description": "Close to Deadpool in themes.\nStory like Babylon.\nStreaming on Disney+.",
+   "runtime": "169 min"
   },
   {
    "id": "tt0056262",
@@ -1058,7 +1058,7 @@
     "Music",
     "Romance"
    ],
-   "description": "Close to Being John Malkovich in themes.\nClose to John Wick in cast and crew.\nStreaming on Viaplay.",
+   "description": "Close to John Wick in cast and crew.\nClose to Being John Malkovich in themes.\nStreaming on Viaplay.",
    "runtime": "132 min"
   },
   {
@@ -1125,6 +1125,21 @@
    "runtime": "91 min"
   },
   {
+   "id": "tt0069090",
+   "type": "movie",
+   "name": "Pink Floyd: Live at Pompeii",
+   "poster": "https://images.metahub.space/poster/medium/tt0069090/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "8.6",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Fans of Once Upon a Time... in Hollywood love it too.\nShared genres: Music.",
+   "runtime": "84 min"
+  },
+  {
    "id": "tt0068327",
    "type": "movie",
    "name": "Cabaret",
@@ -1139,21 +1154,6 @@
    ],
    "description": "Close to The Curious Case of Benjamin Button in themes.\nStory like Babylon.",
    "runtime": "124 min"
-  },
-  {
-   "id": "tt0069090",
-   "type": "movie",
-   "name": "Pink Floyd: Live at Pompeii",
-   "poster": "https://images.metahub.space/poster/medium/tt0069090/img",
-   "posterShape": "poster",
-   "releaseInfo": "1972",
-   "imdbRating": "8.6",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Fans of Once Upon a Time... in Hollywood love it too.\nShared genres: Music.",
-   "runtime": "84 min"
   },
   {
    "id": "tt0035575",
@@ -1185,20 +1185,19 @@
    "runtime": "123 min"
   },
   {
-   "id": "tt0047673",
+   "id": "tt0028772",
    "type": "movie",
-   "name": "White Christmas",
-   "poster": "https://images.metahub.space/poster/medium/tt0047673/img",
+   "name": "A Day at the Races",
+   "poster": "https://images.metahub.space/poster/medium/tt0028772/img",
    "posterShape": "poster",
-   "releaseInfo": "1954",
-   "imdbRating": "7.6",
+   "releaseInfo": "1937",
+   "imdbRating": "7.5",
    "genres": [
     "Comedy",
-    "Music",
-    "Romance"
+    "Music"
    ],
-   "description": "Close to The Man in the High Castle in themes.\nStory like Avatar: The Way of Water.\nStreaming on Prime Video, Paramount+, Philo, AMC+, AMC.",
-   "runtime": "120 min"
+   "description": "Story like BoJack Horseman.\nShared genres: Comedy, Music.\nStreaming on YouTube TV.",
+   "runtime": "109 min"
   },
   {
    "id": "tt3863552",
@@ -1216,19 +1215,20 @@
    "runtime": "159 min"
   },
   {
-   "id": "tt0028772",
+   "id": "tt0047673",
    "type": "movie",
-   "name": "A Day at the Races",
-   "poster": "https://images.metahub.space/poster/medium/tt0028772/img",
+   "name": "White Christmas",
+   "poster": "https://images.metahub.space/poster/medium/tt0047673/img",
    "posterShape": "poster",
-   "releaseInfo": "1937",
-   "imdbRating": "7.5",
+   "releaseInfo": "1954",
+   "imdbRating": "7.6",
    "genres": [
     "Comedy",
-    "Music"
+    "Music",
+    "Romance"
    ],
-   "description": "Story like BoJack Horseman.\nShared genres: Comedy, Music.\nStreaming on YouTube TV.",
-   "runtime": "109 min"
+   "description": "Close to The Man in the High Castle in themes.\nStory like Avatar: The Way of Water.\nStreaming on Prime Video, Paramount+, Philo, AMC+, AMC.",
+   "runtime": "120 min"
   },
   {
    "id": "tt0117615",
@@ -1248,21 +1248,6 @@
    "runtime": "136 min"
   },
   {
-   "id": "tt0058182",
-   "type": "movie",
-   "name": "A Hard Day's Night",
-   "poster": "https://images.metahub.space/poster/medium/tt0058182/img",
-   "posterShape": "poster",
-   "releaseInfo": "1964",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Music"
-   ],
-   "description": "Close to Jury Duty in themes.\nStory like Dream Scenario.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
-   "runtime": "88 min"
-  },
-  {
    "id": "tt0385277",
    "type": "movie",
    "name": "The Music Man",
@@ -1276,6 +1261,21 @@
    ],
    "description": "Story like Léon: The Professional.\nClose to Extraction in cast and crew.",
    "runtime": "107 min"
+  },
+  {
+   "id": "tt0058182",
+   "type": "movie",
+   "name": "A Hard Day's Night",
+   "poster": "https://images.metahub.space/poster/medium/tt0058182/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Music"
+   ],
+   "description": "Close to Jury Duty in themes.\nStory like Dream Scenario.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
+   "runtime": "88 min"
   },
   {
    "id": "tt1157605",

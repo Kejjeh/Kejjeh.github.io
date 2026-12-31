@@ -858,6 +858,22 @@
    "runtime": "6 seasons, 81 episodes"
   },
   {
+   "id": "tt0452046",
+   "type": "series",
+   "name": "Criminal Minds",
+   "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 184 hours.\nClose to Lanterns in cast and crew.\nStreaming on Prime Video, Hulu, Paramount+, Philo, YouTube TV.",
+   "runtime": "19 seasons, 364 episodes"
+  },
+  {
    "id": "tt14269590",
    "type": "series",
    "name": "Poker Face",
@@ -887,22 +903,6 @@
    ],
    "description": "Stays good on IMDb for 90.8 hours.\nClose to House in cast and crew.\nStreaming on Prime Video, Hulu.",
    "runtime": "7 seasons, 154 episodes"
-  },
-  {
-   "id": "tt0452046",
-   "type": "series",
-   "name": "Criminal Minds",
-   "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 184 hours.\nClose to Lanterns in cast and crew.\nStreaming on Prime Video, Hulu, Paramount+, Philo, YouTube TV.",
-   "runtime": "19 seasons, 364 episodes"
   },
   {
    "id": "tt1196946",
@@ -1418,22 +1418,6 @@
    "runtime": "1 season, 74 episodes"
   },
   {
-   "id": "tt1998372",
-   "type": "series",
-   "name": "Under the Banner of Heaven",
-   "poster": "https://images.metahub.space/poster/medium/tt1998372/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.5",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Close to American Gangster in cast and crew.\nYour people: Sam Worthington.\nStreaming on Hulu.",
-   "runtime": "Miniseries, 7 episodes"
-  },
-  {
    "id": "tt1551632",
    "type": "series",
    "name": "Rizzoli & Isles",
@@ -1449,6 +1433,22 @@
    ],
    "description": "Stays good on IMDb for 59.1 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Netflix, Peacock, Peacock Premium+.",
    "runtime": "7 seasons, 105 episodes"
+  },
+  {
+   "id": "tt1998372",
+   "type": "series",
+   "name": "Under the Banner of Heaven",
+   "poster": "https://images.metahub.space/poster/medium/tt1998372/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Close to American Gangster in cast and crew.\nYour people: Sam Worthington.\nStreaming on Hulu.",
+   "runtime": "Miniseries, 7 episodes"
   },
   {
    "id": "tt14379784",

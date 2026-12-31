@@ -7,17 +7,6 @@ X-WR-CALNAME:TV & Movies
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:radar-movie-1003596@tv-and-movies-brain
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Avengers: Doomsday (movie)
-DESCRIPTION:Directed by Joe Russo\, who you follow · Written by Stephen Mc
- Feely\, who you follow · Directed by Anthony Russo\, who you follow · Ne
- xt in The Avengers Collection\, which you've partly seen
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:radar-movie-1260649@tv-and-movies-brain
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223

@@ -269,6 +269,22 @@
    "runtime": "3 seasons, 28 episodes"
   },
   {
+   "id": "tt10160804",
+   "type": "series",
+   "name": "Hawkeye",
+   "poster": "https://images.metahub.space/poster/medium/tt10160804/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Avengers: Endgame in cast and crew.\nYour people: Hailee Steinfeld, Scarlett Johansson, Hiroyuki Sanada (+1 more).\nStreaming on Disney+.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt1722512",
    "type": "series",
    "name": "Marvel's Ultimate Spider-Man",
@@ -284,22 +300,6 @@
    ],
    "description": "Your people: Clancy Brown, J.K. Simmons, Clark Gregg.\nStays good on IMDb for 33.3 hours.\nStreaming on Disney+.",
    "runtime": "4 seasons, 103 episodes"
-  },
-  {
-   "id": "tt10160804",
-   "type": "series",
-   "name": "Hawkeye",
-   "poster": "https://images.metahub.space/poster/medium/tt10160804/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.4",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Avengers: Endgame in cast and crew.\nYour people: Hailee Steinfeld, Scarlett Johansson, Hiroyuki Sanada (+1 more).\nStreaming on Disney+.",
-   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt2628232",
@@ -750,6 +750,22 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
+   "id": "tt4181172",
+   "type": "series",
+   "name": "Shooter",
+   "poster": "https://images.metahub.space/poster/medium/tt4181172/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Close to The Man Who Fell to Earth in cast and crew.\nStays good on IMDb for 16.2 hours.",
+   "runtime": "3 seasons, 31 episodes"
+  },
+  {
    "id": "tt2654580",
    "type": "series",
    "name": "Almost Human",
@@ -765,22 +781,6 @@
    ],
    "description": "Close to Person of Interest in cast and crew.\nStays good on IMDb for 9.3 hours.",
    "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt4181172",
-   "type": "series",
-   "name": "Shooter",
-   "poster": "https://images.metahub.space/poster/medium/tt4181172/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Close to The Man Who Fell to Earth in cast and crew.\nStays good on IMDb for 16.2 hours.",
-   "runtime": "3 seasons, 31 episodes"
   },
   {
    "id": "tt13918446",
@@ -844,23 +844,6 @@
    "runtime": "7 seasons, 66 episodes"
   },
   {
-   "id": "tt1626038",
-   "type": "series",
-   "name": "The Avengers: Earth's Mightiest Heroes",
-   "poster": "https://images.metahub.space/poster/medium/tt1626038/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 22.4 hours.\nClose to The Avengers in themes.\nStreaming on Disney+.",
-   "runtime": "2 seasons, 52 episodes"
-  },
-  {
    "id": "tt1600194",
    "type": "series",
    "name": "Hawaii Five-0",
@@ -890,6 +873,23 @@
    ],
    "description": "Close to Barry in cast and crew.\nStays good on IMDb for 13.7 hours.\nStreaming on Netflix.",
    "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt1626038",
+   "type": "series",
+   "name": "The Avengers: Earth's Mightiest Heroes",
+   "poster": "https://images.metahub.space/poster/medium/tt1626038/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 22.4 hours.\nClose to The Avengers in themes.\nStreaming on Disney+.",
+   "runtime": "2 seasons, 52 episodes"
   },
   {
    "id": "tt1699748",
@@ -1115,6 +1115,21 @@
    "runtime": "1 season, 26 episodes"
   },
   {
+   "id": "tt5180504",
+   "type": "series",
+   "name": "The Witcher",
+   "poster": "https://images.metahub.space/poster/medium/tt5180504/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to X-Men '97 in cast and crew.\nStays good on IMDb for 13.6 hours.\nStreaming on Netflix.",
+   "runtime": "4 seasons, 32 episodes"
+  },
+  {
    "id": "tt6025022",
    "type": "series",
    "name": "Justice League Unlimited",
@@ -1129,21 +1144,6 @@
    ],
    "description": "Stays good on IMDb for 17 hours.\nClose to Castlevania in cast and crew.\nStreaming on HBO Max.",
    "runtime": "3 seasons, 39 episodes"
-  },
-  {
-   "id": "tt5180504",
-   "type": "series",
-   "name": "The Witcher",
-   "poster": "https://images.metahub.space/poster/medium/tt5180504/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to X-Men '97 in cast and crew.\nStays good on IMDb for 13.6 hours.\nStreaming on Netflix.",
-   "runtime": "4 seasons, 32 episodes"
   },
   {
    "id": "tt0118379",
@@ -1177,6 +1177,21 @@
    "runtime": "2 seasons, 17 episodes"
   },
   {
+   "id": "tt8599532",
+   "type": "series",
+   "name": "Young Sherlock",
+   "poster": "https://images.metahub.space/poster/medium/tt8599532/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Mystery"
+   ],
+   "description": "Close to The Gentlemen in cast and crew.\nStays good on IMDb for 4.5 hours.\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 11 episodes"
+  },
+  {
    "id": "tt0103584",
    "type": "series",
    "name": "X-Men",
@@ -1192,21 +1207,6 @@
    ],
    "description": "Stays good on IMDb for 26.1 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Disney+.",
    "runtime": "5 seasons, 76 episodes"
-  },
-  {
-   "id": "tt8599532",
-   "type": "series",
-   "name": "Young Sherlock",
-   "poster": "https://images.metahub.space/poster/medium/tt8599532/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Mystery"
-   ],
-   "description": "Close to The Gentlemen in cast and crew.\nStays good on IMDb for 4.5 hours.\nStreaming on Prime Video.",
-   "runtime": "2 seasons, 11 episodes"
   },
   {
    "id": "tt1286039",
@@ -1304,6 +1304,22 @@
    "runtime": "3 seasons, 55 episodes"
   },
   {
+   "id": "tt3865236",
+   "type": "series",
+   "name": "Into the Badlands",
+   "poster": "https://images.metahub.space/poster/medium/tt3865236/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 25.8 hours.\nClose to Pantheon in cast and crew.\nStreaming on Philo, AMC+, Spectrum On Demand.",
+   "runtime": "3 seasons, 32 episodes"
+  },
+  {
    "id": "tt5052460",
    "type": "series",
    "name": "Taken",
@@ -1319,22 +1335,6 @@
    ],
    "description": "Close to Person of Interest in cast and crew.\nStays good on IMDb for 7.4 hours.\nStreaming on Prime Video, Peacock, Peacock Premium+, Shout! Factory, Howdy.",
    "runtime": "2 seasons, 26 episodes"
-  },
-  {
-   "id": "tt3865236",
-   "type": "series",
-   "name": "Into the Badlands",
-   "poster": "https://images.metahub.space/poster/medium/tt3865236/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 25.8 hours.\nClose to Pantheon in cast and crew.\nStreaming on Philo, AMC+, Spectrum On Demand.",
-   "runtime": "3 seasons, 32 episodes"
   },
   {
    "id": "tt16027074",
@@ -1449,22 +1449,6 @@
    "runtime": "2 seasons, 48 episodes"
   },
   {
-   "id": "tt4565380",
-   "type": "series",
-   "name": "Fauda",
-   "poster": "https://images.metahub.space/poster/medium/tt4565380/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Narrative match: complicity-by-inaction, moral-injury, radicalization-arc (+1 more).\nStays good on IMDb for 43.2 hours.\nStreaming on Netflix.",
-   "runtime": "5 seasons, 59 episodes"
-  },
-  {
    "id": "tt5580664",
    "type": "series",
    "name": "Voltron: Legendary Defender",
@@ -1480,6 +1464,22 @@
    ],
    "description": "Stays good on IMDb for 50.9 hours.\nYour people: Steven Yeun.",
    "runtime": "8 seasons, 76 episodes"
+  },
+  {
+   "id": "tt4565380",
+   "type": "series",
+   "name": "Fauda",
+   "poster": "https://images.metahub.space/poster/medium/tt4565380/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Narrative match: complicity-by-inaction, moral-injury, radicalization-arc (+1 more).\nStays good on IMDb for 43.2 hours.\nStreaming on Netflix.",
+   "runtime": "5 seasons, 59 episodes"
   },
   {
    "id": "tt11000902",

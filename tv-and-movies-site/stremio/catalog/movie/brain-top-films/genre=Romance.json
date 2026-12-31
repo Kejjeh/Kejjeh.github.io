@@ -733,24 +733,8 @@
     "Drama",
     "Romance"
    ],
-   "description": "Close to Dawn of the Planet of the Apes in cast and crew.\nYour people: Gary Cole.\nStreaming on Netflix, Disney+, YouTube TV.",
+   "description": "Close to Dawn of the Planet of the Apes in cast and crew.\nYour people: Gary Cole.\nStreaming on Disney+, YouTube TV.",
    "runtime": "109 min"
-  },
-  {
-   "id": "tt1655442",
-   "type": "movie",
-   "name": "The Artist",
-   "poster": "https://images.metahub.space/poster/medium/tt1655442/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Fans of The Grand Budapest Hotel love it too.\nYour people: John Goodman.\nStreaming on Lionsgate+.",
-   "runtime": "100 min"
   },
   {
    "id": "tt0190332",
@@ -767,6 +751,22 @@
    ],
    "description": "Fans of The Matrix love it too.\nClose to Total Recall in themes.",
    "runtime": "120 min"
+  },
+  {
+   "id": "tt1655442",
+   "type": "movie",
+   "name": "The Artist",
+   "poster": "https://images.metahub.space/poster/medium/tt1655442/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Fans of The Grand Budapest Hotel love it too.\nYour people: John Goodman.\nStreaming on Lionsgate+.",
+   "runtime": "100 min"
   },
   {
    "id": "tt0358273",

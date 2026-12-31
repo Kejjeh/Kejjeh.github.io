@@ -311,7 +311,7 @@
     "Thriller"
    ],
    "description": "Close to Full Metal Jacket in cast and crew.\nFans of A Clockwork Orange love it too.",
-   "runtime": "159 min"
+   "runtime": "160 min"
   },
   {
    "id": "tt3606756",
@@ -331,22 +331,6 @@
    "runtime": "118 min"
   },
   {
-   "id": "tt1650554",
-   "type": "movie",
-   "name": "Kick-Ass 2",
-   "poster": "https://images.metahub.space/poster/medium/tt1650554/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "6.5",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Crime"
-   ],
-   "description": "Your people: Aaron Taylor-Johnson, John Leguizamo, Benedict Wong (+1 more).\nFans of Kingsman: The Secret Service love it too.\nStreaming on Netflix.",
-   "runtime": "103 min"
-  },
-  {
    "id": "tt0463854",
    "type": "movie",
    "name": "28 Weeks Later",
@@ -361,6 +345,22 @@
    ],
    "description": "Fans of 28 Days Later love it too.\nClose to 28 Years Later in cast and crew.\nStreaming on Paramount+.",
    "runtime": "99 min"
+  },
+  {
+   "id": "tt1650554",
+   "type": "movie",
+   "name": "Kick-Ass 2",
+   "poster": "https://images.metahub.space/poster/medium/tt1650554/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "6.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "description": "Your people: Aaron Taylor-Johnson, John Leguizamo, Benedict Wong (+1 more).\nFans of Kingsman: The Secret Service love it too.\nStreaming on Netflix.",
+   "runtime": "103 min"
   },
   {
    "id": "tt0075314",
@@ -546,7 +546,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Snatch love it too.\nYour people: Bruce Willis, Morgan Freeman, Stanley Tucci.\nStreaming on fuboTV, Lionsgate+.",
+   "description": "Fans of Snatch love it too.\nYour people: Bruce Willis, Morgan Freeman, Stanley Tucci.\nStreaming on Lionsgate+.",
    "runtime": "110 min"
   },
   {
@@ -645,6 +645,21 @@
    "runtime": "171 min"
   },
   {
+   "id": "tt0128445",
+   "type": "movie",
+   "name": "Rushmore",
+   "poster": "https://images.metahub.space/poster/medium/tt0128445/img",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Fans of Being John Malkovich love it too.\nClose to The Grand Budapest Hotel in cast and crew.",
+   "runtime": "93 min"
+  },
+  {
    "id": "tt10676052",
    "type": "movie",
    "name": "The Fantastic 4: First Steps",
@@ -659,21 +674,6 @@
    ],
    "description": "Close to Avengers: Endgame in cast and crew.\nYour people: Pedro Pascal, Robert Downey Jr..\nStreaming on Disney+.",
    "runtime": "115 min"
-  },
-  {
-   "id": "tt0128445",
-   "type": "movie",
-   "name": "Rushmore",
-   "poster": "https://images.metahub.space/poster/medium/tt0128445/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Fans of Being John Malkovich love it too.\nClose to The Grand Budapest Hotel in cast and crew.",
-   "runtime": "93 min"
   },
   {
    "id": "tt1979320",
@@ -1131,21 +1131,6 @@
    "runtime": "202 min"
   },
   {
-   "id": "tt1013753",
-   "type": "movie",
-   "name": "Milk",
-   "poster": "https://images.metahub.space/poster/medium/tt1013753/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "description": "Your people: Sean Penn, Diego Luna, Josh Brolin.\nClose to American Beauty in cast and crew.\nStreaming on History Vault.",
-   "runtime": "128 min"
-  },
-  {
    "id": "tt0082971",
    "type": "movie",
    "name": "Raiders of the Lost Ark",
@@ -1159,6 +1144,21 @@
    ],
    "description": "Fans of The Matrix love it too.\nClose to Schindler's List in cast and crew.\nStreaming on Prime Video, fuboTV, Paramount+, YouTube TV.",
    "runtime": "115 min"
+  },
+  {
+   "id": "tt1013753",
+   "type": "movie",
+   "name": "Milk",
+   "poster": "https://images.metahub.space/poster/medium/tt1013753/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Your people: Sean Penn, Diego Luna, Josh Brolin.\nClose to American Beauty in cast and crew.\nStreaming on History Vault.",
+   "runtime": "128 min"
   },
   {
    "id": "tt0100150",
@@ -1531,22 +1531,6 @@
    "runtime": "135 min"
   },
   {
-   "id": "tt15799564",
-   "type": "movie",
-   "name": "Wild Horse Nine",
-   "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Thriller"
-   ],
-   "description": "Your people: Steve Buscemi, Sam Rockwell, John Malkovich.\nClose to The Banshees of Inisherin in cast and crew.",
-   "runtime": "117 min"
-  },
-  {
    "id": "tt0083866",
    "type": "movie",
    "name": "E.T. the Extra-Terrestrial",
@@ -1561,6 +1545,22 @@
    ],
    "description": "Close to Schindler's List in cast and crew.\nFans of The Terminator love it too.\nStreaming on Peacock, Starz, Peacock Premium+.",
    "runtime": "115 min"
+  },
+  {
+   "id": "tt15799564",
+   "type": "movie",
+   "name": "Wild Horse Nine",
+   "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Your people: Steve Buscemi, Sam Rockwell, John Malkovich.\nClose to The Banshees of Inisherin in cast and crew.",
+   "runtime": "117 min"
   }
  ]
 }

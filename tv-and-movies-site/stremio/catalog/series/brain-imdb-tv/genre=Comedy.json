@@ -1317,6 +1317,20 @@
    "runtime": "2 seasons, 12 episodes"
   },
   {
+   "id": "tt0237123",
+   "type": "series",
+   "name": "Coupling",
+   "poster": "https://images.metahub.space/poster/medium/tt0237123/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 19.4 hours.\nYour people: Ben Miles.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
+   "runtime": "4 seasons, 28 episodes"
+  },
+  {
    "id": "tt0098825",
    "type": "series",
    "name": "House of Cards",
@@ -1331,20 +1345,6 @@
    ],
    "description": "Stays good on IMDb for 5.2 hours.\nShares Andrew Davies (creator) with House of Cards (loved).\nStreaming on Prime Video, Peacock, BritBox, Peacock Premium+.",
    "runtime": "Miniseries, 4 episodes"
-  },
-  {
-   "id": "tt0237123",
-   "type": "series",
-   "name": "Coupling",
-   "poster": "https://images.metahub.space/poster/medium/tt0237123/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 19.4 hours.\nYour people: Ben Miles.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
-   "runtime": "4 seasons, 28 episodes"
   },
   {
    "id": "tt0149460",
@@ -1388,7 +1388,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Stays good on IMDb for 165.8 hours.\nClose to Game Night in themes.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 165.8 hours.\nStory like Léon: The Professional.\nStreaming on Paramount+.",
    "runtime": "6 seasons, 180 episodes"
   },
   {
@@ -1509,7 +1509,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 20.7 hours.\nClose to Silicon Valley in themes.\nStreaming on Prime Video, Britbox, BritBox.",
+   "description": "Stays good on IMDb for 20.7 hours.\nStory like The Newsroom.\nStreaming on Prime Video, Britbox, BritBox.",
    "runtime": "4 seasons, 24 episodes"
   }
  ]

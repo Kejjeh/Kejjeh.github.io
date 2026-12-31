@@ -109,7 +109,7 @@
     "Thriller"
    ],
    "description": "Close to Full Metal Jacket in cast and crew.\nFans of A Clockwork Orange love it too.",
-   "runtime": "159 min"
+   "runtime": "160 min"
   },
   {
    "id": "tt5362988",
@@ -157,7 +157,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Fans of Snatch love it too.\nYour people: Bruce Willis, Morgan Freeman, Stanley Tucci.\nStreaming on fuboTV, Lionsgate+.",
+   "description": "Fans of Snatch love it too.\nYour people: Bruce Willis, Morgan Freeman, Stanley Tucci.\nStreaming on Lionsgate+.",
    "runtime": "110 min"
   },
   {
@@ -945,6 +945,21 @@
    "runtime": "128 min"
   },
   {
+   "id": "tt0026029",
+   "type": "movie",
+   "name": "The 39 Steps",
+   "poster": "https://images.metahub.space/poster/medium/tt0026029/img",
+   "posterShape": "poster",
+   "releaseInfo": "1935",
+   "imdbRating": "7.6",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like Kingsman: The Secret Service.\nClose to Sherlock Holmes in themes.\nStreaming on Prime Video, HBO Max, JustWatch TV+, Criterion Channel, Shout! Factory, Artiflix, Cineverse.",
+   "runtime": "86 min"
+  },
+  {
    "id": "tt7060344",
    "type": "movie",
    "name": "Ratsasan",
@@ -959,21 +974,6 @@
    ],
    "description": "Close to True Detective in themes.\nStory like MINDHUNTER.\nStreaming on Prime Video, Sun Nxt.",
    "runtime": "170 min"
-  },
-  {
-   "id": "tt0026029",
-   "type": "movie",
-   "name": "The 39 Steps",
-   "poster": "https://images.metahub.space/poster/medium/tt0026029/img",
-   "posterShape": "poster",
-   "releaseInfo": "1935",
-   "imdbRating": "7.6",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like Kingsman: The Secret Service.\nClose to Sherlock Holmes in themes.\nStreaming on Prime Video, HBO Max, JustWatch TV+, Criterion Channel, Shout! Factory, Artiflix, Cineverse.",
-   "runtime": "86 min"
   },
   {
    "id": "tt0054189",
@@ -1299,6 +1299,22 @@
    "runtime": "214 min"
   },
   {
+   "id": "tt0023563",
+   "type": "movie",
+   "name": "The Testament of Dr. Mabuse",
+   "poster": "https://images.metahub.space/poster/medium/tt0023563/img",
+   "posterShape": "poster",
+   "releaseInfo": "1933",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Story like Office Space.\nClose to Get Out in themes.\nStreaming on HBO Max, Criterion Channel, TCM.",
+   "runtime": "122 min"
+  },
+  {
    "id": "tt0023427",
    "type": "movie",
    "name": "Scarface",
@@ -1314,22 +1330,6 @@
    ],
    "description": "Close to The Departed in themes.\nStory like American Gangster.\nStreaming on Brew.",
    "runtime": "93 min"
-  },
-  {
-   "id": "tt0023563",
-   "type": "movie",
-   "name": "The Testament of Dr. Mabuse",
-   "poster": "https://images.metahub.space/poster/medium/tt0023563/img",
-   "posterShape": "poster",
-   "releaseInfo": "1933",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Story like Office Space.\nClose to Get Out in themes.\nStreaming on HBO Max, Criterion Channel, TCM.",
-   "runtime": "122 min"
   },
   {
    "id": "tt0022100",

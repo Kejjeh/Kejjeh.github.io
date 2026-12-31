@@ -235,7 +235,7 @@
     "Adventure",
     "Science Fiction"
    ],
-   "description": "Your people: Christoph Waltz, Mahershala Ali, Eiza González (+1 more).\nClose to Avatar in cast and crew.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow.",
+   "description": "Your people: Christoph Waltz, Mahershala Ali, Eiza González (+1 more).\nClose to Avatar in cast and crew.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
    "runtime": "122 min"
   },
   {
@@ -813,22 +813,6 @@
    "runtime": "100 min"
   },
   {
-   "id": "tt0113568",
-   "type": "movie",
-   "name": "Ghost in the Shell",
-   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Narrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nFans of Blade Runner love it too.\nStreaming on MovieSphere+, Howdy.",
-   "runtime": "83 min"
-  },
-  {
    "id": "tt0070909",
    "type": "movie",
    "name": "Westworld",
@@ -843,6 +827,22 @@
    ],
    "description": "Narrative match: body-as-prison, civilization-is-a-story, forbidden-knowledge (+6 more).\nFans of Escape from New York love it too.",
    "runtime": "89 min"
+  },
+  {
+   "id": "tt0113568",
+   "type": "movie",
+   "name": "Ghost in the Shell",
+   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Narrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nFans of Blade Runner love it too.\nStreaming on MovieSphere+, Howdy.",
+   "runtime": "83 min"
   },
   {
    "id": "tt0075860",
@@ -1306,7 +1306,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Fans of Coherence love it too.\nClose to Loki in cast and crew.\nStreaming on Prime Video, Peacock, AMC+, Fandor, Shudder, Screambox, Peacock Premium+, Midnight Pulp, Bloodstream, Cineverse.",
+   "description": "Fans of Coherence love it too.\nClose to Loki in cast and crew.\nStreaming on Prime Video, Peacock, Fandor, Shudder, Screambox, Peacock Premium+, Midnight Pulp, Bloodstream, Cineverse.",
    "runtime": "111 min"
   },
   {
@@ -1470,7 +1470,7 @@
     "Adventure",
     "Science Fiction"
    ],
-   "description": "Close to The Hunger Games: Mockingjay - Part 2 in cast and crew.\nShares Michael Arndt (writer) with Oblivion (loved).\nStreaming on YouTube TV.",
+   "description": "Close to The Hunger Games: Mockingjay - Part 2 in cast and crew.\nShares Michael Arndt (writer) with Oblivion (loved).\nStreaming on Philo, AMC+, YouTube TV, AMC.",
    "runtime": "157 min"
   },
   {

@@ -264,21 +264,6 @@
    "runtime": "4 seasons, 42 episodes"
   },
   {
-   "id": "tt1759761",
-   "type": "series",
-   "name": "Veep",
-   "poster": "https://images.metahub.space/poster/medium/tt1759761/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 57.8 hours.\nClose to The Death of Stalin in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "7 seasons, 65 episodes"
-  },
-  {
    "id": "tt4834232",
    "type": "series",
    "name": "Critical Role",
@@ -294,6 +279,21 @@
    ],
    "description": "Stays good on IMDb for 358.2 hours.\nClose to The Legend of Vox Machina in cast and crew.",
    "runtime": "4 seasons, 424 episodes"
+  },
+  {
+   "id": "tt1759761",
+   "type": "series",
+   "name": "Veep",
+   "poster": "https://images.metahub.space/poster/medium/tt1759761/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 57.8 hours.\nClose to The Death of Stalin in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "7 seasons, 65 episodes"
   },
   {
    "id": "tt5640558",
@@ -373,20 +373,6 @@
    "runtime": "2 seasons, 18 episodes"
   },
   {
-   "id": "tt30051064",
-   "type": "series",
-   "name": "American Hostage",
-   "poster": "https://images.metahub.space/poster/medium/tt30051064/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to The Night Agent in cast and crew.\nYour people: Jon Hamm.\nStreaming on fuboTV, MGM+, Philo.",
-   "runtime": "1 season, 8 episodes"
-  },
-  {
    "id": "tt0072562",
    "type": "series",
    "name": "Saturday Night Live",
@@ -400,6 +386,20 @@
    ],
    "description": "Your people: Tim Robbins, Bill Paxton, Bill Hader (+2 more).\nClose to Palm Springs in cast and crew.\nStreaming on Prime Video, fuboTV, Peacock, YouTube TV, NBC, Peacock Premium+.",
    "runtime": "52 seasons, 1029 episodes"
+  },
+  {
+   "id": "tt30051064",
+   "type": "series",
+   "name": "American Hostage",
+   "poster": "https://images.metahub.space/poster/medium/tt30051064/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to The Night Agent in cast and crew.\nYour people: Jon Hamm.\nStreaming on fuboTV, MGM+, Philo.",
+   "runtime": "1 season, 8 episodes"
   },
   {
    "id": "tt0241088",
@@ -841,6 +841,20 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
+   "id": "tt1439629",
+   "type": "series",
+   "name": "Community",
+   "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 97 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, Philo, Peacock Premium+.",
+   "runtime": "6 seasons, 110 episodes"
+  },
+  {
    "id": "tt0162065",
    "type": "series",
    "name": "Angel",
@@ -854,20 +868,6 @@
    ],
    "description": "Stays good on IMDb for 88.9 hours.\nClose to The Avengers in cast and crew.\nStreaming on Hulu.",
    "runtime": "5 seasons, 110 episodes"
-  },
-  {
-   "id": "tt1439629",
-   "type": "series",
-   "name": "Community",
-   "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 97 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, Philo, Peacock Premium+.",
-   "runtime": "6 seasons, 110 episodes"
   },
   {
    "id": "tt3766376",
@@ -947,21 +947,6 @@
    "runtime": "1 season, 13 episodes"
   },
   {
-   "id": "tt2406376",
-   "type": "series",
-   "name": "The Bridge",
-   "poster": "https://images.metahub.space/poster/medium/tt2406376/img",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to The Man in the High Castle in cast and crew.\nStays good on IMDb for 13.9 hours.\nStreaming on Prime Video, Hulu, Philo, AMC+, Mhz Choice, AcornTV, Sundance Now, Spectrum On Demand, Acorn TV.",
-   "runtime": "2 seasons, 26 episodes"
-  },
-  {
    "id": "tt4093826",
    "type": "series",
    "name": "Twin Peaks (2017)",
@@ -991,6 +976,21 @@
    ],
    "description": "Stays good on IMDb for 104.8 hours.\nClose to Mayor of Kingstown in cast and crew.\nStreaming on Hulu.",
    "runtime": "7 seasons, 92 episodes"
+  },
+  {
+   "id": "tt2406376",
+   "type": "series",
+   "name": "The Bridge",
+   "poster": "https://images.metahub.space/poster/medium/tt2406376/img",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Close to The Man in the High Castle in cast and crew.\nStays good on IMDb for 13.9 hours.\nStreaming on Prime Video, Hulu, Philo, AMC+, Mhz Choice, AcornTV, Sundance Now, Spectrum On Demand, Acorn TV.",
+   "runtime": "2 seasons, 26 episodes"
   },
   {
    "id": "tt4592410",
@@ -1067,22 +1067,6 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt0374455",
-   "type": "series",
-   "name": "Stargate Atlantis",
-   "poster": "https://images.metahub.space/poster/medium/tt0374455/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 58.5 hours.\nStreaming on Prime Video.",
-   "runtime": "5 seasons, 100 episodes"
-  },
-  {
    "id": "tt16358384",
    "type": "series",
    "name": "Tulsa King",
@@ -1097,6 +1081,22 @@
    ],
    "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 21.2 hours.\nStreaming on Paramount+.",
    "runtime": "4 seasons, 39 episodes"
+  },
+  {
+   "id": "tt0374455",
+   "type": "series",
+   "name": "Stargate Atlantis",
+   "poster": "https://images.metahub.space/poster/medium/tt0374455/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 58.5 hours.\nStreaming on Prime Video.",
+   "runtime": "5 seasons, 100 episodes"
   },
   {
    "id": "tt5460226",
@@ -1162,6 +1162,22 @@
    "runtime": "1 season, 6 episodes"
   },
   {
+   "id": "tt0412253",
+   "type": "series",
+   "name": "Veronica Mars",
+   "poster": "https://images.metahub.space/poster/medium/tt0412253/img",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 36.5 hours.\nYour people: Kristen Bell, J.K. Simmons, Tessa Thompson.\nStreaming on Netflix, Hulu.",
+   "runtime": "4 seasons, 72 episodes"
+  },
+  {
    "id": "tt9208876",
    "type": "series",
    "name": "The Falcon and the Winter Soldier",
@@ -1178,20 +1194,20 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt0412253",
+   "id": "tt4181172",
    "type": "series",
-   "name": "Veronica Mars",
-   "poster": "https://images.metahub.space/poster/medium/tt0412253/img",
+   "name": "Shooter",
+   "poster": "https://images.metahub.space/poster/medium/tt4181172/img",
    "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.3",
+   "releaseInfo": "2016",
+   "imdbRating": "7.5",
    "genres": [
-    "Comedy",
+    "Action & Adventure",
     "Drama",
-    "Mystery"
+    "War & Politics"
    ],
-   "description": "Stays good on IMDb for 36.5 hours.\nYour people: Kristen Bell, J.K. Simmons, Tessa Thompson.\nStreaming on Netflix, Hulu.",
-   "runtime": "4 seasons, 72 episodes"
+   "description": "Close to The Man Who Fell to Earth in cast and crew.\nStays good on IMDb for 16.2 hours.",
+   "runtime": "3 seasons, 31 episodes"
   },
   {
    "id": "tt2654580",
@@ -1209,22 +1225,6 @@
    ],
    "description": "Close to Person of Interest in cast and crew.\nStays good on IMDb for 9.3 hours.",
    "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt4181172",
-   "type": "series",
-   "name": "Shooter",
-   "poster": "https://images.metahub.space/poster/medium/tt4181172/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "War & Politics"
-   ],
-   "description": "Close to The Man Who Fell to Earth in cast and crew.\nStays good on IMDb for 16.2 hours.",
-   "runtime": "3 seasons, 31 episodes"
   },
   {
    "id": "tt1073507",
@@ -1315,6 +1315,21 @@
    "runtime": "1 season, 18 episodes"
   },
   {
+   "id": "tt4236770",
+   "type": "series",
+   "name": "Yellowstone",
+   "poster": "https://images.metahub.space/poster/medium/tt4236770/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 42.8 hours.\nStreaming on fuboTV, Peacock, Philo, YouTube TV, Peacock Premium+.",
+   "runtime": "5 seasons, 53 episodes"
+  },
+  {
    "id": "tt2303687",
    "type": "series",
    "name": "Line of Duty",
@@ -1329,21 +1344,6 @@
    ],
    "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStays good on IMDb for 49.5 hours.\nStreaming on Prime Video, fuboTV, Peacock, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, Peacock Premium+, Howdy.",
    "runtime": "7 seasons, 36 episodes"
-  },
-  {
-   "id": "tt4236770",
-   "type": "series",
-   "name": "Yellowstone",
-   "poster": "https://images.metahub.space/poster/medium/tt4236770/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.6",
-   "genres": [
-    "Drama",
-    "Western"
-   ],
-   "description": "Close to Mayor of Kingstown in cast and crew.\nStays good on IMDb for 42.8 hours.\nStreaming on fuboTV, Peacock, Philo, YouTube TV, Peacock Premium+.",
-   "runtime": "5 seasons, 53 episodes"
   },
   {
    "id": "tt4786824",
@@ -1375,20 +1375,6 @@
    "runtime": "5 seasons, 50 episodes"
   },
   {
-   "id": "tt13918446",
-   "type": "series",
-   "name": "Harry Potter",
-   "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to The Man in the High Castle in cast and crew.\nYour people: John Lithgow.",
-   "runtime": "1 season, 8 episodes"
-  },
-  {
    "id": "tt2891574",
    "type": "series",
    "name": "Ballers",
@@ -1402,6 +1388,20 @@
    ],
    "description": "Stays good on IMDb for 24.3 hours.\nClose to Prisoners in cast and crew.\nStreaming on HBO Max.",
    "runtime": "5 seasons, 47 episodes"
+  },
+  {
+   "id": "tt13918446",
+   "type": "series",
+   "name": "Harry Potter",
+   "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to The Man in the High Castle in cast and crew.\nYour people: John Lithgow.",
+   "runtime": "1 season, 8 episodes"
   },
   {
    "id": "tt3339966",

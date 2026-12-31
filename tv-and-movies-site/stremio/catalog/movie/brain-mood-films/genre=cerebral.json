@@ -93,7 +93,7 @@
     "Adventure",
     "Science Fiction"
    ],
-   "description": "Your people: Christoph Waltz, Mahershala Ali, Eiza González (+1 more).\nClose to Avatar in cast and crew.\nStreaming on Disney+, Hulu, fuboTV, YouTube TV, FXNow.",
+   "description": "Your people: Christoph Waltz, Mahershala Ali, Eiza González (+1 more).\nClose to Avatar in cast and crew.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
    "runtime": "122 min"
   },
   {
@@ -432,22 +432,6 @@
    "runtime": "149 min"
   },
   {
-   "id": "tt0113568",
-   "type": "movie",
-   "name": "Ghost in the Shell",
-   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Animation",
-    "Science Fiction"
-   ],
-   "description": "Narrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nFans of Blade Runner love it too.\nStreaming on MovieSphere+, Howdy.",
-   "runtime": "83 min"
-  },
-  {
    "id": "tt0070909",
    "type": "movie",
    "name": "Westworld",
@@ -462,6 +446,22 @@
    ],
    "description": "Narrative match: body-as-prison, civilization-is-a-story, forbidden-knowledge (+6 more).\nFans of Escape from New York love it too.",
    "runtime": "89 min"
+  },
+  {
+   "id": "tt0113568",
+   "type": "movie",
+   "name": "Ghost in the Shell",
+   "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "description": "Narrative match: body-as-prison, forbidden-knowledge, man-against-the-world (+1 more).\nFans of Blade Runner love it too.\nStreaming on MovieSphere+, Howdy.",
+   "runtime": "83 min"
   },
   {
    "id": "tt0075860",
@@ -651,7 +651,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Fans of Coherence love it too.\nClose to Loki in cast and crew.\nStreaming on Prime Video, Peacock, AMC+, Fandor, Shudder, Screambox, Peacock Premium+, Midnight Pulp, Bloodstream, Cineverse.",
+   "description": "Fans of Coherence love it too.\nClose to Loki in cast and crew.\nStreaming on Prime Video, Peacock, Fandor, Shudder, Screambox, Peacock Premium+, Midnight Pulp, Bloodstream, Cineverse.",
    "runtime": "111 min"
   },
   {
@@ -1040,7 +1040,7 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Story like Dune: Part Two.\nClose to Silo in themes.",
+   "description": "Story like Dune: Part Two.\nClose to Silo in themes.\nStreaming on Netflix.",
    "runtime": "155 min"
   },
   {
@@ -1125,6 +1125,21 @@
    "runtime": "96 min"
   },
   {
+   "id": "tt0024184",
+   "type": "movie",
+   "name": "The Invisible Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
+   "posterShape": "poster",
+   "releaseInfo": "1933",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
+   "runtime": "71 min"
+  },
+  {
    "id": "tt0929629",
    "type": "movie",
    "name": "Stargate: Continuum",
@@ -1140,21 +1155,6 @@
    ],
    "description": "Close to Avengers: Endgame in themes.\nStory like Terminator 2: Judgment Day.\nStreaming on Prime Video.",
    "runtime": "98 min"
-  },
-  {
-   "id": "tt0024184",
-   "type": "movie",
-   "name": "The Invisible Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
-   "posterShape": "poster",
-   "releaseInfo": "1933",
-   "imdbRating": "7.6",
-   "genres": [
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
-   "runtime": "71 min"
   },
   {
    "id": "tt4981966",
@@ -1201,7 +1201,7 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Close to Dream Scenario in themes.\nStory like Project Hail Mary.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Story like Project Hail Mary.\nClose to Dream Scenario in themes.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "167 min"
   },
   {
@@ -1397,21 +1397,6 @@
    "runtime": "132 min"
   },
   {
-   "id": "tt0068205",
-   "type": "movie",
-   "name": "Love in the Afternoon",
-   "poster": "https://images.metahub.space/poster/medium/tt0068205/img",
-   "posterShape": "poster",
-   "releaseInfo": "1972",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to Adaptation. in themes.\nShares Barbet Schroeder (producer) with Mad Men.\nStreaming on HBO Max, Criterion Channel, TCM.",
-   "runtime": "97 min"
-  },
-  {
    "id": "tt2358592",
    "type": "movie",
    "name": "Lucia",
@@ -1426,6 +1411,21 @@
    ],
    "description": "Close to Legion in themes.\nStory like Westworld.\nStreaming on Sun Nxt.",
    "runtime": "136 min"
+  },
+  {
+   "id": "tt0068205",
+   "type": "movie",
+   "name": "Love in the Afternoon",
+   "poster": "https://images.metahub.space/poster/medium/tt0068205/img",
+   "posterShape": "poster",
+   "releaseInfo": "1972",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Adaptation. in themes.\nShares Barbet Schroeder (producer) with Mad Men.\nStreaming on HBO Max, Criterion Channel, TCM.",
+   "runtime": "97 min"
   },
   {
    "id": "tt0249241",

@@ -141,6 +141,22 @@
    "runtime": "1 season, 8 episodes"
   },
   {
+   "id": "tt10160804",
+   "type": "series",
+   "name": "Hawkeye",
+   "poster": "https://images.metahub.space/poster/medium/tt10160804/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Avengers: Endgame in cast and crew.\nYour people: Hailee Steinfeld, Scarlett Johansson, Hiroyuki Sanada (+1 more).\nStreaming on Disney+.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt1722512",
    "type": "series",
    "name": "Marvel's Ultimate Spider-Man",
@@ -156,22 +172,6 @@
    ],
    "description": "Your people: Clancy Brown, J.K. Simmons, Clark Gregg.\nStays good on IMDb for 33.3 hours.\nStreaming on Disney+.",
    "runtime": "4 seasons, 103 episodes"
-  },
-  {
-   "id": "tt10160804",
-   "type": "series",
-   "name": "Hawkeye",
-   "poster": "https://images.metahub.space/poster/medium/tt10160804/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.4",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Avengers: Endgame in cast and crew.\nYour people: Hailee Steinfeld, Scarlett Johansson, Hiroyuki Sanada (+1 more).\nStreaming on Disney+.",
-   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt13366604",
@@ -304,21 +304,6 @@
    "runtime": "3 seasons, 24 episodes"
   },
   {
-   "id": "tt1759761",
-   "type": "series",
-   "name": "Veep",
-   "poster": "https://images.metahub.space/poster/medium/tt1759761/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.4",
-   "genres": [
-    "Comedy",
-    "War & Politics"
-   ],
-   "description": "Stays good on IMDb for 57.8 hours.\nClose to The Death of Stalin in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "7 seasons, 65 episodes"
-  },
-  {
    "id": "tt4834232",
    "type": "series",
    "name": "Critical Role",
@@ -334,6 +319,21 @@
    ],
    "description": "Stays good on IMDb for 358.2 hours.\nClose to The Legend of Vox Machina in cast and crew.",
    "runtime": "4 seasons, 424 episodes"
+  },
+  {
+   "id": "tt1759761",
+   "type": "series",
+   "name": "Veep",
+   "poster": "https://images.metahub.space/poster/medium/tt1759761/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.4",
+   "genres": [
+    "Comedy",
+    "War & Politics"
+   ],
+   "description": "Stays good on IMDb for 57.8 hours.\nClose to The Death of Stalin in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "7 seasons, 65 episodes"
   },
   {
    "id": "tt5640558",
@@ -1287,6 +1287,21 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
+   "id": "tt7375404",
+   "type": "series",
+   "name": "Kidding",
+   "poster": "https://images.metahub.space/poster/medium/tt7375404/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Eternal Sunshine of the Spotless Mind in cast and crew.\nStays good on IMDb for 10.8 hours.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
    "id": "tt11000902",
    "type": "series",
    "name": "Our Flag Means Death",
@@ -1301,21 +1316,6 @@
    ],
    "description": "Stays good on IMDb for 17 hours.\nClose to Jojo Rabbit in cast and crew.\nStreaming on HBO Max.",
    "runtime": "2 seasons, 18 episodes"
-  },
-  {
-   "id": "tt7375404",
-   "type": "series",
-   "name": "Kidding",
-   "poster": "https://images.metahub.space/poster/medium/tt7375404/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Eternal Sunshine of the Spotless Mind in cast and crew.\nStays good on IMDb for 10.8 hours.",
-   "runtime": "2 seasons, 20 episodes"
   },
   {
    "id": "tt1103987",
@@ -1418,20 +1418,6 @@
    "runtime": "5 seasons, 77 episodes"
   },
   {
-   "id": "tt0912343",
-   "type": "series",
-   "name": "Tim and Eric Awesome Show, Great Job!",
-   "poster": "https://images.metahub.space/poster/medium/tt0912343/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Your people: John C. Reilly, Bob Odenkirk.\nStays good on IMDb for 8.5 hours.\nStreaming on YouTube TV, Adult Swim.",
-   "runtime": "5 seasons, 50 episodes"
-  },
-  {
    "id": "tt0459159",
    "type": "series",
    "name": "The Thick of It",
@@ -1444,6 +1430,20 @@
    ],
    "description": "Stays good on IMDb for 13.5 hours.\nClose to The Death of Stalin in cast and crew.\nStreaming on Peacock, Britbox, BritBox, Peacock Premium+.",
    "runtime": "4 seasons, 21 episodes"
+  },
+  {
+   "id": "tt0912343",
+   "type": "series",
+   "name": "Tim and Eric Awesome Show, Great Job!",
+   "poster": "https://images.metahub.space/poster/medium/tt0912343/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.7",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Your people: John C. Reilly, Bob Odenkirk.\nStays good on IMDb for 8.5 hours.\nStreaming on YouTube TV, Adult Swim.",
+   "runtime": "5 seasons, 50 episodes"
   },
   {
    "id": "tt5638056",

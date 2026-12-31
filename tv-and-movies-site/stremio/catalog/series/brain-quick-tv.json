@@ -122,6 +122,21 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
+   "id": "tt9308346",
+   "type": "series",
+   "name": "The Plot Against America",
+   "poster": "https://images.metahub.space/poster/medium/tt9308346/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: civilization-is-a-story, complicity-by-inaction, past-wont-stay-buried (+2 more).\nClose to The Wire in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 6 episodes"
+  },
+  {
    "id": "tt0362192",
    "type": "series",
    "name": "State of Play",
@@ -135,21 +150,6 @@
     "Mystery"
    ],
    "description": "Narrative match: conspiracy-destroys-you, tradecraft.\nYour people: Bill Nighy, Kelly Macdonald, Benedict Wong.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt9308346",
-   "type": "series",
-   "name": "The Plot Against America",
-   "poster": "https://images.metahub.space/poster/medium/tt9308346/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.3",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: civilization-is-a-story, complicity-by-inaction, past-wont-stay-buried (+2 more).\nClose to The Wire in cast and crew.\nStreaming on HBO Max.",
    "runtime": "Miniseries, 6 episodes"
   },
   {
@@ -1164,20 +1164,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt11337908",
-   "type": "series",
-   "name": "Maid",
-   "poster": "https://images.metahub.space/poster/medium/tt11337908/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Your people: Margot Robbie, Margaret Qualley.\nClose to Barbie in cast and crew.\nStreaming on Netflix.",
-   "runtime": "Miniseries, 10 episodes"
-  },
-  {
    "id": "tt3216586",
    "type": "series",
    "name": "The Brink",
@@ -1190,6 +1176,20 @@
    ],
    "description": "Close to Ocean's Eleven in cast and crew.\nYour people: Tim Robbins.",
    "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt11337908",
+   "type": "series",
+   "name": "Maid",
+   "poster": "https://images.metahub.space/poster/medium/tt11337908/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Your people: Margot Robbie, Margaret Qualley.\nClose to Barbie in cast and crew.\nStreaming on Netflix.",
+   "runtime": "Miniseries, 10 episodes"
   },
   {
    "id": "tt36594331",

@@ -373,7 +373,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Fans of Coherence love it too.\nClose to Loki in cast and crew.\nStreaming on Prime Video, Peacock, AMC+, Fandor, Shudder, Screambox, Peacock Premium+, Midnight Pulp, Bloodstream, Cineverse.",
+   "description": "Fans of Coherence love it too.\nClose to Loki in cast and crew.\nStreaming on Prime Video, Peacock, Fandor, Shudder, Screambox, Peacock Premium+, Midnight Pulp, Bloodstream, Cineverse.",
    "runtime": "111 min"
   },
   {
@@ -669,6 +669,20 @@
    "runtime": "96 min"
   },
   {
+   "id": "tt34374553",
+   "type": "movie",
+   "name": "Victorian Psycho",
+   "poster": "https://images.metahub.space/poster/medium/tt34374553/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "description": "Your people: Jason Isaacs.\nClose to True Detective in cast and crew.",
+   "runtime": "102 min"
+  },
+  {
    "id": "tt1588170",
    "type": "movie",
    "name": "I Saw the Devil",
@@ -682,20 +696,6 @@
    ],
    "description": "Fans of Prisoners love it too.\nClose to Judas and the Black Messiah in themes.\nStreaming on aha.",
    "runtime": "144 min"
-  },
-  {
-   "id": "tt34374553",
-   "type": "movie",
-   "name": "Victorian Psycho",
-   "poster": "https://images.metahub.space/poster/medium/tt34374553/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "description": "Your people: Jason Isaacs.\nClose to True Detective in cast and crew.",
-   "runtime": "102 min"
   },
   {
    "id": "tt32393988",
@@ -1399,22 +1399,6 @@
    "runtime": "108 min"
   },
   {
-   "id": "tt0021884",
-   "type": "movie",
-   "name": "Frankenstein",
-   "poster": "https://images.metahub.space/poster/medium/tt0021884/img",
-   "posterShape": "poster",
-   "releaseInfo": "1931",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Close to Godzilla Minus One in themes.\nStory like The Creator.",
-   "runtime": "70 min"
-  },
-  {
    "id": "tt0031455",
    "type": "movie",
    "name": "The Hunchback of Notre Dame",
@@ -1429,6 +1413,22 @@
    ],
    "description": "Close to Lovecraft Country in themes.\nStory like Napoleon.\nStreaming on FlixFling, Bloodstream.",
    "runtime": "117 min"
+  },
+  {
+   "id": "tt0021884",
+   "type": "movie",
+   "name": "Frankenstein",
+   "poster": "https://images.metahub.space/poster/medium/tt0021884/img",
+   "posterShape": "poster",
+   "releaseInfo": "1931",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Close to Godzilla Minus One in themes.\nStory like The Creator.",
+   "runtime": "70 min"
   },
   {
    "id": "tt0056687",
