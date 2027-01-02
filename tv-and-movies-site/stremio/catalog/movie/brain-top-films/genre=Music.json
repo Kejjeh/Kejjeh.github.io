@@ -156,21 +156,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt1229360",
-   "type": "movie",
-   "name": "It Might Get Loud",
-   "poster": "https://images.metahub.space/poster/medium/tt1229360/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "7.6",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Close to Training Day in cast and crew.\nShares Davis Guggenheim (writer) with 24 (loved), Training Day (loved).",
-   "runtime": "97 min"
-  },
-  {
    "id": "tt8721424",
    "type": "movie",
    "name": "tick, tick... BOOM!",
@@ -186,6 +171,21 @@
    "runtime": "120 min"
   },
   {
+   "id": "tt1229360",
+   "type": "movie",
+   "name": "It Might Get Loud",
+   "poster": "https://images.metahub.space/poster/medium/tt1229360/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.6",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Close to Training Day in cast and crew.\nShares Davis Guggenheim (writer) with 24 (loved), Training Day (loved).",
+   "runtime": "97 min"
+  },
+  {
    "id": "tt0088258",
    "type": "movie",
    "name": "This Is Spinal Tap",
@@ -197,7 +197,7 @@
     "Comedy",
     "Music"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nShares Rob Reiner (writer) with The Wolf of Wall Street (loved).\nStreaming on Netflix, HBO Max, Criterion Channel.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Deadpool in themes.\nStreaming on Netflix, HBO Max, Criterion Channel.",
    "runtime": "82 min"
   },
   {
@@ -245,7 +245,7 @@
     "Family",
     "Music"
    ],
-   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nShares Benjamin Bratt (actor) with Doctor Strange (loved).\nStreaming on Disney+.",
+   "description": "Fans of Spider-Man: Into the Spider-Verse love it too.\nClose to Spectre in themes.\nStreaming on Disney+.",
    "runtime": "105 min"
   },
   {
@@ -362,6 +362,22 @@
    "runtime": "95 min"
   },
   {
+   "id": "tt0080455",
+   "type": "movie",
+   "name": "The Blues Brothers",
+   "poster": "https://images.metahub.space/poster/medium/tt0080455/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Music"
+   ],
+   "description": "Fans of The Terminator love it too.\nClose to Airplane! in themes.\nStreaming on YouTube TV.",
+   "runtime": "133 min"
+  },
+  {
    "id": "tt6473066",
    "type": "movie",
    "name": "Clouds",
@@ -375,22 +391,6 @@
    ],
    "description": "Your people: Lil Rel Howery.\nClose to Donnie Darko in cast and crew.",
    "runtime": "121 min"
-  },
-  {
-   "id": "tt0080455",
-   "type": "movie",
-   "name": "The Blues Brothers",
-   "poster": "https://images.metahub.space/poster/medium/tt0080455/img",
-   "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Music"
-   ],
-   "description": "Fans of The Terminator love it too.\nStory like Sinners.\nStreaming on YouTube TV.",
-   "runtime": "133 min"
   },
   {
    "id": "tt0080549",
@@ -409,6 +409,21 @@
    "runtime": "125 min"
   },
   {
+   "id": "tt0343121",
+   "type": "movie",
+   "name": "Tupac: Resurrection",
+   "poster": "https://images.metahub.space/poster/medium/tt0343121/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "7.9",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Close to Training Day in cast and crew.\nClose to Movie 43 in themes.",
+   "runtime": "112 min"
+  },
+  {
    "id": "tt2531318",
    "type": "movie",
    "name": "The Beatles: Eight Days a Week - The Touring Years",
@@ -422,36 +437,6 @@
    ],
    "description": "Close to Cowboys & Aliens in cast and crew.\nShares Brian Grazer (producer) with American Gangster (loved), 24 (loved), Cowboys & Aliens (loved).",
    "runtime": "106 min"
-  },
-  {
-   "id": "tt0343121",
-   "type": "movie",
-   "name": "Tupac: Resurrection",
-   "poster": "https://images.metahub.space/poster/medium/tt0343121/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.9",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Close to Training Day in cast and crew.\nShares Dr. Dre (actor) with Training Day (loved).",
-   "runtime": "112 min"
-  },
-  {
-   "id": "tt0088178",
-   "type": "movie",
-   "name": "Stop Making Sense",
-   "poster": "https://images.metahub.space/poster/medium/tt0088178/img",
-   "posterShape": "poster",
-   "releaseInfo": "1984",
-   "imdbRating": "8.7",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Shares Jonathan Demme (writer) with Adaptation. (loved).\nClose to Adaptation. in cast and crew.\nStreaming on JustWatch TV+.",
-   "runtime": "88 min"
   },
   {
    "id": "tt0857191",
@@ -470,6 +455,21 @@
    "runtime": "104 min"
   },
   {
+   "id": "tt0088178",
+   "type": "movie",
+   "name": "Stop Making Sense",
+   "poster": "https://images.metahub.space/poster/medium/tt0088178/img",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "imdbRating": "8.7",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Shares Jonathan Demme (writer) with Adaptation. (loved).\nClose to Adaptation. in cast and crew.\nStreaming on JustWatch TV+.",
+   "runtime": "88 min"
+  },
+  {
    "id": "tt0077838",
    "type": "movie",
    "name": "The Last Waltz",
@@ -481,7 +481,7 @@
     "Documentary",
     "Music"
    ],
-   "description": "Close to Casino in cast and crew.\nShares Martin Scorsese (director) with Uncut Gems, GoodFellas (loved), Casino (loved), The Departed (loved)…\nStreaming on Prime Video, Criterion Channel.",
+   "description": "Close to Casino in cast and crew.\nClose to Super 8 in themes.\nStreaming on Prime Video, Criterion Channel.",
    "runtime": "117 min"
   },
   {
@@ -549,6 +549,21 @@
    "runtime": "95 min"
   },
   {
+   "id": "tt0450188",
+   "type": "movie",
+   "name": "La Vie en Rose",
+   "poster": "https://images.metahub.space/poster/medium/tt0450188/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "description": "Your people: Marion Cotillard.\nClose to Napoleon in themes.\nStreaming on YouTube TV.",
+   "runtime": "140 min"
+  },
+  {
    "id": "tt14260836",
    "type": "movie",
    "name": "Better Man",
@@ -562,21 +577,6 @@
    ],
    "description": "Close to The Trial of the Chicago 7 in cast and crew.\nClose to The Wolf of Wall Street in themes.\nStreaming on Prime Video, fuboTV, MGM+, Paramount+, Philo.",
    "runtime": "135 min"
-  },
-  {
-   "id": "tt0450188",
-   "type": "movie",
-   "name": "La Vie en Rose",
-   "poster": "https://images.metahub.space/poster/medium/tt0450188/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Music"
-   ],
-   "description": "Your people: Marion Cotillard.\nClose to Inception in cast and crew.\nStreaming on YouTube TV.",
-   "runtime": "140 min"
   },
   {
    "id": "tt0249462",
@@ -669,8 +669,24 @@
     "Documentary",
     "Music"
    ],
-   "description": "Close to The Iron Giant in cast and crew.\nShares Pete Townshend (actor) with The Iron Giant (loved).",
+   "description": "Close to The Iron Giant in cast and crew.\nStory like The Trial of the Chicago 7.",
    "runtime": "224 min"
+  },
+  {
+   "id": "tt6543652",
+   "type": "movie",
+   "name": "Cold War",
+   "poster": "https://images.metahub.space/poster/medium/tt6543652/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "description": "Close to The Iron Giant in themes.\nFans of Parasite love it too.\nStreaming on Prime Video.",
+   "runtime": "88 min"
   },
   {
    "id": "tt7378922",
@@ -689,22 +705,6 @@
    "runtime": "117 min"
   },
   {
-   "id": "tt6543652",
-   "type": "movie",
-   "name": "Cold War",
-   "poster": "https://images.metahub.space/poster/medium/tt6543652/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Music",
-    "Romance"
-   ],
-   "description": "Close to The Iron Giant in themes.\nShares Daniel Battsek (producer) with The Banshees of Inisherin (loved).\nStreaming on Prime Video.",
-   "runtime": "88 min"
-  },
-  {
    "id": "tt10098420",
    "type": "movie",
    "name": "Drummer Boy",
@@ -717,22 +717,7 @@
     "War"
    ],
    "description": "Close to Catch Me If You Can in themes.\nClose to The Green Knight in cast and crew.\nStreaming on Angel Studios.",
-   "runtime": "129 min"
-  },
-  {
-   "id": "tt0186508",
-   "type": "movie",
-   "name": "Buena Vista Social Club",
-   "poster": "https://images.metahub.space/poster/medium/tt0186508/img",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "imdbRating": "7.6",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Shares Deepak Nayar (producer) with Dredd (loved).\nFans of Being John Malkovich love it too.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "105 min"
+   "runtime": "126 min"
   },
   {
    "id": "tt0120731",
@@ -748,6 +733,21 @@
    ],
    "description": "Fans of Léon: The Professional love it too.\nClose to Reservoir Dogs in cast and crew.",
    "runtime": "170 min"
+  },
+  {
+   "id": "tt0186508",
+   "type": "movie",
+   "name": "Buena Vista Social Club",
+   "poster": "https://images.metahub.space/poster/medium/tt0186508/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "imdbRating": "7.6",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Shares Deepak Nayar (producer) with Dredd (loved).\nFans of Being John Malkovich love it too.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "105 min"
   },
   {
    "id": "tt5213534",
@@ -797,21 +797,6 @@
    "runtime": "110 min"
   },
   {
-   "id": "tt9883832",
-   "type": "movie",
-   "name": "Moonage Daydream",
-   "poster": "https://images.metahub.space/poster/medium/tt9883832/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.6",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Fans of The Banshees of Inisherin love it too.\nStory like Babylon.\nStreaming on fuboTV, Paramount+.",
-   "runtime": "135 min"
-  },
-  {
    "id": "tt0907657",
    "type": "movie",
    "name": "Once",
@@ -828,19 +813,21 @@
    "runtime": "87 min"
   },
   {
-   "id": "tt1333667",
+   "id": "tt0368667",
    "type": "movie",
-   "name": "When You're Strange",
-   "poster": "https://images.metahub.space/poster/medium/tt1333667/img",
+   "name": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
+   "poster": "https://images.metahub.space/poster/medium/tt0368667/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.6",
+   "releaseInfo": "2003",
+   "imdbRating": "7.8",
    "genres": [
-    "Documentary",
-    "Music"
+    "Adventure",
+    "Animation",
+    "Music",
+    "Science Fiction"
    ],
-   "description": "Shares Johnny Depp (actor) with Murder on the Orient Express (liked), Fear and Loathing in Las Vegas (loved).\nFans of Fear and Loathing in Las Vegas love it too.",
-   "runtime": "86 min"
+   "description": "Close to Gattaca in themes.\nStory like Bugonia.",
+   "runtime": "68 min"
   },
   {
    "id": "tt2306745",
@@ -854,8 +841,38 @@
     "Documentary",
     "Music"
    ],
-   "description": "Fans of Moneyball love it too.\nClose to The Studio in themes.",
+   "description": "Close to The Studio in themes.\nFans of Moneyball love it too.",
    "runtime": "106 min"
+  },
+  {
+   "id": "tt1333667",
+   "type": "movie",
+   "name": "When You're Strange",
+   "poster": "https://images.metahub.space/poster/medium/tt1333667/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.6",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Close to Moneyball in themes.\nShares Johnny Depp (actor) with Murder on the Orient Express (liked), Fear and Loathing in Las Vegas (loved).",
+   "runtime": "86 min"
+  },
+  {
+   "id": "tt9883832",
+   "type": "movie",
+   "name": "Moonage Daydream",
+   "poster": "https://images.metahub.space/poster/medium/tt9883832/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.6",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Fans of The Banshees of Inisherin love it too.\nStory like Babylon.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "135 min"
   },
   {
    "id": "tt0084865",
@@ -886,25 +903,8 @@
     "Drama",
     "Music"
    ],
-   "description": "Shares Beverly D'Angelo (actor) with American History X (loved).\nClose to Full Metal Jacket in themes.\nStreaming on MGM+.",
+   "description": "Close to Full Metal Jacket in themes.\nShares Beverly D'Angelo (actor) with American History X (loved).\nStreaming on MGM+.",
    "runtime": "121 min"
-  },
-  {
-   "id": "tt0368667",
-   "type": "movie",
-   "name": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
-   "poster": "https://images.metahub.space/poster/medium/tt0368667/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "7.8",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Music",
-    "Science Fiction"
-   ],
-   "description": "Close to Gattaca in themes.\nStory like Bugonia.",
-   "runtime": "68 min"
   },
   {
    "id": "tt0387412",
@@ -939,21 +939,6 @@
    "runtime": "174 min"
   },
   {
-   "id": "tt27726927",
-   "type": "movie",
-   "name": "WHAM!",
-   "poster": "https://images.metahub.space/poster/medium/tt27726927/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.5",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Shares David Bowie (actor) with The Prestige (loved).\nClose to Chernobyl in themes.\nStreaming on Netflix.",
-   "runtime": "92 min"
-  },
-  {
    "id": "tt2125608",
    "type": "movie",
    "name": "Searching for Sugar Man",
@@ -969,6 +954,20 @@
    "runtime": "85 min"
   },
   {
+   "id": "tt28814949",
+   "type": "movie",
+   "name": "TAYLOR SWIFT | THE ERAS TOUR",
+   "poster": "https://images.metahub.space/poster/medium/tt28814949/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.0",
+   "genres": [
+    "Music"
+   ],
+   "description": "Close to Deadpool in themes.\nStory like Babylon.\nStreaming on Disney+.",
+   "runtime": "169 min"
+  },
+  {
    "id": "tt0478209",
    "type": "movie",
    "name": "Metal: A Headbanger's Journey",
@@ -980,8 +979,23 @@
     "Documentary",
     "Music"
    ],
-   "description": "Fans of American History X love it too.\nStory like Movie 43.",
+   "description": "Fans of American History X love it too.\nClose to The Man from Earth in themes.",
    "runtime": "91 min"
+  },
+  {
+   "id": "tt27726927",
+   "type": "movie",
+   "name": "WHAM!",
+   "poster": "https://images.metahub.space/poster/medium/tt27726927/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.5",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Shares David Bowie (actor) with The Prestige (loved).\nClose to Chernobyl in themes.\nStreaming on Netflix.",
+   "runtime": "92 min"
   },
   {
    "id": "tt4229236",
@@ -997,20 +1011,6 @@
    ],
    "description": "Fans of Gone Girl love it too.\nClose to American Beauty in themes.\nStreaming on HBO Max, Qello Concerts by Stingray.",
    "runtime": "132 min"
-  },
-  {
-   "id": "tt28814949",
-   "type": "movie",
-   "name": "TAYLOR SWIFT | THE ERAS TOUR",
-   "poster": "https://images.metahub.space/poster/medium/tt28814949/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "8.0",
-   "genres": [
-    "Music"
-   ],
-   "description": "Close to Deadpool in themes.\nStory like Babylon.\nStreaming on Disney+.",
-   "runtime": "169 min"
   },
   {
    "id": "tt0056262",
@@ -1030,6 +1030,22 @@
    "runtime": "151 min"
   },
   {
+   "id": "tt0047522",
+   "type": "movie",
+   "name": "A Star Is Born",
+   "poster": "https://images.metahub.space/poster/medium/tt0047522/img",
+   "posterShape": "poster",
+   "releaseInfo": "1954",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "description": "Close to Babylon in themes.\nStory like The Studio.",
+   "runtime": "176 min"
+  },
+  {
    "id": "tt4284010",
    "type": "movie",
    "name": "What Happened, Miss Simone?",
@@ -1041,25 +1057,8 @@
     "Documentary",
     "Music"
    ],
-   "description": "Close to Sinners in themes.\nShares Liz Garbus (director) with The Handmaid's Tale.\nStreaming on Netflix.",
+   "description": "Close to Sinners in themes.\nFans of Get Out love it too.\nStreaming on Netflix.",
    "runtime": "101 min"
-  },
-  {
-   "id": "tt0382330",
-   "type": "movie",
-   "name": "As It Is in Heaven",
-   "poster": "https://images.metahub.space/poster/medium/tt0382330/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Music",
-    "Romance"
-   ],
-   "description": "Close to John Wick in cast and crew.\nClose to Being John Malkovich in themes.\nStreaming on Viaplay.",
-   "runtime": "132 min"
   },
   {
    "id": "tt0049096",
@@ -1078,36 +1077,21 @@
    "runtime": "101 min"
   },
   {
-   "id": "tt0047522",
+   "id": "tt0382330",
    "type": "movie",
-   "name": "A Star Is Born",
-   "poster": "https://images.metahub.space/poster/medium/tt0047522/img",
+   "name": "As It Is in Heaven",
+   "poster": "https://images.metahub.space/poster/medium/tt0382330/img",
    "posterShape": "poster",
-   "releaseInfo": "1954",
+   "releaseInfo": "2004",
    "imdbRating": "7.5",
    "genres": [
+    "Comedy",
     "Drama",
     "Music",
     "Romance"
    ],
-   "description": "Close to Babylon in themes.\nStory like The Studio.\nStreaming on HBO Max.",
-   "runtime": "176 min"
-  },
-  {
-   "id": "tt2077886",
-   "type": "movie",
-   "name": "The Phantom of the Opera at the Royal Albert Hall",
-   "poster": "https://images.metahub.space/poster/medium/tt2077886/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.8",
-   "genres": [
-    "Drama",
-    "Music",
-    "Romance"
-   ],
-   "description": "Story like Babylon.\nClose to Sherlock Holmes: A Game of Shadows in themes.",
-   "runtime": "160 min"
+   "description": "Close to Being John Malkovich in themes.\nClose to John Wick in cast and crew.\nStreaming on Viaplay.",
+   "runtime": "132 min"
   },
   {
    "id": "tt0026778",
@@ -1125,19 +1109,20 @@
    "runtime": "91 min"
   },
   {
-   "id": "tt0069090",
+   "id": "tt2077886",
    "type": "movie",
-   "name": "Pink Floyd: Live at Pompeii",
-   "poster": "https://images.metahub.space/poster/medium/tt0069090/img",
+   "name": "The Phantom of the Opera at the Royal Albert Hall",
+   "poster": "https://images.metahub.space/poster/medium/tt2077886/img",
    "posterShape": "poster",
-   "releaseInfo": "1972",
-   "imdbRating": "8.6",
+   "releaseInfo": "2011",
+   "imdbRating": "8.8",
    "genres": [
-    "Documentary",
-    "Music"
+    "Drama",
+    "Music",
+    "Romance"
    ],
-   "description": "Fans of Once Upon a Time... in Hollywood love it too.\nShared genres: Music.",
-   "runtime": "84 min"
+   "description": "Story like Babylon.\nClose to Sherlock Holmes: A Game of Shadows in themes.",
+   "runtime": "160 min"
   },
   {
    "id": "tt0068327",
@@ -1169,50 +1154,6 @@
    ],
    "description": "Close to F1 in themes.\nStory like Babylon.",
    "runtime": "126 min"
-  },
-  {
-   "id": "tt36150957",
-   "type": "movie",
-   "name": "Oasis: Don't Look Back in Anger",
-   "poster": "https://images.metahub.space/poster/medium/tt36150957/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Shares Steven Knight (creator) with Peaky Blinders.\nStory like Babylon.\nStreaming on Disney+, Hulu.",
-   "runtime": "123 min"
-  },
-  {
-   "id": "tt0028772",
-   "type": "movie",
-   "name": "A Day at the Races",
-   "poster": "https://images.metahub.space/poster/medium/tt0028772/img",
-   "posterShape": "poster",
-   "releaseInfo": "1937",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Music"
-   ],
-   "description": "Story like BoJack Horseman.\nShared genres: Comedy, Music.\nStreaming on YouTube TV.",
-   "runtime": "109 min"
-  },
-  {
-   "id": "tt3863552",
-   "type": "movie",
-   "name": "Bajrangi Bhaijaan",
-   "poster": "https://images.metahub.space/poster/medium/tt3863552/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Music"
-   ],
-   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nClose to Charlie Wilson's War in cast and crew.\nStreaming on Netflix.",
-   "runtime": "159 min"
   },
   {
    "id": "tt0047673",
@@ -1248,19 +1189,49 @@
    "runtime": "136 min"
   },
   {
-   "id": "tt0385277",
+   "id": "tt0069090",
    "type": "movie",
-   "name": "The Music Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0385277/img",
+   "name": "Pink Floyd: Live at Pompeii",
+   "poster": "https://images.metahub.space/poster/medium/tt0069090/img",
    "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.5",
+   "releaseInfo": "1972",
+   "imdbRating": "8.6",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Fans of Once Upon a Time... in Hollywood love it too.\nShared genres: Music.",
+   "runtime": "84 min"
+  },
+  {
+   "id": "tt6108090",
+   "type": "movie",
+   "name": "Secret Superstar",
+   "poster": "https://images.metahub.space/poster/medium/tt6108090/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "7.7",
    "genres": [
     "Drama",
     "Music"
    ],
-   "description": "Story like Léon: The Professional.\nClose to Extraction in cast and crew.",
-   "runtime": "107 min"
+   "description": "Close to Ferrari in themes.\nStory like Pantheon.",
+   "runtime": "150 min"
+  },
+  {
+   "id": "tt0028772",
+   "type": "movie",
+   "name": "A Day at the Races",
+   "poster": "https://images.metahub.space/poster/medium/tt0028772/img",
+   "posterShape": "poster",
+   "releaseInfo": "1937",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Music"
+   ],
+   "description": "Story like BoJack Horseman.\nShared genres: Comedy, Music.\nStreaming on YouTube TV.",
+   "runtime": "109 min"
   },
   {
    "id": "tt0058182",
@@ -1278,6 +1249,35 @@
    "runtime": "88 min"
   },
   {
+   "id": "tt3863552",
+   "type": "movie",
+   "name": "Bajrangi Bhaijaan",
+   "poster": "https://images.metahub.space/poster/medium/tt3863552/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Music"
+   ],
+   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nClose to Conclave in themes.\nStreaming on Netflix.",
+   "runtime": "159 min"
+  },
+  {
+   "id": "tt36150957",
+   "type": "movie",
+   "name": "Oasis: Don't Look Back in Anger",
+   "poster": "https://images.metahub.space/poster/medium/tt36150957/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Shares Steven Knight (creator) with Peaky Blinders.\nStory like Babylon.\nStreaming on Disney+, Hulu.",
+   "runtime": "123 min"
+  },
+  {
    "id": "tt1157605",
    "type": "movie",
    "name": "Anvil! The Story of Anvil",
@@ -1293,19 +1293,19 @@
    "runtime": "81 min"
   },
   {
-   "id": "tt6108090",
+   "id": "tt0385277",
    "type": "movie",
-   "name": "Secret Superstar",
-   "poster": "https://images.metahub.space/poster/medium/tt6108090/img",
+   "name": "The Music Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0385277/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "7.7",
+   "releaseInfo": "2007",
+   "imdbRating": "7.5",
    "genres": [
     "Drama",
     "Music"
    ],
-   "description": "Close to Ferrari in themes.\nStory like Pantheon.",
-   "runtime": "150 min"
+   "description": "Story like Léon: The Professional.\nClose to Extraction in cast and crew.",
+   "runtime": "107 min"
   },
   {
    "id": "tt0172684",
@@ -1325,21 +1325,6 @@
    "runtime": "185 min"
   },
   {
-   "id": "tt30796448",
-   "type": "movie",
-   "name": "The Greatest Night in Pop",
-   "poster": "https://images.metahub.space/poster/medium/tt30796448/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.9",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Story like Don't Look Up.\nClose to Baby Driver in themes.\nStreaming on Netflix.",
-   "runtime": "96 min"
-  },
-  {
    "id": "tt1621830",
    "type": "movie",
    "name": "Monpura",
@@ -1354,21 +1339,6 @@
    ],
    "description": "Story like The Adjustment Bureau.\nShared genres: Drama, Music, Romance.",
    "runtime": "136 min"
-  },
-  {
-   "id": "tt0061589",
-   "type": "movie",
-   "name": "Bob Dylan: Don't Look Back",
-   "poster": "https://images.metahub.space/poster/medium/tt0061589/img",
-   "posterShape": "poster",
-   "releaseInfo": "1967",
-   "imdbRating": "7.9",
-   "genres": [
-    "Documentary",
-    "Music"
-   ],
-   "description": "Close to Whiplash in themes.\nShared genres: Music.\nStreaming on HBO Max, Criterion Channel, TCM.",
-   "runtime": "96 min"
   },
   {
    "id": "tt2395469",
@@ -1386,19 +1356,34 @@
    "runtime": "156 min"
   },
   {
-   "id": "tt0065780",
+   "id": "tt30796448",
    "type": "movie",
-   "name": "Gimme Shelter",
-   "poster": "https://images.metahub.space/poster/medium/tt0065780/img",
+   "name": "The Greatest Night in Pop",
+   "poster": "https://images.metahub.space/poster/medium/tt30796448/img",
    "posterShape": "poster",
-   "releaseInfo": "1970",
-   "imdbRating": "7.8",
+   "releaseInfo": "2024",
+   "imdbRating": "7.9",
    "genres": [
     "Documentary",
     "Music"
    ],
-   "description": "Story like The Trial of the Chicago 7.\nShared genres: Music.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
-   "runtime": "92 min"
+   "description": "Story like Don't Look Up.\nClose to Baby Driver in themes.\nStreaming on Netflix.",
+   "runtime": "96 min"
+  },
+  {
+   "id": "tt0061589",
+   "type": "movie",
+   "name": "Bob Dylan: Don't Look Back",
+   "poster": "https://images.metahub.space/poster/medium/tt0061589/img",
+   "posterShape": "poster",
+   "releaseInfo": "1967",
+   "imdbRating": "7.9",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Close to Whiplash in themes.\nShared genres: Music.\nStreaming on HBO Max, Criterion Channel, TCM.",
+   "runtime": "96 min"
   },
   {
    "id": "tt0372824",
@@ -1433,6 +1418,21 @@
    "runtime": "99 min"
   },
   {
+   "id": "tt0065780",
+   "type": "movie",
+   "name": "Gimme Shelter",
+   "poster": "https://images.metahub.space/poster/medium/tt0065780/img",
+   "posterShape": "poster",
+   "releaseInfo": "1970",
+   "imdbRating": "7.8",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "description": "Story like The Trial of the Chicago 7.\nShared genres: Music.\nStreaming on HBO Max, Criterion Channel, Cinemax.",
+   "runtime": "92 min"
+  },
+  {
    "id": "tt1839596",
    "type": "movie",
    "name": "Rockstar",
@@ -1449,20 +1449,6 @@
    "runtime": "159 min"
   },
   {
-   "id": "tt18687124",
-   "type": "movie",
-   "name": "BTS: Permission to Dance on Stage - Seoul",
-   "poster": "https://images.metahub.space/poster/medium/tt18687124/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.9",
-   "genres": [
-    "Music"
-   ],
-   "description": "Story like Team America: World Police.\nShared genres: Music.",
-   "runtime": "195 min"
-  },
-  {
    "id": "tt4114744",
    "type": "movie",
    "name": "Whisper If I Forget",
@@ -1476,6 +1462,20 @@
    ],
    "description": "Story like The Good Place.\nClose to American Fiction in themes.",
    "runtime": "123 min"
+  },
+  {
+   "id": "tt18687124",
+   "type": "movie",
+   "name": "BTS: Permission to Dance on Stage - Seoul",
+   "poster": "https://images.metahub.space/poster/medium/tt18687124/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.9",
+   "genres": [
+    "Music"
+   ],
+   "description": "Story like Team America: World Police.\nShared genres: Music.",
+   "runtime": "195 min"
   },
   {
    "id": "tt46000907",

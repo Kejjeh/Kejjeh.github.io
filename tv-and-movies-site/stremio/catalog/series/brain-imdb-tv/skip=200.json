@@ -55,6 +55,21 @@
    "runtime": "6 seasons, 110 episodes"
   },
   {
+   "id": "tt1124373",
+   "type": "series",
+   "name": "Sons of Anarchy",
+   "poster": "https://images.metahub.space/poster/medium/tt1124373/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 104.8 hours.\nClose to Mayor of Kingstown in cast and crew.\nStreaming on Hulu.",
+   "runtime": "7 seasons, 92 episodes"
+  },
+  {
    "id": "tt4093826",
    "type": "series",
    "name": "Twin Peaks (2017)",
@@ -69,21 +84,6 @@
    ],
    "description": "Shares David Lynch (creator) with Dune (loved).\nStays good on IMDb for 20.5 hours.\nStreaming on Paramount+, MUBI.",
    "runtime": "1 season, 18 episodes"
-  },
-  {
-   "id": "tt1124373",
-   "type": "series",
-   "name": "Sons of Anarchy",
-   "poster": "https://images.metahub.space/poster/medium/tt1124373/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.5",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 104.8 hours.\nClose to Mayor of Kingstown in cast and crew.\nStreaming on Hulu.",
-   "runtime": "7 seasons, 92 episodes"
   },
   {
    "id": "tt0436992",
@@ -102,20 +102,6 @@
    "runtime": "13 seasons, 153 episodes"
   },
   {
-   "id": "tt0103466",
-   "type": "series",
-   "name": "The Larry Sanders Show",
-   "poster": "https://images.metahub.space/poster/medium/tt0103466/img",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 41.1 hours.\nClose to The Studio in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "6 seasons, 90 episodes"
-  },
-  {
    "id": "tt1442437",
    "type": "series",
    "name": "Modern Family",
@@ -128,6 +114,20 @@
    ],
    "description": "Stays good on IMDb for 140.9 hours.\nClose to It's Always Sunny in Philadelphia in cast and crew.\nStreaming on Hulu, Peacock, YouTube TV, Peacock Premium+.",
    "runtime": "11 seasons, 250 episodes"
+  },
+  {
+   "id": "tt0103466",
+   "type": "series",
+   "name": "The Larry Sanders Show",
+   "poster": "https://images.metahub.space/poster/medium/tt0103466/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 41.1 hours.\nClose to The Studio in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "6 seasons, 90 episodes"
   },
   {
    "id": "tt36594331",
@@ -160,18 +160,21 @@
    "runtime": "3 seasons, 40 episodes"
   },
   {
-   "id": "tt1299368",
+   "id": "tt0346314",
    "type": "series",
-   "name": "Southland",
-   "poster": "https://images.metahub.space/poster/medium/tt1299368/img",
+   "name": "Ghost in the Shell: Stand Alone Complex",
+   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
+   "releaseInfo": "2002",
    "imdbRating": "8.5",
    "genres": [
-    "Drama"
+    "Action & Adventure",
+    "Animation",
+    "Crime",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 33.1 hours.\nClose to The West Wing in cast and crew.\nStreaming on Netflix, Howdy.",
-   "runtime": "5 seasons, 43 episodes"
+   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
+   "runtime": "2 seasons, 52 episodes"
   },
   {
    "id": "tt2674806",
@@ -192,21 +195,34 @@
    "runtime": "9 seasons, 53 episodes"
   },
   {
-   "id": "tt0346314",
+   "id": "tt0061287",
    "type": "series",
-   "name": "Ghost in the Shell: Stand Alone Complex",
-   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
+   "name": "The Prisoner",
+   "poster": "https://images.metahub.space/poster/medium/tt0061287/img",
    "posterShape": "poster",
-   "releaseInfo": "2002",
+   "releaseInfo": "1967",
    "imdbRating": "8.5",
    "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Crime",
+    "Drama",
+    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
-   "runtime": "2 seasons, 52 episodes"
+   "description": "Narrative match: puzzle-box, simulation, time-as-prison.\nStays good on IMDb for 15.1 hours.\nStreaming on Prime Video, fuboTV, Night Flight+, Shout! Factory.",
+   "runtime": "1 season, 17 episodes"
+  },
+  {
+   "id": "tt1299368",
+   "type": "series",
+   "name": "Southland",
+   "poster": "https://images.metahub.space/poster/medium/tt1299368/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 33.1 hours.\nClose to The West Wing in cast and crew.\nStreaming on Netflix, Howdy.",
+   "runtime": "5 seasons, 43 episodes"
   },
   {
    "id": "tt2306299",
@@ -223,22 +239,6 @@
    ],
    "description": "Stays good on IMDb for 68.1 hours.\nClose to Chernobyl in cast and crew.\nStreaming on Netflix.",
    "runtime": "6 seasons, 89 episodes"
-  },
-  {
-   "id": "tt0061287",
-   "type": "series",
-   "name": "The Prisoner",
-   "poster": "https://images.metahub.space/poster/medium/tt0061287/img",
-   "posterShape": "poster",
-   "releaseInfo": "1967",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: puzzle-box, simulation, time-as-prison.\nStays good on IMDb for 15.1 hours.\nStreaming on Prime Video, fuboTV, Night Flight+, Shout! Factory.",
-   "runtime": "1 season, 17 episodes"
   },
   {
    "id": "tt0075520",
@@ -344,22 +344,8 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 35.5 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on YouTube TV.",
+   "description": "Stays good on IMDb for 35.5 hours.\nStory like The Adjustment Bureau.\nStreaming on Prime Video, YouTube TV.",
    "runtime": "5 seasons, 58 episodes"
-  },
-  {
-   "id": "tt0863046",
-   "type": "series",
-   "name": "Flight of the Conchords",
-   "poster": "https://images.metahub.space/poster/medium/tt0863046/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 13.2 hours.\nClose to Jojo Rabbit in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 22 episodes"
   },
   {
    "id": "tt0397150",
@@ -377,6 +363,20 @@
    ],
    "description": "Narrative match: nihilist-comedy.\nStays good on IMDb for 3.2 hours.\nStreaming on Prime Video.",
    "runtime": "1 season, 6 episodes"
+  },
+  {
+   "id": "tt0863046",
+   "type": "series",
+   "name": "Flight of the Conchords",
+   "poster": "https://images.metahub.space/poster/medium/tt0863046/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 13.2 hours.\nClose to Jojo Rabbit in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 22 episodes"
   },
   {
    "id": "tt0840979",
@@ -409,6 +409,20 @@
    "runtime": "1 season, 26 episodes"
   },
   {
+   "id": "tt0237123",
+   "type": "series",
+   "name": "Coupling",
+   "poster": "https://images.metahub.space/poster/medium/tt0237123/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 19.4 hours.\nYour people: Ben Miles.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
+   "runtime": "4 seasons, 28 episodes"
+  },
+  {
    "id": "tt10802170",
    "type": "series",
    "name": "The Rehearsal",
@@ -422,20 +436,6 @@
    ],
    "description": "Stays good on IMDb for 16.7 hours.\nStory like Blade Runner.\nStreaming on HBO Max.",
    "runtime": "2 seasons, 12 episodes"
-  },
-  {
-   "id": "tt0237123",
-   "type": "series",
-   "name": "Coupling",
-   "poster": "https://images.metahub.space/poster/medium/tt0237123/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 19.4 hours.\nYour people: Ben Miles.\nStreaming on Prime Video, Peacock, Peacock Premium+.",
-   "runtime": "4 seasons, 28 episodes"
   },
   {
    "id": "tt0098825",
@@ -454,20 +454,6 @@
    "runtime": "Miniseries, 4 episodes"
   },
   {
-   "id": "tt0262985",
-   "type": "series",
-   "name": "Queer as Folk",
-   "poster": "https://images.metahub.space/poster/medium/tt0262985/img",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 82 hours.\nClose to The Newsroom in cast and crew.\nStreaming on fuboTV, Paramount+.",
-   "runtime": "5 seasons, 83 episodes"
-  },
-  {
    "id": "tt0149460",
    "type": "series",
    "name": "Futurama",
@@ -482,6 +468,20 @@
    ],
    "description": "Stays good on IMDb for 81.2 hours.\nClose to Solar Opposites in themes.\nStreaming on Hulu, fuboTV, YouTube TV, FXNow.",
    "runtime": "11 seasons, 164 episodes"
+  },
+  {
+   "id": "tt0262985",
+   "type": "series",
+   "name": "Queer as Folk",
+   "poster": "https://images.metahub.space/poster/medium/tt0262985/img",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 82 hours.\nClose to The Newsroom in cast and crew.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "5 seasons, 83 episodes"
   },
   {
    "id": "tt0290978",
@@ -526,8 +526,23 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 24.6 hours.\nShares Matthew Read (producer) with The Gentlemen (loved).\nStreaming on fuboTV, Philo, Britbox, BritBox, Spectrum On Demand.",
+   "description": "Stays good on IMDb for 24.6 hours.\nClose to Knives Out in themes.\nStreaming on fuboTV, Philo, Britbox, BritBox, Spectrum On Demand.",
    "runtime": "3 seasons, 18 episodes"
+  },
+  {
+   "id": "tt1492966",
+   "type": "series",
+   "name": "Louie",
+   "poster": "https://images.metahub.space/poster/medium/tt1492966/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 53.5 hours.\nClose to Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb in themes.",
+   "runtime": "5 seasons, 61 episodes"
   },
   {
    "id": "tt0043208",
@@ -541,7 +556,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Stays good on IMDb for 165.8 hours.\nStory like Léon: The Professional.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 165.8 hours.\nClose to Game Night in themes.\nStreaming on Paramount+.",
    "runtime": "6 seasons, 180 episodes"
   },
   {
@@ -560,21 +575,6 @@
    "runtime": "4 seasons, 32 episodes"
   },
   {
-   "id": "tt1492966",
-   "type": "series",
-   "name": "Louie",
-   "poster": "https://images.metahub.space/poster/medium/tt1492966/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 53.5 hours.\nClose to Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb in themes.",
-   "runtime": "5 seasons, 61 episodes"
-  },
-  {
    "id": "tt1230180",
    "type": "series",
    "name": "The Angry Video Game Nerd",
@@ -588,20 +588,6 @@
    ],
    "description": "Stays good on IMDb for 98 hours.\nClose to Silicon Valley in themes.",
    "runtime": "20 seasons, 237 episodes"
-  },
-  {
-   "id": "tt0290988",
-   "type": "series",
-   "name": "Trailer Park Boys",
-   "poster": "https://images.metahub.space/poster/medium/tt0290988/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 47 hours.\nClose to Tropic Thunder in cast and crew.\nStreaming on Netflix.",
-   "runtime": "12 seasons, 105 episodes"
   },
   {
    "id": "tt2100976",
@@ -619,18 +605,18 @@
    "runtime": "13 seasons, 294 episodes"
   },
   {
-   "id": "tt10638036",
+   "id": "tt0290988",
    "type": "series",
-   "name": "Heartstopper",
-   "poster": "https://images.metahub.space/poster/medium/tt10638036/img",
+   "name": "Trailer Park Boys",
+   "poster": "https://images.metahub.space/poster/medium/tt0290988/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
+   "releaseInfo": "2001",
    "imdbRating": "8.5",
    "genres": [
-    "Drama"
+    "Comedy"
    ],
-   "description": "Stays good on IMDb for 31.2 hours.\nClose to Saltburn in themes.\nStreaming on Netflix.",
-   "runtime": "3 seasons, 24 episodes"
+   "description": "Stays good on IMDb for 47 hours.\nClose to In Bruges in themes.\nStreaming on Netflix.",
+   "runtime": "12 seasons, 105 episodes"
   },
   {
    "id": "tt0068098",
@@ -666,6 +652,36 @@
    "runtime": "1 season, 1225 episodes"
   },
   {
+   "id": "tt11854694",
+   "type": "series",
+   "name": "Special Ops",
+   "poster": "https://images.metahub.space/poster/medium/tt11854694/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 9.6 hours.\nClose to Counterpart in themes.\nStreaming on Hulu.",
+   "runtime": "2 seasons, 15 episodes"
+  },
+  {
+   "id": "tt10638036",
+   "type": "series",
+   "name": "Heartstopper",
+   "poster": "https://images.metahub.space/poster/medium/tt10638036/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 31.2 hours.\nClose to Saltburn in themes.\nStreaming on Netflix.",
+   "runtime": "3 seasons, 24 episodes"
+  },
+  {
    "id": "tt6077448",
    "type": "series",
    "name": "Sacred Games",
@@ -692,7 +708,7 @@
    "genres": [
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 20.7 hours.\nStory like The Newsroom.\nStreaming on Prime Video, Britbox, BritBox.",
+   "description": "Stays good on IMDb for 20.7 hours.\nClose to Silicon Valley in themes.\nStreaming on Prime Video, Britbox, BritBox.",
    "runtime": "4 seasons, 24 episodes"
   },
   {
@@ -712,22 +728,6 @@
    "runtime": "5 seasons, 63 episodes"
   },
   {
-   "id": "tt11854694",
-   "type": "series",
-   "name": "Special Ops",
-   "poster": "https://images.metahub.space/poster/medium/tt11854694/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.5",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 9.6 hours.\nClose to Counterpart in themes.\nStreaming on Hulu.",
-   "runtime": "2 seasons, 15 episodes"
-  },
-  {
    "id": "tt12451520",
    "type": "series",
    "name": "It's Okay to Not Be Okay",
@@ -743,19 +743,19 @@
    "runtime": "1 season, 16 episodes"
   },
   {
-   "id": "tt0493331",
+   "id": "tt4299972",
    "type": "series",
-   "name": "Barareh Nights",
-   "poster": "https://images.metahub.space/poster/medium/tt0493331/img",
+   "name": "The Jinx",
+   "poster": "https://images.metahub.space/poster/medium/tt4299972/img",
    "posterShape": "poster",
-   "releaseInfo": "2005",
+   "releaseInfo": "2015",
    "imdbRating": "8.5",
    "genres": [
-    "Comedy",
-    "Family"
+    "Crime",
+    "Documentary"
    ],
-   "description": "Stays good on IMDb for 146.1 hours.\nStory like Magnolia.",
-   "runtime": "1 season, 92 episodes"
+   "description": "Stays good on IMDb for 9.3 hours.\nClose to Bad Monkey in themes.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 12 episodes"
   }
  ]
 }

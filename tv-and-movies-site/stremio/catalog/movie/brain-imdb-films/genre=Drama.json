@@ -139,6 +139,21 @@
    "runtime": "142 min"
   },
   {
+   "id": "tt0237376",
+   "type": "movie",
+   "name": "Kireedam",
+   "poster": "https://images.metahub.space/poster/medium/tt0237376/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.8",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Close to The Matrix Reloaded in themes.\nStory like Training Day.\nStreaming on Eros Now Select.",
+   "runtime": "127 min"
+  },
+  {
    "id": "tt2077886",
    "type": "movie",
    "name": "The Phantom of the Opera at the Royal Albert Hall",
@@ -153,21 +168,6 @@
    ],
    "description": "Story like Babylon.\nClose to Sherlock Holmes: A Game of Shadows in themes.",
    "runtime": "160 min"
-  },
-  {
-   "id": "tt0237376",
-   "type": "movie",
-   "name": "Kireedam",
-   "poster": "https://images.metahub.space/poster/medium/tt0237376/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "8.8",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "description": "Close to The Matrix Reloaded in themes.\nStory like Training Day.\nStreaming on Eros Now Select.",
-   "runtime": "127 min"
   },
   {
    "id": "tt0084302",
@@ -200,21 +200,6 @@
    "runtime": "92 min"
   },
   {
-   "id": "tt10534500",
-   "type": "movie",
-   "name": "#Home",
-   "poster": "https://images.metahub.space/poster/medium/tt10534500/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "8.7",
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "description": "Story like Mr. Robot.\nShared genres: Drama, Family.\nStreaming on Prime Video.",
-   "runtime": "162 min"
-  },
-  {
    "id": "tt28089784",
    "type": "movie",
    "name": "Satluj",
@@ -229,6 +214,21 @@
    ],
    "description": "Close to The Leftovers in themes.\nStory like One Battle After Another.",
    "runtime": "164 min"
+  },
+  {
+   "id": "tt10534500",
+   "type": "movie",
+   "name": "#Home",
+   "poster": "https://images.metahub.space/poster/medium/tt10534500/img",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "description": "Story like Mr. Robot.\nShared genres: Drama, Family.\nStreaming on Prime Video.",
+   "runtime": "162 min"
   },
   {
    "id": "tt27610832",
@@ -350,7 +350,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Fans of GoodFellas love it too.\nClose to The Game in cast and crew.",
+   "description": "Fans of GoodFellas love it too.\nYour people: Michael Douglas.",
    "runtime": "135 min"
   },
   {
@@ -443,6 +443,22 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt0056058",
+   "type": "movie",
+   "name": "Harakiri",
+   "poster": "https://images.metahub.space/poster/medium/tt0056058/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Shōgun in themes.\nShared genres: Action, Drama, History.\nStreaming on Criterion Channel.",
+   "runtime": "135 min"
+  },
+  {
    "id": "tt0271383",
    "type": "movie",
    "name": "A Dog's Will",
@@ -458,22 +474,6 @@
    ],
    "description": "Fans of Mad Max: Fury Road love it too.\nShared genres: Comedy, Drama, Fantasy, Romance.",
    "runtime": "102 min"
-  },
-  {
-   "id": "tt0056058",
-   "type": "movie",
-   "name": "Harakiri",
-   "poster": "https://images.metahub.space/poster/medium/tt0056058/img",
-   "posterShape": "poster",
-   "releaseInfo": "1962",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action",
-    "Drama",
-    "History"
-   ],
-   "description": "Close to Shōgun in themes.\nShared genres: Action, Drama, History.\nStreaming on Criterion Channel.",
-   "runtime": "135 min"
   },
   {
    "id": "tt0093603",
@@ -507,21 +507,6 @@
    "runtime": "131 min"
   },
   {
-   "id": "tt10189514",
-   "type": "movie",
-   "name": "Soorarai Pottru",
-   "poster": "https://images.metahub.space/poster/medium/tt10189514/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "description": "Story like Tropic Thunder.\nClose to The Martian in themes.\nStreaming on Prime Video.",
-   "runtime": "149 min"
-  },
-  {
    "id": "tt7466810",
    "type": "movie",
    "name": "777 Charlie",
@@ -536,6 +521,21 @@
    ],
    "description": "Close to John Wick: Chapter 3 - Parabellum in themes.\nShared genres: Adventure, Comedy, Drama.",
    "runtime": "166 min"
+  },
+  {
+   "id": "tt10189514",
+   "type": "movie",
+   "name": "Soorarai Pottru",
+   "poster": "https://images.metahub.space/poster/medium/tt10189514/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Story like Tropic Thunder.\nClose to The Martian in themes.\nStreaming on Prime Video.",
+   "runtime": "149 min"
   },
   {
    "id": "tt0267351",
@@ -569,6 +569,21 @@
    "runtime": "164 min"
   },
   {
+   "id": "tt0367495",
+   "type": "movie",
+   "name": "Anbe Sivam",
+   "poster": "https://images.metahub.space/poster/medium/tt0367495/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to The Death of Stalin in themes.\nShared genres: Comedy, Drama.\nStreaming on Sun Nxt, Eros Now Select.",
+   "runtime": "160 min"
+  },
+  {
    "id": "tt8737152",
    "type": "movie",
    "name": "Toma",
@@ -583,21 +598,6 @@
    ],
    "description": "Shared genres: Drama, History, Music.",
    "runtime": "140 min"
-  },
-  {
-   "id": "tt0367495",
-   "type": "movie",
-   "name": "Anbe Sivam",
-   "poster": "https://images.metahub.space/poster/medium/tt0367495/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to The Death of Stalin in themes.\nShared genres: Comedy, Drama.\nStreaming on Sun Nxt, Eros Now Select.",
-   "runtime": "160 min"
   },
   {
    "id": "tt7738784",
@@ -687,7 +687,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Fans of Inception love it too.\nClose to The Death of Stalin in cast and crew.\nStreaming on Lionsgate+, Howdy.",
+   "description": "Fans of Inception love it too.\nClose to The Gentlemen in themes.\nStreaming on Lionsgate+, Howdy.",
    "runtime": "113 min"
   },
   {
@@ -781,7 +781,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Butterfly Effect.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Movie 43 in themes.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
    "runtime": "87 min"
   },
   {
@@ -847,22 +847,6 @@
    "runtime": "204 min"
   },
   {
-   "id": "tt20850406",
-   "type": "movie",
-   "name": "Sita Ramam",
-   "poster": "https://images.metahub.space/poster/medium/tt20850406/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.5",
-   "genres": [
-    "Drama",
-    "History",
-    "Romance"
-   ],
-   "description": "Close to Skyfall in themes.\nShared genres: Drama, History, Romance.\nStreaming on Prime Video.",
-   "runtime": "158 min"
-  },
-  {
    "id": "tt0101649",
    "type": "movie",
    "name": "Thalapathi",
@@ -879,20 +863,20 @@
    "runtime": "157 min"
   },
   {
-   "id": "tt0253997",
+   "id": "tt20850406",
    "type": "movie",
-   "name": "The King of the Street Cleaners",
-   "poster": "https://images.metahub.space/poster/medium/tt0253997/img",
+   "name": "Sita Ramam",
+   "poster": "https://images.metahub.space/poster/medium/tt20850406/img",
    "posterShape": "poster",
-   "releaseInfo": "1977",
+   "releaseInfo": "2022",
    "imdbRating": "8.5",
    "genres": [
-    "Comedy",
     "Drama",
+    "History",
     "Romance"
    ],
-   "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
-   "runtime": "80 min"
+   "description": "Close to Skyfall in themes.\nShared genres: Drama, History, Romance.\nStreaming on Prime Video.",
+   "runtime": "158 min"
   },
   {
    "id": "tt44090278",
@@ -908,6 +892,22 @@
    ],
    "description": "Close to Person of Interest in themes.\nShared genres: Comedy, Drama.\nStreaming on Netflix.",
    "runtime": "159 min"
+  },
+  {
+   "id": "tt0253997",
+   "type": "movie",
+   "name": "The King of the Street Cleaners",
+   "poster": "https://images.metahub.space/poster/medium/tt0253997/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
+   "runtime": "80 min"
   },
   {
    "id": "tt34365591",
@@ -998,7 +998,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Fans of Saving Private Ryan love it too.\nClose to Animals in cast and crew.\nStreaming on Prime Video, Paramount+.",
+   "description": "Fans of Saving Private Ryan love it too.\nYour people: Ben Affleck, Stellan Skarsgård, Matt Damon (+1 more).\nStreaming on Prime Video, Paramount+.",
    "runtime": "127 min"
   },
   {
@@ -1043,7 +1043,7 @@
     "Drama",
     "War"
    ],
-   "description": "Close to 2001: A Space Odyssey in cast and crew.\nShares Stanley Kubrick (writer) with 2001: A Space Odyssey (loved)…\nStreaming on Prime Video, YouTube TV.",
+   "description": "Close to 2001: A Space Odyssey in cast and crew.\nClose to 1917 in themes.\nStreaming on Prime Video, YouTube TV.",
    "runtime": "88 min"
   },
   {
@@ -1059,7 +1059,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Parasite love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
+   "description": "Fans of Parasite love it too.\nClose to 2012 in themes.\nStreaming on HBO Max.",
    "runtime": "106 min"
   },
   {
@@ -1220,20 +1220,20 @@
    "runtime": "164 min"
   },
   {
-   "id": "tt0346336",
+   "id": "tt4991384",
    "type": "movie",
-   "name": "The Best of Youth",
-   "poster": "https://images.metahub.space/poster/medium/tt0346336/img",
+   "name": "Visaranai",
+   "poster": "https://images.metahub.space/poster/medium/tt4991384/img",
    "posterShape": "poster",
-   "releaseInfo": "2003",
+   "releaseInfo": "2016",
    "imdbRating": "8.4",
    "genres": [
+    "Crime",
     "Drama",
-    "History",
-    "Romance"
+    "Thriller"
    ],
-   "description": "Story like Avatar: The Way of Water.\nClose to The Man in the High Castle in themes.",
-   "runtime": "367 min"
+   "description": "Close to X-Men '97 in themes.\nShared genres: Crime, Drama, Thriller.",
+   "runtime": "118 min"
   },
   {
    "id": "tt0400234",
@@ -1251,20 +1251,20 @@
    "runtime": "162 min"
   },
   {
-   "id": "tt4991384",
+   "id": "tt0346336",
    "type": "movie",
-   "name": "Visaranai",
-   "poster": "https://images.metahub.space/poster/medium/tt4991384/img",
+   "name": "The Best of Youth",
+   "poster": "https://images.metahub.space/poster/medium/tt0346336/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
+   "releaseInfo": "2003",
    "imdbRating": "8.4",
    "genres": [
-    "Crime",
     "Drama",
-    "Thriller"
+    "History",
+    "Romance"
    ],
-   "description": "Close to X-Men '97 in themes.\nShared genres: Crime, Drama, Thriller.",
-   "runtime": "118 min"
+   "description": "Close to The Man in the High Castle in themes.\nStory like Avatar: The Way of Water.",
+   "runtime": "367 min"
   },
   {
    "id": "tt10811166",
@@ -1297,19 +1297,20 @@
    "runtime": "176 min"
   },
   {
-   "id": "tt9477520",
+   "id": "tt5959980",
    "type": "movie",
-   "name": "Asuran",
-   "poster": "https://images.metahub.space/poster/medium/tt9477520/img",
+   "name": "Vada Chennai",
+   "poster": "https://images.metahub.space/poster/medium/tt5959980/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
+   "releaseInfo": "2018",
    "imdbRating": "8.4",
    "genres": [
-    "Action",
-    "Drama"
+    "Crime",
+    "Drama",
+    "Thriller"
    ],
-   "description": "Story like Prison Break.\nShared genres: Action, Drama.\nStreaming on Prime Video.",
-   "runtime": "141 min"
+   "description": "Close to Black Sails in themes.\nShared genres: Crime, Drama, Thriller.\nStreaming on Hulu.",
+   "runtime": "166 min"
   },
   {
    "id": "tt0058625",
@@ -1327,20 +1328,19 @@
    "runtime": "147 min"
   },
   {
-   "id": "tt5959980",
+   "id": "tt9477520",
    "type": "movie",
-   "name": "Vada Chennai",
-   "poster": "https://images.metahub.space/poster/medium/tt5959980/img",
+   "name": "Asuran",
+   "poster": "https://images.metahub.space/poster/medium/tt9477520/img",
    "posterShape": "poster",
-   "releaseInfo": "2018",
+   "releaseInfo": "2019",
    "imdbRating": "8.4",
    "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
+    "Action",
+    "Drama"
    ],
-   "description": "Close to Black Sails in themes.\nShared genres: Crime, Drama, Thriller.\nStreaming on Hulu.",
-   "runtime": "166 min"
+   "description": "Story like Prison Break.\nShared genres: Action, Drama.\nStreaming on Prime Video.",
+   "runtime": "141 min"
   },
   {
    "id": "tt0376127",

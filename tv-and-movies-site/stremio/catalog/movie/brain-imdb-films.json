@@ -153,7 +153,7 @@
     "Documentary",
     "History"
    ],
-   "description": "Fans of Zodiac love it too.\nShares Ezra Edelman (director) with Ted Lasso (loved).",
+   "description": "Fans of Zodiac love it too.\nClose to Sorry to Bother You in themes.",
    "runtime": "467 min"
   },
   {
@@ -265,6 +265,21 @@
    "runtime": "161 min"
   },
   {
+   "id": "tt0237376",
+   "type": "movie",
+   "name": "Kireedam",
+   "poster": "https://images.metahub.space/poster/medium/tt0237376/img",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "imdbRating": "8.8",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "description": "Close to The Matrix Reloaded in themes.\nStory like Training Day.\nStreaming on Eros Now Select.",
+   "runtime": "127 min"
+  },
+  {
    "id": "tt2077886",
    "type": "movie",
    "name": "The Phantom of the Opera at the Royal Albert Hall",
@@ -279,21 +294,6 @@
    ],
    "description": "Story like Babylon.\nClose to Sherlock Holmes: A Game of Shadows in themes.",
    "runtime": "160 min"
-  },
-  {
-   "id": "tt0237376",
-   "type": "movie",
-   "name": "Kireedam",
-   "poster": "https://images.metahub.space/poster/medium/tt0237376/img",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "imdbRating": "8.8",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "description": "Close to The Matrix Reloaded in themes.\nStory like Training Day.\nStreaming on Eros Now Select.",
-   "runtime": "127 min"
   },
   {
    "id": "tt5354160",
@@ -449,6 +449,36 @@
    "runtime": "92 min"
   },
   {
+   "id": "tt45368240",
+   "type": "movie",
+   "name": "You Can See Everything",
+   "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.7",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Story like The Expanse.\nClose to Halt and Catch Fire in themes.",
+   "runtime": "175 min"
+  },
+  {
+   "id": "tt28089784",
+   "type": "movie",
+   "name": "Satluj",
+   "poster": "https://images.metahub.space/poster/medium/tt28089784/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ],
+   "description": "Close to The Leftovers in themes.\nStory like One Battle After Another.",
+   "runtime": "164 min"
+  },
+  {
    "id": "tt16747572",
    "type": "movie",
    "name": "The Silence of Swastika",
@@ -479,22 +509,6 @@
    "runtime": "162 min"
   },
   {
-   "id": "tt28089784",
-   "type": "movie",
-   "name": "Satluj",
-   "poster": "https://images.metahub.space/poster/medium/tt28089784/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "History"
-   ],
-   "description": "Close to The Leftovers in themes.\nStory like One Battle After Another.",
-   "runtime": "164 min"
-  },
-  {
    "id": "tt0090015",
    "type": "movie",
    "name": "Shoah",
@@ -508,20 +522,6 @@
    ],
    "description": "Close to Schindler's List in themes.\nStory like Schindler's List.\nStreaming on Philo.",
    "runtime": "566 min"
-  },
-  {
-   "id": "tt45368240",
-   "type": "movie",
-   "name": "You Can See Everything",
-   "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.7",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Story like The Expanse.\nClose to Halt and Catch Fire in themes.",
-   "runtime": "175 min"
   },
   {
    "id": "tt27610832",
@@ -540,6 +540,20 @@
    "runtime": "152 min"
   },
   {
+   "id": "tt0252490",
+   "type": "movie",
+   "name": "The Chaos Class Is Waking Up",
+   "poster": "https://images.metahub.space/poster/medium/tt0252490/img",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "imdbRating": "8.7",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Close to Superbad in themes.\nStory like Whiplash.",
+   "runtime": "94 min"
+  },
+  {
    "id": "tt1621830",
    "type": "movie",
    "name": "Monpura",
@@ -554,20 +568,6 @@
    ],
    "description": "Story like The Adjustment Bureau.\nShared genres: Drama, Music, Romance.",
    "runtime": "136 min"
-  },
-  {
-   "id": "tt0252490",
-   "type": "movie",
-   "name": "The Chaos Class Is Waking Up",
-   "poster": "https://images.metahub.space/poster/medium/tt0252490/img",
-   "posterShape": "poster",
-   "releaseInfo": "1976",
-   "imdbRating": "8.7",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Close to Superbad in themes.\nStory like Whiplash.",
-   "runtime": "94 min"
   },
   {
    "id": "tt0214915",
@@ -687,7 +687,7 @@
    "genres": [
     "Drama"
    ],
-   "description": "Fans of GoodFellas love it too.\nClose to The Game in cast and crew.",
+   "description": "Fans of GoodFellas love it too.\nYour people: Michael Douglas.",
    "runtime": "135 min"
   },
   {
@@ -844,6 +844,22 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt0056058",
+   "type": "movie",
+   "name": "Harakiri",
+   "poster": "https://images.metahub.space/poster/medium/tt0056058/img",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "description": "Close to Shōgun in themes.\nShared genres: Action, Drama, History.\nStreaming on Criterion Channel.",
+   "runtime": "135 min"
+  },
+  {
    "id": "tt0069090",
    "type": "movie",
    "name": "Pink Floyd: Live at Pompeii",
@@ -874,22 +890,6 @@
    ],
    "description": "Fans of Mad Max: Fury Road love it too.\nShared genres: Comedy, Drama, Fantasy, Romance.",
    "runtime": "102 min"
-  },
-  {
-   "id": "tt0056058",
-   "type": "movie",
-   "name": "Harakiri",
-   "poster": "https://images.metahub.space/poster/medium/tt0056058/img",
-   "posterShape": "poster",
-   "releaseInfo": "1962",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action",
-    "Drama",
-    "History"
-   ],
-   "description": "Close to Shōgun in themes.\nShared genres: Action, Drama, History.\nStreaming on Criterion Channel.",
-   "runtime": "135 min"
   },
   {
    "id": "tt0093603",
@@ -923,19 +923,20 @@
    "runtime": "131 min"
   },
   {
-   "id": "tt0765833",
+   "id": "tt7466810",
    "type": "movie",
-   "name": "Neşeli Günler",
-   "poster": "https://images.metahub.space/poster/medium/tt0765833/img",
+   "name": "777 Charlie",
+   "poster": "https://images.metahub.space/poster/medium/tt7466810/img",
    "posterShape": "poster",
-   "releaseInfo": "1978",
+   "releaseInfo": "2022",
    "imdbRating": "8.6",
    "genres": [
+    "Adventure",
     "Comedy",
-    "Family"
+    "Drama"
    ],
-   "description": "Story like Sinners.\nShared genres: Comedy, Family.",
-   "runtime": "95 min"
+   "description": "Close to John Wick: Chapter 3 - Parabellum in themes.\nShared genres: Adventure, Comedy, Drama.",
+   "runtime": "166 min"
   },
   {
    "id": "tt10189514",
@@ -953,20 +954,19 @@
    "runtime": "149 min"
   },
   {
-   "id": "tt7466810",
+   "id": "tt0765833",
    "type": "movie",
-   "name": "777 Charlie",
-   "poster": "https://images.metahub.space/poster/medium/tt7466810/img",
+   "name": "Neşeli Günler",
+   "poster": "https://images.metahub.space/poster/medium/tt0765833/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
+   "releaseInfo": "1978",
    "imdbRating": "8.6",
    "genres": [
-    "Adventure",
     "Comedy",
-    "Drama"
+    "Family"
    ],
-   "description": "Close to John Wick: Chapter 3 - Parabellum in themes.\nShared genres: Adventure, Comedy, Drama.",
-   "runtime": "166 min"
+   "description": "Story like Sinners.\nShared genres: Comedy, Family.",
+   "runtime": "95 min"
   },
   {
    "id": "tt0267351",
@@ -1000,6 +1000,21 @@
    "runtime": "164 min"
   },
   {
+   "id": "tt0367495",
+   "type": "movie",
+   "name": "Anbe Sivam",
+   "poster": "https://images.metahub.space/poster/medium/tt0367495/img",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to The Death of Stalin in themes.\nShared genres: Comedy, Drama.\nStreaming on Sun Nxt, Eros Now Select.",
+   "runtime": "160 min"
+  },
+  {
    "id": "tt8737152",
    "type": "movie",
    "name": "Toma",
@@ -1014,21 +1029,6 @@
    ],
    "description": "Shared genres: Drama, History, Music.",
    "runtime": "140 min"
-  },
-  {
-   "id": "tt0367495",
-   "type": "movie",
-   "name": "Anbe Sivam",
-   "poster": "https://images.metahub.space/poster/medium/tt0367495/img",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to The Death of Stalin in themes.\nShared genres: Comedy, Drama.\nStreaming on Sun Nxt, Eros Now Select.",
-   "runtime": "160 min"
   },
   {
    "id": "tt7738784",
@@ -1148,7 +1148,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Fans of Inception love it too.\nClose to The Death of Stalin in cast and crew.\nStreaming on Lionsgate+, Howdy.",
+   "description": "Fans of Inception love it too.\nClose to The Gentlemen in themes.\nStreaming on Lionsgate+, Howdy.",
    "runtime": "113 min"
   },
   {
@@ -1276,20 +1276,6 @@
    "runtime": "97 min"
   },
   {
-   "id": "tt0079221",
-   "type": "movie",
-   "name": "Gol Maal",
-   "poster": "https://images.metahub.space/poster/medium/tt0079221/img",
-   "posterShape": "poster",
-   "releaseInfo": "1979",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Story like Gone Girl.\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).",
-   "runtime": "144 min"
-  },
-  {
    "id": "tt0027977",
    "type": "movie",
    "name": "Modern Times",
@@ -1302,7 +1288,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Butterfly Effect.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Movie 43 in themes.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
    "runtime": "87 min"
   },
   {
@@ -1319,6 +1305,20 @@
    ],
    "description": "Fans of Zodiac love it too.\nClose to Bad Monkey in themes.\nStreaming on Prime Video, JustWatch TV+.",
    "runtime": "94 min"
+  },
+  {
+   "id": "tt0079221",
+   "type": "movie",
+   "name": "Gol Maal",
+   "poster": "https://images.metahub.space/poster/medium/tt0079221/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Story like Gone Girl.\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).",
+   "runtime": "144 min"
   },
   {
    "id": "tt24082438",
@@ -1398,18 +1398,20 @@
    "runtime": "204 min"
   },
   {
-   "id": "tt0253991",
+   "id": "tt0101649",
    "type": "movie",
-   "name": "Zübük",
-   "poster": "https://images.metahub.space/poster/medium/tt0253991/img",
+   "name": "Thalapathi",
+   "poster": "https://images.metahub.space/poster/medium/tt0101649/img",
    "posterShape": "poster",
-   "releaseInfo": "1980",
+   "releaseInfo": "1991",
    "imdbRating": "8.5",
    "genres": [
-    "Comedy"
+    "Action",
+    "Crime",
+    "Drama"
    ],
-   "description": "Story like House of Lies.\nShared genres: Comedy.",
-   "runtime": "88 min"
+   "description": "Close to Legend in themes.\nStory like Shōgun.",
+   "runtime": "157 min"
   },
   {
    "id": "tt20850406",
@@ -1428,20 +1430,33 @@
    "runtime": "158 min"
   },
   {
-   "id": "tt0101649",
+   "id": "tt44090278",
    "type": "movie",
-   "name": "Thalapathi",
-   "poster": "https://images.metahub.space/poster/medium/tt0101649/img",
+   "name": "Baththa",
+   "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
    "posterShape": "poster",
-   "releaseInfo": "1991",
+   "releaseInfo": "2026",
    "imdbRating": "8.5",
    "genres": [
-    "Action",
-    "Crime",
+    "Comedy",
     "Drama"
    ],
-   "description": "Close to Legend in themes.\nStory like Shōgun.",
-   "runtime": "157 min"
+   "description": "Close to Person of Interest in themes.\nShared genres: Comedy, Drama.\nStreaming on Netflix.",
+   "runtime": "159 min"
+  },
+  {
+   "id": "tt0253991",
+   "type": "movie",
+   "name": "Zübük",
+   "poster": "https://images.metahub.space/poster/medium/tt0253991/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Story like House of Lies.\nShared genres: Comedy.",
+   "runtime": "88 min"
   },
   {
    "id": "tt0253997",
@@ -1458,21 +1473,6 @@
    ],
    "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
    "runtime": "80 min"
-  },
-  {
-   "id": "tt44090278",
-   "type": "movie",
-   "name": "Baththa",
-   "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Person of Interest in themes.\nShared genres: Comedy, Drama.\nStreaming on Netflix.",
-   "runtime": "159 min"
   },
   {
    "id": "tt34365591",
@@ -1523,20 +1523,18 @@
    "runtime": "121 min"
   },
   {
-   "id": "tt8413338",
+   "id": "tt9617456",
    "type": "movie",
-   "name": "Kumbalangi Nights",
-   "poster": "https://images.metahub.space/poster/medium/tt8413338/img",
+   "name": "For Sama",
+   "poster": "https://images.metahub.space/poster/medium/tt9617456/img",
    "posterShape": "poster",
    "releaseInfo": "2019",
    "imdbRating": "8.5",
    "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
+    "Documentary"
    ],
-   "description": "Story like Sinners.\nShared genres: Comedy, Drama, Romance.",
-   "runtime": "135 min"
+   "description": "Close to Backrooms in themes.\nFans of Judas and the Black Messiah love it too.",
+   "runtime": "100 min"
   }
  ]
 }

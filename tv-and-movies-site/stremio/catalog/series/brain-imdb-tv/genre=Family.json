@@ -12,7 +12,7 @@
     "Documentary",
     "Family"
    ],
-   "description": "Stays good on IMDb for 8.9 hours.\nStory like Prometheus.\nStreaming on HBO Max, Philo, Discovery+, YouTube TV, Discovery +, Planet Earth.",
+   "description": "Stays good on IMDb for 8.9 hours.\nClose to SpongeBob SquarePants in themes.\nStreaming on HBO Max, Philo, Discovery+, YouTube TV, Discovery +, Planet Earth.",
    "runtime": "Miniseries, 6 episodes"
   },
   {
@@ -59,7 +59,7 @@
     "Documentary",
     "Family"
    ],
-   "description": "Stays good on IMDb for 16.8 hours.\nStory like Prometheus.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 16.8 hours.\nClose to Don't Look Up in themes.\nStreaming on Netflix.",
    "runtime": "2 seasons, 12 episodes"
   },
   {
@@ -239,24 +239,6 @@
    "runtime": "3 seasons, 27 episodes"
   },
   {
-   "id": "tt8050756",
-   "type": "series",
-   "name": "The Owl House",
-   "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 50.6 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Disney+.",
-   "runtime": "3 seasons, 43 episodes"
-  },
-  {
    "id": "tt11165358",
    "type": "series",
    "name": "Adventure Time: Distant Lands",
@@ -273,6 +255,24 @@
    ],
    "description": "Stays good on IMDb for 5.1 hours.\nClose to Heroes in themes.\nStreaming on Hulu, HBO Max.",
    "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt8050756",
+   "type": "series",
+   "name": "The Owl House",
+   "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 50.6 hours.\nClose to Counterpart in themes.\nStreaming on Disney+.",
+   "runtime": "3 seasons, 43 episodes"
   },
   {
    "id": "tt0421291",
@@ -349,7 +349,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Stays good on IMDb for 165.8 hours.\nStory like Léon: The Professional.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 165.8 hours.\nClose to Game Night in themes.\nStreaming on Paramount+.",
    "runtime": "6 seasons, 180 episodes"
   },
   {
@@ -429,7 +429,7 @@
     "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 26.1 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Disney+.",
+   "description": "Close to X-Men '97 in themes.\nStays good on IMDb for 26.1 hours.\nStreaming on Disney+.",
    "runtime": "5 seasons, 76 episodes"
   },
   {
@@ -463,7 +463,7 @@
     "Drama",
     "Family"
    ],
-   "description": "Stays good on IMDb for 312.9 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Netflix, Hulu, fuboTV, Peacock, Philo, YouTube TV, Pure Flix, Hallmark+, UP Faith & Family, Peacock Premium+, Dove, Great American Pure Flix, Hallmark TV, Wonder Project, Cineverse.",
+   "description": "Stays good on IMDb for 312.9 hours.\nClose to The Bourne Legacy in themes.\nStreaming on Netflix, Hulu, fuboTV, Peacock, Philo, YouTube TV, Pure Flix, Hallmark+, UP Faith & Family, Peacock Premium+, Dove, Great American Pure Flix, Hallmark TV, Wonder Project, Cineverse.",
    "runtime": "20 seasons, 289 episodes"
   },
   {
@@ -591,7 +591,7 @@
     "Family",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 22.4 hours.\nClose to The Avengers in themes.\nStreaming on Disney+.",
+   "description": "Close to The Avengers in themes.\nStays good on IMDb for 22.4 hours.\nStreaming on Disney+.",
    "runtime": "2 seasons, 52 episodes"
   },
   {
@@ -659,7 +659,7 @@
     "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 9 hours.\nClose to Office Space in cast and crew.",
+   "description": "Stays good on IMDb for 9 hours.\nClose to The Departed in themes.",
    "runtime": "4 seasons, 102 episodes"
   },
   {
@@ -724,8 +724,25 @@
     "Comedy",
     "Family"
    ],
-   "description": "Stays good on IMDb for 96 hours.\nClose to The Studio in cast and crew.\nStreaming on Prime Video, Hulu, Paramount+.",
+   "description": "Stays good on IMDb for 96 hours.\nClose to John Wick in themes.\nStreaming on Prime Video, Hulu, Paramount+.",
    "runtime": "11 seasons, 264 episodes"
+  },
+  {
+   "id": "tt8688814",
+   "type": "series",
+   "name": "The Dragon Prince",
+   "poster": "https://images.metahub.space/poster/medium/tt8688814/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 26.4 hours.\nStory like Prometheus.\nStreaming on Netflix, Tencent Video.",
+   "runtime": "7 seasons, 63 episodes"
   },
   {
    "id": "tt0207275",
@@ -775,23 +792,6 @@
    ],
    "description": "Stays good on IMDb for 26.8 hours.\nClose to Preacher in themes.\nStreaming on Paramount+.",
    "runtime": "7 seasons, 91 episodes"
-  },
-  {
-   "id": "tt8688814",
-   "type": "series",
-   "name": "The Dragon Prince",
-   "poster": "https://images.metahub.space/poster/medium/tt8688814/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 26.4 hours.\nStory like Prometheus.\nStreaming on Netflix, Tencent Video.",
-   "runtime": "7 seasons, 63 episodes"
   },
   {
    "id": "tt1708446",
@@ -911,23 +911,6 @@
    "runtime": "8 seasons, 200 episodes"
   },
   {
-   "id": "tt7745956",
-   "type": "series",
-   "name": "She-Ra and the Princesses of Power",
-   "poster": "https://images.metahub.space/poster/medium/tt7745956/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 51.5 hours.\nClose to Super 8 in cast and crew.",
-   "runtime": "5 seasons, 52 episodes"
-  },
-  {
    "id": "tt0115378",
    "type": "series",
    "name": "Superman: The Animated Series",
@@ -943,6 +926,23 @@
    ],
    "description": "Stays good on IMDb for 16.9 hours.\nClose to The Dark Knight in themes.\nStreaming on HBO Max.",
    "runtime": "3 seasons, 54 episodes"
+  },
+  {
+   "id": "tt7745956",
+   "type": "series",
+   "name": "She-Ra and the Princesses of Power",
+   "poster": "https://images.metahub.space/poster/medium/tt7745956/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 51.5 hours.\nClose to Barry in themes.",
+   "runtime": "5 seasons, 52 episodes"
   },
   {
    "id": "tt3061046",
@@ -1343,7 +1343,7 @@
     "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to The Avengers in cast and crew.\nStays good on IMDb for 13.3 hours.\nStreaming on Disney+.",
+   "description": "Close to The Avengers in cast and crew.\nClose to X-Men '97 in themes.\nStreaming on Disney+.",
    "runtime": "4 seasons, 52 episodes"
   },
   {
@@ -1397,6 +1397,23 @@
    "runtime": "5 seasons, 275 episodes"
   },
   {
+   "id": "tt1751105",
+   "type": "series",
+   "name": "My Little Pony: Friendship Is Magic",
+   "poster": "https://images.metahub.space/poster/medium/tt1751105/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.8",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 56.2 hours.\nClose to The Legend of Vox Machina in cast and crew.\nStreaming on Netflix, Prime Video, Philo, Netflix Kids.",
+   "runtime": "9 seasons, 221 episodes"
+  },
+  {
    "id": "tt0112123",
    "type": "series",
    "name": "Pinky and the Brain",
@@ -1415,23 +1432,6 @@
    "runtime": "4 seasons, 95 episodes"
   },
   {
-   "id": "tt1751105",
-   "type": "series",
-   "name": "My Little Pony: Friendship Is Magic",
-   "poster": "https://images.metahub.space/poster/medium/tt1751105/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.8",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Kids",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 56.2 hours.\nClose to The Legend of Vox Machina in cast and crew.\nStreaming on Netflix, Prime Video, Philo, Netflix Kids.",
-   "runtime": "9 seasons, 221 episodes"
-  },
-  {
    "id": "tt0115231",
    "type": "series",
    "name": "Kenan & Kel",
@@ -1444,7 +1444,7 @@
     "Family",
     "Kids"
    ],
-   "description": "Stays good on IMDb for 15.1 hours.\nClose to Counterpart in cast and crew.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 15.1 hours.\nClose to Portlandia in themes.\nStreaming on Paramount+.",
    "runtime": "4 seasons, 63 episodes"
   },
   {

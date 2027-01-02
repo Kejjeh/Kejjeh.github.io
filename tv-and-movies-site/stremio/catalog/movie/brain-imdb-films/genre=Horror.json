@@ -122,7 +122,7 @@
    "genres": [
     "Horror"
    ],
-   "description": "Fans of Alien love it too.\nClose to Interstellar in cast and crew.",
+   "description": "Fans of Alien love it too.\nClose to This Is the End in themes.",
    "runtime": "122 min"
   },
   {
@@ -423,7 +423,7 @@
     "History",
     "Horror"
    ],
-   "description": "Story like Howl's Moving Castle.\nClose to Shōgun in themes.",
+   "description": "Close to Shōgun in themes.\nStory like Howl's Moving Castle.",
    "runtime": "112 min"
   },
   {
@@ -723,22 +723,6 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt0092991",
-   "type": "movie",
-   "name": "Evil Dead II",
-   "poster": "https://images.metahub.space/poster/medium/tt0092991/img",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Fans of Alien love it too.\nShares Sam Raimi (writer) with Doctor Strange in the Multiverse of Madness (loved).\nStreaming on Lionsgate+, IndieFlix Shorts.",
-   "runtime": "84 min"
-  },
-  {
    "id": "tt5700672",
    "type": "movie",
    "name": "Train to Busan",
@@ -754,6 +738,22 @@
    ],
    "description": "Fans of Get Out love it too.\nStory like 28 Days Later.\nStreaming on Peacock, Peacock Premium+.",
    "runtime": "118 min"
+  },
+  {
+   "id": "tt0092991",
+   "type": "movie",
+   "name": "Evil Dead II",
+   "poster": "https://images.metahub.space/poster/medium/tt0092991/img",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Fans of Alien love it too.\nShares Sam Raimi (writer) with Doctor Strange in the Multiverse of Madness (loved).\nStreaming on Lionsgate+, IndieFlix Shorts.",
+   "runtime": "84 min"
   },
   {
    "id": "tt0056869",
@@ -787,21 +787,6 @@
    "runtime": "96 min"
   },
   {
-   "id": "tt0024184",
-   "type": "movie",
-   "name": "The Invisible Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
-   "posterShape": "poster",
-   "releaseInfo": "1933",
-   "imdbRating": "7.6",
-   "genres": [
-    "Horror",
-    "Science Fiction"
-   ],
-   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
-   "runtime": "71 min"
-  },
-  {
    "id": "tt1189073",
    "type": "movie",
    "name": "The Skin I Live In",
@@ -817,6 +802,21 @@
    ],
    "description": "Fans of The Lobster love it too.\nClose to The Great Gatsby in themes.",
    "runtime": "120 min"
+  },
+  {
+   "id": "tt0024184",
+   "type": "movie",
+   "name": "The Invisible Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0024184/img",
+   "posterShape": "poster",
+   "releaseInfo": "1933",
+   "imdbRating": "7.6",
+   "genres": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "description": "Shares H. G. Wells (writer) with War of the Worlds (loved), The Invisible Man (liked).\nClose to War of the Worlds in cast and crew.\nStreaming on IndieFlix, IndieFlix Shorts.",
+   "runtime": "71 min"
   },
   {
    "id": "tt7914416",
@@ -893,7 +893,7 @@
     "Horror",
     "Science Fiction"
    ],
-   "description": "Story like The Wire.\nClose to Spider-Man: Across the Spider-Verse in themes.\nStreaming on HBO Max.",
+   "description": "Story like The Wire.\nClose to Spider-Man: Across the Spider-Verse in themes.",
    "runtime": "96 min"
   },
   {
@@ -941,7 +941,7 @@
     "Horror",
     "Thriller"
    ],
-   "description": "Close to Inglourious Basterds in cast and crew.\nYour people: Kurt Russell, Josh Brolin, Bruce Willis (+3 more).",
+   "description": "Your people: Kurt Russell, Josh Brolin, Bruce Willis (+3 more).\nClose to Inglourious Basterds in cast and crew.",
    "runtime": "191 min"
   },
   {
@@ -1004,7 +1004,7 @@
     "Horror",
     "Mystery"
    ],
-   "description": "Fans of Alien love it too.\nClose to Inglourious Basterds in cast and crew.\nStreaming on fuboTV, HBO Max, Paramount+.",
+   "description": "Fans of Alien love it too.\nClose to Inglourious Basterds in cast and crew.\nStreaming on fuboTV, Paramount+.",
    "runtime": "112 min"
   },
   {
@@ -1065,7 +1065,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Shares Bruce Dern (actor) with Once Upon a Time... in Hollywood (loved), The Hateful Eight (loved).\nClose to Legion in themes.",
+   "description": "Close to Legion in themes.\nShares Bruce Dern (actor) with Once Upon a Time... in Hollywood (loved), The Hateful Eight (loved).",
    "runtime": "133 min"
   },
   {
@@ -1160,22 +1160,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0037988",
-   "type": "movie",
-   "name": "The Picture of Dorian Gray",
-   "poster": "https://images.metahub.space/poster/medium/tt0037988/img",
-   "posterShape": "poster",
-   "releaseInfo": "1945",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Horror"
-   ],
-   "description": "Story like The Butterfly Effect.\nClose to The Grand Budapest Hotel in themes.",
-   "runtime": "111 min"
-  },
-  {
    "id": "tt0073582",
    "type": "movie",
    "name": "Deep Red",
@@ -1206,6 +1190,22 @@
    ],
    "description": "Close to Twelve Monkeys in themes.\nShared genres: Drama, Horror, Thriller.\nStreaming on fuboTV, JustWatch TV+, Brew, Midnight Pulp.",
    "runtime": "105 min"
+  },
+  {
+   "id": "tt0037988",
+   "type": "movie",
+   "name": "The Picture of Dorian Gray",
+   "poster": "https://images.metahub.space/poster/medium/tt0037988/img",
+   "posterShape": "poster",
+   "releaseInfo": "1945",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "Story like The Butterfly Effect.\nClose to The Grand Budapest Hotel in themes.",
+   "runtime": "111 min"
   },
   {
    "id": "tt0995031",
@@ -1331,6 +1331,22 @@
    "runtime": "99 min"
   },
   {
+   "id": "tt0463854",
+   "type": "movie",
+   "name": "28 Weeks Later",
+   "poster": "https://images.metahub.space/poster/medium/tt0463854/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "6.8",
+   "genres": [
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "description": "Fans of 28 Days Later love it too.\nClose to 28 Years Later in cast and crew.\nStreaming on Paramount+.",
+   "runtime": "99 min"
+  },
+  {
    "id": "tt0460829",
    "type": "movie",
    "name": "Inland Empire",
@@ -1347,22 +1363,6 @@
    ],
    "description": "Narrative match: dread-without-horror, ego-dissolution, gaslit-reality (+4 more).\nYour people: Harry Dean Stanton, Justin Theroux.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "180 min"
-  },
-  {
-   "id": "tt0463854",
-   "type": "movie",
-   "name": "28 Weeks Later",
-   "poster": "https://images.metahub.space/poster/medium/tt0463854/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "6.8",
-   "genres": [
-    "Horror",
-    "Science Fiction",
-    "Thriller"
-   ],
-   "description": "Fans of 28 Days Later love it too.\nClose to 28 Years Later in cast and crew.\nStreaming on Paramount+.",
-   "runtime": "99 min"
   },
   {
    "id": "tt1772264",
@@ -1395,7 +1395,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Fans of Prometheus love it too.\nStory like Peep Show.\nStreaming on MovieSphere+.",
+   "description": "Fans of Prometheus love it too.\nClose to War of the Worlds in themes.\nStreaming on MovieSphere+.",
    "runtime": "108 min"
   },
   {

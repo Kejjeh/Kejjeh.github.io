@@ -104,7 +104,7 @@
     "Drama",
     "War"
    ],
-   "description": "Close to 2001: A Space Odyssey in cast and crew.\nShares Stanley Kubrick (writer) with 2001: A Space Odyssey (loved)…\nStreaming on Prime Video, YouTube TV.",
+   "description": "Close to 2001: A Space Odyssey in cast and crew.\nClose to 1917 in themes.\nStreaming on Prime Video, YouTube TV.",
    "runtime": "88 min"
   },
   {
@@ -397,21 +397,6 @@
    "runtime": "89 min"
   },
   {
-   "id": "tt0075404",
-   "type": "movie",
-   "name": "The Ascent",
-   "poster": "https://images.metahub.space/poster/medium/tt0075404/img",
-   "posterShape": "poster",
-   "releaseInfo": "1977",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Close to Mr. & Mrs. Smith in themes.\nStory like Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb.\nStreaming on Criterion Channel.",
-   "runtime": "110 min"
-  },
-  {
    "id": "tt0031381",
    "type": "movie",
    "name": "Gone with the Wind",
@@ -428,6 +413,21 @@
    "runtime": "238 min"
   },
   {
+   "id": "tt0075404",
+   "type": "movie",
+   "name": "The Ascent",
+   "poster": "https://images.metahub.space/poster/medium/tt0075404/img",
+   "posterShape": "poster",
+   "releaseInfo": "1977",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Close to Mr. & Mrs. Smith in themes.\nStory like Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb.\nStreaming on Criterion Channel.",
+   "runtime": "110 min"
+  },
+  {
    "id": "tt6316138",
    "type": "movie",
    "name": "Ayla: The Daughter of War",
@@ -440,7 +440,7 @@
     "History",
     "War"
    ],
-   "description": "Story like Avatar: The Way of Water.\nShared genres: Drama, History, War.",
+   "description": "Story like Avatar: The Way of Water.\nClose to Guardians of the Galaxy in themes.",
    "runtime": "124 min"
   },
   {
@@ -506,6 +506,21 @@
    "runtime": "101 min"
   },
   {
+   "id": "tt5813916",
+   "type": "movie",
+   "name": "The Mountain II",
+   "poster": "https://images.metahub.space/poster/medium/tt5813916/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Close to Zack Snyder's Justice League in themes.\nStory like Saving Private Ryan.\nStreaming on Prime Video.",
+   "runtime": "135 min"
+  },
+  {
    "id": "tt0050212",
    "type": "movie",
    "name": "The Bridge on the River Kwai",
@@ -522,21 +537,6 @@
    "runtime": "162 min"
   },
   {
-   "id": "tt5813916",
-   "type": "movie",
-   "name": "The Mountain II",
-   "poster": "https://images.metahub.space/poster/medium/tt5813916/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Close to Zack Snyder's Justice League in themes.\nStory like Saving Private Ryan.\nStreaming on Prime Video.",
-   "runtime": "135 min"
-  },
-  {
    "id": "tt0035446",
    "type": "movie",
    "name": "To Be or Not to Be",
@@ -549,8 +549,23 @@
     "Romance",
     "War"
    ],
-   "description": "Shares Robert Stack (actor) with Airplane! (loved).\nClose to Downfall in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Downfall in themes.\nShares Robert Stack (actor) with Airplane! (loved).\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "99 min"
+  },
+  {
+   "id": "tt0020629",
+   "type": "movie",
+   "name": "All Quiet on the Western Front",
+   "poster": "https://images.metahub.space/poster/medium/tt0020629/img",
+   "posterShape": "poster",
+   "releaseInfo": "1930",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Close to 1917 in themes.\nStory like 1917.\nStreaming on fuboTV, JustWatch TV+.",
+   "runtime": "133 min"
   },
   {
    "id": "tt35511966",
@@ -568,21 +583,6 @@
    "runtime": "159 min"
   },
   {
-   "id": "tt0020629",
-   "type": "movie",
-   "name": "All Quiet on the Western Front",
-   "poster": "https://images.metahub.space/poster/medium/tt0020629/img",
-   "posterShape": "poster",
-   "releaseInfo": "1930",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Story like 1917.\nClose to 1917 in themes.\nStreaming on fuboTV, JustWatch TV+.",
-   "runtime": "133 min"
-  },
-  {
    "id": "tt0017925",
    "type": "movie",
    "name": "The General",
@@ -595,7 +595,7 @@
     "Romance",
     "War"
    ],
-   "description": "Story like Source Code.\nClose to O Brother, Where Art Thou? in themes.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
+   "description": "Close to O Brother, Where Art Thou? in themes.\nStory like Source Code.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
    "runtime": "79 min"
   },
   {
@@ -611,7 +611,7 @@
     "Romance",
     "War"
    ],
-   "description": "Story like The Adjustment Bureau.\nClose to Lovecraft Country in themes.\nStreaming on Prime Video, YouTube TV.",
+   "description": "Close to Lovecraft Country in themes.\nStory like The Adjustment Bureau.\nStreaming on Prime Video, YouTube TV.",
    "runtime": "171 min"
   },
   {
@@ -746,21 +746,6 @@
    "runtime": "104 min"
   },
   {
-   "id": "tt0063611",
-   "type": "movie",
-   "name": "Shame",
-   "poster": "https://images.metahub.space/poster/medium/tt0063611/img",
-   "posterShape": "poster",
-   "releaseInfo": "1968",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Minority Report in cast and crew.\nStreaming on Criterion Channel.",
-   "runtime": "104 min"
-  },
-  {
    "id": "tt0085218",
    "type": "movie",
    "name": "Barefoot Gen",
@@ -776,6 +761,21 @@
    ],
    "description": "Story like Oppenheimer.\nClose to Godzilla Minus Zero in themes.\nStreaming on JustWatch TV+, RetroCrush.",
    "runtime": "83 min"
+  },
+  {
+   "id": "tt0063611",
+   "type": "movie",
+   "name": "Shame",
+   "poster": "https://images.metahub.space/poster/medium/tt0063611/img",
+   "posterShape": "poster",
+   "releaseInfo": "1968",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Shares Max von Sydow (actor) with Minority Report (loved), Shutter Island (loved).\nClose to Minority Report in cast and crew.\nStreaming on Criterion Channel.",
+   "runtime": "104 min"
   },
   {
    "id": "tt1185616",
@@ -857,22 +857,6 @@
    "runtime": "105 min"
   },
   {
-   "id": "tt1171701",
-   "type": "movie",
-   "name": "The Breath",
-   "poster": "https://images.metahub.space/poster/medium/tt1171701/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Drama",
-    "War"
-   ],
-   "description": "Story like 1917.\nClose to Inglourious Basterds in themes.\nStreaming on Prime Video.",
-   "runtime": "128 min"
-  },
-  {
    "id": "tt0036112",
    "type": "movie",
    "name": "The Life and Death of Colonel Blimp",
@@ -887,6 +871,37 @@
    ],
    "description": "Close to 1917 in themes.\nStory like Tinker Tailor Soldier Spy.\nStreaming on HBO Max, Criterion Channel, Artiflix.",
    "runtime": "163 min"
+  },
+  {
+   "id": "tt0038890",
+   "type": "movie",
+   "name": "Rome, Open City",
+   "poster": "https://images.metahub.space/poster/medium/tt0038890/img",
+   "posterShape": "poster",
+   "releaseInfo": "1945",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Close to The Man in the High Castle in themes.\nStory like John Wick: Chapter 2.\nStreaming on HBO Max, Criterion Channel, Darkroom, Artiflix.",
+   "runtime": "104 min"
+  },
+  {
+   "id": "tt1171701",
+   "type": "movie",
+   "name": "The Breath",
+   "poster": "https://images.metahub.space/poster/medium/tt1171701/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "War"
+   ],
+   "description": "Story like 1917.\nClose to Inglourious Basterds in themes.\nStreaming on Prime Video.",
+   "runtime": "128 min"
   },
   {
    "id": "tt0118751",
@@ -904,21 +919,6 @@
    ],
    "description": "Close to GoodFellas in themes.\nStory like 1917.",
    "runtime": "176 min"
-  },
-  {
-   "id": "tt0038890",
-   "type": "movie",
-   "name": "Rome, Open City",
-   "poster": "https://images.metahub.space/poster/medium/tt0038890/img",
-   "posterShape": "poster",
-   "releaseInfo": "1945",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "description": "Close to The Man in the High Castle in themes.\nStory like John Wick: Chapter 2.\nStreaming on HBO Max, Criterion Channel, Darkroom, Artiflix.",
-   "runtime": "104 min"
   },
   {
    "id": "tt11555492",
@@ -984,22 +984,6 @@
    "runtime": "172 min"
   },
   {
-   "id": "tt0059113",
-   "type": "movie",
-   "name": "Doctor Zhivago",
-   "poster": "https://images.metahub.space/poster/medium/tt0059113/img",
-   "posterShape": "poster",
-   "releaseInfo": "1965",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Romance",
-    "War"
-   ],
-   "description": "Close to Magnolia in themes.\nShares Adrienne Corri (actor) with A Clockwork Orange (loved).\nStreaming on TCM.",
-   "runtime": "200 min"
-  },
-  {
    "id": "tt0080979",
    "type": "movie",
    "name": "Kagemusha",
@@ -1017,6 +1001,22 @@
    "runtime": "180 min"
   },
   {
+   "id": "tt0059113",
+   "type": "movie",
+   "name": "Doctor Zhivago",
+   "poster": "https://images.metahub.space/poster/medium/tt0059113/img",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Close to Magnolia in themes.\nShares Adrienne Corri (actor) with A Clockwork Orange (loved).\nStreaming on TCM.",
+   "runtime": "200 min"
+  },
+  {
    "id": "tt0046359",
    "type": "movie",
    "name": "Stalag 17",
@@ -1029,7 +1029,7 @@
     "Drama",
     "War"
    ],
-   "description": "Shares Peter Graves (actor) with Airplane! (loved).\nClose to Counterpart in themes.\nStreaming on MGM+.",
+   "description": "Close to Counterpart in themes.\nShares Peter Graves (actor) with Airplane! (loved).\nStreaming on MGM+.",
    "runtime": "120 min"
   },
   {
@@ -1124,7 +1124,7 @@
     "History",
     "War"
    ],
-   "description": "Your people: John Malkovich.\nClose to Being John Malkovich in cast and crew.\nStreaming on Prime Video.",
+   "description": "Your people: John Malkovich.\nClose to GoodFellas in themes.\nStreaming on Prime Video.",
    "runtime": "142 min"
   },
   {
@@ -1170,8 +1170,23 @@
     "History",
     "War"
    ],
-   "description": "Shares Louis Hofmann (actor) with Dark (loved).\nClose to The Man in the High Castle in themes.",
+   "description": "Close to The Man in the High Castle in themes.\nShares Louis Hofmann (actor) with Dark (loved).",
    "runtime": "100 min"
+  },
+  {
+   "id": "tt0060474",
+   "type": "movie",
+   "name": "Don't Look Now... We're Being Shot At!",
+   "poster": "https://images.metahub.space/poster/medium/tt0060474/img",
+   "posterShape": "poster",
+   "releaseInfo": "1966",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "War"
+   ],
+   "description": "Story like 1917.\nClose to Napoleon in themes.\nStreaming on France Channel.",
+   "runtime": "132 min"
   },
   {
    "id": "tt0323013",
@@ -1189,21 +1204,6 @@
    ],
    "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nShares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStreaming on Netflix.",
    "runtime": "186 min"
-  },
-  {
-   "id": "tt0060474",
-   "type": "movie",
-   "name": "Don't Look Now... We're Being Shot At!",
-   "poster": "https://images.metahub.space/poster/medium/tt0060474/img",
-   "posterShape": "poster",
-   "releaseInfo": "1966",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "War"
-   ],
-   "description": "Story like 1917.\nClose to Napoleon in themes.\nStreaming on France Channel.",
-   "runtime": "132 min"
   },
   {
    "id": "tt4769824",
@@ -1249,7 +1249,7 @@
     "Thriller",
     "War"
    ],
-   "description": "Close to Super 8 in themes.\nStory like The Grand Budapest Hotel.\nStreaming on Prime Video, MGM+.",
+   "description": "Close to Super 8 in themes.\nStory like The Grand Budapest Hotel.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "133 min"
   },
   {
@@ -1376,7 +1376,7 @@
     "Adventure",
     "War"
    ],
-   "description": "Your people: Donald Sutherland.\nClose to Escape from New York in cast and crew.\nStreaming on Prime Video.",
+   "description": "Your people: Donald Sutherland.\nClose to Suicide Squad in themes.\nStreaming on Prime Video.",
    "runtime": "149 min"
   },
   {
@@ -1439,7 +1439,7 @@
     "Drama",
     "War"
    ],
-   "description": "Close to Mr. & Mrs. Smith in cast and crew.\nClose to The Leftovers in themes.",
+   "description": "Close to The Leftovers in themes.\nClose to Mr. & Mrs. Smith in cast and crew.",
    "runtime": "94 min"
   },
   {
@@ -1471,24 +1471,8 @@
     "Comedy",
     "War"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Counterpart in themes.\nStreaming on Prime Video, YouTube TV.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Counterpart in themes.\nStreaming on YouTube TV.",
    "runtime": "68 min"
-  },
-  {
-   "id": "tt1124052",
-   "type": "movie",
-   "name": "City of Life and Death",
-   "poster": "https://images.metahub.space/poster/medium/tt1124052/img",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "description": "Close to GoodFellas in themes.\nStory like Shōgun.",
-   "runtime": "132 min"
   },
   {
    "id": "tt0090315",
@@ -1505,6 +1489,22 @@
    ],
    "description": "Story like Chernobyl.\nClose to Dredd in themes.\nStreaming on Prime Video, Night Flight+, Eternal Family, Midnight Pulp, Bloodstream, Cineverse.",
    "runtime": "84 min"
+  },
+  {
+   "id": "tt1124052",
+   "type": "movie",
+   "name": "City of Life and Death",
+   "poster": "https://images.metahub.space/poster/medium/tt1124052/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "description": "Close to GoodFellas in themes.\nStory like Shōgun.",
+   "runtime": "132 min"
   },
   {
    "id": "tt0034167",

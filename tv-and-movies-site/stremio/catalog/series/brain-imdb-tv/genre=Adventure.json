@@ -112,7 +112,7 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 528.6 hours.\nStory like Black Sails.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 528.6 hours.\nClose to Black Sails in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "23 seasons, 1180 episodes"
   },
   {
@@ -195,7 +195,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 24.3 hours.\nStory like Dune: Part Two.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 24.3 hours.\nClose to Solo Leveling in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "1 season, 38 episodes"
   },
   {
@@ -282,6 +282,21 @@
    "runtime": "3 seasons, 126 episodes"
   },
   {
+   "id": "tt0384766",
+   "type": "series",
+   "name": "Rome",
+   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 22 episodes"
+  },
+  {
    "id": "tt0286486",
    "type": "series",
    "name": "The Shield",
@@ -296,21 +311,6 @@
    ],
    "description": "Narrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStays good on IMDb for 82.5 hours.\nStreaming on Prime Video, Hulu.",
    "runtime": "7 seasons, 88 episodes"
-  },
-  {
-   "id": "tt0384766",
-   "type": "series",
-   "name": "Rome",
-   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 22 episodes"
   },
   {
    "id": "tt13309742",
@@ -341,7 +341,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 17 hours.\nClose to Castlevania in cast and crew.\nStreaming on HBO Max.",
+   "description": "Stays good on IMDb for 17 hours.\nClose to The Avengers in themes.\nStreaming on HBO Max.",
    "runtime": "3 seasons, 39 episodes"
   },
   {
@@ -394,22 +394,6 @@
    "runtime": "11 seasons, 367 episodes"
   },
   {
-   "id": "tt9471962",
-   "type": "series",
-   "name": "Halka",
-   "poster": "https://images.metahub.space/poster/medium/tt9471962/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 89.1 hours.\nStory like Lanterns.\nStreaming on FILMBOX+ Now.",
-   "runtime": "1 season, 19 episodes"
-  },
-  {
    "id": "tt0988824",
    "type": "series",
    "name": "Naruto Shippūden",
@@ -441,6 +425,22 @@
    ],
    "description": "Stays good on IMDb for 62.5 hours.\nClose to John Wick: Chapter 2 in themes.\nStreaming on Netflix.",
    "runtime": "2 seasons, 30 episodes"
+  },
+  {
+   "id": "tt9471962",
+   "type": "series",
+   "name": "Halka",
+   "poster": "https://images.metahub.space/poster/medium/tt9471962/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 89.1 hours.\nStory like Lanterns.\nStreaming on FILMBOX+ Now.",
+   "runtime": "1 season, 19 episodes"
   },
   {
    "id": "tt3322312",
@@ -502,7 +502,7 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 46.3 hours.\nClose to BoJack Horseman in cast and crew.\nStreaming on Hulu.",
+   "description": "Stays good on IMDb for 46.3 hours.\nClose to The Night Agent in themes.\nStreaming on Hulu.",
    "runtime": "14 seasons, 140 episodes"
   },
   {
@@ -523,24 +523,6 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt8050756",
-   "type": "series",
-   "name": "The Owl House",
-   "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 50.6 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Disney+.",
-   "runtime": "3 seasons, 43 episodes"
-  },
-  {
    "id": "tt11165358",
    "type": "series",
    "name": "Adventure Time: Distant Lands",
@@ -557,6 +539,24 @@
    ],
    "description": "Stays good on IMDb for 5.1 hours.\nClose to Heroes in themes.\nStreaming on Hulu, HBO Max.",
    "runtime": "Miniseries, 4 episodes"
+  },
+  {
+   "id": "tt8050756",
+   "type": "series",
+   "name": "The Owl House",
+   "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 50.6 hours.\nClose to Counterpart in themes.\nStreaming on Disney+.",
+   "runtime": "3 seasons, 43 episodes"
   },
   {
    "id": "tt1710308",
@@ -636,7 +636,7 @@
     "Action & Adventure",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 25 hours.\nStory like Kingsman: The Secret Service.\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 25 hours.\nClose to Casino Royale in themes.\nStreaming on Prime Video.",
    "runtime": "3 seasons, 26 episodes"
   },
   {
@@ -801,7 +801,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 35.5 hours.\nClose to SpongeBob SquarePants in cast and crew.\nStreaming on YouTube TV.",
+   "description": "Stays good on IMDb for 35.5 hours.\nStory like The Adjustment Bureau.\nStreaming on Prime Video, YouTube TV.",
    "runtime": "5 seasons, 58 episodes"
   },
   {
@@ -1109,7 +1109,7 @@
     "Kids",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 26.1 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Disney+.",
+   "description": "Close to X-Men '97 in themes.\nStays good on IMDb for 26.1 hours.\nStreaming on Disney+.",
    "runtime": "5 seasons, 76 episodes"
   },
   {
@@ -1210,22 +1210,6 @@
    "runtime": "4 seasons, 40 episodes"
   },
   {
-   "id": "tt0056751",
-   "type": "series",
-   "name": "Doctor Who",
-   "poster": "https://images.metahub.space/poster/medium/tt0056751/img",
-   "posterShape": "poster",
-   "releaseInfo": "1963",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 82.6 hours.\nClose to Interstellar in themes.\nStreaming on Britbox, BritBox.",
-   "runtime": "26 seasons, 694 episodes"
-  },
-  {
    "id": "tt0118266",
    "type": "series",
    "name": "The New Batman Adventures",
@@ -1241,6 +1225,22 @@
    ],
    "description": "Stays good on IMDb for 12 hours.\nClose to The Dark Knight in themes.",
    "runtime": "2 seasons, 24 episodes"
+  },
+  {
+   "id": "tt0056751",
+   "type": "series",
+   "name": "Doctor Who",
+   "poster": "https://images.metahub.space/poster/medium/tt0056751/img",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 82.6 hours.\nClose to Interstellar in themes.\nStreaming on Britbox, BritBox.",
+   "runtime": "26 seasons, 694 episodes"
   },
   {
    "id": "tt4284216",
@@ -1450,7 +1450,7 @@
     "Family",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 22.4 hours.\nClose to The Avengers in themes.\nStreaming on Disney+.",
+   "description": "Close to The Avengers in themes.\nStays good on IMDb for 22.4 hours.\nStreaming on Disney+.",
    "runtime": "2 seasons, 52 episodes"
   },
   {
@@ -1520,22 +1520,6 @@
    "runtime": "4 seasons, 88 episodes"
   },
   {
-   "id": "tt1695360",
-   "type": "series",
-   "name": "The Legend of Korra",
-   "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 27 hours.\nYour people: J.K. Simmons, Aubrey Plaza, Steven Yeun.\nStreaming on Paramount+.",
-   "runtime": "4 seasons, 52 episodes"
-  },
-  {
    "id": "tt7222086",
    "type": "series",
    "name": "Made in Abyss",
@@ -1551,6 +1535,22 @@
    ],
    "description": "Narrative match: body-as-prison, forbidden-knowledge, love-as-only-weapon (+2 more).\nStays good on IMDb for 12.7 hours.\nStreaming on HiDive, Hidive.",
    "runtime": "2 seasons, 25 episodes"
+  },
+  {
+   "id": "tt1695360",
+   "type": "series",
+   "name": "The Legend of Korra",
+   "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 27 hours.\nYour people: J.K. Simmons, Aubrey Plaza, Steven Yeun.\nStreaming on Paramount+.",
+   "runtime": "4 seasons, 52 episodes"
   },
   {
    "id": "tt7658402",
@@ -1601,36 +1601,40 @@
    "runtime": "6 seasons, 161 episodes"
   },
   {
-   "id": "tt7765404",
+   "id": "tt8050740",
    "type": "series",
-   "name": "Wayne",
-   "poster": "https://images.metahub.space/poster/medium/tt7765404/img",
+   "name": "Amphibia",
+   "poster": "https://images.metahub.space/poster/medium/tt8050740/img",
    "posterShape": "poster",
    "releaseInfo": "2019",
    "imdbRating": "8.3",
    "genres": [
     "Action & Adventure",
+    "Animation",
     "Comedy",
-    "Drama"
+    "Family",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 8 hours.\nClose to Preacher in cast and crew.\nStreaming on Netflix, JustWatch TV+, YouTube.",
-   "runtime": "1 season, 10 episodes"
+   "description": "Stays good on IMDb for 14 hours.\nClose to The Social Network in cast and crew.\nStreaming on Disney+.",
+   "runtime": "3 seasons, 106 episodes"
   },
   {
-   "id": "tt1634549",
+   "id": "tt5607616",
    "type": "series",
-   "name": "Millennium",
-   "poster": "https://images.metahub.space/poster/medium/tt1634549/img",
+   "name": "Re:ZERO -Starting Life in Another World-",
+   "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
+   "releaseInfo": "2016",
    "imdbRating": "8.3",
    "genres": [
     "Action & Adventure",
-    "Crime",
-    "Mystery"
+    "Animation",
+    "Drama",
+    "Mystery",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 9.1 hours.\nClose to Mr. Robot in cast and crew.\nStreaming on Prime Video, MZ Choice, Mhz Choice.",
-   "runtime": "Miniseries, 6 episodes"
+   "description": "Stays good on IMDb for 69.1 hours.\nClose to Counterpart in themes.\nStreaming on Hulu, Crunchyroll.",
+   "runtime": "1 season, 85 episodes"
   }
  ]
 }

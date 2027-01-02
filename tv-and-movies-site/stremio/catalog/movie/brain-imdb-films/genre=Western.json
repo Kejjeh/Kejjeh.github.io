@@ -70,7 +70,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Story like Cowboys & Aliens.\nClose to House of Lies in themes.",
+   "description": "Close to House of Lies in themes.\nStory like Cowboys & Aliens.",
    "runtime": "126 min"
   },
   {
@@ -116,7 +116,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Fans of Jurassic Park love it too.\nShares Mary McDonnell (actor) with Battlestar Galactica, Donnie Darko (loved).\nStreaming on fuboTV, MGM+, Philo, YouTube TV.",
+   "description": "Fans of Jurassic Park love it too.\nClose to Warrior in themes.\nStreaming on fuboTV, MGM+, Philo, YouTube TV.",
    "runtime": "181 min"
   },
   {
@@ -192,22 +192,6 @@
    "runtime": "85 min"
   },
   {
-   "id": "tt0051411",
-   "type": "movie",
-   "name": "The Big Country",
-   "poster": "https://images.metahub.space/poster/medium/tt0051411/img",
-   "posterShape": "poster",
-   "releaseInfo": "1958",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Romance",
-    "Western"
-   ],
-   "description": "Shares Carroll Baker (actor) with The Game (loved).\nClose to American Beauty in themes.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
-   "runtime": "167 min"
-  },
-  {
    "id": "tt0053221",
    "type": "movie",
    "name": "Rio Bravo",
@@ -223,6 +207,22 @@
    "runtime": "141 min"
   },
   {
+   "id": "tt0051411",
+   "type": "movie",
+   "name": "The Big Country",
+   "poster": "https://images.metahub.space/poster/medium/tt0051411/img",
+   "posterShape": "poster",
+   "releaseInfo": "1958",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Western"
+   ],
+   "description": "Close to American Beauty in themes.\nShares Carroll Baker (actor) with The Game (loved).\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
+   "runtime": "167 min"
+  },
+  {
    "id": "tt0075029",
    "type": "movie",
    "name": "The Outlaw Josey Wales",
@@ -233,7 +233,7 @@
    "genres": [
     "Western"
    ],
-   "description": "Fans of Blazing Saddles love it too.\nClose to Django Unchained in themes.",
+   "description": "Close to Django Unchained in themes.\nFans of Blazing Saddles love it too.",
    "runtime": "135 min"
   },
   {
@@ -310,6 +310,20 @@
    "runtime": "128 min"
   },
   {
+   "id": "tt0042531",
+   "type": "movie",
+   "name": "The Gunfighter",
+   "poster": "https://images.metahub.space/poster/medium/tt0042531/img",
+   "posterShape": "poster",
+   "releaseInfo": "1950",
+   "imdbRating": "7.7",
+   "genres": [
+    "Western"
+   ],
+   "description": "Close to Tombstone in themes.\nStory like John Wick: Chapter 4.\nStreaming on fuboTV.",
+   "runtime": "85 min"
+  },
+  {
    "id": "tt0063032",
    "type": "movie",
    "name": "The Great Silence",
@@ -325,20 +339,6 @@
    "runtime": "107 min"
   },
   {
-   "id": "tt0042531",
-   "type": "movie",
-   "name": "The Gunfighter",
-   "poster": "https://images.metahub.space/poster/medium/tt0042531/img",
-   "posterShape": "poster",
-   "releaseInfo": "1950",
-   "imdbRating": "7.7",
-   "genres": [
-    "Western"
-   ],
-   "description": "Close to Tombstone in themes.\nStory like John Wick: Chapter 4.\nStreaming on fuboTV.",
-   "runtime": "85 min"
-  },
-  {
    "id": "tt0040724",
    "type": "movie",
    "name": "Red River",
@@ -351,7 +351,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Close to Avatar: The Way of Water in themes.\nStory like Tombstone.\nStreaming on Prime Video, fuboTV, MGM+, Philo.",
+   "description": "Close to Avatar: The Way of Water in themes.\nStory like Tombstone.\nStreaming on Prime Video, Philo, MGM+.",
    "runtime": "133 min"
   },
   {
@@ -381,7 +381,7 @@
    "genres": [
     "Western"
    ],
-   "description": "Fans of American Gangster love it too.\nYour people: Russell Crowe, Christian Bale.\nStreaming on fuboTV, Lionsgate+, Outside TV Features Amzon Channel.",
+   "description": "Fans of American Gangster love it too.\nYour people: Russell Crowe, Christian Bale.\nStreaming on Lionsgate+, Outside TV Features Amzon Channel.",
    "runtime": "122 min"
   },
   {
@@ -415,7 +415,7 @@
     "Thriller",
     "Western"
    ],
-   "description": "Story like Blazing Saddles.\nClose to Escape from New York in cast and crew.",
+   "description": "Story like Blazing Saddles.\nClose to The Man in the High Castle in themes.",
    "runtime": "81 min"
   },
   {
@@ -457,7 +457,7 @@
    "genres": [
     "Western"
    ],
-   "description": "Shares Ron Howard (actor) with Cowboys & Aliens (loved).\nClose to Tombstone in themes.\nStreaming on AMC+, MGM+.",
+   "description": "Close to Tombstone in themes.\nShares Ron Howard (actor) with Cowboys & Aliens (loved).\nStreaming on AMC+, MGM+.",
    "runtime": "100 min"
   },
   {
@@ -490,7 +490,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Shares Carroll Baker (actor) with The Game (loved).\nClose to The Unbearable Weight of Massive Talent in themes.",
+   "description": "Close to The Unbearable Weight of Massive Talent in themes.\nShares Carroll Baker (actor) with The Game (loved).",
    "runtime": "201 min"
   },
   {
@@ -505,7 +505,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Shares Keith Carradine (actor) with Cowboys & Aliens (loved).\nStory like Casino.",
+   "description": "Story like Casino.\nShares Keith Carradine (actor) with Cowboys & Aliens (loved).",
    "runtime": "120 min"
   },
   {
@@ -613,7 +613,7 @@
     "War",
     "Western"
    ],
-   "description": "Fans of Tombstone love it too.\nClose to The Curious Case of Benjamin Button in cast and crew.\nStreaming on Prime Video.",
+   "description": "Fans of Tombstone love it too.\nClose to The Curious Case of Benjamin Button in cast and crew.\nStreaming on Sony Pictures Core.",
    "runtime": "133 min"
   },
   {
@@ -628,7 +628,7 @@
     "Drama",
     "Western"
    ],
-   "description": "Shares Ed Asner (actor) with Too Big to Fail (loved).\nStory like Cowboys & Aliens.\nStreaming on fuboTV, MGM+, Philo.",
+   "description": "Shares Ed Asner (actor) with Too Big to Fail (loved).\nClose to Preacher in themes.\nStreaming on fuboTV, MGM+, Philo.",
    "runtime": "126 min"
   },
   {

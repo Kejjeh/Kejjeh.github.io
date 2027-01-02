@@ -173,7 +173,7 @@
     "Animation",
     "Science Fiction"
    ],
-   "description": "Close to Suicide Squad in cast and crew.\nClose to Heroes in themes.\nStreaming on HBO Max.",
+   "description": "Close to Heroes in themes.\nClose to Suicide Squad in cast and crew.\nStreaming on HBO Max.",
    "runtime": "81 min"
   },
   {
@@ -191,7 +191,7 @@
     "Fantasy",
     "Science Fiction"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to Synecdoche, New York in themes.\nStreaming on Netflix, Criterion Channel.",
+   "description": "Close to Synecdoche, New York in themes.\nFans of Howl's Moving Castle love it too.\nStreaming on Netflix, Criterion Channel.",
    "runtime": "87 min"
   },
   {
@@ -256,7 +256,7 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Fans of Alien love it too.\nStory like Dawn of the Planet of the Apes.",
+   "description": "Fans of Alien love it too.\nClose to War of the Worlds in themes.",
    "runtime": "112 min"
   },
   {
@@ -289,8 +289,23 @@
     "Drama",
     "Science Fiction"
    ],
-   "description": "Story like Dune: Part Two.\nClose to Silo in themes.\nStreaming on Netflix.",
+   "description": "Close to Silo in themes.\nStory like Dune: Part Two.\nStreaming on Netflix.",
    "runtime": "155 min"
+  },
+  {
+   "id": "tt0079944",
+   "type": "movie",
+   "name": "Stalker",
+   "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Close to Pantheon in themes.\nFans of 2001: A Space Odyssey love it too.\nStreaming on HBO Max, Criterion Channel.",
+   "runtime": "162 min"
   },
   {
    "id": "tt0384116",
@@ -307,21 +322,6 @@
    ],
    "description": "Story like Bugonia.\nClose to Oblivion in themes.",
    "runtime": "127 min"
-  },
-  {
-   "id": "tt0079944",
-   "type": "movie",
-   "name": "Stalker",
-   "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
-   "posterShape": "poster",
-   "releaseInfo": "1979",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Science Fiction"
-   ],
-   "description": "Close to Pantheon in themes.\nFans of 2001: A Space Odyssey love it too.\nStreaming on HBO Max, Criterion Channel.",
-   "runtime": "162 min"
   },
   {
    "id": "tt1798709",
@@ -434,7 +434,7 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Story like Project Hail Mary.\nClose to Dream Scenario in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Dream Scenario in themes.\nStory like Project Hail Mary.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "167 min"
   },
   {
@@ -546,7 +546,7 @@
     "Crime",
     "Science Fiction"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nStory like The Night Agent.",
+   "description": "Close to RoboCop in themes.\nFans of Howl's Moving Castle love it too.",
    "runtime": "85 min"
   },
   {
@@ -739,7 +739,7 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Narrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+1 more).\nFans of Howl's Moving Castle love it too.\nStreaming on Sony Pictures Core.",
+   "description": "Narrative match: ego-dissolution, gaslit-reality, memory-as-weapon (+1 more).\nClose to Inception in themes.\nStreaming on Sony Pictures Core.",
    "runtime": "90 min"
   },
   {
@@ -1074,7 +1074,7 @@
     "Fantasy",
     "Science Fiction"
    ],
-   "description": "Fans of Howl's Moving Castle love it too.\nClose to Donnie Darko in themes.\nStreaming on HBO Max.",
+   "description": "Close to Donnie Darko in themes.\nFans of Howl's Moving Castle love it too.\nStreaming on HBO Max.",
    "runtime": "98 min"
   },
   {
@@ -1139,7 +1139,7 @@
     "Horror",
     "Science Fiction"
    ],
-   "description": "Story like The Wire.\nClose to Spider-Man: Across the Spider-Verse in themes.\nStreaming on HBO Max.",
+   "description": "Story like The Wire.\nClose to Spider-Man: Across the Spider-Verse in themes.",
    "runtime": "96 min"
   },
   {
@@ -1187,7 +1187,7 @@
     "Action",
     "Science Fiction"
    ],
-   "description": "Fans of Ocean's Eleven love it too.\nClose to Doctor Strange in cast and crew.\nStreaming on Disney+, fuboTV, YouTube TV, FXNow.",
+   "description": "Fans of Ocean's Eleven love it too.\nYour people: Kirsten Dunst, Tobey Maguire, Willem Dafoe (+1 more).\nStreaming on Disney+, fuboTV, YouTube TV, FXNow.",
    "runtime": "121 min"
   },
   {
@@ -1251,8 +1251,8 @@
     "Science Fiction",
     "Thriller"
    ],
-   "description": "Fans of The Terminator love it too.\nClose to Terminator 2: Judgment Day in cast and crew.\nStreaming on Prime Video, Disney+.",
-   "runtime": "140 min"
+   "description": "Fans of The Terminator love it too.\nClose to Terminator 2: Judgment Day in cast and crew.\nStreaming on Disney+.",
+   "runtime": "171 min"
   },
   {
    "id": "tt6499752",

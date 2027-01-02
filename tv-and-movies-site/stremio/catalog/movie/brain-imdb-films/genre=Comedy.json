@@ -183,21 +183,6 @@
    "runtime": "102 min"
   },
   {
-   "id": "tt0765833",
-   "type": "movie",
-   "name": "Neşeli Günler",
-   "poster": "https://images.metahub.space/poster/medium/tt0765833/img",
-   "posterShape": "poster",
-   "releaseInfo": "1978",
-   "imdbRating": "8.6",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "description": "Story like Sinners.\nShared genres: Comedy, Family.",
-   "runtime": "95 min"
-  },
-  {
    "id": "tt7466810",
    "type": "movie",
    "name": "777 Charlie",
@@ -212,6 +197,21 @@
    ],
    "description": "Close to John Wick: Chapter 3 - Parabellum in themes.\nShared genres: Adventure, Comedy, Drama.",
    "runtime": "166 min"
+  },
+  {
+   "id": "tt0765833",
+   "type": "movie",
+   "name": "Neşeli Günler",
+   "poster": "https://images.metahub.space/poster/medium/tt0765833/img",
+   "posterShape": "poster",
+   "releaseInfo": "1978",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "description": "Story like Sinners.\nShared genres: Comedy, Family.",
+   "runtime": "95 min"
   },
   {
    "id": "tt0367495",
@@ -301,8 +301,24 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Fans of Inception love it too.\nClose to The Death of Stalin in cast and crew.\nStreaming on Lionsgate+, Howdy.",
+   "description": "Fans of Inception love it too.\nClose to The Gentlemen in themes.\nStreaming on Lionsgate+, Howdy.",
    "runtime": "113 min"
+  },
+  {
+   "id": "tt0027977",
+   "type": "movie",
+   "name": "Modern Times",
+   "poster": "https://images.metahub.space/poster/medium/tt0027977/img",
+   "posterShape": "poster",
+   "releaseInfo": "1936",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Movie 43 in themes.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
+   "runtime": "87 min"
   },
   {
    "id": "tt0079221",
@@ -319,20 +335,19 @@
    "runtime": "144 min"
   },
   {
-   "id": "tt0027977",
+   "id": "tt44090278",
    "type": "movie",
-   "name": "Modern Times",
-   "poster": "https://images.metahub.space/poster/medium/tt0027977/img",
+   "name": "Baththa",
+   "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
    "posterShape": "poster",
-   "releaseInfo": "1936",
+   "releaseInfo": "2026",
    "imdbRating": "8.5",
    "genres": [
     "Comedy",
-    "Drama",
-    "Romance"
+    "Drama"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Butterfly Effect.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
-   "runtime": "87 min"
+   "description": "Close to Person of Interest in themes.\nShared genres: Comedy, Drama.\nStreaming on Netflix.",
+   "runtime": "159 min"
   },
   {
    "id": "tt0253991",
@@ -363,21 +378,6 @@
    ],
    "description": "Story like Training Day.\nShared genres: Comedy, Drama, Romance.",
    "runtime": "80 min"
-  },
-  {
-   "id": "tt44090278",
-   "type": "movie",
-   "name": "Baththa",
-   "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "8.5",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Person of Interest in themes.\nShared genres: Comedy, Drama.\nStreaming on Netflix.",
-   "runtime": "159 min"
   },
   {
    "id": "tt0021749",
@@ -562,7 +562,7 @@
     "Comedy",
     "Family"
    ],
-   "description": "Fans of Inception love it too.\nClose to Oblivion in cast and crew.\nStreaming on Disney+.",
+   "description": "Fans of Inception love it too.\nYour people: Tom Hanks.\nStreaming on Disney+.",
    "runtime": "103 min"
   },
   {
@@ -583,6 +583,21 @@
    "runtime": "81 min"
   },
   {
+   "id": "tt0045152",
+   "type": "movie",
+   "name": "Singin' in the Rain",
+   "poster": "https://images.metahub.space/poster/medium/tt0045152/img",
+   "posterShape": "poster",
+   "releaseInfo": "1952",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "description": "Close to Babylon in themes.\nStory like Babylon.\nStreaming on HBO Max.",
+   "runtime": "103 min"
+  },
+  {
    "id": "tt0085743",
    "type": "movie",
    "name": "Jaane Bhi Do Yaaro",
@@ -596,21 +611,6 @@
    ],
    "description": "Story like Arcane.\nShares Om Puri (actor) with Charlie Wilson's War (loved).",
    "runtime": "132 min"
-  },
-  {
-   "id": "tt0045152",
-   "type": "movie",
-   "name": "Singin' in the Rain",
-   "poster": "https://images.metahub.space/poster/medium/tt0045152/img",
-   "posterShape": "poster",
-   "releaseInfo": "1952",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Story like Babylon.\nClose to Babylon in themes.\nStreaming on HBO Max.",
-   "runtime": "103 min"
   },
   {
    "id": "tt0068519",
@@ -644,22 +644,6 @@
    "runtime": "121 min"
   },
   {
-   "id": "tt0072783",
-   "type": "movie",
-   "name": "Chupke Chupke",
-   "poster": "https://images.metahub.space/poster/medium/tt0072783/img",
-   "posterShape": "poster",
-   "releaseInfo": "1975",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStory like Mr. & Mrs. Smith.",
-   "runtime": "145 min"
-  },
-  {
    "id": "tt0053604",
    "type": "movie",
    "name": "The Apartment",
@@ -676,19 +660,20 @@
    "runtime": "126 min"
   },
   {
-   "id": "tt0104860",
+   "id": "tt0072783",
    "type": "movie",
-   "name": "We Are Not Angels",
-   "poster": "https://images.metahub.space/poster/medium/tt0104860/img",
+   "name": "Chupke Chupke",
+   "poster": "https://images.metahub.space/poster/medium/tt0072783/img",
    "posterShape": "poster",
-   "releaseInfo": "1992",
+   "releaseInfo": "1975",
    "imdbRating": "8.3",
    "genres": [
     "Comedy",
+    "Drama",
     "Romance"
    ],
-   "description": "Close to Neighbors in themes.\nStory like Preacher.",
-   "runtime": "98 min"
+   "description": "Shares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStory like Mr. & Mrs. Smith.",
+   "runtime": "145 min"
   },
   {
    "id": "tt5074352",
@@ -707,21 +692,6 @@
    "runtime": "161 min"
   },
   {
-   "id": "tt4679210",
-   "type": "movie",
-   "name": "Premam",
-   "poster": "https://images.metahub.space/poster/medium/tt4679210/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Close to Barbie in themes.\nStory like Dark.",
-   "runtime": "157 min"
-  },
-  {
    "id": "tt9052870",
    "type": "movie",
    "name": "Chhichhore",
@@ -738,19 +708,34 @@
    "runtime": "146 min"
   },
   {
-   "id": "tt0301634",
+   "id": "tt0104860",
    "type": "movie",
-   "name": "Frozen Stiff",
-   "poster": "https://images.metahub.space/poster/medium/tt0301634/img",
+   "name": "We Are Not Angels",
+   "poster": "https://images.metahub.space/poster/medium/tt0104860/img",
    "posterShape": "poster",
-   "releaseInfo": "2002",
+   "releaseInfo": "1992",
    "imdbRating": "8.3",
    "genres": [
     "Comedy",
-    "Drama"
+    "Romance"
    ],
-   "description": "Story like Avatar: The Way of Water.\nShared genres: Comedy, Drama.",
-   "runtime": "104 min"
+   "description": "Close to Neighbors in themes.\nStory like Preacher.",
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt4679210",
+   "type": "movie",
+   "name": "Premam",
+   "poster": "https://images.metahub.space/poster/medium/tt4679210/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "description": "Close to Barbie in themes.\nStory like Dark.",
+   "runtime": "157 min"
   },
   {
    "id": "tt0252488",
@@ -765,6 +750,21 @@
    ],
    "description": "Close to The Man Who Fell to Earth in themes.\nShared genres: Comedy.",
    "runtime": "91 min"
+  },
+  {
+   "id": "tt0301634",
+   "type": "movie",
+   "name": "Frozen Stiff",
+   "poster": "https://images.metahub.space/poster/medium/tt0301634/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Story like Avatar: The Way of Water.\nShared genres: Comedy, Drama.",
+   "runtime": "104 min"
   },
   {
    "id": "tt10687070",
@@ -860,6 +860,21 @@
    "runtime": "130 min"
   },
   {
+   "id": "tt0211915",
+   "type": "movie",
+   "name": "Amélie",
+   "poster": "https://images.metahub.space/poster/medium/tt0211915/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to The Nice Guys in themes.",
+   "runtime": "122 min"
+  },
+  {
    "id": "tt4729430",
    "type": "movie",
    "name": "Klaus",
@@ -874,21 +889,6 @@
    ],
    "description": "Fans of Knives Out love it too.\nYour people: J.K. Simmons.\nStreaming on Netflix.",
    "runtime": "97 min"
-  },
-  {
-   "id": "tt0211915",
-   "type": "movie",
-   "name": "Amélie",
-   "poster": "https://images.metahub.space/poster/medium/tt0211915/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Fans of Eternal Sunshine of the Spotless Mind love it too.\nClose to The Nice Guys in themes.",
-   "runtime": "122 min"
   },
   {
    "id": "tt2388725",
@@ -921,7 +921,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Story like Sherlock Holmes: A Game of Shadows.\nFans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStreaming on Prime Video, YouTube TV.",
+   "description": "Story like Sherlock Holmes: A Game of Shadows.\nClose to Ocean's Twelve in themes.\nStreaming on Prime Video, YouTube TV.",
    "runtime": "129 min"
   },
   {
@@ -972,19 +972,21 @@
    "runtime": "138 min"
   },
   {
-   "id": "tt0242519",
+   "id": "tt7019942",
    "type": "movie",
-   "name": "Hera Pheri",
-   "poster": "https://images.metahub.space/poster/medium/tt0242519/img",
+   "name": "Super Deluxe",
+   "poster": "https://images.metahub.space/poster/medium/tt7019942/img",
    "posterShape": "poster",
-   "releaseInfo": "2000",
+   "releaseInfo": "2019",
    "imdbRating": "8.2",
    "genres": [
     "Comedy",
-    "Crime"
+    "Crime",
+    "Drama",
+    "Thriller"
    ],
-   "description": "Story like Animals.\nShares Om Puri (actor) with Charlie Wilson's War (loved).",
-   "runtime": "156 min"
+   "description": "Close to The Gentlemen in themes.\nStory like Mr. & Mrs. Smith.",
+   "runtime": "176 min"
   },
   {
    "id": "tt0070233",
@@ -1002,21 +1004,19 @@
    "runtime": "88 min"
   },
   {
-   "id": "tt7019942",
+   "id": "tt0242519",
    "type": "movie",
-   "name": "Super Deluxe",
-   "poster": "https://images.metahub.space/poster/medium/tt7019942/img",
+   "name": "Hera Pheri",
+   "poster": "https://images.metahub.space/poster/medium/tt0242519/img",
    "posterShape": "poster",
-   "releaseInfo": "2019",
+   "releaseInfo": "2000",
    "imdbRating": "8.2",
    "genres": [
     "Comedy",
-    "Crime",
-    "Drama",
-    "Thriller"
+    "Crime"
    ],
-   "description": "Close to The Gentlemen in themes.\nStory like Mr. & Mrs. Smith.",
-   "runtime": "176 min"
+   "description": "Story like Animals.\nShares Om Puri (actor) with Charlie Wilson's War (loved).",
+   "runtime": "156 min"
   },
   {
    "id": "tt0062759",
@@ -1064,7 +1064,7 @@
     "Crime",
     "Thriller"
    ],
-   "description": "Story like Kingsman: The Secret Service.\nClose to The Gentlemen in themes.",
+   "description": "Close to The Gentlemen in themes.\nStory like Kingsman: The Secret Service.",
    "runtime": "170 min"
   },
   {
@@ -1346,7 +1346,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Close to Black Hawk Down in cast and crew.\nYour people: Philip Seymour Hoffman.\nStreaming on Philo, AMC+, Sundance Now.",
+   "description": "Your people: Philip Seymour Hoffman.\nClose to Black Hawk Down in cast and crew.\nStreaming on Philo, AMC+, Sundance Now.",
    "runtime": "92 min"
   },
   {
@@ -1378,7 +1378,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Shares Madeline Kahn (actor) with Blazing Saddles (loved).\nShares Burton Gilliam (actor) with Blazing Saddles (loved).\nStreaming on Prime Video.",
+   "description": "Close to The Curious Case of Benjamin Button in themes.\nShares Madeline Kahn (actor) with Blazing Saddles (loved).\nStreaming on Prime Video.",
    "runtime": "102 min"
   },
   {
@@ -1427,7 +1427,7 @@
     "Romance",
     "War"
    ],
-   "description": "Shares Robert Stack (actor) with Airplane! (loved).\nClose to Downfall in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Downfall in themes.\nShares Robert Stack (actor) with Airplane! (loved).\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "99 min"
   },
   {
@@ -1458,7 +1458,7 @@
     "Comedy",
     "Drama"
    ],
-   "description": "Shares Dino De Laurentiis (producer) with Dune (loved).\nClose to Dune in cast and crew.\nStreaming on Criterion Channel, Darkroom.",
+   "description": "Shares Dino De Laurentiis (producer) with Dune (loved).\nClose to The Accountant in themes.\nStreaming on Criterion Channel, Darkroom.",
    "runtime": "110 min"
   },
   {
@@ -1474,7 +1474,7 @@
     "Romance",
     "War"
    ],
-   "description": "Story like Source Code.\nClose to O Brother, Where Art Thou? in themes.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
+   "description": "Close to O Brother, Where Art Thou? in themes.\nStory like Source Code.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
    "runtime": "79 min"
   },
   {
@@ -1492,21 +1492,6 @@
    ],
    "description": "Close to The Accountant in themes.\nStory like Cowboys & Aliens.",
    "runtime": "151 min"
-  },
-  {
-   "id": "tt2283748",
-   "type": "movie",
-   "name": "OMG: Oh My God!",
-   "poster": "https://images.metahub.space/poster/medium/tt2283748/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nClose to Michael Clayton in themes.",
-   "runtime": "125 min"
   },
   {
    "id": "tt0014429",
@@ -1536,8 +1521,23 @@
     "Comedy",
     "Romance"
    ],
-   "description": "Story like The Town.\nClose to Warrior in themes.\nStreaming on Howdy.",
+   "description": "Close to Warrior in themes.\nStory like The Town.\nStreaming on Howdy.",
    "runtime": "105 min"
+  },
+  {
+   "id": "tt2283748",
+   "type": "movie",
+   "name": "OMG: Oh My God!",
+   "poster": "https://images.metahub.space/poster/medium/tt2283748/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Shares Om Puri (actor) with Charlie Wilson's War (loved).\nClose to Michael Clayton in themes.",
+   "runtime": "125 min"
   },
   {
    "id": "tt2659414",

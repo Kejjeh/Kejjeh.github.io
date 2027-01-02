@@ -64,6 +64,21 @@
    "runtime": "3 seasons, 26 episodes"
   },
   {
+   "id": "tt0384766",
+   "type": "series",
+   "name": "Rome",
+   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 22 episodes"
+  },
+  {
    "id": "tt0286486",
    "type": "series",
    "name": "The Shield",
@@ -78,21 +93,6 @@
    ],
    "description": "Narrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStays good on IMDb for 82.5 hours.\nStreaming on Prime Video, Hulu.",
    "runtime": "7 seasons, 88 episodes"
-  },
-  {
-   "id": "tt0384766",
-   "type": "series",
-   "name": "Rome",
-   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 22 episodes"
   },
   {
    "id": "tt0488352",
@@ -125,21 +125,6 @@
    "runtime": "5 seasons, 105 episodes"
   },
   {
-   "id": "tt0120570",
-   "type": "series",
-   "name": "From the Earth to the Moon",
-   "poster": "https://images.metahub.space/poster/medium/tt0120570/img",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Your people: Tom Hanks, Stephen Root, Adam Baldwin (+6 more).\nClose to Charlie Wilson's War in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 12 episodes"
-  },
-  {
    "id": "tt13309742",
    "type": "series",
    "name": "BLUE EYE SAMURAI",
@@ -156,20 +141,19 @@
    "runtime": "2 seasons, 14 episodes"
   },
   {
-   "id": "tt0374463",
+   "id": "tt0120570",
    "type": "series",
-   "name": "The Pacific",
-   "poster": "https://images.metahub.space/poster/medium/tt0374463/img",
+   "name": "From the Earth to the Moon",
+   "poster": "https://images.metahub.space/poster/medium/tt0120570/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.3",
+   "releaseInfo": "1998",
+   "imdbRating": "8.5",
    "genres": [
     "Action & Adventure",
-    "Drama",
-    "War & Politics"
+    "Drama"
    ],
-   "description": "Your people: Tom Hanks, Jon Bernthal, Anna Torv.\nClose to Silo in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 10 episodes"
+   "description": "Your people: Tom Hanks, Stephen Root, Adam Baldwin (+6 more).\nClose to Charlie Wilson's War in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 12 episodes"
   },
   {
    "id": "tt3322312",
@@ -188,20 +172,20 @@
    "runtime": "3 seasons, 39 episodes"
   },
   {
-   "id": "tt0851851",
+   "id": "tt0374463",
    "type": "series",
-   "name": "Terminator: The Sarah Connor Chronicles",
-   "poster": "https://images.metahub.space/poster/medium/tt0851851/img",
+   "name": "The Pacific",
+   "poster": "https://images.metahub.space/poster/medium/tt0374463/img",
    "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "7.6",
+   "releaseInfo": "2010",
+   "imdbRating": "8.3",
    "genres": [
     "Action & Adventure",
     "Drama",
-    "Sci-Fi & Fantasy"
+    "War & Politics"
    ],
-   "description": "Close to War of the Worlds in cast and crew.\nStays good on IMDb for 15.5 hours.",
-   "runtime": "2 seasons, 31 episodes"
+   "description": "Your people: Tom Hanks, Jon Bernthal, Anna Torv.\nClose to Silo in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 10 episodes"
   },
   {
    "id": "tt0160904",
@@ -220,6 +204,23 @@
    "runtime": "10 seasons, 86 episodes"
   },
   {
+   "id": "tt1722512",
+   "type": "series",
+   "name": "Marvel's Ultimate Spider-Man",
+   "poster": "https://images.metahub.space/poster/medium/tt1722512/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Your people: Clancy Brown, J.K. Simmons, Clark Gregg.\nStays good on IMDb for 33.3 hours.\nStreaming on Disney+.",
+   "runtime": "4 seasons, 103 episodes"
+  },
+  {
    "id": "tt11198330",
    "type": "series",
    "name": "House of the Dragon",
@@ -234,6 +235,22 @@
    ],
    "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nStays good on IMDb for 25.2 hours.\nStreaming on HBO Max, Spectrum On Demand.",
    "runtime": "3 seasons, 26 episodes"
+  },
+  {
+   "id": "tt0851851",
+   "type": "series",
+   "name": "Terminator: The Sarah Connor Chronicles",
+   "poster": "https://images.metahub.space/poster/medium/tt0851851/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to War of the Worlds in cast and crew.\nStays good on IMDb for 15.5 hours.",
+   "runtime": "2 seasons, 31 episodes"
   },
   {
    "id": "tt16969708",
@@ -285,40 +302,6 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt1722512",
-   "type": "series",
-   "name": "Marvel's Ultimate Spider-Man",
-   "poster": "https://images.metahub.space/poster/medium/tt1722512/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Your people: Clancy Brown, J.K. Simmons, Clark Gregg.\nStays good on IMDb for 33.3 hours.\nStreaming on Disney+.",
-   "runtime": "4 seasons, 103 episodes"
-  },
-  {
-   "id": "tt2628232",
-   "type": "series",
-   "name": "Penny Dreadful",
-   "poster": "https://images.metahub.space/poster/medium/tt2628232/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to Skyfall in cast and crew.\nStays good on IMDb for 35.4 hours.\nStreaming on fuboTV, Paramount+.",
-   "runtime": "3 seasons, 27 episodes"
-  },
-  {
    "id": "tt4230076",
    "type": "series",
    "name": "Marvel's The Defenders",
@@ -351,35 +334,21 @@
    "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt5645432",
+   "id": "tt2628232",
    "type": "series",
-   "name": "The Old Man",
-   "poster": "https://images.metahub.space/poster/medium/tt5645432/img",
+   "name": "Penny Dreadful",
+   "poster": "https://images.metahub.space/poster/medium/tt2628232/img",
    "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Close to Black Sails in cast and crew.\nYour people: John Lithgow.\nStreaming on Hulu.",
-   "runtime": "2 seasons, 15 episodes"
-  },
-  {
-   "id": "tt1462059",
-   "type": "series",
-   "name": "Falling Skies",
-   "poster": "https://images.metahub.space/poster/medium/tt1462059/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "7.1",
+   "releaseInfo": "2014",
+   "imdbRating": "8.2",
    "genres": [
     "Action & Adventure",
     "Drama",
+    "Mystery",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to Saving Private Ryan in cast and crew.\nStays good on IMDb for 16.3 hours.\nStreaming on Netflix.",
-   "runtime": "5 seasons, 52 episodes"
+   "description": "Close to Skyfall in cast and crew.\nStays good on IMDb for 35.4 hours.\nStreaming on fuboTV, Paramount+.",
+   "runtime": "3 seasons, 27 episodes"
   },
   {
    "id": "tt0976192",
@@ -399,6 +368,37 @@
    "runtime": "2 seasons, 26 episodes"
   },
   {
+   "id": "tt1462059",
+   "type": "series",
+   "name": "Falling Skies",
+   "poster": "https://images.metahub.space/poster/medium/tt1462059/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to Saving Private Ryan in cast and crew.\nStays good on IMDb for 16.3 hours.\nStreaming on Netflix.",
+   "runtime": "5 seasons, 52 episodes"
+  },
+  {
+   "id": "tt5645432",
+   "type": "series",
+   "name": "The Old Man",
+   "poster": "https://images.metahub.space/poster/medium/tt5645432/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Close to Black Sails in cast and crew.\nYour people: John Lithgow.\nStreaming on Hulu.",
+   "runtime": "2 seasons, 15 episodes"
+  },
+  {
    "id": "tt0805663",
    "type": "series",
    "name": "Jericho",
@@ -414,22 +414,6 @@
    ],
    "description": "Narrative match: regular-people-stepping-up.\nStays good on IMDb for 23 hours.\nStreaming on Paramount+.",
    "runtime": "2 seasons, 29 episodes"
-  },
-  {
-   "id": "tt3514324",
-   "type": "series",
-   "name": "Scorpion",
-   "poster": "https://images.metahub.space/poster/medium/tt3514324/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.1",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Close to Prison Break in cast and crew.\nStays good on IMDb for 42.9 hours.\nStreaming on Paramount+.",
-   "runtime": "4 seasons, 93 episodes"
   },
   {
    "id": "tt5675620",
@@ -448,51 +432,20 @@
    "runtime": "2 seasons, 26 episodes"
   },
   {
-   "id": "tt1520211",
+   "id": "tt3514324",
    "type": "series",
-   "name": "The Walking Dead",
-   "poster": "https://images.metahub.space/poster/medium/tt1520211/img",
+   "name": "Scorpion",
+   "poster": "https://images.metahub.space/poster/medium/tt3514324/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.1",
+   "releaseInfo": "2014",
+   "imdbRating": "7.1",
    "genres": [
     "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 122.9 hours.\nClose to Collateral in cast and crew.\nStreaming on Netflix, Philo, AMC+, YouTube TV.",
-   "runtime": "11 seasons, 177 episodes"
-  },
-  {
-   "id": "tt0460690",
-   "type": "series",
-   "name": "The Unit",
-   "poster": "https://images.metahub.space/poster/medium/tt0460690/img",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action & Adventure",
+    "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 34.8 hours.\nClose to The Night Agent in cast and crew.\nStreaming on Prime Video, Hulu.",
-   "runtime": "4 seasons, 69 episodes"
-  },
-  {
-   "id": "tt8806524",
-   "type": "series",
-   "name": "Star Trek: Picard",
-   "poster": "https://images.metahub.space/poster/medium/tt8806524/img",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to 12 Monkeys in cast and crew.\nStays good on IMDb for 17.3 hours.\nStreaming on Paramount+.",
-   "runtime": "3 seasons, 30 episodes"
+   "description": "Close to Prison Break in cast and crew.\nStays good on IMDb for 42.9 hours.\nStreaming on Paramount+.",
+   "runtime": "4 seasons, 93 episodes"
   },
   {
    "id": "tt0485301",
@@ -511,21 +464,6 @@
    "runtime": "4 seasons, 41 episodes"
   },
   {
-   "id": "tt1439741",
-   "type": "series",
-   "name": "Human Target",
-   "poster": "https://images.metahub.space/poster/medium/tt1439741/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Close to Black Sails in cast and crew.\nStays good on IMDb for 23.7 hours.\nStreaming on Howdy.",
-   "runtime": "2 seasons, 25 episodes"
-  },
-  {
    "id": "tt1954347",
    "type": "series",
    "name": "Continuum",
@@ -542,37 +480,51 @@
    "runtime": "4 seasons, 42 episodes"
   },
   {
-   "id": "tt4834232",
+   "id": "tt1520211",
    "type": "series",
-   "name": "Critical Role",
-   "poster": "https://images.metahub.space/poster/medium/tt4834232/img",
+   "name": "The Walking Dead",
+   "poster": "https://images.metahub.space/poster/medium/tt1520211/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "9.0",
+   "releaseInfo": "2010",
+   "imdbRating": "8.1",
    "genres": [
     "Action & Adventure",
-    "Comedy",
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 358.2 hours.\nClose to The Legend of Vox Machina in cast and crew.",
-   "runtime": "4 seasons, 424 episodes"
+   "description": "Stays good on IMDb for 122.9 hours.\nClose to Collateral in cast and crew.\nStreaming on Netflix, Philo, AMC+, YouTube TV.",
+   "runtime": "11 seasons, 177 episodes"
   },
   {
-   "id": "tt10466872",
+   "id": "tt8806524",
    "type": "series",
-   "name": "Dune: Prophecy",
-   "poster": "https://images.metahub.space/poster/medium/tt10466872/img",
+   "name": "Star Trek: Picard",
+   "poster": "https://images.metahub.space/poster/medium/tt8806524/img",
    "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.3",
+   "releaseInfo": "2020",
+   "imdbRating": "7.5",
    "genres": [
     "Action & Adventure",
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to Westworld in cast and crew.\nStays good on IMDb for 2.9 hours.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 14 episodes"
+   "description": "Close to 12 Monkeys in cast and crew.\nStays good on IMDb for 17.3 hours.\nStreaming on Paramount+.",
+   "runtime": "3 seasons, 30 episodes"
+  },
+  {
+   "id": "tt0460690",
+   "type": "series",
+   "name": "The Unit",
+   "poster": "https://images.metahub.space/poster/medium/tt0460690/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 34.8 hours.\nClose to The Night Agent in cast and crew.\nStreaming on Prime Video, Hulu.",
+   "runtime": "4 seasons, 69 episodes"
   },
   {
    "id": "tt2452242",
@@ -606,6 +558,37 @@
    "runtime": "3 seasons, 29 episodes"
   },
   {
+   "id": "tt1439741",
+   "type": "series",
+   "name": "Human Target",
+   "poster": "https://images.metahub.space/poster/medium/tt1439741/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Close to Black Sails in cast and crew.\nStays good on IMDb for 23.7 hours.\nStreaming on Howdy.",
+   "runtime": "2 seasons, 25 episodes"
+  },
+  {
+   "id": "tt10466872",
+   "type": "series",
+   "name": "Dune: Prophecy",
+   "poster": "https://images.metahub.space/poster/medium/tt10466872/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to Westworld in cast and crew.\nStays good on IMDb for 2.9 hours.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 14 episodes"
+  },
+  {
    "id": "tt4422836",
    "type": "series",
    "name": "Limitless",
@@ -622,20 +605,21 @@
    "runtime": "1 season, 22 episodes"
   },
   {
-   "id": "tt5511582",
+   "id": "tt4834232",
    "type": "series",
-   "name": "Timeless",
-   "poster": "https://images.metahub.space/poster/medium/tt5511582/img",
+   "name": "Critical Role",
+   "poster": "https://images.metahub.space/poster/medium/tt4834232/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.6",
+   "releaseInfo": "2015",
+   "imdbRating": "9.0",
    "genres": [
     "Action & Adventure",
+    "Comedy",
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to The Night Agent in cast and crew.\nStays good on IMDb for 21.4 hours.\nStreaming on Prime Video, Philo.",
-   "runtime": "2 seasons, 26 episodes"
+   "description": "Stays good on IMDb for 358.2 hours.\nClose to The Legend of Vox Machina in cast and crew.",
+   "runtime": "4 seasons, 424 episodes"
   },
   {
    "id": "tt0810788",
@@ -654,52 +638,20 @@
    "runtime": "7 seasons, 111 episodes"
   },
   {
-   "id": "tt5171438",
+   "id": "tt5511582",
    "type": "series",
-   "name": "Star Trek: Discovery",
-   "poster": "https://images.metahub.space/poster/medium/tt5171438/img",
+   "name": "Timeless",
+   "poster": "https://images.metahub.space/poster/medium/tt5511582/img",
    "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "6.9",
+   "releaseInfo": "2016",
+   "imdbRating": "7.6",
    "genres": [
     "Action & Adventure",
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to The Man Who Fell to Earth in cast and crew.\nStays good on IMDb for 10.4 hours.\nStreaming on Paramount+.",
-   "runtime": "5 seasons, 65 episodes"
-  },
-  {
-   "id": "tt3489184",
-   "type": "series",
-   "name": "Constantine",
-   "poster": "https://images.metahub.space/poster/medium/tt3489184/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to The Dark Knight Rises in cast and crew.\nStays good on IMDb for 8.9 hours.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt6905542",
-   "type": "series",
-   "name": "The Dark Crystal: Age of Resistance",
-   "poster": "https://images.metahub.space/poster/medium/tt6905542/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Your people: Jason Isaacs, Taron Egerton, Mark Strong (+5 more).\nStays good on IMDb for 11.3 hours.\nStreaming on Netflix.",
-   "runtime": "1 season, 10 episodes"
+   "description": "Close to The Night Agent in cast and crew.\nStays good on IMDb for 21.4 hours.\nStreaming on Prime Video, Philo.",
+   "runtime": "2 seasons, 26 episodes"
   },
   {
    "id": "tt0374455",
@@ -718,20 +670,52 @@
    "runtime": "5 seasons, 100 episodes"
   },
   {
-   "id": "tt0995832",
+   "id": "tt5171438",
    "type": "series",
-   "name": "Generation Kill",
-   "poster": "https://images.metahub.space/poster/medium/tt0995832/img",
+   "name": "Star Trek: Discovery",
+   "poster": "https://images.metahub.space/poster/medium/tt5171438/img",
    "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "8.4",
+   "releaseInfo": "2017",
+   "imdbRating": "6.9",
    "genres": [
     "Action & Adventure",
     "Drama",
-    "War & Politics"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Close to The Wire in cast and crew.\nYour people: Michael Kelly.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 7 episodes"
+   "description": "Close to The Man Who Fell to Earth in cast and crew.\nStays good on IMDb for 10.4 hours.\nStreaming on Paramount+.",
+   "runtime": "5 seasons, 65 episodes"
+  },
+  {
+   "id": "tt6905542",
+   "type": "series",
+   "name": "The Dark Crystal: Age of Resistance",
+   "poster": "https://images.metahub.space/poster/medium/tt6905542/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Your people: Jason Isaacs, Taron Egerton, Mark Strong (+5 more).\nStays good on IMDb for 11.3 hours.\nStreaming on Netflix.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
+   "id": "tt3489184",
+   "type": "series",
+   "name": "Constantine",
+   "poster": "https://images.metahub.space/poster/medium/tt3489184/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to The Dark Knight Rises in cast and crew.\nStays good on IMDb for 8.9 hours.",
+   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt9208876",
@@ -750,20 +734,37 @@
    "runtime": "Miniseries, 6 episodes"
   },
   {
-   "id": "tt4181172",
+   "id": "tt0995832",
    "type": "series",
-   "name": "Shooter",
-   "poster": "https://images.metahub.space/poster/medium/tt4181172/img",
+   "name": "Generation Kill",
+   "poster": "https://images.metahub.space/poster/medium/tt0995832/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.5",
+   "releaseInfo": "2008",
+   "imdbRating": "8.4",
    "genres": [
     "Action & Adventure",
     "Drama",
     "War & Politics"
    ],
-   "description": "Close to The Man Who Fell to Earth in cast and crew.\nStays good on IMDb for 16.2 hours.",
-   "runtime": "3 seasons, 31 episodes"
+   "description": "Close to The Wire in cast and crew.\nYour people: Michael Kelly.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt1626038",
+   "type": "series",
+   "name": "The Avengers: Earth's Mightiest Heroes",
+   "poster": "https://images.metahub.space/poster/medium/tt1626038/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to The Avengers in themes.\nStays good on IMDb for 22.4 hours.\nStreaming on Disney+.",
+   "runtime": "2 seasons, 52 episodes"
   },
   {
    "id": "tt2654580",
@@ -783,18 +784,20 @@
    "runtime": "1 season, 13 episodes"
   },
   {
-   "id": "tt13918446",
+   "id": "tt4181172",
    "type": "series",
-   "name": "Harry Potter",
-   "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
+   "name": "Shooter",
+   "poster": "https://images.metahub.space/poster/medium/tt4181172/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "2016",
+   "imdbRating": "7.5",
    "genres": [
     "Action & Adventure",
-    "Sci-Fi & Fantasy"
+    "Drama",
+    "War & Politics"
    ],
-   "description": "Close to The Man in the High Castle in cast and crew.\nYour people: John Lithgow.",
-   "runtime": "1 season, 8 episodes"
+   "description": "Close to The Man Who Fell to Earth in cast and crew.\nStays good on IMDb for 16.2 hours.",
+   "runtime": "3 seasons, 31 episodes"
   },
   {
    "id": "tt4396630",
@@ -829,6 +832,52 @@
    "runtime": "3 seasons, 23 episodes"
   },
   {
+   "id": "tt0436992",
+   "type": "series",
+   "name": "Doctor Who",
+   "poster": "https://images.metahub.space/poster/medium/tt0436992/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: underdog-network.\nStays good on IMDb for 94.1 hours.\nStreaming on Philo, AMC+, Kanopy, Spectrum On Demand.",
+   "runtime": "13 seasons, 153 episodes"
+  },
+  {
+   "id": "tt13918446",
+   "type": "series",
+   "name": "Harry Potter",
+   "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to The Man in the High Castle in cast and crew.\nYour people: John Lithgow.",
+   "runtime": "1 season, 8 episodes"
+  },
+  {
+   "id": "tt2193021",
+   "type": "series",
+   "name": "Arrow",
+   "poster": "https://images.metahub.space/poster/medium/tt2193021/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 147.9 hours.\nClose to The Avengers in themes.\nStreaming on Prime Video.",
+   "runtime": "8 seasons, 170 episodes"
+  },
+  {
    "id": "tt0883772",
    "type": "series",
    "name": "Man vs. Wild",
@@ -844,68 +893,19 @@
    "runtime": "7 seasons, 66 episodes"
   },
   {
-   "id": "tt1600194",
+   "id": "tt0118480",
    "type": "series",
-   "name": "Hawaii Five-0",
-   "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
+   "name": "Stargate SG-1",
+   "poster": "https://images.metahub.space/poster/medium/tt0118480/img",
    "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "7.4",
+   "releaseInfo": "1997",
+   "imdbRating": "8.4",
    "genres": [
     "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 132.6 hours.\nClose to Cowboys & Aliens in cast and crew.\nStreaming on Netflix, Paramount+.",
-   "runtime": "10 seasons, 240 episodes"
-  },
-  {
-   "id": "tt2189461",
-   "type": "series",
-   "name": "Marco Polo",
-   "poster": "https://images.metahub.space/poster/medium/tt2189461/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Close to Barry in cast and crew.\nStays good on IMDb for 13.7 hours.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 20 episodes"
-  },
-  {
-   "id": "tt1626038",
-   "type": "series",
-   "name": "The Avengers: Earth's Mightiest Heroes",
-   "poster": "https://images.metahub.space/poster/medium/tt1626038/img",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Family",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 22.4 hours.\nClose to The Avengers in themes.\nStreaming on Disney+.",
-   "runtime": "2 seasons, 52 episodes"
-  },
-  {
-   "id": "tt1699748",
-   "type": "series",
-   "name": "Hell on Wheels",
-   "poster": "https://images.metahub.space/poster/medium/tt1699748/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Western"
-   ],
-   "description": "Stays good on IMDb for 52.5 hours.\nClose to Lanterns in cast and crew.\nStreaming on Paramount+, Philo, AMC+, Spectrum On Demand, Lionsgate+.",
-   "runtime": "5 seasons, 57 episodes"
+   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 109.4 hours.\nStreaming on Netflix, Prime Video, fuboTV, MGM+, Philo, YouTube TV, Spectrum On Demand.",
+   "runtime": "10 seasons, 214 episodes"
   },
   {
    "id": "tt2930604",
@@ -924,20 +924,35 @@
    "runtime": "4 seasons, 69 episodes"
   },
   {
-   "id": "tt26545355",
+   "id": "tt2189461",
    "type": "series",
-   "name": "Creature Commandos",
-   "poster": "https://images.metahub.space/poster/medium/tt26545355/img",
+   "name": "Marco Polo",
+   "poster": "https://images.metahub.space/poster/medium/tt2189461/img",
    "posterShape": "poster",
-   "releaseInfo": "2024",
-   "imdbRating": "7.8",
+   "releaseInfo": "2014",
+   "imdbRating": "7.9",
    "genres": [
     "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
+    "Drama"
    ],
-   "description": "Close to Movie 43 in cast and crew.\nStays good on IMDb for 5.7 hours.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 8 episodes"
+   "description": "Close to Barry in cast and crew.\nStays good on IMDb for 13.7 hours.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt1600194",
+   "type": "series",
+   "name": "Hawaii Five-0",
+   "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 132.6 hours.\nClose to Cowboys & Aliens in cast and crew.\nStreaming on Netflix, Paramount+.",
+   "runtime": "10 seasons, 240 episodes"
   },
   {
    "id": "tt13622776",
@@ -957,82 +972,36 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
-   "id": "tt0436992",
+   "id": "tt26545355",
    "type": "series",
-   "name": "Doctor Who",
-   "poster": "https://images.metahub.space/poster/medium/tt0436992/img",
+   "name": "Creature Commandos",
+   "poster": "https://images.metahub.space/poster/medium/tt26545355/img",
    "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.5",
+   "releaseInfo": "2024",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to Movie 43 in cast and crew.\nStays good on IMDb for 5.7 hours.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 8 episodes"
+  },
+  {
+   "id": "tt1699748",
+   "type": "series",
+   "name": "Hell on Wheels",
+   "poster": "https://images.metahub.space/poster/medium/tt1699748/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "8.3",
    "genres": [
     "Action & Adventure",
     "Drama",
-    "Sci-Fi & Fantasy"
+    "Western"
    ],
-   "description": "Narrative match: underdog-network.\nStays good on IMDb for 94.1 hours.\nStreaming on Philo, AMC+, Kanopy, Spectrum On Demand.",
-   "runtime": "13 seasons, 153 episodes"
-  },
-  {
-   "id": "tt2193021",
-   "type": "series",
-   "name": "Arrow",
-   "poster": "https://images.metahub.space/poster/medium/tt2193021/img",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 147.9 hours.\nClose to Nikita in cast and crew.\nStreaming on Prime Video.",
-   "runtime": "8 seasons, 170 episodes"
-  },
-  {
-   "id": "tt0118480",
-   "type": "series",
-   "name": "Stargate SG-1",
-   "poster": "https://images.metahub.space/poster/medium/tt0118480/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 109.4 hours.\nStreaming on Netflix, Prime Video, fuboTV, MGM+, Philo, YouTube TV, Spectrum On Demand.",
-   "runtime": "10 seasons, 214 episodes"
-  },
-  {
-   "id": "tt6682754",
-   "type": "series",
-   "name": "Jean-Claude Van Johnson",
-   "poster": "https://images.metahub.space/poster/medium/tt6682754/img",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Close to Spider-Man: Across the Spider-Verse in cast and crew.\nShares David Callaham (creator) with Spider-Man: Across the Spider-Verse (loved).\nStreaming on Prime Video.",
-   "runtime": "1 season, 6 episodes"
-  },
-  {
-   "id": "tt11621710",
-   "type": "series",
-   "name": "MacGruber",
-   "poster": "https://images.metahub.space/poster/medium/tt11621710/img",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "imdbRating": "7.1",
-   "genres": [
-    "Action & Adventure",
-    "Comedy"
-   ],
-   "description": "Your people: Laurence Fishburne, Sam Elliott.\nClose to Palm Springs in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
-   "runtime": "1 season, 8 episodes"
+   "description": "Stays good on IMDb for 52.5 hours.\nClose to Lanterns in cast and crew.\nStreaming on Paramount+, Philo, AMC+, Spectrum On Demand, Lionsgate+.",
+   "runtime": "5 seasons, 57 episodes"
   },
   {
    "id": "tt6317068",
@@ -1052,6 +1021,56 @@
    "runtime": "3 seasons, 36 episodes"
   },
   {
+   "id": "tt0772145",
+   "type": "series",
+   "name": "Wolverine and the X-Men",
+   "poster": "https://images.metahub.space/poster/medium/tt0772145/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to X-Men '97 in themes.\nClose to Thor: Ragnarok in cast and crew.\nStreaming on Disney+.",
+   "runtime": "1 season, 26 episodes"
+  },
+  {
+   "id": "tt6682754",
+   "type": "series",
+   "name": "Jean-Claude Van Johnson",
+   "poster": "https://images.metahub.space/poster/medium/tt6682754/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Close to Spider-Man: Across the Spider-Verse in cast and crew.\nShares David Callaham (creator) with Spider-Man: Across the Spider-Verse (loved).\nStreaming on Prime Video.",
+   "runtime": "1 season, 6 episodes"
+  },
+  {
+   "id": "tt0103584",
+   "type": "series",
+   "name": "X-Men",
+   "poster": "https://images.metahub.space/poster/medium/tt0103584/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to X-Men '97 in themes.\nStays good on IMDb for 26.1 hours.\nStreaming on Disney+.",
+   "runtime": "5 seasons, 76 episodes"
+  },
+  {
    "id": "tt2006374",
    "type": "series",
    "name": "Copper",
@@ -1067,19 +1086,20 @@
    "runtime": "2 seasons, 23 episodes"
   },
   {
-   "id": "tt10580064",
+   "id": "tt6025022",
    "type": "series",
-   "name": "Most Dangerous Game",
-   "poster": "https://images.metahub.space/poster/medium/tt10580064/img",
+   "name": "Justice League Unlimited",
+   "poster": "https://images.metahub.space/poster/medium/tt6025022/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "6.6",
+   "releaseInfo": "2004",
+   "imdbRating": "8.7",
    "genres": [
     "Action & Adventure",
-    "Drama"
+    "Animation",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Close to Prison Break in cast and crew.\nYour people: Christoph Waltz.",
-   "runtime": "2 seasons, 27 episodes"
+   "description": "Stays good on IMDb for 17 hours.\nClose to The Avengers in themes.\nStreaming on HBO Max.",
+   "runtime": "3 seasons, 39 episodes"
   },
   {
    "id": "tt36594331",
@@ -1098,115 +1118,64 @@
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt0772145",
+   "id": "tt10580064",
    "type": "series",
-   "name": "Wolverine and the X-Men",
-   "poster": "https://images.metahub.space/poster/medium/tt0772145/img",
+   "name": "Most Dangerous Game",
+   "poster": "https://images.metahub.space/poster/medium/tt10580064/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to Thor: Ragnarok in cast and crew.\nClose to X-Men '97 in themes.\nStreaming on Disney+.",
-   "runtime": "1 season, 26 episodes"
-  },
-  {
-   "id": "tt5180504",
-   "type": "series",
-   "name": "The Witcher",
-   "poster": "https://images.metahub.space/poster/medium/tt5180504/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to X-Men '97 in cast and crew.\nStays good on IMDb for 13.6 hours.\nStreaming on Netflix.",
-   "runtime": "4 seasons, 32 episodes"
-  },
-  {
-   "id": "tt6025022",
-   "type": "series",
-   "name": "Justice League Unlimited",
-   "poster": "https://images.metahub.space/poster/medium/tt6025022/img",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 17 hours.\nClose to Castlevania in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "3 seasons, 39 episodes"
-  },
-  {
-   "id": "tt0118379",
-   "type": "series",
-   "name": "La Femme Nikita",
-   "poster": "https://images.metahub.space/poster/medium/tt0118379/img",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "imdbRating": "7.5",
+   "releaseInfo": "2020",
+   "imdbRating": "6.6",
    "genres": [
     "Action & Adventure",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 64.4 hours.\nClose to 24 in cast and crew.\nStreaming on Howdy.",
-   "runtime": "5 seasons, 96 episodes"
+   "description": "Close to Prison Break in cast and crew.\nYour people: Christoph Waltz.",
+   "runtime": "2 seasons, 27 episodes"
   },
   {
-   "id": "tt18923754",
+   "id": "tt11621710",
    "type": "series",
-   "name": "Daredevil: Born Again",
-   "poster": "https://images.metahub.space/poster/medium/tt18923754/img",
+   "name": "MacGruber",
+   "poster": "https://images.metahub.space/poster/medium/tt11621710/img",
    "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "8.1",
+   "releaseInfo": "2021",
+   "imdbRating": "7.1",
    "genres": [
     "Action & Adventure",
-    "Crime",
-    "Drama"
+    "Comedy"
    ],
-   "description": "Close to Loki in cast and crew.\nStays good on IMDb for 20 hours.\nStreaming on Disney+.",
-   "runtime": "2 seasons, 17 episodes"
+   "description": "Your people: Laurence Fishburne, Sam Elliott.\nClose to Palm Springs in cast and crew.\nStreaming on Peacock, Peacock Premium+.",
+   "runtime": "1 season, 8 episodes"
   },
   {
-   "id": "tt8599532",
+   "id": "tt0112175",
    "type": "series",
-   "name": "Young Sherlock",
-   "poster": "https://images.metahub.space/poster/medium/tt8599532/img",
+   "name": "Spider-Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0112175/img",
    "posterShape": "poster",
-   "releaseInfo": "2026",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Mystery"
-   ],
-   "description": "Close to The Gentlemen in cast and crew.\nStays good on IMDb for 4.5 hours.\nStreaming on Prime Video.",
-   "runtime": "2 seasons, 11 episodes"
-  },
-  {
-   "id": "tt0103584",
-   "type": "series",
-   "name": "X-Men",
-   "poster": "https://images.metahub.space/poster/medium/tt0103584/img",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
+   "releaseInfo": "1994",
    "imdbRating": "8.4",
    "genres": [
     "Action & Adventure",
-    "Animation",
-    "Kids",
-    "Sci-Fi & Fantasy"
+    "Animation"
    ],
-   "description": "Stays good on IMDb for 26.1 hours.\nClose to X-Men '97 in cast and crew.\nStreaming on Disney+.",
-   "runtime": "5 seasons, 76 episodes"
+   "description": "Close to The Avengers in cast and crew.\nStays good on IMDb for 42.7 hours.\nStreaming on Disney+.",
+   "runtime": "5 seasons, 65 episodes"
+  },
+  {
+   "id": "tt4136774",
+   "type": "series",
+   "name": "The Ministry of Time",
+   "poster": "https://images.metahub.space/poster/medium/tt4136774/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Narrative match: time-as-redemption.\nStays good on IMDb for 32.3 hours.\nStreaming on ViX.",
+   "runtime": "4 seasons, 42 episodes"
   },
   {
    "id": "tt1286039",
@@ -1225,19 +1194,65 @@
    "runtime": "2 seasons, 40 episodes"
   },
   {
-   "id": "tt0112175",
+   "id": "tt18923754",
    "type": "series",
-   "name": "Spider-Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0112175/img",
+   "name": "Daredevil: Born Again",
+   "poster": "https://images.metahub.space/poster/medium/tt18923754/img",
    "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.4",
+   "releaseInfo": "2025",
+   "imdbRating": "8.1",
    "genres": [
     "Action & Adventure",
-    "Animation"
+    "Crime",
+    "Drama"
    ],
-   "description": "Close to The Avengers in cast and crew.\nStays good on IMDb for 42.7 hours.\nStreaming on Disney+.",
-   "runtime": "5 seasons, 65 episodes"
+   "description": "Close to Loki in cast and crew.\nStays good on IMDb for 20 hours.\nStreaming on Disney+.",
+   "runtime": "2 seasons, 17 episodes"
+  },
+  {
+   "id": "tt0118379",
+   "type": "series",
+   "name": "La Femme Nikita",
+   "poster": "https://images.metahub.space/poster/medium/tt0118379/img",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 64.4 hours.\nClose to 24 in cast and crew.\nStreaming on Howdy.",
+   "runtime": "5 seasons, 96 episodes"
+  },
+  {
+   "id": "tt5180504",
+   "type": "series",
+   "name": "The Witcher",
+   "poster": "https://images.metahub.space/poster/medium/tt5180504/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to X-Men '97 in cast and crew.\nStays good on IMDb for 13.6 hours.\nStreaming on Netflix.",
+   "runtime": "4 seasons, 32 episodes"
+  },
+  {
+   "id": "tt8599532",
+   "type": "series",
+   "name": "Young Sherlock",
+   "poster": "https://images.metahub.space/poster/medium/tt8599532/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Mystery"
+   ],
+   "description": "Close to The Gentlemen in cast and crew.\nStays good on IMDb for 4.5 hours.\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 11 episodes"
   },
   {
    "id": "tt5614844",
@@ -1256,19 +1271,69 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt4136774",
+   "id": "tt0105946",
    "type": "series",
-   "name": "The Ministry of Time",
-   "poster": "https://images.metahub.space/poster/medium/tt4136774/img",
+   "name": "Babylon 5",
+   "poster": "https://images.metahub.space/poster/medium/tt0105946/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.2",
+   "releaseInfo": "1994",
+   "imdbRating": "8.4",
    "genres": [
     "Action & Adventure",
-    "Drama"
+    "Drama",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: time-as-redemption.\nStays good on IMDb for 32.3 hours.\nStreaming on ViX.",
-   "runtime": "4 seasons, 42 episodes"
+   "description": "Narrative match: civilization-is-a-story, found-family, revolution-last-resort (+2 more).\nStays good on IMDb for 65.1 hours.",
+   "runtime": "5 seasons, 110 episodes"
+  },
+  {
+   "id": "tt16027074",
+   "type": "series",
+   "name": "Your Friendly Neighborhood Spider-Man",
+   "poster": "https://images.metahub.space/poster/medium/tt16027074/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to X-Men '97 in cast and crew.\nClose to Doctor Strange in the Multiverse of Madness in themes.\nStreaming on Disney+.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt10233448",
+   "type": "series",
+   "name": "Vinland Saga",
+   "poster": "https://images.metahub.space/poster/medium/tt10233448/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.8",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Drama",
+    "War & Politics"
+   ],
+   "description": "Narrative match: moral-injury, nature-reasserts-itself, power-demands-cruelty (+3 more).\nStays good on IMDb for 36.5 hours.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll, HiDive, Hidive.",
+   "runtime": "2 seasons, 48 episodes"
+  },
+  {
+   "id": "tt0279600",
+   "type": "series",
+   "name": "Smallville",
+   "poster": "https://images.metahub.space/poster/medium/tt0279600/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 157.2 hours.\nClose to Heroes in cast and crew.\nStreaming on Hulu.",
+   "runtime": "10 seasons, 216 episodes"
   },
   {
    "id": "tt2393813",
@@ -1304,6 +1369,22 @@
    "runtime": "3 seasons, 55 episodes"
   },
   {
+   "id": "tt1043813",
+   "type": "series",
+   "name": "Titans",
+   "poster": "https://images.metahub.space/poster/medium/tt1043813/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 18.8 hours.\nClose to Mr. & Mrs. Smith in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "4 seasons, 49 episodes"
+  },
+  {
    "id": "tt3865236",
    "type": "series",
    "name": "Into the Badlands",
@@ -1318,6 +1399,21 @@
    ],
    "description": "Stays good on IMDb for 25.8 hours.\nClose to Pantheon in cast and crew.\nStreaming on Philo, AMC+, Spectrum On Demand.",
    "runtime": "3 seasons, 32 episodes"
+  },
+  {
+   "id": "tt2322158",
+   "type": "series",
+   "name": "Crisis",
+   "poster": "https://images.metahub.space/poster/medium/tt2322158/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action & Adventure",
+    "Mystery"
+   ],
+   "description": "Stays good on IMDb for 8.2 hours.\nYour people: Gillian Anderson.",
+   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt5052460",
@@ -1337,67 +1433,20 @@
    "runtime": "2 seasons, 26 episodes"
   },
   {
-   "id": "tt16027074",
+   "id": "tt4565380",
    "type": "series",
-   "name": "Your Friendly Neighborhood Spider-Man",
-   "poster": "https://images.metahub.space/poster/medium/tt16027074/img",
+   "name": "Fauda",
+   "poster": "https://images.metahub.space/poster/medium/tt4565380/img",
    "posterShape": "poster",
-   "releaseInfo": "2025",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to X-Men '97 in cast and crew.\nStays good on IMDb for 5.6 hours.\nStreaming on Disney+.",
-   "runtime": "2 seasons, 20 episodes"
-  },
-  {
-   "id": "tt2322158",
-   "type": "series",
-   "name": "Crisis",
-   "poster": "https://images.metahub.space/poster/medium/tt2322158/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.0",
-   "genres": [
-    "Action & Adventure",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 8.2 hours.\nYour people: Gillian Anderson.",
-   "runtime": "1 season, 13 episodes"
-  },
-  {
-   "id": "tt0105946",
-   "type": "series",
-   "name": "Babylon 5",
-   "poster": "https://images.metahub.space/poster/medium/tt0105946/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.4",
+   "releaseInfo": "2015",
+   "imdbRating": "8.3",
    "genres": [
     "Action & Adventure",
     "Drama",
-    "Sci-Fi & Fantasy"
+    "War & Politics"
    ],
-   "description": "Narrative match: civilization-is-a-story, found-family, revolution-last-resort (+2 more).\nStays good on IMDb for 65.1 hours.",
-   "runtime": "5 seasons, 110 episodes"
-  },
-  {
-   "id": "tt0279600",
-   "type": "series",
-   "name": "Smallville",
-   "poster": "https://images.metahub.space/poster/medium/tt0279600/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 157.2 hours.\nClose to Heroes in cast and crew.\nStreaming on Hulu.",
-   "runtime": "10 seasons, 216 episodes"
+   "description": "Narrative match: complicity-by-inaction, moral-injury, radicalization-arc (+1 more).\nStays good on IMDb for 43.2 hours.\nStreaming on Netflix.",
+   "runtime": "5 seasons, 59 episodes"
   },
   {
    "id": "tt2402137",
@@ -1416,37 +1465,21 @@
    "runtime": "2 seasons, 20 episodes"
   },
   {
-   "id": "tt1043813",
+   "id": "tt0346314",
    "type": "series",
-   "name": "Titans",
-   "poster": "https://images.metahub.space/poster/medium/tt1043813/img",
+   "name": "Ghost in the Shell: Stand Alone Complex",
+   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
    "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "7.4",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 18.8 hours.\nClose to Mr. & Mrs. Smith in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "4 seasons, 49 episodes"
-  },
-  {
-   "id": "tt10233448",
-   "type": "series",
-   "name": "Vinland Saga",
-   "poster": "https://images.metahub.space/poster/medium/tt10233448/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.8",
+   "releaseInfo": "2002",
+   "imdbRating": "8.5",
    "genres": [
     "Action & Adventure",
     "Animation",
-    "Drama",
-    "War & Politics"
+    "Crime",
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: moral-injury, nature-reasserts-itself, power-demands-cruelty (+3 more).\nStays good on IMDb for 36.5 hours.\nStreaming on Netflix, Prime Video, Hulu, Crunchyroll, HiDive, Hidive.",
-   "runtime": "2 seasons, 48 episodes"
+   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
+   "runtime": "2 seasons, 52 episodes"
   },
   {
    "id": "tt5580664",
@@ -1466,36 +1499,38 @@
    "runtime": "8 seasons, 76 episodes"
   },
   {
-   "id": "tt4565380",
+   "id": "tt12590266",
    "type": "series",
-   "name": "Fauda",
-   "poster": "https://images.metahub.space/poster/medium/tt4565380/img",
+   "name": "Cyberpunk: Edgerunners",
+   "poster": "https://images.metahub.space/poster/medium/tt12590266/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
+   "releaseInfo": "2022",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Crime",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: radicalization-arc, revolution-last-resort.\nStays good on IMDb for 19.4 hours.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 20 episodes"
+  },
+  {
+   "id": "tt0187636",
+   "type": "series",
+   "name": "Farscape",
+   "poster": "https://images.metahub.space/poster/medium/tt0187636/img",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
    "imdbRating": "8.3",
    "genres": [
     "Action & Adventure",
     "Drama",
-    "War & Politics"
+    "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: complicity-by-inaction, moral-injury, radicalization-arc (+1 more).\nStays good on IMDb for 43.2 hours.\nStreaming on Netflix.",
-   "runtime": "5 seasons, 59 episodes"
-  },
-  {
-   "id": "tt11000902",
-   "type": "series",
-   "name": "Our Flag Means Death",
-   "poster": "https://images.metahub.space/poster/medium/tt11000902/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 17 hours.\nClose to Jojo Rabbit in cast and crew.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 18 episodes"
+   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 60.7 hours.\nStreaming on Prime Video, fuboTV, Peacock, Peacock Premium+, Shout! Factory.",
+   "runtime": "4 seasons, 88 episodes"
   },
   {
    "id": "tt1103987",
@@ -1515,20 +1550,20 @@
    "runtime": "5 seasons, 77 episodes"
   },
   {
-   "id": "tt9900092",
+   "id": "tt11000902",
    "type": "series",
-   "name": "Motherland: Fort Salem",
-   "poster": "https://images.metahub.space/poster/medium/tt9900092/img",
+   "name": "Our Flag Means Death",
+   "poster": "https://images.metahub.space/poster/medium/tt11000902/img",
    "posterShape": "poster",
-   "releaseInfo": "2020",
-   "imdbRating": "7.3",
+   "releaseInfo": "2022",
+   "imdbRating": "7.7",
    "genres": [
     "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
+    "Comedy",
+    "Drama"
    ],
-   "description": "Close to The Other Guys in cast and crew.\nStays good on IMDb for 26.4 hours.",
-   "runtime": "3 seasons, 30 episodes"
+   "description": "Stays good on IMDb for 17 hours.\nClose to Jojo Rabbit in cast and crew.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 18 episodes"
   },
   {
    "id": "tt1074206",
@@ -1543,58 +1578,24 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to Bad Monkey in cast and crew.\nStays good on IMDb for 5.5 hours.",
+   "description": "Close to Bad Monkey in cast and crew.\nClose to Oblivion in themes.",
    "runtime": "1 season, 10 episodes"
   },
   {
-   "id": "tt1132290",
+   "id": "tt9900092",
    "type": "series",
-   "name": "Warehouse 13",
-   "poster": "https://images.metahub.space/poster/medium/tt1132290/img",
+   "name": "Motherland: Fort Salem",
+   "poster": "https://images.metahub.space/poster/medium/tt9900092/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action & Adventure",
-    "Comedy",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 55.1 hours.\nClose to Prison Break in cast and crew.",
-   "runtime": "5 seasons, 64 episodes"
-  },
-  {
-   "id": "tt33204697",
-   "type": "series",
-   "name": "Secret Level",
-   "poster": "https://images.metahub.space/poster/medium/tt33204697/img",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
+   "releaseInfo": "2020",
    "imdbRating": "7.3",
    "genres": [
     "Action & Adventure",
-    "Animation",
+    "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Close to Love, Death & Robots in cast and crew.\nClose to Arcane in themes.\nStreaming on Prime Video.",
-   "runtime": "2 seasons, 15 episodes"
-  },
-  {
-   "id": "tt0346314",
-   "type": "series",
-   "name": "Ghost in the Shell: Stand Alone Complex",
-   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Crime",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
-   "runtime": "2 seasons, 52 episodes"
+   "description": "Close to The Other Guys in cast and crew.\nStays good on IMDb for 26.4 hours.",
+   "runtime": "3 seasons, 30 episodes"
   }
  ]
 }

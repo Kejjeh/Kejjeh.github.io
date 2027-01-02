@@ -287,7 +287,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Shares Juan José Campanella (writer) with Halt and Catch Fire (loved), House (loved).\nFans of Prisoners love it too.",
+   "description": "Fans of Prisoners love it too.\nShares Juan José Campanella (writer) with Halt and Catch Fire (loved), House (loved).",
    "runtime": "130 min"
   },
   {
@@ -403,21 +403,6 @@
    "runtime": "45 min"
   },
   {
-   "id": "tt0041959",
-   "type": "movie",
-   "name": "The Third Man",
-   "poster": "https://images.metahub.space/poster/medium/tt0041959/img",
-   "posterShape": "poster",
-   "releaseInfo": "1949",
-   "imdbRating": "8.1",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shutter Island in themes.\nStreaming on IndieFlix, Cineverse, Lionsgate+, BFI Player, IndieFlix Shorts, Artiflix.",
-   "runtime": "105 min"
-  },
-  {
    "id": "tt6380520",
    "type": "movie",
    "name": "Dhuruvangal Pathinaaru",
@@ -433,6 +418,21 @@
    ],
    "description": "Close to Se7en in themes.\nStory like Training Day.",
    "runtime": "106 min"
+  },
+  {
+   "id": "tt0041959",
+   "type": "movie",
+   "name": "The Third Man",
+   "poster": "https://images.metahub.space/poster/medium/tt0041959/img",
+   "posterShape": "poster",
+   "releaseInfo": "1949",
+   "imdbRating": "8.1",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shutter Island in themes.\nStreaming on IndieFlix, Cineverse, Lionsgate+, BFI Player, IndieFlix Shorts, Artiflix.",
+   "runtime": "105 min"
   },
   {
    "id": "tt7822438",
@@ -478,7 +478,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Shōgun in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Shōgun in themes.\nFans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "88 min"
   },
   {
@@ -768,7 +768,7 @@
     "Mystery",
     "Science Fiction"
    ],
-   "description": "Story like Project Hail Mary.\nClose to Dream Scenario in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Dream Scenario in themes.\nStory like Project Hail Mary.\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "167 min"
   },
   {
@@ -785,7 +785,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Prisoners.\nClose to Dark in themes.",
+   "description": "Close to Dark in themes.\nStory like Prisoners.",
    "runtime": "128 min"
   },
   {
@@ -863,7 +863,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Close to True Detective in themes.\nStory like Black Doves.\nStreaming on Prime Video, YouTube TV, Criterion Channel.",
+   "description": "Close to True Detective in themes.\nStory like Black Doves.\nStreaming on YouTube TV.",
    "runtime": "88 min"
   },
   {
@@ -878,7 +878,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Story like Prisoners.\nClose to Prison Break in themes.",
+   "description": "Close to Prison Break in themes.\nStory like Prisoners.",
    "runtime": "111 min"
   },
   {
@@ -1041,7 +1041,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Close to Godzilla Minus One in cast and crew.\nShares Minami Ichikawa (producer) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).\nStreaming on Prime Video, MUBI.",
+   "description": "Close to Godzilla Minus One in cast and crew.\nClose to Saltburn in themes.\nStreaming on Prime Video, MUBI.",
    "runtime": "125 min"
   },
   {
@@ -1318,7 +1318,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Black Hawk Down.\nFans of Downfall love it too.\nStreaming on Kocowa, ARROW.",
+   "description": "Story like Black Hawk Down.\nClose to Counterpart in themes.\nStreaming on Kocowa, ARROW.",
    "runtime": "108 min"
   },
   {
@@ -1334,7 +1334,7 @@
     "Mystery",
     "Thriller"
    ],
-   "description": "Story like Shutter Island.\nClose to The Leftovers in themes.",
+   "description": "Close to The Leftovers in themes.\nStory like Shutter Island.",
    "runtime": "123 min"
   },
   {
@@ -1557,22 +1557,6 @@
    "runtime": "103 min"
   },
   {
-   "id": "tt0765443",
-   "type": "movie",
-   "name": "Eastern Promises",
-   "poster": "https://images.metahub.space/poster/medium/tt0765443/img",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "description": "Fans of Children of Men love it too.\nClose to In Bruges in cast and crew.",
-   "runtime": "100 min"
-  },
-  {
    "id": "tt7668870",
    "type": "movie",
    "name": "Searching",
@@ -1587,6 +1571,22 @@
    ],
    "description": "Fans of Game Night love it too.\nYour people: John Cho.",
    "runtime": "102 min"
+  },
+  {
+   "id": "tt0765443",
+   "type": "movie",
+   "name": "Eastern Promises",
+   "poster": "https://images.metahub.space/poster/medium/tt0765443/img",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "Fans of Children of Men love it too.\nClose to In Bruges in cast and crew.",
+   "runtime": "100 min"
   },
   {
    "id": "tt0120802",

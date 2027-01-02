@@ -79,22 +79,6 @@
    "runtime": "2 seasons, 24 episodes"
   },
   {
-   "id": "tt0851851",
-   "type": "series",
-   "name": "Terminator: The Sarah Connor Chronicles",
-   "poster": "https://images.metahub.space/poster/medium/tt0851851/img",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to War of the Worlds in cast and crew.\nStays good on IMDb for 15.5 hours.",
-   "runtime": "2 seasons, 31 episodes"
-  },
-  {
    "id": "tt11198330",
    "type": "series",
    "name": "House of the Dragon",
@@ -109,6 +93,22 @@
    ],
    "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nStays good on IMDb for 25.2 hours.\nStreaming on HBO Max, Spectrum On Demand.",
    "runtime": "3 seasons, 26 episodes"
+  },
+  {
+   "id": "tt0851851",
+   "type": "series",
+   "name": "Terminator: The Sarah Connor Chronicles",
+   "poster": "https://images.metahub.space/poster/medium/tt0851851/img",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to War of the Worlds in cast and crew.\nStays good on IMDb for 15.5 hours.",
+   "runtime": "2 seasons, 31 episodes"
   },
   {
    "id": "tt5232792",
@@ -175,6 +175,22 @@
    "runtime": "3 seasons, 24 episodes"
   },
   {
+   "id": "tt0485301",
+   "type": "series",
+   "name": "Torchwood",
+   "poster": "https://images.metahub.space/poster/medium/tt0485301/img",
+   "posterShape": "poster",
+   "releaseInfo": "2006",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: conspiracy-destroys-you, underdog-network.\nStays good on IMDb for 21.1 hours.",
+   "runtime": "4 seasons, 41 episodes"
+  },
+  {
    "id": "tt1520211",
    "type": "series",
    "name": "The Walking Dead",
@@ -207,20 +223,20 @@
    "runtime": "3 seasons, 30 episodes"
   },
   {
-   "id": "tt0485301",
+   "id": "tt8694364",
    "type": "series",
-   "name": "Torchwood",
-   "poster": "https://images.metahub.space/poster/medium/tt0485301/img",
+   "name": "Years and Years",
+   "poster": "https://images.metahub.space/poster/medium/tt8694364/img",
    "posterShape": "poster",
-   "releaseInfo": "2006",
-   "imdbRating": "7.7",
+   "releaseInfo": "2019",
+   "imdbRating": "8.3",
    "genres": [
-    "Action & Adventure",
     "Drama",
-    "Sci-Fi & Fantasy"
+    "Sci-Fi & Fantasy",
+    "War & Politics"
    ],
-   "description": "Narrative match: conspiracy-destroys-you, underdog-network.\nStays good on IMDb for 21.1 hours.",
-   "runtime": "4 seasons, 41 episodes"
+   "description": "Narrative match: civilization-is-a-story, complicity-by-inaction, conspiracy-destroys-you (+4 more).\nStays good on IMDb for 7.6 hours.\nStreaming on HBO Max.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt10466872",
@@ -239,38 +255,6 @@
    "runtime": "2 seasons, 14 episodes"
   },
   {
-   "id": "tt8694364",
-   "type": "series",
-   "name": "Years and Years",
-   "poster": "https://images.metahub.space/poster/medium/tt8694364/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy",
-    "War & Politics"
-   ],
-   "description": "Narrative match: civilization-is-a-story, complicity-by-inaction, conspiracy-destroys-you (+4 more).\nStays good on IMDb for 7.6 hours.\nStreaming on HBO Max.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
-   "id": "tt5171438",
-   "type": "series",
-   "name": "Star Trek: Discovery",
-   "poster": "https://images.metahub.space/poster/medium/tt5171438/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "6.9",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to The Man Who Fell to Earth in cast and crew.\nStays good on IMDb for 10.4 hours.\nStreaming on Paramount+.",
-   "runtime": "5 seasons, 65 episodes"
-  },
-  {
    "id": "tt4122068",
    "type": "series",
    "name": "Humans",
@@ -285,22 +269,6 @@
    ],
    "description": "Narrative match: body-as-prison, forbidden-knowledge.\nStays good on IMDb for 18 hours.\nStreaming on Prime Video, Peacock.",
    "runtime": "3 seasons, 24 episodes"
-  },
-  {
-   "id": "tt6905542",
-   "type": "series",
-   "name": "The Dark Crystal: Age of Resistance",
-   "poster": "https://images.metahub.space/poster/medium/tt6905542/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Your people: Jason Isaacs, Taron Egerton, Mark Strong (+5 more).\nStays good on IMDb for 11.3 hours.\nStreaming on Netflix.",
-   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt0374455",
@@ -319,6 +287,38 @@
    "runtime": "5 seasons, 100 episodes"
   },
   {
+   "id": "tt5171438",
+   "type": "series",
+   "name": "Star Trek: Discovery",
+   "poster": "https://images.metahub.space/poster/medium/tt5171438/img",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Close to The Man Who Fell to Earth in cast and crew.\nStays good on IMDb for 10.4 hours.\nStreaming on Paramount+.",
+   "runtime": "5 seasons, 65 episodes"
+  },
+  {
+   "id": "tt6905542",
+   "type": "series",
+   "name": "The Dark Crystal: Age of Resistance",
+   "poster": "https://images.metahub.space/poster/medium/tt6905542/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action & Adventure",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Your people: Jason Isaacs, Taron Egerton, Mark Strong (+5 more).\nStays good on IMDb for 11.3 hours.\nStreaming on Netflix.",
+   "runtime": "1 season, 10 episodes"
+  },
+  {
    "id": "tt5607976",
    "type": "series",
    "name": "His Dark Materials",
@@ -333,23 +333,6 @@
    ],
    "description": "Narrative match: civilization-is-a-story, underdog-network.\nStays good on IMDb for 16.8 hours.\nStreaming on HBO Max.",
    "runtime": "3 seasons, 23 episodes"
-  },
-  {
-   "id": "tt13622776",
-   "type": "series",
-   "name": "Ahsoka",
-   "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "7.4",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy",
-    "War & Politics"
-   ],
-   "description": "Close to War of the Worlds in cast and crew.\nStays good on IMDb for 5.9 hours.\nStreaming on Disney+, Hulu.",
-   "runtime": "2 seasons, 16 episodes"
   },
   {
    "id": "tt0436992",
@@ -383,6 +366,23 @@
    "runtime": "10 seasons, 214 episodes"
   },
   {
+   "id": "tt13622776",
+   "type": "series",
+   "name": "Ahsoka",
+   "poster": "https://images.metahub.space/poster/medium/tt13622776/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy",
+    "War & Politics"
+   ],
+   "description": "Close to War of the Worlds in cast and crew.\nStays good on IMDb for 5.9 hours.\nStreaming on Disney+, Hulu.",
+   "runtime": "2 seasons, 16 episodes"
+  },
+  {
    "id": "tt0096633",
    "type": "series",
    "name": "Legend of the Galactic Heroes",
@@ -398,6 +398,22 @@
    ],
    "description": "Narrative match: civilization-is-a-story, empires-decline, revolution-last-resort.\nStays good on IMDb for 69.6 hours.",
    "runtime": "4 seasons, 110 episodes"
+  },
+  {
+   "id": "tt1286039",
+   "type": "series",
+   "name": "Stargate Universe",
+   "poster": "https://images.metahub.space/poster/medium/tt1286039/img",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 20.2 hours.\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 40 episodes"
   },
   {
    "id": "tt5180504",
@@ -430,20 +446,20 @@
    "runtime": "5 seasons, 46 episodes"
   },
   {
-   "id": "tt1286039",
+   "id": "tt0105946",
    "type": "series",
-   "name": "Stargate Universe",
-   "poster": "https://images.metahub.space/poster/medium/tt1286039/img",
+   "name": "Babylon 5",
+   "poster": "https://images.metahub.space/poster/medium/tt0105946/img",
    "posterShape": "poster",
-   "releaseInfo": "2009",
-   "imdbRating": "7.6",
+   "releaseInfo": "1994",
+   "imdbRating": "8.4",
    "genres": [
     "Action & Adventure",
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Narrative match: found-family, underdog-network.\nStays good on IMDb for 20.2 hours.\nStreaming on Prime Video.",
-   "runtime": "2 seasons, 40 episodes"
+   "description": "Narrative match: civilization-is-a-story, found-family, revolution-last-resort (+2 more).\nStays good on IMDb for 65.1 hours.",
+   "runtime": "5 seasons, 110 episodes"
   },
   {
    "id": "tt6156584",
@@ -475,38 +491,6 @@
    ],
    "description": "Stays good on IMDb for 25.8 hours.\nClose to Pantheon in cast and crew.\nStreaming on Philo, AMC+, Spectrum On Demand.",
    "runtime": "3 seasons, 32 episodes"
-  },
-  {
-   "id": "tt0105946",
-   "type": "series",
-   "name": "Babylon 5",
-   "poster": "https://images.metahub.space/poster/medium/tt0105946/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: civilization-is-a-story, found-family, revolution-last-resort (+2 more).\nStays good on IMDb for 65.1 hours.",
-   "runtime": "5 seasons, 110 episodes"
-  },
-  {
-   "id": "tt1074206",
-   "type": "series",
-   "name": "The Passage",
-   "poster": "https://images.metahub.space/poster/medium/tt1074206/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "7.2",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Close to Bad Monkey in cast and crew.\nStays good on IMDb for 5.5 hours.",
-   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt12590266",
@@ -543,19 +527,20 @@
    "runtime": "4 seasons, 88 episodes"
   },
   {
-   "id": "tt4209256",
+   "id": "tt1074206",
    "type": "series",
-   "name": "Colony",
-   "poster": "https://images.metahub.space/poster/medium/tt4209256/img",
+   "name": "The Passage",
+   "poster": "https://images.metahub.space/poster/medium/tt1074206/img",
    "posterShape": "poster",
-   "releaseInfo": "2016",
-   "imdbRating": "7.3",
+   "releaseInfo": "2019",
+   "imdbRating": "7.2",
    "genres": [
+    "Action & Adventure",
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 20.9 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 36 episodes"
+   "description": "Close to Bad Monkey in cast and crew.\nClose to Oblivion in themes.",
+   "runtime": "1 season, 10 episodes"
   },
   {
    "id": "tt4192998",
@@ -571,6 +556,21 @@
    ],
    "description": "Narrative match: revolution-last-resort.\nStays good on IMDb for 8.8 hours.\nStreaming on Prime Video.",
    "runtime": "3 seasons, 24 episodes"
+  },
+  {
+   "id": "tt4209256",
+   "type": "series",
+   "name": "Colony",
+   "poster": "https://images.metahub.space/poster/medium/tt4209256/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 20.9 hours.\nClose to The Man in the High Castle in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 36 episodes"
   },
   {
    "id": "tt0244365",
@@ -635,23 +635,6 @@
    "runtime": "3 seasons, 24 episodes"
   },
   {
-   "id": "tt2661044",
-   "type": "series",
-   "name": "The 100",
-   "poster": "https://images.metahub.space/poster/medium/tt2661044/img",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 68.6 hours.\nClose to The Expanse in cast and crew.",
-   "runtime": "7 seasons, 100 episodes"
-  },
-  {
    "id": "tt7222086",
    "type": "series",
    "name": "Made in Abyss",
@@ -667,6 +650,23 @@
    ],
    "description": "Narrative match: body-as-prison, forbidden-knowledge, love-as-only-weapon (+2 more).\nStays good on IMDb for 12.7 hours.\nStreaming on HiDive, Hidive.",
    "runtime": "2 seasons, 25 episodes"
+  },
+  {
+   "id": "tt2661044",
+   "type": "series",
+   "name": "The 100",
+   "poster": "https://images.metahub.space/poster/medium/tt2661044/img",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 68.6 hours.\nClose to The Expanse in cast and crew.",
+   "runtime": "7 seasons, 100 episodes"
   },
   {
    "id": "tt0458290",
@@ -699,7 +699,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 63.2 hours.\nClose to Hannibal in cast and crew.\nStreaming on Paramount+.",
+   "description": "Stays good on IMDb for 63.2 hours.\nStory like Interstellar.\nStreaming on Paramount+.",
    "runtime": "7 seasons, 173 episodes"
   },
   {
@@ -779,7 +779,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 27.6 hours.\nStory like The Green Knight.\nStreaming on Prime Video.",
+   "description": "Stays good on IMDb for 27.6 hours.\nClose to Game of Thrones in themes.\nStreaming on Prime Video.",
    "runtime": "2 seasons, 44 episodes"
   },
   {
@@ -798,6 +798,21 @@
    "runtime": "Miniseries, 4 episodes"
   },
   {
+   "id": "tt4159076",
+   "type": "series",
+   "name": "Dark Matter",
+   "poster": "https://images.metahub.space/poster/medium/tt4159076/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 22.5 hours.\nClose to Alien in themes.",
+   "runtime": "3 seasons, 39 episodes"
+  },
+  {
    "id": "tt9018736",
    "type": "series",
    "name": "Avatar: The Last Airbender",
@@ -813,21 +828,6 @@
    ],
    "description": "Close to Pantheon in cast and crew.\nStays good on IMDb for 2.8 hours.\nStreaming on Netflix.",
    "runtime": "2 seasons, 15 episodes"
-  },
-  {
-   "id": "tt4159076",
-   "type": "series",
-   "name": "Dark Matter",
-   "poster": "https://images.metahub.space/poster/medium/tt4159076/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 22.5 hours.\nClose to Alien in themes.",
-   "runtime": "3 seasons, 39 episodes"
   },
   {
    "id": "tt3843168",
@@ -1037,6 +1037,22 @@
    "runtime": "1 season, 13 episodes"
   },
   {
+   "id": "tt0085106",
+   "type": "series",
+   "name": "V",
+   "poster": "https://images.metahub.space/poster/medium/tt0085106/img",
+   "posterShape": "poster",
+   "releaseInfo": "1983",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action & Adventure",
+    "Drama",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Stays good on IMDb for 3.5 hours.\nClose to Bugonia in themes.\nStreaming on MyOutdoor TV.",
+   "runtime": "Miniseries, 2 episodes"
+  },
+  {
    "id": "tt0086817",
    "type": "series",
    "name": "The Transformers",
@@ -1052,22 +1068,6 @@
    ],
    "description": "Stays good on IMDb for 6.9 hours.\nClose to Scavengers Reign in themes.",
    "runtime": "4 seasons, 95 episodes"
-  },
-  {
-   "id": "tt0085106",
-   "type": "series",
-   "name": "V",
-   "poster": "https://images.metahub.space/poster/medium/tt0085106/img",
-   "posterShape": "poster",
-   "releaseInfo": "1983",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action & Adventure",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Stays good on IMDb for 3.5 hours.\nClose to Bugonia in themes.\nStreaming on MyOutdoor TV.",
-   "runtime": "Miniseries, 2 episodes"
   }
  ]
 }

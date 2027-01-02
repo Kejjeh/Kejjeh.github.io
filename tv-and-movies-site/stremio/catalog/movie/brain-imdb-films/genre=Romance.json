@@ -123,7 +123,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nStory like The Butterfly Effect.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
+   "description": "Fans of Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb love it too.\nClose to Movie 43 in themes.\nStreaming on Prime Video, HBO Max, YouTube TV, Criterion Channel.",
    "runtime": "87 min"
   },
   {
@@ -218,7 +218,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Parasite love it too.\nClose to Howl's Moving Castle in cast and crew.\nStreaming on HBO Max.",
+   "description": "Fans of Parasite love it too.\nClose to 2012 in themes.\nStreaming on HBO Max.",
    "runtime": "106 min"
   },
   {
@@ -234,7 +234,7 @@
     "History",
     "Romance"
    ],
-   "description": "Story like Avatar: The Way of Water.\nClose to The Man in the High Castle in themes.",
+   "description": "Close to The Man in the High Castle in themes.\nStory like Avatar: The Way of Water.",
    "runtime": "367 min"
   },
   {
@@ -280,7 +280,7 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Shares Reina Ueda (actor) with Solo Leveling (loved).\nClose to Warrior in themes.\nStreaming on Crunchyroll.",
+   "description": "Close to Warrior in themes.\nShares Reina Ueda (actor) with Solo Leveling (loved).\nStreaming on Crunchyroll.",
    "runtime": "100 min"
   },
   {
@@ -295,25 +295,8 @@
     "Comedy",
     "Romance"
    ],
-   "description": "Story like Babylon.\nClose to Babylon in themes.\nStreaming on HBO Max.",
+   "description": "Close to Babylon in themes.\nStory like Babylon.\nStreaming on HBO Max.",
    "runtime": "103 min"
-  },
-  {
-   "id": "tt9881586",
-   "type": "movie",
-   "name": "Rascal Does Not Dream of a Dreaming Girl",
-   "poster": "https://images.metahub.space/poster/medium/tt9881586/img",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "imdbRating": "8.3",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Close to American History X in themes.\nShares Masahiro Yokotani (writer) with Steins;Gate.\nStreaming on Crunchyroll.",
-   "runtime": "90 min"
   },
   {
    "id": "tt0063794",
@@ -333,6 +316,23 @@
    "runtime": "422 min"
   },
   {
+   "id": "tt9881586",
+   "type": "movie",
+   "name": "Rascal Does Not Dream of a Dreaming Girl",
+   "poster": "https://images.metahub.space/poster/medium/tt9881586/img",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "imdbRating": "8.3",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "description": "Close to American History X in themes.\nShares Masahiro Yokotani (writer) with Steins;Gate.\nStreaming on Crunchyroll.",
+   "runtime": "90 min"
+  },
+  {
    "id": "tt2358592",
    "type": "movie",
    "name": "Lucia",
@@ -347,6 +347,22 @@
    ],
    "description": "Close to Legion in themes.\nStory like Westworld.\nStreaming on Sun Nxt.",
    "runtime": "136 min"
+  },
+  {
+   "id": "tt0110081",
+   "type": "movie",
+   "name": "To Live",
+   "poster": "https://images.metahub.space/poster/medium/tt0110081/img",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Romance",
+    "War"
+   ],
+   "description": "Close to Babylon in themes.\nStory like Everything Everywhere All at Once.",
+   "runtime": "133 min"
   },
   {
    "id": "tt8652818",
@@ -364,22 +380,6 @@
    ],
    "description": "Close to The Leftovers in themes.\nShares Yoko Kogawa (producer) with Attack on Titan.\nStreaming on Netflix.",
    "runtime": "140 min"
-  },
-  {
-   "id": "tt0110081",
-   "type": "movie",
-   "name": "To Live",
-   "poster": "https://images.metahub.space/poster/medium/tt0110081/img",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Romance",
-    "War"
-   ],
-   "description": "Close to Babylon in themes.\nStory like Everything Everywhere All at Once.",
-   "runtime": "133 min"
   },
   {
    "id": "tt8110330",
@@ -412,22 +412,6 @@
    "runtime": "169 min"
   },
   {
-   "id": "tt0072783",
-   "type": "movie",
-   "name": "Chupke Chupke",
-   "poster": "https://images.metahub.space/poster/medium/tt0072783/img",
-   "posterShape": "poster",
-   "releaseInfo": "1975",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "description": "Shares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStory like Mr. & Mrs. Smith.",
-   "runtime": "145 min"
-  },
-  {
    "id": "tt0053604",
    "type": "movie",
    "name": "The Apartment",
@@ -442,21 +426,6 @@
    ],
    "description": "Close to American Beauty in themes.\nStory like Fear and Loathing in Las Vegas.\nStreaming on Prime Video, fuboTV, MGM+, YouTube TV, TCM.",
    "runtime": "126 min"
-  },
-  {
-   "id": "tt0104860",
-   "type": "movie",
-   "name": "We Are Not Angels",
-   "poster": "https://images.metahub.space/poster/medium/tt0104860/img",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
-   "imdbRating": "8.3",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "description": "Close to Neighbors in themes.\nStory like Preacher.",
-   "runtime": "98 min"
   },
   {
    "id": "tt5312232",
@@ -474,19 +443,20 @@
    "runtime": "170 min"
   },
   {
-   "id": "tt4679210",
+   "id": "tt0072783",
    "type": "movie",
-   "name": "Premam",
-   "poster": "https://images.metahub.space/poster/medium/tt4679210/img",
+   "name": "Chupke Chupke",
+   "poster": "https://images.metahub.space/poster/medium/tt0072783/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
+   "releaseInfo": "1975",
    "imdbRating": "8.3",
    "genres": [
     "Comedy",
+    "Drama",
     "Romance"
    ],
-   "description": "Close to Barbie in themes.\nStory like Dark.",
-   "runtime": "157 min"
+   "description": "Shares Amitabh Bachchan (actor) with The Great Gatsby (loved).\nStory like Mr. & Mrs. Smith.",
+   "runtime": "145 min"
   },
   {
    "id": "tt9052870",
@@ -503,6 +473,36 @@
    ],
    "description": "Close to 22 Jump Street in themes.\nStory like House.\nStreaming on Hulu.",
    "runtime": "146 min"
+  },
+  {
+   "id": "tt0104860",
+   "type": "movie",
+   "name": "We Are Not Angels",
+   "poster": "https://images.metahub.space/poster/medium/tt0104860/img",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "description": "Close to Neighbors in themes.\nStory like Preacher.",
+   "runtime": "98 min"
+  },
+  {
+   "id": "tt4679210",
+   "type": "movie",
+   "name": "Premam",
+   "poster": "https://images.metahub.space/poster/medium/tt4679210/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.3",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "description": "Close to Barbie in themes.\nStory like Dark.",
+   "runtime": "157 min"
   },
   {
    "id": "tt3668162",
@@ -536,6 +536,21 @@
    "runtime": "190 min"
   },
   {
+   "id": "tt0059246",
+   "type": "movie",
+   "name": "Guide",
+   "poster": "https://images.metahub.space/poster/medium/tt0059246/img",
+   "posterShape": "poster",
+   "releaseInfo": "1965",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Ferrari in themes.\nShared genres: Drama, Romance.",
+   "runtime": "183 min"
+  },
+  {
    "id": "tt0050634",
    "type": "movie",
    "name": "The Cranes Are Flying",
@@ -550,21 +565,6 @@
    ],
    "description": "Close to Avengers: Infinity War in themes.\nShared genres: Drama, Romance, War.\nStreaming on Criterion Channel.",
    "runtime": "97 min"
-  },
-  {
-   "id": "tt0059246",
-   "type": "movie",
-   "name": "Guide",
-   "poster": "https://images.metahub.space/poster/medium/tt0059246/img",
-   "posterShape": "poster",
-   "releaseInfo": "1965",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to Ferrari in themes.\nShared genres: Drama, Romance.",
-   "runtime": "183 min"
   },
   {
    "id": "tt21626284",
@@ -958,7 +958,7 @@
     "Romance",
     "War"
    ],
-   "description": "Shares Robert Stack (actor) with Airplane! (loved).\nClose to Downfall in themes.\nStreaming on HBO Max, Criterion Channel.",
+   "description": "Close to Downfall in themes.\nShares Robert Stack (actor) with Airplane! (loved).\nStreaming on HBO Max, Criterion Channel.",
    "runtime": "99 min"
   },
   {
@@ -974,7 +974,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Fans of Parasite love it too.\nClose to Solo Leveling in themes.",
+   "description": "Close to Solo Leveling in themes.\nFans of Parasite love it too.",
    "runtime": "108 min"
   },
   {
@@ -1022,7 +1022,7 @@
     "Romance",
     "War"
    ],
-   "description": "Story like Source Code.\nClose to O Brother, Where Art Thou? in themes.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
+   "description": "Close to O Brother, Where Art Thou? in themes.\nStory like Source Code.\nStreaming on Prime Video, fuboTV, JustWatch TV+, MGM+, FlixFling, Cohen Media, Kino Film Collection, Artiflix.",
    "runtime": "79 min"
   },
   {
@@ -1038,8 +1038,23 @@
     "Romance",
     "War"
    ],
-   "description": "Story like The Adjustment Bureau.\nClose to Lovecraft Country in themes.\nStreaming on Prime Video, YouTube TV.",
+   "description": "Close to Lovecraft Country in themes.\nStory like The Adjustment Bureau.\nStreaming on Prime Video, YouTube TV.",
    "runtime": "171 min"
+  },
+  {
+   "id": "tt0095467",
+   "type": "movie",
+   "name": "A Short Film About Love",
+   "poster": "https://images.metahub.space/poster/medium/tt0095467/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to End of Watch in themes.\nStory like Under the Silver Lake.\nStreaming on Klassiki.",
+   "runtime": "87 min"
   },
   {
    "id": "tt2082197",
@@ -1074,21 +1089,6 @@
    "runtime": "73 min"
   },
   {
-   "id": "tt0095467",
-   "type": "movie",
-   "name": "A Short Film About Love",
-   "poster": "https://images.metahub.space/poster/medium/tt0095467/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to End of Watch in themes.\nStory like Under the Silver Lake.\nStreaming on Klassiki.",
-   "runtime": "87 min"
-  },
-  {
    "id": "tt0025316",
    "type": "movie",
    "name": "It Happened One Night",
@@ -1100,7 +1100,7 @@
     "Comedy",
     "Romance"
    ],
-   "description": "Story like The Town.\nClose to Warrior in themes.\nStreaming on Howdy.",
+   "description": "Close to Warrior in themes.\nStory like The Town.\nStreaming on Howdy.",
    "runtime": "105 min"
   },
   {
@@ -1214,21 +1214,6 @@
    "runtime": "94 min"
   },
   {
-   "id": "tt5082014",
-   "type": "movie",
-   "name": "Charlie",
-   "poster": "https://images.metahub.space/poster/medium/tt5082014/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Story like Howl's Moving Castle.\nClose to The Butterfly Effect in themes.\nStreaming on Sun Nxt.",
-   "runtime": "130 min"
-  },
-  {
    "id": "tt0040725",
    "type": "movie",
    "name": "The Red Shoes",
@@ -1244,19 +1229,19 @@
    "runtime": "133 min"
   },
   {
-   "id": "tt9124428",
+   "id": "tt5082014",
    "type": "movie",
-   "name": "Champion",
-   "poster": "https://images.metahub.space/poster/medium/tt9124428/img",
+   "name": "Charlie",
+   "poster": "https://images.metahub.space/poster/medium/tt5082014/img",
    "posterShape": "poster",
-   "releaseInfo": "2018",
+   "releaseInfo": "2015",
    "imdbRating": "8.1",
    "genres": [
     "Drama",
     "Romance"
    ],
-   "description": "Story like Andor.\nShared genres: Drama, Romance.",
-   "runtime": "129 min"
+   "description": "Story like Howl's Moving Castle.\nClose to The Butterfly Effect in themes.\nStreaming on Sun Nxt.",
+   "runtime": "130 min"
   },
   {
    "id": "tt0428870",
@@ -1272,6 +1257,21 @@
    ],
    "description": "Close to American Fiction in themes.\nStory like The Drama.",
    "runtime": "117 min"
+  },
+  {
+   "id": "tt9124428",
+   "type": "movie",
+   "name": "Champion",
+   "poster": "https://images.metahub.space/poster/medium/tt9124428/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Story like Andor.\nShared genres: Drama, Romance.",
+   "runtime": "129 min"
   },
   {
    "id": "tt0018773",
@@ -1290,6 +1290,21 @@
    "runtime": "72 min"
   },
   {
+   "id": "tt0112553",
+   "type": "movie",
+   "name": "Bombay",
+   "poster": "https://images.metahub.space/poster/medium/tt0112553/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Close to Tenet in themes.\nShared genres: Drama, Romance.",
+   "runtime": "141 min"
+  },
+  {
    "id": "tt0063404",
    "type": "movie",
    "name": "Padosan",
@@ -1304,21 +1319,6 @@
    ],
    "description": "Shared genres: Comedy, Music, Romance.",
    "runtime": "157 min"
-  },
-  {
-   "id": "tt0112553",
-   "type": "movie",
-   "name": "Bombay",
-   "poster": "https://images.metahub.space/poster/medium/tt0112553/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Close to Tenet in themes.\nShared genres: Drama, Romance.",
-   "runtime": "141 min"
   },
   {
    "id": "tt3783958",
@@ -1412,7 +1412,7 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Fans of The Matrix love it too.\nClose to The Wolf of Wall Street in cast and crew.\nStreaming on Hulu, Philo, AMC+, AMC.",
+   "description": "Fans of The Matrix love it too.\nClose to The Wolf of Wall Street in cast and crew.\nStreaming on Hulu, Paramount+, AMC+, AMC.",
    "runtime": "99 min"
   },
   {
@@ -1477,7 +1477,7 @@
     "Fantasy",
     "Romance"
    ],
-   "description": "Fans of Jurassic Park love it too.\nClose to How to Train Your Dragon in cast and crew.\nStreaming on Disney+.",
+   "description": "Fans of Jurassic Park love it too.\nClose to Doctor Strange in the Multiverse of Madness in themes.\nStreaming on Disney+.",
    "runtime": "91 min"
   },
   {
@@ -1507,7 +1507,7 @@
     "Drama",
     "Romance"
    ],
-   "description": "Close to The Iron Giant in cast and crew.\nClose to The Iron Giant in themes.",
+   "description": "Close to The Iron Giant in themes.\nClose to The Iron Giant in cast and crew.",
    "runtime": "119 min"
   },
   {
@@ -1540,23 +1540,8 @@
     "Drama",
     "Romance"
    ],
-   "description": "Close to Godzilla Minus Zero in cast and crew.\nShares Sakura Ando (actor) with Godzilla Minus One (loved), Godzilla Minus Zero (loved).",
+   "description": "Close to Godzilla Minus Zero in cast and crew.\nClose to Pantheon in themes.",
    "runtime": "237 min"
-  },
-  {
-   "id": "tt0292490",
-   "type": "movie",
-   "name": "Dil Chahta Hai",
-   "poster": "https://images.metahub.space/poster/medium/tt0292490/img",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "description": "Story like The Banshees of Inisherin.\nShares Dimple Kapadia (actor) with Tenet (loved).\nStreaming on Netflix.",
-   "runtime": "183 min"
   },
   {
    "id": "tt0118843",
@@ -1573,6 +1558,21 @@
    ],
    "description": "Story like Casino.\nFans of A Clockwork Orange love it too.\nStreaming on Klassiki.",
    "runtime": "127 min"
+  },
+  {
+   "id": "tt0292490",
+   "type": "movie",
+   "name": "Dil Chahta Hai",
+   "poster": "https://images.metahub.space/poster/medium/tt0292490/img",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "description": "Story like The Banshees of Inisherin.\nShares Dimple Kapadia (actor) with Tenet (loved).\nStreaming on Netflix.",
+   "runtime": "183 min"
   }
  ]
 }

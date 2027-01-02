@@ -27,7 +27,7 @@
     "Documentary",
     "Family"
    ],
-   "description": "Stays good on IMDb for 8.9 hours.\nStory like Prometheus.\nStreaming on HBO Max, Philo, Discovery+, YouTube TV, Discovery +, Planet Earth.",
+   "description": "Stays good on IMDb for 8.9 hours.\nClose to SpongeBob SquarePants in themes.\nStreaming on HBO Max, Philo, Discovery+, YouTube TV, Discovery +, Planet Earth.",
    "runtime": "Miniseries, 6 episodes"
   },
   {
@@ -61,6 +61,20 @@
    "runtime": "3 seasons, 61 episodes"
   },
   {
+   "id": "tt0081846",
+   "type": "series",
+   "name": "Cosmos: A Personal Voyage",
+   "poster": "https://images.metahub.space/poster/medium/tt0081846/img",
+   "posterShape": "poster",
+   "releaseInfo": "1980",
+   "imdbRating": "9.3",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Stays good on IMDb for 24.8 hours.\nStory like Total Recall.",
+   "runtime": "1 season, 13 episodes"
+  },
+  {
    "id": "tt6769208",
    "type": "series",
    "name": "Blue Planet II",
@@ -74,20 +88,6 @@
    ],
    "description": "Stays good on IMDb for 13 hours.\nStory like Dune.\nStreaming on HBO Max, Discovery+, Discovery +, Planet Earth.",
    "runtime": "Miniseries, 7 episodes"
-  },
-  {
-   "id": "tt0081846",
-   "type": "series",
-   "name": "Cosmos: A Personal Voyage",
-   "poster": "https://images.metahub.space/poster/medium/tt0081846/img",
-   "posterShape": "poster",
-   "releaseInfo": "1980",
-   "imdbRating": "9.3",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Stays good on IMDb for 24.8 hours.\nStory like Total Recall.",
-   "runtime": "1 season, 13 episodes"
   },
   {
    "id": "tt2395695",
@@ -115,22 +115,8 @@
     "Documentary",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 42.6 hours.\nStory like Schindler's List.",
+   "description": "Stays good on IMDb for 42.6 hours.\nClose to Edge of Tomorrow in themes.",
    "runtime": "1 season, 26 episodes"
-  },
-  {
-   "id": "tt30263074",
-   "type": "series",
-   "name": "Sapne vs Everyone",
-   "poster": "https://images.metahub.space/poster/medium/tt30263074/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "9.2",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 29.1 hours.\nStory like Peep Show.\nStreaming on Prime Video.",
-   "runtime": "2 seasons, 10 episodes"
   },
   {
    "id": "tt12392504",
@@ -146,6 +132,20 @@
    ],
    "description": "Stays good on IMDb for 17.8 hours.\nClose to Deadpool in themes.",
    "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt30263074",
+   "type": "series",
+   "name": "Sapne vs Everyone",
+   "poster": "https://images.metahub.space/poster/medium/tt30263074/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "9.2",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 29.1 hours.\nStory like Peep Show.\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 10 episodes"
   },
   {
    "id": "tt7678620",
@@ -176,7 +176,7 @@
     "Documentary",
     "Family"
    ],
-   "description": "Stays good on IMDb for 16.8 hours.\nStory like Prometheus.\nStreaming on Netflix.",
+   "description": "Stays good on IMDb for 16.8 hours.\nClose to Don't Look Up in themes.\nStreaming on Netflix.",
    "runtime": "2 seasons, 12 episodes"
   },
   {
@@ -425,20 +425,6 @@
    "runtime": "4 seasons, 12 episodes"
   },
   {
-   "id": "tt1806234",
-   "type": "series",
-   "name": "Human Planet",
-   "poster": "https://images.metahub.space/poster/medium/tt1806234/img",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "imdbRating": "9.0",
-   "genres": [
-    "Documentary"
-   ],
-   "description": "Stays good on IMDb for 12.1 hours.\nYour people: John Hurt.",
-   "runtime": "Miniseries, 8 episodes"
-  },
-  {
    "id": "tt0103359",
    "type": "series",
    "name": "Batman: The Animated Series",
@@ -456,6 +442,20 @@
    "runtime": "4 seasons, 85 episodes"
   },
   {
+   "id": "tt1806234",
+   "type": "series",
+   "name": "Human Planet",
+   "poster": "https://images.metahub.space/poster/medium/tt1806234/img",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "imdbRating": "9.0",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Stays good on IMDb for 12.1 hours.\nYour people: John Hurt.",
+   "runtime": "Miniseries, 8 episodes"
+  },
+  {
    "id": "tt0388629",
    "type": "series",
    "name": "One Piece",
@@ -468,22 +468,8 @@
     "Animation",
     "Comedy"
    ],
-   "description": "Stays good on IMDb for 528.6 hours.\nStory like Black Sails.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 528.6 hours.\nClose to Black Sails in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "23 seasons, 1180 episodes"
-  },
-  {
-   "id": "tt4934214",
-   "type": "series",
-   "name": "Taskmaster",
-   "poster": "https://images.metahub.space/poster/medium/tt4934214/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "9.0",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Stays good on IMDb for 129 hours.\nClose to Squid Game in themes.\nStreaming on Hulu.",
-   "runtime": "23 seasons, 212 episodes"
   },
   {
    "id": "tt0052520",
@@ -500,6 +486,20 @@
    ],
    "description": "Stays good on IMDb for 28.4 hours.\nClose to Movie 43 in themes.\nStreaming on Paramount+.",
    "runtime": "5 seasons, 156 episodes"
+  },
+  {
+   "id": "tt4934214",
+   "type": "series",
+   "name": "Taskmaster",
+   "poster": "https://images.metahub.space/poster/medium/tt4934214/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "9.0",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Stays good on IMDb for 129 hours.\nClose to Squid Game in themes.\nStreaming on Hulu.",
+   "runtime": "23 seasons, 212 episodes"
   },
   {
    "id": "tt2098220",
@@ -713,20 +713,6 @@
    "runtime": "Miniseries, 10 episodes"
   },
   {
-   "id": "tt28227737",
-   "type": "series",
-   "name": "Sandeep Bhaiya",
-   "poster": "https://images.metahub.space/poster/medium/tt28227737/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "9.0",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 7 hours.\nStory like Warrior.\nStreaming on Prime Video.",
-   "runtime": "1 season, 5 episodes"
-  },
-  {
    "id": "tt2092588",
    "type": "series",
    "name": "Frozen Planet",
@@ -739,6 +725,20 @@
    ],
    "description": "Stays good on IMDb for 9.8 hours.\nStory like Dune.\nStreaming on HBO Max, Philo, AMC+, Discovery+, BBC America, Discovery +, Planet Earth.",
    "runtime": "Miniseries, 7 episodes"
+  },
+  {
+   "id": "tt28227737",
+   "type": "series",
+   "name": "Sandeep Bhaiya",
+   "poster": "https://images.metahub.space/poster/medium/tt28227737/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "9.0",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 7 hours.\nStory like Warrior.\nStreaming on Prime Video.",
+   "runtime": "1 season, 5 episodes"
   },
   {
    "id": "tt0296310",
@@ -817,21 +817,6 @@
    "runtime": "1 season, 16 episodes"
   },
   {
-   "id": "tt5851616",
-   "type": "series",
-   "name": "Tash ma Tash",
-   "poster": "https://images.metahub.space/poster/medium/tt5851616/img",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "imdbRating": "8.9",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 311.7 hours.\nStory like The Eric Andre Show.",
-   "runtime": "19 seasons, 437 episodes"
-  },
-  {
    "id": "tt22248376",
    "type": "series",
    "name": "Frieren: Beyond Journey's End",
@@ -845,7 +830,7 @@
     "Drama",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 24.3 hours.\nStory like Dune: Part Two.\nStreaming on Netflix, Hulu, Crunchyroll.",
+   "description": "Stays good on IMDb for 24.3 hours.\nClose to Solo Leveling in themes.\nStreaming on Netflix, Hulu, Crunchyroll.",
    "runtime": "1 season, 38 episodes"
   },
   {
@@ -862,6 +847,21 @@
    ],
    "description": "Stays good on IMDb for 46.4 hours.\nClose to Legend in themes.\nStreaming on Shahid VIP.",
    "runtime": "1 season, 31 episodes"
+  },
+  {
+   "id": "tt5851616",
+   "type": "series",
+   "name": "Tash ma Tash",
+   "poster": "https://images.metahub.space/poster/medium/tt5851616/img",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "imdbRating": "8.9",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 311.7 hours.\nStory like The Eric Andre Show.",
+   "runtime": "19 seasons, 437 episodes"
   },
   {
    "id": "tt2297757",
@@ -908,20 +908,6 @@
    "runtime": "9 seasons, 58 episodes"
   },
   {
-   "id": "tt0158417",
-   "type": "series",
-   "name": "Mahabharat",
-   "poster": "https://images.metahub.space/poster/medium/tt0158417/img",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "imdbRating": "8.9",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 26.8 hours.\nStory like Game of Thrones.",
-   "runtime": "1 season, 94 episodes"
-  },
-  {
    "id": "tt0092337",
    "type": "series",
    "name": "Dekalog",
@@ -934,6 +920,20 @@
    ],
    "description": "Stays good on IMDb for 9.4 hours.\nStory like Se7en.",
    "runtime": "Miniseries, 10 episodes"
+  },
+  {
+   "id": "tt0158417",
+   "type": "series",
+   "name": "Mahabharat",
+   "poster": "https://images.metahub.space/poster/medium/tt0158417/img",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "imdbRating": "8.9",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 26.8 hours.\nStory like Game of Thrones.",
+   "runtime": "1 season, 94 episodes"
   },
   {
    "id": "tt7920978",
@@ -1082,20 +1082,6 @@
    "runtime": "10 seasons, 228 episodes"
   },
   {
-   "id": "tt0112130",
-   "type": "series",
-   "name": "Pride and Prejudice",
-   "poster": "https://images.metahub.space/poster/medium/tt0112130/img",
-   "posterShape": "poster",
-   "releaseInfo": "1995",
-   "imdbRating": "8.8",
-   "genres": [
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 8.2 hours.\nYour people: Colin Firth.\nStreaming on Hulu, Peacock, Britbox, BritBox, Peacock Premium+, Passionflix, Wonder Project.",
-   "runtime": "Miniseries, 6 episodes"
-  },
-  {
    "id": "tt0074006",
    "type": "series",
    "name": "I, Claudius",
@@ -1109,6 +1095,20 @@
    ],
    "description": "Stays good on IMDb for 18.7 hours.\nClose to 2001: A Space Odyssey in cast and crew.\nStreaming on Spectrum On Demand.",
    "runtime": "Miniseries, 12 episodes"
+  },
+  {
+   "id": "tt0112130",
+   "type": "series",
+   "name": "Pride and Prejudice",
+   "poster": "https://images.metahub.space/poster/medium/tt0112130/img",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "imdbRating": "8.8",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 8.2 hours.\nYour people: Colin Firth.\nStreaming on Hulu, Peacock, Britbox, BritBox, Peacock Premium+, Passionflix, Wonder Project.",
+   "runtime": "Miniseries, 6 episodes"
   },
   {
    "id": "tt0098904",
@@ -1275,8 +1275,22 @@
     "Drama",
     "War & Politics"
    ],
-   "description": "Stays good on IMDb for 4.3 hours.\nShares Edward R. Pressman (producer) with American Psycho (loved), Thank You for Smoking (loved).",
+   "description": "Stays good on IMDb for 4.3 hours.\nClose to Chernobyl in themes.",
    "runtime": "Miniseries, 6 episodes"
+  },
+  {
+   "id": "tt0062588",
+   "type": "series",
+   "name": "Mister Rogers' Neighborhood",
+   "poster": "https://images.metahub.space/poster/medium/tt0062588/img",
+   "posterShape": "poster",
+   "releaseInfo": "1967",
+   "imdbRating": "8.8",
+   "genres": [
+    "Kids"
+   ],
+   "description": "Stays good on IMDb for 142.9 hours.\nStreaming on YouTube TV, PBS Kids, PBS Documentaries.",
+   "runtime": "31 seasons, 871 episodes"
   },
   {
    "id": "tt7927936",
@@ -1294,20 +1308,6 @@
    "runtime": "4 seasons, 20 episodes"
   },
   {
-   "id": "tt0062588",
-   "type": "series",
-   "name": "Mister Rogers' Neighborhood",
-   "poster": "https://images.metahub.space/poster/medium/tt0062588/img",
-   "posterShape": "poster",
-   "releaseInfo": "1967",
-   "imdbRating": "8.8",
-   "genres": [
-    "Kids"
-   ],
-   "description": "Stays good on IMDb for 142.9 hours.\nStreaming on YouTube TV, PBS Kids, PBS Documentaries.",
-   "runtime": "31 seasons, 871 episodes"
-  },
-  {
    "id": "tt0072500",
    "type": "series",
    "name": "Fawlty Towers",
@@ -1320,6 +1320,21 @@
    ],
    "description": "Stays good on IMDb for 10.5 hours.\nClose to Mr. & Mrs. Smith in themes.\nStreaming on Britbox, BritBox.",
    "runtime": "2 seasons, 12 episodes"
+  },
+  {
+   "id": "tt0384766",
+   "type": "series",
+   "name": "Rome",
+   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action & Adventure",
+    "Drama"
+   ],
+   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
+   "runtime": "2 seasons, 22 episodes"
   },
   {
    "id": "tt0286486",
@@ -1336,21 +1351,6 @@
    ],
    "description": "Narrative match: failed-fathers, masculinity-in-crisis, power-demands-cruelty.\nStays good on IMDb for 82.5 hours.\nStreaming on Prime Video, Hulu.",
    "runtime": "7 seasons, 88 episodes"
-  },
-  {
-   "id": "tt0384766",
-   "type": "series",
-   "name": "Rome",
-   "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action & Adventure",
-    "Drama"
-   ],
-   "description": "Narrative match: civilization-is-a-story, empires-decline, power-demands-cruelty (+1 more).\nYour people: Ray Stevenson, Kerry Condon.\nStreaming on HBO Max.",
-   "runtime": "2 seasons, 22 episodes"
   },
   {
    "id": "tt13309742",
@@ -1443,19 +1443,19 @@
    "runtime": "3 seasons, 48 episodes"
   },
   {
-   "id": "tt0193676",
+   "id": "tt4063800",
    "type": "series",
-   "name": "Freaks and Geeks",
-   "poster": "https://images.metahub.space/poster/medium/tt0193676/img",
+   "name": "The Bureau",
+   "poster": "https://images.metahub.space/poster/medium/tt4063800/img",
    "posterShape": "poster",
-   "releaseInfo": "1999",
+   "releaseInfo": "2015",
    "imdbRating": "8.7",
    "genres": [
-    "Comedy",
+    "Crime",
     "Drama"
    ],
-   "description": "Close to Pineapple Express in cast and crew.\nStays good on IMDb for 22.3 hours.\nStreaming on Prime Video, Paramount+.",
-   "runtime": "1 season, 18 episodes"
+   "description": "Narrative match: conspiracy-destroys-you, man-against-the-world, puzzle-box (+1 more).\nStays good on IMDb for 49.9 hours.\nStreaming on Paramount+, AMC+, Spectrum On Demand.",
+   "runtime": "5 seasons, 50 episodes"
   },
   {
    "id": "tt2303687",
@@ -1474,19 +1474,19 @@
    "runtime": "7 seasons, 36 episodes"
   },
   {
-   "id": "tt4063800",
+   "id": "tt0193676",
    "type": "series",
-   "name": "The Bureau",
-   "poster": "https://images.metahub.space/poster/medium/tt4063800/img",
+   "name": "Freaks and Geeks",
+   "poster": "https://images.metahub.space/poster/medium/tt0193676/img",
    "posterShape": "poster",
-   "releaseInfo": "2015",
+   "releaseInfo": "1999",
    "imdbRating": "8.7",
    "genres": [
-    "Crime",
+    "Comedy",
     "Drama"
    ],
-   "description": "Narrative match: conspiracy-destroys-you, man-against-the-world, puzzle-box (+1 more).\nStays good on IMDb for 49.9 hours.\nStreaming on Paramount+, AMC+, Spectrum On Demand.",
-   "runtime": "5 seasons, 50 episodes"
+   "description": "Close to Pineapple Express in cast and crew.\nStays good on IMDb for 22.3 hours.\nStreaming on Prime Video, Paramount+.",
+   "runtime": "1 season, 18 episodes"
   },
   {
    "id": "tt6025022",
@@ -1501,7 +1501,7 @@
     "Animation",
     "Sci-Fi & Fantasy"
    ],
-   "description": "Stays good on IMDb for 17 hours.\nClose to Castlevania in cast and crew.\nStreaming on HBO Max.",
+   "description": "Stays good on IMDb for 17 hours.\nClose to The Avengers in themes.\nStreaming on HBO Max.",
    "runtime": "3 seasons, 39 episodes"
   }
  ]

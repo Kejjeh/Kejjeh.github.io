@@ -176,6 +176,21 @@
    "runtime": "7 seasons, 122 episodes"
   },
   {
+   "id": "tt4063800",
+   "type": "series",
+   "name": "The Bureau",
+   "poster": "https://images.metahub.space/poster/medium/tt4063800/img",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Narrative match: conspiracy-destroys-you, man-against-the-world, puzzle-box (+1 more).\nStays good on IMDb for 49.9 hours.\nStreaming on Paramount+, AMC+, Spectrum On Demand.",
+   "runtime": "5 seasons, 50 episodes"
+  },
+  {
    "id": "tt2303687",
    "type": "series",
    "name": "Line of Duty",
@@ -190,21 +205,6 @@
    ],
    "description": "Narrative match: conspiracy-destroys-you, system-grinds-you-down, tradecraft.\nStays good on IMDb for 49.5 hours.\nStreaming on Prime Video, fuboTV, Peacock, Britbox, Acorn TV, BritBox, AcornTV, Spectrum On Demand, Peacock Premium+, Howdy.",
    "runtime": "7 seasons, 36 episodes"
-  },
-  {
-   "id": "tt4063800",
-   "type": "series",
-   "name": "The Bureau",
-   "poster": "https://images.metahub.space/poster/medium/tt4063800/img",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "imdbRating": "8.7",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Narrative match: conspiracy-destroys-you, man-against-the-world, puzzle-box (+1 more).\nStays good on IMDb for 49.9 hours.\nStreaming on Paramount+, AMC+, Spectrum On Demand.",
-   "runtime": "5 seasons, 50 episodes"
   },
   {
    "id": "tt0434706",
@@ -552,6 +552,23 @@
    "runtime": "7 seasons, 92 episodes"
   },
   {
+   "id": "tt0346314",
+   "type": "series",
+   "name": "Ghost in the Shell: Stand Alone Complex",
+   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Crime",
+    "Sci-Fi & Fantasy"
+   ],
+   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
+   "runtime": "2 seasons, 52 episodes"
+  },
+  {
    "id": "tt2674806",
    "type": "series",
    "name": "Inside No. 9",
@@ -570,23 +587,6 @@
    "runtime": "9 seasons, 53 episodes"
   },
   {
-   "id": "tt0346314",
-   "type": "series",
-   "name": "Ghost in the Shell: Stand Alone Complex",
-   "poster": "https://images.metahub.space/poster/medium/tt0346314/img",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Crime",
-    "Sci-Fi & Fantasy"
-   ],
-   "description": "Narrative match: body-as-prison, conspiracy-destroys-you, corporate-hellscape (+2 more).\nStays good on IMDb for 15.8 hours.\nStreaming on Prime Video, YouTube TV.",
-   "runtime": "2 seasons, 52 episodes"
-  },
-  {
    "id": "tt3428912",
    "type": "series",
    "name": "Happy Valley",
@@ -599,7 +599,7 @@
     "Drama",
     "Mystery"
    ],
-   "description": "Stays good on IMDb for 24.6 hours.\nShares Matthew Read (producer) with The Gentlemen (loved).\nStreaming on fuboTV, Philo, Britbox, BritBox, Spectrum On Demand.",
+   "description": "Stays good on IMDb for 24.6 hours.\nClose to Knives Out in themes.\nStreaming on fuboTV, Philo, Britbox, BritBox, Spectrum On Demand.",
    "runtime": "3 seasons, 18 episodes"
   },
   {
@@ -620,22 +620,6 @@
    "runtime": "1 season, 1225 episodes"
   },
   {
-   "id": "tt6077448",
-   "type": "series",
-   "name": "Sacred Games",
-   "poster": "https://images.metahub.space/poster/medium/tt6077448/img",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 16.3 hours.\nClose to House of Cards in themes.\nStreaming on Netflix.",
-   "runtime": "2 seasons, 16 episodes"
-  },
-  {
    "id": "tt11854694",
    "type": "series",
    "name": "Special Ops",
@@ -652,6 +636,22 @@
    "runtime": "2 seasons, 15 episodes"
   },
   {
+   "id": "tt6077448",
+   "type": "series",
+   "name": "Sacred Games",
+   "poster": "https://images.metahub.space/poster/medium/tt6077448/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 16.3 hours.\nClose to House of Cards in themes.\nStreaming on Netflix.",
+   "runtime": "2 seasons, 16 episodes"
+  },
+  {
    "id": "tt4299972",
    "type": "series",
    "name": "The Jinx",
@@ -663,7 +663,7 @@
     "Crime",
     "Documentary"
    ],
-   "description": "Stays good on IMDb for 9.3 hours.\nClose to Whiplash in cast and crew.\nStreaming on HBO Max.",
+   "description": "Stays good on IMDb for 9.3 hours.\nClose to Bad Monkey in themes.\nStreaming on HBO Max.",
    "runtime": "2 seasons, 12 episodes"
   },
   {
@@ -857,21 +857,6 @@
    "runtime": "2 seasons, 16 episodes"
   },
   {
-   "id": "tt14168162",
-   "type": "series",
-   "name": "Bosch: Legacy",
-   "poster": "https://images.metahub.space/poster/medium/tt14168162/img",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 25.3 hours.\nClose to The Wire in cast and crew.\nStreaming on Prime Video.",
-   "runtime": "3 seasons, 30 episodes"
-  },
-  {
    "id": "tt0491738",
    "type": "series",
    "name": "Psych",
@@ -888,6 +873,21 @@
    "runtime": "8 seasons, 120 episodes"
   },
   {
+   "id": "tt14168162",
+   "type": "series",
+   "name": "Bosch: Legacy",
+   "poster": "https://images.metahub.space/poster/medium/tt14168162/img",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 25.3 hours.\nClose to The Wire in cast and crew.\nStreaming on Prime Video.",
+   "runtime": "3 seasons, 30 episodes"
+  },
+  {
    "id": "tt1625724",
    "type": "series",
    "name": "Love/Hate",
@@ -899,7 +899,7 @@
     "Crime",
     "Drama"
    ],
-   "description": "Stays good on IMDb for 26.4 hours.\nShares Stuart Carolan (creator) with The Gentlemen (loved).\nStreaming on Prime Video, Britbox, BritBox, Shout! Factory.",
+   "description": "Stays good on IMDb for 26.4 hours.\nClose to The Gentlemen in cast and crew.\nStreaming on Prime Video, Britbox, BritBox, Shout! Factory.",
    "runtime": "5 seasons, 28 episodes"
   },
   {
@@ -951,22 +951,6 @@
    "runtime": "7 seasons, 49 episodes"
   },
   {
-   "id": "tt4378376",
-   "type": "series",
-   "name": "Babylon Berlin",
-   "poster": "https://images.metahub.space/poster/medium/tt4378376/img",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Stays good on IMDb for 34.9 hours.\nClose to The Last Kingdom in themes.\nStreaming on Kanopy, MZ Choice, Mhz Choice.",
-   "runtime": "5 seasons, 48 episodes"
-  },
-  {
    "id": "tt0118266",
    "type": "series",
    "name": "The New Batman Adventures",
@@ -984,21 +968,20 @@
    "runtime": "2 seasons, 24 episodes"
   },
   {
-   "id": "tt2303077",
+   "id": "tt4378376",
    "type": "series",
-   "name": "Brazil Avenue",
-   "poster": "https://images.metahub.space/poster/medium/tt2303077/img",
+   "name": "Babylon Berlin",
+   "poster": "https://images.metahub.space/poster/medium/tt4378376/img",
    "posterShape": "poster",
-   "releaseInfo": "2012",
+   "releaseInfo": "2017",
    "imdbRating": "8.4",
    "genres": [
     "Crime",
     "Drama",
-    "Mystery",
-    "Soap"
+    "Mystery"
    ],
-   "description": "Stays good on IMDb for 204.1 hours.\nClose to Man on Fire in themes.",
-   "runtime": "1 season, 179 episodes"
+   "description": "Stays good on IMDb for 34.9 hours.\nClose to The Last Kingdom in themes.\nStreaming on Kanopy, MZ Choice, Mhz Choice.",
+   "runtime": "5 seasons, 48 episodes"
   },
   {
    "id": "tt2187850",
@@ -1014,6 +997,23 @@
    ],
    "description": "Stays good on IMDb for 84 hours.\nClose to The Unbearable Weight of Massive Talent in themes.\nStreaming on Netflix.",
    "runtime": "1 season, 113 episodes"
+  },
+  {
+   "id": "tt2303077",
+   "type": "series",
+   "name": "Brazil Avenue",
+   "poster": "https://images.metahub.space/poster/medium/tt2303077/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Soap"
+   ],
+   "description": "Stays good on IMDb for 204.1 hours.\nClose to Man on Fire in themes.",
+   "runtime": "1 season, 179 episodes"
   },
   {
    "id": "tt4192812",
@@ -1416,6 +1416,21 @@
    "runtime": "3 seasons, 24 episodes"
   },
   {
+   "id": "tt15477488",
+   "type": "series",
+   "name": "Farzi",
+   "poster": "https://images.metahub.space/poster/medium/tt15477488/img",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Stays good on IMDb for 7.6 hours.\nStory like Money Heist.\nStreaming on Prime Video.",
+   "runtime": "2 seasons, 8 episodes"
+  },
+  {
    "id": "tt0421384",
    "type": "series",
    "name": "Valley of the Wolves",
@@ -1431,21 +1446,6 @@
    ],
    "description": "Stays good on IMDb for 90.5 hours.\nShared genres: Action & Adventure, Crime, Drama, War & Politics.",
    "runtime": "4 seasons, 97 episodes"
-  },
-  {
-   "id": "tt15477488",
-   "type": "series",
-   "name": "Farzi",
-   "poster": "https://images.metahub.space/poster/medium/tt15477488/img",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "imdbRating": "8.3",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "description": "Stays good on IMDb for 7.6 hours.\nStory like Money Heist.\nStreaming on Prime Video.",
-   "runtime": "2 seasons, 8 episodes"
   },
   {
    "id": "tt0098898",
